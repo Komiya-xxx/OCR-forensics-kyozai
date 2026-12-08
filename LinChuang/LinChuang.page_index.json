@@ -1,0 +1,4188 @@
+{
+ "source": "G:\\github_storages\\github_OCRkyozai\\LinChuang\\LinChuang.md",
+ "output": "G:\\github_storages\\github_OCRkyozai\\LinChuang\\LinChuang.paged.md",
+ "index": "G:\\github_storages\\github_OCRkyozai\\LinChuang\\LinChuang.page_index.json",
+ "separator_count": 321,
+ "page_count": 322,
+ "expected_page_count": 322,
+ "marker_template": "<!-- PDF p{page}/{total} -->",
+ "chars": {
+  "total": 441104,
+  "min": 45,
+  "max": 9297,
+  "avg": 1369.9
+ },
+ "marker_count_written": 322,
+ "source_bytes": 1161722,
+ "output_bytes": 1168698,
+ "warnings": [
+  "PDF 实际页数: 322"
+ ],
+ "errors": [],
+ "ok": true,
+ "pages": [
+  {
+   "page": 1,
+   "marker_line": 1,
+   "content_start_line": 2,
+   "content_end_line": 11,
+   "chars": 45,
+   "headings": [
+    "法医临床学"
+   ],
+   "first_text": "供法医学类专业用"
+  },
+  {
+   "page": 2,
+   "marker_line": 13,
+   "content_start_line": 14,
+   "content_end_line": 66,
+   "chars": 254,
+   "headings": [
+    "法医临床学",
+    "第5版"
+   ],
+   "first_text": "主 编 刘技辉"
+  },
+  {
+   "page": 3,
+   "marker_line": 68,
+   "content_start_line": 69,
+   "content_end_line": 117,
+   "chars": 595,
+   "headings": [
+    "图书在版编目(CIP)数据",
+    "法医临床学"
+   ],
+   "first_text": "法医临床学 / 刘技辉主编. —5 版. —北京：人民卫生出版社，2016"
+  },
+  {
+   "page": 4,
+   "marker_line": 119,
+   "content_start_line": 120,
+   "content_end_line": 130,
+   "chars": 554,
+   "headings": [
+    "全国高等医学院校法医学专业第五轮",
+    "规划教材修订说明"
+   ],
+   "first_text": "20世纪80年代，我国在医学院校中设置了法医学专业，并于1988年首次编写了成套的法医学专业卫生"
+  },
+  {
+   "page": 5,
+   "marker_line": 132,
+   "content_start_line": 133,
+   "content_end_line": 138,
+   "chars": 9297,
+   "headings": [
+    "第5轮法医学专业教材目录"
+   ],
+   "first_text": "1. 法医学概论第5版主编丁梅2. 法医病理学第5版主编丛斌副主编官大威王振原高彩荣刘敏3. 法"
+  },
+  {
+   "page": 6,
+   "marker_line": 140,
+   "content_start_line": 141,
+   "content_end_line": 167,
+   "chars": 119,
+   "headings": [
+    "全国高等学校法医学专业第五轮",
+    "顾 问",
+    "委员"
+   ],
+   "first_text": "石鹏建 陈贤义"
+  },
+  {
+   "page": 7,
+   "marker_line": 169,
+   "content_start_line": 170,
+   "content_end_line": 179,
+   "chars": 510,
+   "headings": [
+    "主编简介"
+   ],
+   "first_text": "刘技辉，教授，博士生导师，中国法医学会法医临床学专业委员会副主任委员，中国法医学会医疗损害鉴定专"
+  },
+  {
+   "page": 8,
+   "marker_line": 181,
+   "content_start_line": 182,
+   "content_end_line": 198,
+   "chars": 815,
+   "headings": [
+    "副主编简介"
+   ],
+   "first_text": "邓振华，教授。中国法医学会法医临床学专委会副主任，医疗损害鉴定专委会副主任；四川省法医学会理事及"
+  },
+  {
+   "page": 9,
+   "marker_line": 200,
+   "content_start_line": 201,
+   "content_end_line": 217,
+   "chars": 841,
+   "headings": [
+    "副主编简介"
+   ],
+   "first_text": "陈腾，教授，博士生导师，教育部“新世纪优秀人才支持计划”入选者，现任中国法医学会理事，中国法医学"
+  },
+  {
+   "page": 10,
+   "marker_line": 219,
+   "content_start_line": 220,
+   "content_end_line": 234,
+   "chars": 1138,
+   "headings": [
+    "前言"
+   ],
+   "first_text": "《法医临床学》第4版教材自2009年7月出版至今已历时5年多，全国高等医药教材建设研究会与人民卫"
+  },
+  {
+   "page": 11,
+   "marker_line": 236,
+   "content_start_line": 237,
+   "content_end_line": 243,
+   "chars": 151,
+   "headings": [],
+   "first_text": "本书是所有编者共同努力的结果，特别是中国医科大学、华中科技大学与贵州医科大学所提供的帮助。此外，"
+  },
+  {
+   "page": 12,
+   "marker_line": 245,
+   "content_start_line": 246,
+   "content_end_line": 258,
+   "chars": 696,
+   "headings": [
+    "内容提要"
+   ],
+   "first_text": "全书共十九章，包括法医临床学绪论、法医临床学鉴定、活体损伤总论、劳动能力与伤残、人体各部位的损伤"
+  },
+  {
+   "page": 13,
+   "marker_line": 260,
+   "content_start_line": 261,
+   "content_end_line": 298,
+   "chars": 463,
+   "headings": [
+    "目录"
+   ],
+   "first_text": "第一章 绪论"
+  },
+  {
+   "page": 14,
+   "marker_line": 300,
+   "content_start_line": 301,
+   "content_end_line": 343,
+   "chars": 743,
+   "headings": [
+    "第三章 活体损伤总论 ..... 25"
+   ],
+   "first_text": "三、保外就医鉴定的注意事项 ..... 20"
+  },
+  {
+   "page": 15,
+   "marker_line": 345,
+   "content_start_line": 346,
+   "content_end_line": 385,
+   "chars": 736,
+   "headings": [
+    "第五章 脊柱与脊髓损伤 ..... 71"
+   ],
+   "first_text": "二、主要症状与体征 ..... 44"
+  },
+  {
+   "page": 16,
+   "marker_line": 387,
+   "content_start_line": 388,
+   "content_end_line": 429,
+   "chars": 719,
+   "headings": [
+    "目录"
+   ],
+   "first_text": "一、损伤原因与机制 ..... 80"
+  },
+  {
+   "page": 17,
+   "marker_line": 431,
+   "content_start_line": 432,
+   "content_end_line": 471,
+   "chars": 744,
+   "headings": [
+    "第八章 口腔颌面部损伤 ..... 127"
+   ],
+   "first_text": "四、鼻中隔损伤 ..... 121"
+  },
+  {
+   "page": 18,
+   "marker_line": 473,
+   "content_start_line": 474,
+   "content_end_line": 515,
+   "chars": 568,
+   "headings": [
+    "第十章 胸部损伤……147"
+   ],
+   "first_text": "第五节 甲状腺与甲状旁腺损伤……144"
+  },
+  {
+   "page": 19,
+   "marker_line": 517,
+   "content_start_line": 518,
+   "content_end_line": 558,
+   "chars": 635,
+   "headings": [
+    "第十二章 盆与会阴部损伤……180"
+   ],
+   "first_text": "第二节 腹壁损伤……165"
+  },
+  {
+   "page": 20,
+   "marker_line": 560,
+   "content_start_line": 561,
+   "content_end_line": 601,
+   "chars": 690,
+   "headings": [
+    "第十三章 四肢损伤.....194"
+   ],
+   "first_text": "第六节 阴茎损伤.....187"
+  },
+  {
+   "page": 21,
+   "marker_line": 603,
+   "content_start_line": 604,
+   "content_end_line": 643,
+   "chars": 748,
+   "headings": [
+    "第十四章 非法性行为与反常性行为 ..... 230"
+   ],
+   "first_text": "九、坐骨神经损伤 ..... 205"
+  },
+  {
+   "page": 22,
+   "marker_line": 645,
+   "content_start_line": 646,
+   "content_end_line": 687,
+   "chars": 805,
+   "headings": [
+    "第十五章 性功能障碍 ..... 241"
+   ],
+   "first_text": "二、正常性生理反应及过程 ..... 232"
+  },
+  {
+   "page": 23,
+   "marker_line": 689,
+   "content_start_line": 690,
+   "content_end_line": 731,
+   "chars": 687,
+   "headings": [
+    "第十七章 虐待 …… 260"
+   ],
+   "first_text": "第三节 流产 …… 254"
+  },
+  {
+   "page": 24,
+   "marker_line": 733,
+   "content_start_line": 734,
+   "content_end_line": 753,
+   "chars": 291,
+   "headings": [
+    "第十九章 医疗损害及其司法鉴定……276"
+   ],
+   "first_text": "第二节 造作伤……272"
+  },
+  {
+   "page": 25,
+   "marker_line": 755,
+   "content_start_line": 756,
+   "content_end_line": 782,
+   "chars": 937,
+   "headings": [
+    "第一章 绪论",
+    "学习提要",
+    "第一节 概 述",
+    "一、 法医临床学的概念"
+   ],
+   "first_text": "【掌握内容】法医临床学的概念。"
+  },
+  {
+   "page": 26,
+   "marker_line": 784,
+   "content_start_line": 785,
+   "content_end_line": 817,
+   "chars": 1323,
+   "headings": [
+    "（二） 与临床医学关系",
+    "（三） 与其他学科的关系",
+    "第二节 法医临床学的任务与内容",
+    "一、 法医临床学的任务"
+   ],
+   "first_text": "法医临床学虽然运用临床医学理论和技能研究和解决法律上有关活体医学问题，但绝不等同于临床医学。首先"
+  },
+  {
+   "page": 27,
+   "marker_line": 819,
+   "content_start_line": 820,
+   "content_end_line": 840,
+   "chars": 1386,
+   "headings": [
+    "第三节 法医临床学历史与展望",
+    "一、 法医临床学历史和现状",
+    "二、 法医临床学展望",
+    "第四节 法医临床学的教学目的与要求"
+   ],
+   "first_text": "3. 物证检验 主要指与法医临床学鉴定有关物证的检验，比如致伤物的检验和比对。"
+  },
+  {
+   "page": 28,
+   "marker_line": 842,
+   "content_start_line": 843,
+   "content_end_line": 867,
+   "chars": 794,
+   "headings": [
+    "本章小结",
+    "思考题"
+   ],
+   "first_text": "创新能力的摇篮。"
+  },
+  {
+   "page": 29,
+   "marker_line": 869,
+   "content_start_line": 870,
+   "content_end_line": 901,
+   "chars": 1297,
+   "headings": [
+    "第二章 法医临床学鉴定",
+    "学习提要",
+    "第一节 概 述",
+    "一、 法医临床学鉴定的概念"
+   ],
+   "first_text": "【掌握内容】法医临床学鉴定的概念；法医临床学鉴定的基本原则与注意事项；损伤程度、劳动能力、伤残等"
+  },
+  {
+   "page": 30,
+   "marker_line": 903,
+   "content_start_line": 904,
+   "content_end_line": 968,
+   "chars": 1077,
+   "headings": [
+    "二、 法医临床学鉴定人的权利与义务",
+    "（二） 义务",
+    "三、 法医临床学鉴定的基本理论",
+    "（一） 法医临床学鉴定的本质与内容"
+   ],
+   "first_text": "定：①委托人增加新的鉴定要求的；②委托人发现委托的鉴定事项有遗漏的；③委托人在鉴定过程中又提供或"
+  },
+  {
+   "page": 31,
+   "marker_line": 970,
+   "content_start_line": 971,
+   "content_end_line": 1015,
+   "chars": 1460,
+   "headings": [
+    "（二） 法医临床学鉴定资料的审查与应用",
+    "（三） 法医学鉴定意见形式的选择"
+   ],
+   "first_text": "1. 损伤 确定损伤的原因与性质，推断损伤机制与作用方式，评定损伤程度与伤残等级，判断损伤时间和"
+  },
+  {
+   "page": 32,
+   "marker_line": 1017,
+   "content_start_line": 1018,
+   "content_end_line": 1050,
+   "chars": 1498,
+   "headings": [
+    "（四） 法医临床学鉴定的基本原则与注意事项",
+    "第二节 人体损伤程度的鉴定",
+    "一、 人体损伤程度鉴定标准",
+    "（一） 《人体损伤程度鉴定标准》编排体例"
+   ],
+   "first_text": "由于受鉴定资料、诊断技术与方法、个人的能力与经验所限，不是任何鉴定都能得出确定性意见。"
+  },
+  {
+   "page": 33,
+   "marker_line": 1052,
+   "content_start_line": 1053,
+   "content_end_line": 1081,
+   "chars": 1628,
+   "headings": [
+    "（二） 《人体损伤程度鉴定标准》分级原则",
+    "（三） 《人体损伤程度鉴定标准》适用原则"
+   ],
+   "first_text": "为了进一步量化损伤程度，新的《人体损伤程度鉴定标准》将人体损伤程度分为重伤一级、重伤二级、轻伤一"
+  },
+  {
+   "page": 34,
+   "marker_line": 1083,
+   "content_start_line": 1084,
+   "content_end_line": 1102,
+   "chars": 1632,
+   "headings": [
+    "二、 活体损伤鉴定法医学因果关系的判定及其判定的方法",
+    "三、 人体损伤程度与法律责任"
+   ],
+   "first_text": "3. 人体损伤程度鉴定伤病关系的处理 损伤为主要作用的，既往伤 / 病为次要或者轻微作用的，应依"
+  },
+  {
+   "page": 35,
+   "marker_line": 1104,
+   "content_start_line": 1105,
+   "content_end_line": 1155,
+   "chars": 1258,
+   "headings": [
+    "四、 人体损伤程度与危害程度",
+    "第三节 劳动能力与伤残等级的鉴定",
+    "一、 劳动能力",
+    "（一） 定义"
+   ],
+   "first_text": "损伤程度评定确认刑事责任。对于加害方不承担进一步治疗义务的，应按病情稳定时损伤程度追究刑事责任；"
+  },
+  {
+   "page": 36,
+   "marker_line": 1157,
+   "content_start_line": 1158,
+   "content_end_line": 1190,
+   "chars": 1702,
+   "headings": [
+    "第二章 法医临床学鉴定",
+    "（二） 国际残疾分类",
+    "（三） 中国残疾分类与伤残评定标准",
+    "（四） 伤残"
+   ],
+   "first_text": "残疾人是指患有某种残疾的个体。20世纪90年代中期，联合国相关文件改用“带有弱能的人（peopl"
+  },
+  {
+   "page": 37,
+   "marker_line": 1192,
+   "content_start_line": 1193,
+   "content_end_line": 1225,
+   "chars": 3661,
+   "headings": [
+    "三、 劳动能力丧失与伤残等级评定",
+    "（一） 日常生活活动能力评定"
+   ],
+   "first_text": "2013年6月8日由中国保险行业协会、中国法医学会联合发布的《人身保险伤残评定标准》（JR/T "
+  },
+  {
+   "page": 38,
+   "marker_line": 1227,
+   "content_start_line": 1228,
+   "content_end_line": 1253,
+   "chars": 3119,
+   "headings": [
+    "（二） 道路交通事故伤残等级评定"
+   ],
+   "first_text": "ADL 项目自理稍依赖较大依赖完全依赖上厕所10500床椅转移151050行走(平地 45m)1"
+  },
+  {
+   "page": 39,
+   "marker_line": 1255,
+   "content_start_line": 1256,
+   "content_end_line": 1278,
+   "chars": 1711,
+   "headings": [
+    "（三） 劳动能力、职工工伤与职业病伤残等级评定"
+   ],
+   "first_text": "（3）伤残等级划分与赔偿的关系：①伤残赔偿指数：伤残赔偿指数是指伤残者应当得到伤残赔偿的比例。本"
+  },
+  {
+   "page": 40,
+   "marker_line": 1280,
+   "content_start_line": 1281,
+   "content_end_line": 1315,
+   "chars": 1372,
+   "headings": [
+    "（四） 人身保险伤残等级评定"
+   ],
+   "first_text": "分或部分生活自理障碍。"
+  },
+  {
+   "page": 41,
+   "marker_line": 1317,
+   "content_start_line": 1318,
+   "content_end_line": 1342,
+   "chars": 1560,
+   "headings": [
+    "（五） 人身伤害案件中的伤残等级评定",
+    "第四节 医疗纠纷相关的法医学鉴定"
+   ],
+   "first_text": "人身保险（personal insurance，life insurance）是以人的生命、健康"
+  },
+  {
+   "page": 42,
+   "marker_line": 1344,
+   "content_start_line": 1345,
+   "content_end_line": 1385,
+   "chars": 1386,
+   "headings": [
+    "一、 医疗事故与医疗损害",
+    "二、 医疗事故等级以及残疾等级划分"
+   ],
+   "first_text": "1. 医疗过错（medical faults）是指医疗机构（或者个体行医者）在对患者的诊疗过程中"
+  },
+  {
+   "page": 43,
+   "marker_line": 1387,
+   "content_start_line": 1388,
+   "content_end_line": 1424,
+   "chars": 1249,
+   "headings": [
+    "三、 医疗损害伤残等级评定",
+    "第五节 监外执行与保外就医鉴定",
+    "一、 监外执行与保外就医",
+    "二、 保外就医的鉴定"
+   ],
+   "first_text": "活能自理。"
+  },
+  {
+   "page": 44,
+   "marker_line": 1426,
+   "content_start_line": 1427,
+   "content_end_line": 1459,
+   "chars": 1387,
+   "headings": [
+    "三、 保外就医鉴定的注意事项",
+    "第六节 人身损害相关的其他问题评定",
+    "一、 医疗依赖与护理依赖评定",
+    "（一） 医疗依赖"
+   ],
+   "first_text": "保外就医鉴定必须严格按照《暂予监外执行规定》所附的《保外就医严重疾病范围》进行鉴定。"
+  },
+  {
+   "page": 45,
+   "marker_line": 1461,
+   "content_start_line": 1462,
+   "content_end_line": 1498,
+   "chars": 1389,
+   "headings": [
+    "二、 休息、护理与营养期限鉴定",
+    "（一） 休息期限",
+    "（二） 护理期限",
+    "（三） 营养期限"
+   ],
+   "first_text": "确定。一般情况下，伤残等级越高，其生活自理障碍的程度就愈大，例如在《劳动能力鉴定职工工伤与职业病"
+  },
+  {
+   "page": 46,
+   "marker_line": 1500,
+   "content_start_line": 1501,
+   "content_end_line": 1537,
+   "chars": 1338,
+   "headings": [
+    "四、 残疾人辅助用具鉴定",
+    "五、 人体植入物鉴定",
+    "本章小结"
+   ],
+   "first_text": "2. 后续医疗费用评估后续治疗是指伤残者经过临床治疗后，已经达到临床一期治疗目的，但是由于身体康"
+  },
+  {
+   "page": 47,
+   "marker_line": 1539,
+   "content_start_line": 1540,
+   "content_end_line": 1590,
+   "chars": 1233,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "床学鉴定的关键。对于损伤的因果关系判定，主要是根据损伤机制和病理学基础，应用动态观察、综合分析和"
+  },
+  {
+   "page": 48,
+   "marker_line": 1592,
+   "content_start_line": 1593,
+   "content_end_line": 1601,
+   "chars": 70,
+   "headings": [
+    "第二章 法医临床学鉴定"
+   ],
+   "first_text": "15. 我国目前残疾与伤残评定的标准。"
+  },
+  {
+   "page": 49,
+   "marker_line": 1603,
+   "content_start_line": 1604,
+   "content_end_line": 1630,
+   "chars": 849,
+   "headings": [
+    "第三章 活体损伤总论",
+    "学习提要",
+    "第一节 概 述",
+    "一、 损伤的概念"
+   ],
+   "first_text": "【掌握内容】损伤的概念、损伤的分类、损伤的表现、损伤的修复、损伤的转归，烧伤、电损伤与常见损伤并"
+  },
+  {
+   "page": 50,
+   "marker_line": 1632,
+   "content_start_line": 1633,
+   "content_end_line": 1671,
+   "chars": 1503,
+   "headings": [
+    "（一） 根据外界因素作用的性质",
+    "（二） 根据损伤的部位",
+    "（三） 根据损伤的组织器官",
+    "（四） 根据损伤的病理基础和机制"
+   ],
+   "first_text": "1. 物理性损伤（physical injury）是指物理因素所造成的损伤，主要有机械、高低温、"
+  },
+  {
+   "page": 51,
+   "marker_line": 1673,
+   "content_start_line": 1674,
+   "content_end_line": 1706,
+   "chars": 1447,
+   "headings": [
+    "三、 损伤的表现",
+    "（一） 局部表现",
+    "（二） 全身表现",
+    "四、 损伤的修复"
+   ],
+   "first_text": "1. 损伤早期损伤局部主要表现为肿胀、疼痛和局部功能障碍，局部皮肤可见表皮剥脱、皮下出血、血肿以"
+  },
+  {
+   "page": 52,
+   "marker_line": 1708,
+   "content_start_line": 1709,
+   "content_end_line": 1751,
+   "chars": 1425,
+   "headings": [
+    "（一） 闭合性损伤的修复",
+    "（二） 开放性损伤的修复",
+    "（三） 影响损伤修复的因素"
+   ],
+   "first_text": "闭合性损伤的修复基本属于结缔组织修复，细胞增殖与瘢痕形成约1～2周，随后将瘢痕分解、吸收，进行再"
+  },
+  {
+   "page": 53,
+   "marker_line": 1753,
+   "content_start_line": 1754,
+   "content_end_line": 1786,
+   "chars": 1436,
+   "headings": [
+    "五、 损伤的转归",
+    "第二节 机械性损伤",
+    "一、 损伤机制"
+   ],
+   "first_text": "（6）神经组织：脑与脊髓中枢的神经元细胞基本无再生能力。受损伤后，多由周围神经胶质细胞充填，形成"
+  },
+  {
+   "page": 54,
+   "marker_line": 1788,
+   "content_start_line": 1789,
+   "content_end_line": 1827,
+   "chars": 1287,
+   "headings": [
+    "二、 临床表现",
+    "三、 法医学鉴定"
+   ],
+   "first_text": "1. 钝器损伤分为体表软组织损伤、骨损伤和内脏器官的损伤。较强大的钝性外力作用于机体，除体表软组"
+  },
+  {
+   "page": 55,
+   "marker_line": 1829,
+   "content_start_line": 1830,
+   "content_end_line": 1874,
+   "chars": 1168,
+   "headings": [
+    "第三节 烧伤",
+    "一、 损伤机制",
+    "二、 临床表现",
+    "（二） 全身表现"
+   ],
+   "first_text": "骨损伤可以反映外力性质和外力大小，骨折的类型可以帮助分析、判断外力作用的方式；关节脱位方向和程度"
+  },
+  {
+   "page": 56,
+   "marker_line": 1876,
+   "content_start_line": 1877,
+   "content_end_line": 1909,
+   "chars": 2535,
+   "headings": [
+    "（二） 损伤程度与伤残等级",
+    "第四节 冻伤",
+    "一、 损伤机制"
+   ],
+   "first_text": "程度损伤组织烧伤部位特点愈后情况Ⅰ度表皮皮肤红肿，有热、痛感，无水疱，干燥，局部温度稍有增高不留"
+  },
+  {
+   "page": 57,
+   "marker_line": 1911,
+   "content_start_line": 1912,
+   "content_end_line": 1952,
+   "chars": 1160,
+   "headings": [
+    "二、 临床表现",
+    "（一） 局部冻伤",
+    "（二） 全身冻伤",
+    "三、 法医学鉴定"
+   ],
+   "first_text": "3. 冻融性损伤 在复温阶段，表浅的皮肤冻结，局部呈一般炎性反应。深部组织的冻结，由于复温后冻伤"
+  },
+  {
+   "page": 58,
+   "marker_line": 1954,
+   "content_start_line": 1955,
+   "content_end_line": 2003,
+   "chars": 1033,
+   "headings": [
+    "二、 临床表现",
+    "（一） 局部表现",
+    "（二） 全身表现",
+    "三、 法医学鉴定"
+   ],
+   "first_text": "主要为烧伤的表现，分为电热灼伤和火焰灼伤。由于电压高低不同烧伤特点也不同。"
+  },
+  {
+   "page": 59,
+   "marker_line": 2005,
+   "content_start_line": 2006,
+   "content_end_line": 2032,
+   "chars": 1581,
+   "headings": [
+    "（一） 原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "引起休克的原始发病因素虽有所不同，但有效循环血量不足是它们的共同特点。休克根据原因和机制的不同分"
+  },
+  {
+   "page": 60,
+   "marker_line": 2034,
+   "content_start_line": 2035,
+   "content_end_line": 2069,
+   "chars": 1569,
+   "headings": [
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "3. 休克晚期（微循环衰竭期）神志不清，全身青紫，四肢厥冷，血压明显下降甚至测不出，脉搏细弱不能"
+  },
+  {
+   "page": 61,
+   "marker_line": 2071,
+   "content_start_line": 2072,
+   "content_end_line": 2102,
+   "chars": 1536,
+   "headings": [
+    "二、 呼吸困难",
+    "（一） 原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "呼吸困难(dyspnea)是呼吸功能不全的一个重要症状，患者主观上感到呼吸过程不适或不畅、空气不"
+  },
+  {
+   "page": 62,
+   "marker_line": 2104,
+   "content_start_line": 2105,
+   "content_end_line": 2143,
+   "chars": 1456,
+   "headings": [
+    "三、 挤压综合征",
+    "（一） 原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "2. 损伤程度与伤残等级《人体损伤程度鉴定标准》规定，呼吸功能障碍，出现窒息征象的为轻伤二级；伤"
+  },
+  {
+   "page": 63,
+   "marker_line": 2145,
+   "content_start_line": 2146,
+   "content_end_line": 2178,
+   "chars": 1617,
+   "headings": [
+    "四、 脂肪栓塞综合征",
+    "（一） 原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "程度及其消长规律；血钾、血镁等电解质测定可以帮助判断病情的程度。"
+  },
+  {
+   "page": 64,
+   "marker_line": 2180,
+   "content_start_line": 2181,
+   "content_end_line": 2221,
+   "chars": 1472,
+   "headings": [
+    "（三） 法医学鉴定",
+    "五、 急性呼吸窘迫综合征",
+    "（一） 原因和机制"
+   ],
+   "first_text": "脑功能障碍常发生于呼吸功能障碍之后，可有意识状态改变、惊厥及局部脑损害。瘀斑常出现在头颈部、前胸"
+  },
+  {
+   "page": 65,
+   "marker_line": 2223,
+   "content_start_line": 2224,
+   "content_end_line": 2250,
+   "chars": 1803,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "中毒、肺挫伤及肺部脂肪栓塞以及严重的非胸部创伤、重症急性胰腺炎、大量输血、体外循环、弥散性血管内"
+  },
+  {
+   "page": 66,
+   "marker_line": 2252,
+   "content_start_line": 2253,
+   "content_end_line": 2279,
+   "chars": 1572,
+   "headings": [
+    "本章小结",
+    "思考题"
+   ],
+   "first_text": "急性呼吸窘迫综合征大多数的死亡归因于脓毒症和多器官功能不全，而不是原发性呼吸衰竭。如急性呼吸窘迫"
+  },
+  {
+   "page": 67,
+   "marker_line": 2281,
+   "content_start_line": 2282,
+   "content_end_line": 2304,
+   "chars": 197,
+   "headings": [],
+   "first_text": "2. 影响损伤修复的主要因素。"
+  },
+  {
+   "page": 68,
+   "marker_line": 2306,
+   "content_start_line": 2307,
+   "content_end_line": 2335,
+   "chars": 979,
+   "headings": [
+    "第四章 颅脑损伤",
+    "学习提要",
+    "第一节 概 述",
+    "一、 损伤分类"
+   ],
+   "first_text": "【掌握内容】不同类型颅脑损伤的概念：不同类型颅脑损伤的原因、机制、临床表现与法医学鉴定。"
+  },
+  {
+   "page": 69,
+   "marker_line": 2337,
+   "content_start_line": 2338,
+   "content_end_line": 2374,
+   "chars": 1508,
+   "headings": [
+    "三、 法医学检查"
+   ],
+   "first_text": "（2）昏睡：较嗜睡更深的意识障碍，表现为意识范围明显缩小，精神活动极迟钝，对较强刺激有反应，但不"
+  },
+  {
+   "page": 70,
+   "marker_line": 2376,
+   "content_start_line": 2377,
+   "content_end_line": 2407,
+   "chars": 3965,
+   "headings": [
+    "四、 颅脑损伤程度临床评价的医学标准",
+    "第二节 头皮损伤",
+    "一、 损伤机制与临床表现",
+    "（一） 闭合性损伤"
+   ],
+   "first_text": "颅脑损伤程度的评定不仅是法医学研究的重点，也是临床医学研究的重要内容，部分临床医学标准对于颅脑损"
+  },
+  {
+   "page": 71,
+   "marker_line": 2409,
+   "content_start_line": 2410,
+   "content_end_line": 2438,
+   "chars": 1652,
+   "headings": [
+    "（二） 开放性损伤",
+    "二、 法医学鉴定"
+   ],
+   "first_text": "（1）皮下血肿（subscale hematoma）：血肿位于皮下组织层。由于此层与皮肤层和帽状"
+  },
+  {
+   "page": 72,
+   "marker_line": 2440,
+   "content_start_line": 2441,
+   "content_end_line": 2477,
+   "chars": 1503,
+   "headings": [
+    "第三节 颅骨骨折",
+    "一、 颅盖骨折",
+    "（一） 损伤原因与机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "物时应考虑手术缝合清创对瘢痕形态的影响。一般根据损伤或瘢痕的形态特征，能够区别钝器伤与锐器伤，对"
+  },
+  {
+   "page": 73,
+   "marker_line": 2479,
+   "content_start_line": 2480,
+   "content_end_line": 2514,
+   "chars": 1595,
+   "headings": [
+    "二、 颅底骨折",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "弯曲的向终末逐渐变细的带状分支透亮影，血管沟边缘的骨质密度常轻度增高。此外，血管沟常呈对称性分布"
+  },
+  {
+   "page": 74,
+   "marker_line": 2516,
+   "content_start_line": 2517,
+   "content_end_line": 2551,
+   "chars": 1418,
+   "headings": [
+    "第四节 脑损伤",
+    "一、 脑震荡",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "糖定量实验确定是否为脑脊液，进而判断是否为颅底骨折。"
+  },
+  {
+   "page": 75,
+   "marker_line": 2553,
+   "content_start_line": 2554,
+   "content_end_line": 2588,
+   "chars": 1527,
+   "headings": [
+    "二、 脑挫裂伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "统检查无阳性定位体征；④影像学检查脑无器质性损伤。参考条件：①逆行性遗忘；②头痛、头晕、记忆力减"
+  },
+  {
+   "page": 76,
+   "marker_line": 2590,
+   "content_start_line": 2591,
+   "content_end_line": 2625,
+   "chars": 1607,
+   "headings": [
+    "三、 脑干损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "2. 损伤转归脑挫裂伤病理上轻者可见脑皮质表面点片状出血、水肿，蛛网膜或软脑膜常有裂口，脑脊液呈"
+  },
+  {
+   "page": 77,
+   "marker_line": 2627,
+   "content_start_line": 2628,
+   "content_end_line": 2670,
+   "chars": 1483,
+   "headings": [
+    "（三） 法医学鉴定",
+    "四、 弥漫性轴索损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "经核时，可出现动眼神经、外展神经、面神经麻痹及吞咽困难等；如伴随脑其他部位损伤，则出现相应脑损伤"
+  },
+  {
+   "page": 78,
+   "marker_line": 2672,
+   "content_start_line": 2673,
+   "content_end_line": 2705,
+   "chars": 1343,
+   "headings": [
+    "第五节 继发性脑损伤",
+    "一、 颅内出血、血肿",
+    "（一） 硬脑膜外血肿"
+   ],
+   "first_text": "的器质性脑损伤，一般根据其神经系统症状和体征以及遗留的神经功能障碍的程度可评定轻伤一级、重伤二级"
+  },
+  {
+   "page": 79,
+   "marker_line": 2707,
+   "content_start_line": 2708,
+   "content_end_line": 2738,
+   "chars": 1576,
+   "headings": [
+    "3. 法医学鉴定",
+    "（二） 硬脑膜下血肿",
+    "1. 损伤原因和机制",
+    "2. 临床表现"
+   ],
+   "first_text": "（6）影像学检查：CT：急性期为颅骨内板下的双凸形高密度影，脑室可受压变形，中线结构可移位。随着"
+  },
+  {
+   "page": 80,
+   "marker_line": 2740,
+   "content_start_line": 2741,
+   "content_end_line": 2771,
+   "chars": 1534,
+   "headings": [
+    "3. 法医学鉴定",
+    "（三） 脑内血肿",
+    "1. 损伤原因和机制",
+    "2. 临床表现"
+   ],
+   "first_text": "或低密度影。血肿可覆盖一侧半球的大部分，如果出血量大而又未扩散，则血肿可表现为双凸形，与硬脑膜外"
+  },
+  {
+   "page": 81,
+   "marker_line": 2773,
+   "content_start_line": 2774,
+   "content_end_line": 2816,
+   "chars": 1431,
+   "headings": [
+    "3. 法医学鉴定",
+    "（四） 蛛网膜下腔出血"
+   ],
+   "first_text": "疝的其他征象，部分病人出现脑损伤的局灶性症状。脑内血肿无特异性症状，单凭临床表现难与其他颅内血肿"
+  },
+  {
+   "page": 82,
+   "marker_line": 2818,
+   "content_start_line": 2819,
+   "content_end_line": 2857,
+   "chars": 1407,
+   "headings": [
+    "二、 外伤性脑水肿",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "烈疼痛、喷射状呕吐、颈强直以及克氏征阳性等，鉴定时应结合原发性脑损伤以及是否危及生命等综合评定，"
+  },
+  {
+   "page": 83,
+   "marker_line": 2859,
+   "content_start_line": 2860,
+   "content_end_line": 2890,
+   "chars": 1522,
+   "headings": [
+    "（三） 法医学鉴定",
+    "四、 外伤性脑梗死",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "1. 损伤认定 主要根据外伤史和影像学所见认定。外伤性硬膜下积液的认定依据：①头部外伤史，好发于"
+  },
+  {
+   "page": 84,
+   "marker_line": 2892,
+   "content_start_line": 2893,
+   "content_end_line": 2927,
+   "chars": 1281,
+   "headings": [
+    "（三） 法医学鉴定",
+    "第六节 颅脑损伤的并发症",
+    "一、 颅神经损伤"
+   ],
+   "first_text": "此后，功能进一步缓慢恢复。"
+  },
+  {
+   "page": 85,
+   "marker_line": 2929,
+   "content_start_line": 2930,
+   "content_end_line": 2968,
+   "chars": 1641,
+   "headings": [
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "颅神经经颅底的孔、裂等出颅，因此颅神经损伤多因颅底骨折引起。颅前窝骨折累及筛板时可引起嗅神经损伤"
+  },
+  {
+   "page": 86,
+   "marker_line": 2970,
+   "content_start_line": 2971,
+   "content_end_line": 3009,
+   "chars": 1432,
+   "headings": [
+    "二、 颅内积气",
+    "（一） 损伤原因与机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "2. 损伤转归 不同颅神经损伤后的临床表现是不同的，根据损伤程度可分为完全性损伤和部分性损伤。颅"
+  },
+  {
+   "page": 87,
+   "marker_line": 3011,
+   "content_start_line": 3012,
+   "content_end_line": 3056,
+   "chars": 1376,
+   "headings": [
+    "（三） 法医学鉴定",
+    "四、 颅脑外伤后感染",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "晕，大量流失时可引起低颅压综合征。气体进入颅内可引起颅内积气，甚至张力性气颅。迁延不愈的脑脊液漏"
+  },
+  {
+   "page": 88,
+   "marker_line": 3058,
+   "content_start_line": 3059,
+   "content_end_line": 3095,
+   "chars": 1370,
+   "headings": [
+    "（三） 法医学鉴定",
+    "第七节 颅脑损伤后遗症",
+    "一、 脑损伤后综合征",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "1. 损伤认定 根据颅脑损伤的病史，临床表现和辅助检查认定，但对闭合性颅脑损伤则必须排除非外伤所"
+  },
+  {
+   "page": 89,
+   "marker_line": 3097,
+   "content_start_line": 3098,
+   "content_end_line": 3130,
+   "chars": 1374,
+   "headings": [
+    "二、 外伤性癫痫",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "准》、《道路交通事故受伤人员伤残评定》（GB 18667-2002）、《劳动能力鉴定职工工伤与职"
+  },
+  {
+   "page": 90,
+   "marker_line": 3132,
+   "content_start_line": 3133,
+   "content_end_line": 3165,
+   "chars": 2919,
+   "headings": [
+    "三、 外伤性脑积水",
+    "（一） 损伤原因与机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "2. 鉴别诊断 在临床上，外伤后癔症性抽搐较为常见，因此认定外伤性癫痫时必须与癔症性抽搐相鉴别（"
+  },
+  {
+   "page": 91,
+   "marker_line": 3167,
+   "content_start_line": 3168,
+   "content_end_line": 3198,
+   "chars": 1419,
+   "headings": [
+    "（三） 法医学鉴定",
+    "1. 损伤认定",
+    "四、 脑外伤性精神障碍",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "共济运动障碍、尿失禁等。"
+  },
+  {
+   "page": 92,
+   "marker_line": 3200,
+   "content_start_line": 3201,
+   "content_end_line": 3233,
+   "chars": 1535,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "1. 急性精神障碍 以意识障碍为主。昏迷患者常经历一段精神混乱状态才恢复正常。谵妄系一种特殊类型"
+  },
+  {
+   "page": 93,
+   "marker_line": 3235,
+   "content_start_line": 3236,
+   "content_end_line": 3274,
+   "chars": 1474,
+   "headings": [
+    "本章小结",
+    "思考题"
+   ],
+   "first_text": "本章主要介绍了颅脑损伤的分类、常见的临床表现、颅脑损伤的法医学检查、头皮损伤、颅骨骨折、原发性脑"
+  },
+  {
+   "page": 94,
+   "marker_line": 3276,
+   "content_start_line": 3277,
+   "content_end_line": 3283,
+   "chars": 84,
+   "headings": [],
+   "first_text": "6. 外伤性脑积水的概念、形成机制、临床特点及其法医学鉴定。"
+  },
+  {
+   "page": 95,
+   "marker_line": 3285,
+   "content_start_line": 3286,
+   "content_end_line": 3320,
+   "chars": 793,
+   "headings": [
+    "第五章 脊柱与脊髓损伤",
+    "学习提要",
+    "第一节 概 述",
+    "一、 损伤分类"
+   ],
+   "first_text": "【掌握内容】脊柱损伤类型与机制；脊柱骨折与脱位的影像学特征；外伤性椎间盘的法医学鉴定；脊髓损伤的"
+  },
+  {
+   "page": 96,
+   "marker_line": 3322,
+   "content_start_line": 3323,
+   "content_end_line": 3359,
+   "chars": 1366,
+   "headings": [
+    "三、 法医学检查",
+    "（一） 一般检查",
+    "（二） 神经系统检查",
+    "第二节 脊柱损伤"
+   ],
+   "first_text": "详细了解病史，外力作用的方式，受伤时姿势，伤后有无感觉及运动障碍等。检查时注意局部软组织有无损伤"
+  },
+  {
+   "page": 97,
+   "marker_line": 3361,
+   "content_start_line": 3362,
+   "content_end_line": 3394,
+   "chars": 1623,
+   "headings": [
+    "一、 脊柱骨折与脱位",
+    "（一） 颈椎损伤",
+    "1. 损伤原因与机制"
+   ],
+   "first_text": "脊柱损伤可由压缩、屈曲、牵张、旋转等外力引起，根据损伤的机制分为屈曲压缩型损伤、垂直压缩型损伤、"
+  },
+  {
+   "page": 98,
+   "marker_line": 3396,
+   "content_start_line": 3397,
+   "content_end_line": 3431,
+   "chars": 1599,
+   "headings": [
+    "2. 临床表现",
+    "3. 法医学鉴定"
+   ],
+   "first_text": "寰枢关节脱位（atlantoaxial dislocation）多见于运动或车祸受伤。当寰枢椎存"
+  },
+  {
+   "page": 99,
+   "marker_line": 3433,
+   "content_start_line": 3434,
+   "content_end_line": 3464,
+   "chars": 1760,
+   "headings": [
+    "（二） 胸腰椎损伤"
+   ],
+   "first_text": "齿状突距离不相等（大于5mm）；③寰枢椎关节韧带等软组织损伤的征象；④排除因体位、先天偏位生长，"
+  },
+  {
+   "page": 100,
+   "marker_line": 3466,
+   "content_start_line": 3467,
+   "content_end_line": 3501,
+   "chars": 1586,
+   "headings": [
+    "1. 损伤原因与机制",
+    "2. 临床表现"
+   ],
+   "first_text": "生在胸椎与腰椎交界处，即 $ T_{11} \\sim L_{2} $ 段。一般来说， $ T_{"
+  },
+  {
+   "page": 101,
+   "marker_line": 3503,
+   "content_start_line": 3504,
+   "content_end_line": 3534,
+   "chars": 1648,
+   "headings": [
+    "3. 法医学鉴定",
+    "2 ）脊椎病理性骨折：见颈椎损伤。"
+   ],
+   "first_text": "裂型骨折：椎体可见多个骨折块，骨折片向前突出或向后突进椎管。X线可以显示脊椎骨折、脊椎畸形；③附"
+  },
+  {
+   "page": 102,
+   "marker_line": 3536,
+   "content_start_line": 3537,
+   "content_end_line": 3571,
+   "chars": 1549,
+   "headings": [
+    "二、 外伤性椎间盘突出",
+    "（一） 损伤原因与机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "响功能的除外）为轻伤二级；一节椎体压缩骨折超过1/3以上、二节以上椎体骨折、三处以上横突、棘突或"
+  },
+  {
+   "page": 103,
+   "marker_line": 3573,
+   "content_start_line": 3574,
+   "content_end_line": 3604,
+   "chars": 1695,
+   "headings": [
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "感。查体可见头颈部常处于僵直位，活动受限，下颈椎棘突及肩胛部可有压痛，臂丛神经牵拉试验阳性等。感"
+  },
+  {
+   "page": 104,
+   "marker_line": 3606,
+   "content_start_line": 3607,
+   "content_end_line": 3641,
+   "chars": 1439,
+   "headings": [
+    "第三节 脊髓损伤",
+    "一、 损伤原因与机制",
+    "（一） 原发性脊髓损伤"
+   ],
+   "first_text": "MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。"
+  },
+  {
+   "page": 105,
+   "marker_line": 3643,
+   "content_start_line": 3644,
+   "content_end_line": 3682,
+   "chars": 1518,
+   "headings": [
+    "（二） 继发性脊髓损伤",
+    "（三） 迟发性脊髓损伤",
+    "二、 临床表现",
+    "（一） 脊髓休克"
+   ],
+   "first_text": "髓挫裂伤的一个重要因素。"
+  },
+  {
+   "page": 106,
+   "marker_line": 3684,
+   "content_start_line": 3685,
+   "content_end_line": 3721,
+   "chars": 1628,
+   "headings": [
+    "（三） 脊髓完全性损伤",
+    "（四） 脊髓不完全损伤"
+   ],
+   "first_text": "肌肉为下运动神经元瘫痪并出现肌萎缩，肱三头肌反射亢进，肌张力增高。屈肘时阻力较大，伸肘时松弛。肩"
+  },
+  {
+   "page": 107,
+   "marker_line": 3723,
+   "content_start_line": 3724,
+   "content_end_line": 3752,
+   "chars": 1638,
+   "headings": [
+    "（五） 脊髓损伤的并发症和后遗症"
+   ],
+   "first_text": "脊髓损伤在临床上除直接表现为上述的症状、体征外，还会产生一些并发症。"
+  },
+  {
+   "page": 108,
+   "marker_line": 3754,
+   "content_start_line": 3755,
+   "content_end_line": 3789,
+   "chars": 1592,
+   "headings": [
+    "（六） 影像学检查",
+    "三、 法医学鉴定",
+    "（一） 损伤认定"
+   ],
+   "first_text": "1. CT 可显示脊髓水肿以及脊髓内出血或硬膜内、外出血。此外，还可清楚显示脊柱骨折以及骨折块移"
+  },
+  {
+   "page": 109,
+   "marker_line": 3791,
+   "content_start_line": 3792,
+   "content_end_line": 3816,
+   "chars": 1595,
+   "headings": [
+    "（二） 鉴别诊断"
+   ],
+   "first_text": "后的挤压，前方的压迫来自骨赘或暂时向后移位的椎体，后方则由增厚的黄韧带在过伸位发生皱褶所致。"
+  },
+  {
+   "page": 110,
+   "marker_line": 3818,
+   "content_start_line": 3819,
+   "content_end_line": 3853,
+   "chars": 1472,
+   "headings": [
+    "（三） 损伤转归",
+    "（四） 损伤程度与伤残等级",
+    "（五） 脊髓损伤后继续治疗的问题",
+    "本章小结"
+   ],
+   "first_text": "上无陈旧性改变，即 CT 无钙化所见，MRI 上椎间盘水分无脱失。"
+  },
+  {
+   "page": 111,
+   "marker_line": 3855,
+   "content_start_line": 3856,
+   "content_end_line": 3880,
+   "chars": 450,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "是根据外伤史与临床表现，特别是影像学所见认定，脊柱三柱理论学说是判断脊柱损伤机制和脊柱稳定性的重"
+  },
+  {
+   "page": 112,
+   "marker_line": 3882,
+   "content_start_line": 3883,
+   "content_end_line": 3917,
+   "chars": 857,
+   "headings": [
+    "第六章 眼 损 伤",
+    "学习提要",
+    "第一节 概 述",
+    "一、 损伤分类"
+   ],
+   "first_text": "【掌握内容】眼损伤的分类、眼损伤的主要症状与体征；眼附属器损伤、眼球损伤、眼神经损伤以及眼损伤并"
+  },
+  {
+   "page": 113,
+   "marker_line": 3919,
+   "content_start_line": 3920,
+   "content_end_line": 3954,
+   "chars": 2603,
+   "headings": [
+    "三、 法医学检查"
+   ],
+   "first_text": "状充血或混合充血。"
+  },
+  {
+   "page": 114,
+   "marker_line": 3956,
+   "content_start_line": 3957,
+   "content_end_line": 3995,
+   "chars": 1492,
+   "headings": [
+    "3. 辅助检查",
+    "（1） 影像学检查",
+    "（2） 视觉电生理检查",
+    "第二节 眼附属器损伤"
+   ],
+   "first_text": "如中心视力好而视野缩小，以注视点为中心，视野半径小于 $ 10^{\\circ} $而大于 $ 5"
+  },
+  {
+   "page": 115,
+   "marker_line": 3997,
+   "content_start_line": 3998,
+   "content_end_line": 4034,
+   "chars": 1444,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "二、 结膜损伤",
+    "（一） 损伤原因和类型"
+   ],
+   "first_text": "1. 眼睑挫伤（contusion of eyelid）主要表现为眼睑水肿、表皮剥脱、皮下出血或"
+  },
+  {
+   "page": 116,
+   "marker_line": 4036,
+   "content_start_line": 4037,
+   "content_end_line": 4081,
+   "chars": 1356,
+   "headings": [
+    "三、 泪器损伤",
+    "（一） 损伤原因和类型",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "意与颅底骨折、眶骨骨折、眼外肌损伤甚至眼球破裂相鉴别。"
+  },
+  {
+   "page": 117,
+   "marker_line": 4083,
+   "content_start_line": 4084,
+   "content_end_line": 4124,
+   "chars": 1466,
+   "headings": [
+    "（三） 法医学鉴定",
+    "五、 眼外肌损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "（2）眶外侧壁骨折：颧骨上颌突部的骨折伤及眶下神经时可出现眶下区麻木，颧弓骨折累及面神经颧支时可"
+  },
+  {
+   "page": 118,
+   "marker_line": 4126,
+   "content_start_line": 4127,
+   "content_end_line": 4169,
+   "chars": 1268,
+   "headings": [
+    "（三） 法医学鉴定",
+    "第三节 眼球损伤",
+    "一、 眼球钝挫伤",
+    "（一） 角膜挫伤"
+   ],
+   "first_text": "出的特殊姿势。严重的眼外肌麻痹不能通过代偿头位得以补救，故多无代偿头位。"
+  },
+  {
+   "page": 119,
+   "marker_line": 4171,
+   "content_start_line": 4172,
+   "content_end_line": 4220,
+   "chars": 1355,
+   "headings": [
+    "（二） 虹膜睫状体挫伤",
+    "1. 外伤性前房出血（traumatic hyphema）",
+    "（3） 法医学鉴定",
+    "2. 外伤性瞳孔散大（traumatic mydriasis）"
+   ],
+   "first_text": "（3）损伤程度与伤残等级：角膜挫伤的法医学鉴定需病情稳定后进行，对于遗有角膜瘢痕等还应考虑是否影"
+  },
+  {
+   "page": 120,
+   "marker_line": 4222,
+   "content_start_line": 4223,
+   "content_end_line": 4263,
+   "chars": 1498,
+   "headings": [
+    "（3） 法医学鉴定",
+    "4. 虹膜根部离断（iridodialysis）",
+    "5. 挫伤性虹膜睫状体炎（contusive iridocyclitis）"
+   ],
+   "first_text": "（2）临床表现：撕裂较轻时，瞳孔缘虹膜有细小裂口，呈三角形，基底朝向瞳孔，双侧瞳孔不等大；严重的"
+  },
+  {
+   "page": 121,
+   "marker_line": 4265,
+   "content_start_line": 4266,
+   "content_end_line": 4306,
+   "chars": 1504,
+   "headings": [
+    "6. 睫状体分离（traumatic cyclodialysis）",
+    "（3） 法医学鉴定",
+    "（三） 晶状体损伤",
+    "1. 挫伤性白内障（contusive cataract）"
+   ],
+   "first_text": "后者有反复发作史，并具有自限性。"
+  },
+  {
+   "page": 122,
+   "marker_line": 4308,
+   "content_start_line": 4309,
+   "content_end_line": 4345,
+   "chars": 1497,
+   "headings": [
+    "2. 晶状体脱位（lens luxation）",
+    "（2） 临床表现",
+    "（3） 法医学鉴定",
+    "（四） 玻璃体积血"
+   ],
+   "first_text": "度和时间的不同而有不同的表现形态，但多发生于皮质，少见于髓核；⑥伤后可见囊膜破裂外卷或内褶，但因"
+  },
+  {
+   "page": 123,
+   "marker_line": 4347,
+   "content_start_line": 4348,
+   "content_end_line": 4382,
+   "chars": 1631,
+   "headings": [
+    "3. 法医学鉴定",
+    "（五） 脉络膜损伤",
+    "2. 临床表现"
+   ],
+   "first_text": "体内形成玻璃体积血（vitreous hemorrhage）。"
+  },
+  {
+   "page": 124,
+   "marker_line": 4384,
+   "content_start_line": 4385,
+   "content_end_line": 4429,
+   "chars": 1561,
+   "headings": [
+    "（六） 视网膜损伤",
+    "1. 视网膜震荡（concussion of retina）",
+    "（3） 法医学鉴定",
+    "2. 视网膜挫伤（contusion of retina）"
+   ],
+   "first_text": "层营养障碍，损害色素上皮和视细胞功能。"
+  },
+  {
+   "page": 125,
+   "marker_line": 4431,
+   "content_start_line": 4432,
+   "content_end_line": 4460,
+   "chars": 1573,
+   "headings": [
+    "3. 外伤性黄斑裂孔（traumatic macular hole）",
+    "（3） 法医学鉴定",
+    "4. 外伤性视网膜脱离（traumatic retinal detachment）"
+   ],
+   "first_text": "（1）损伤原因和机制：外伤性黄斑裂孔的发生与黄斑的结构相关。由于黄斑中心凹无 Muller 纤维"
+  },
+  {
+   "page": 126,
+   "marker_line": 4462,
+   "content_start_line": 4463,
+   "content_end_line": 4495,
+   "chars": 2436,
+   "headings": [
+    "（3） 法医学鉴定",
+    "二、 眼球破裂伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "视网膜部分脱离时，B超可显示视网膜回声光带与球壁不相连，光带后方为无回声的视网膜下积液，光带与相"
+  },
+  {
+   "page": 127,
+   "marker_line": 4497,
+   "content_start_line": 4498,
+   "content_end_line": 4534,
+   "chars": 1474,
+   "headings": [
+    "第四节 眼神经损伤"
+   ],
+   "first_text": "脉络膜与视网膜也会部分脱出眼外。"
+  },
+  {
+   "page": 128,
+   "marker_line": 4536,
+   "content_start_line": 4537,
+   "content_end_line": 4573,
+   "chars": 1449,
+   "headings": [
+    "一、 视神经损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "肌：第V脑神经—三叉神经，司眼部感觉；第VI脑神经—展神经，支配外直肌；第Ⅶ脑神经—面神经，支配"
+  },
+  {
+   "page": 129,
+   "marker_line": 4575,
+   "content_start_line": 4576,
+   "content_end_line": 4618,
+   "chars": 1398,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "三、 滑车神经损伤",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "接损伤动眼神经，也可以因骨折、周围出血、水肿等挤压动眼神经，或引起局部血液循环障碍损伤动眼神经。"
+  },
+  {
+   "page": 130,
+   "marker_line": 4620,
+   "content_start_line": 4621,
+   "content_end_line": 4663,
+   "chars": 1331,
+   "headings": [
+    "第五节 眼的物理、化学性损伤",
+    "一、 眼烧伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "伤后3个月以上，手术干预者需治疗终结后进行鉴定。"
+  },
+  {
+   "page": 131,
+   "marker_line": 4665,
+   "content_start_line": 4666,
+   "content_end_line": 4700,
+   "chars": 1329,
+   "headings": [
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "第六节 眼损伤的并发症"
+   ],
+   "first_text": "离子射线对增生活跃的细胞易造成损害，如位于晶状体赤道部的上皮细胞；视网膜虽对射线有一定的抵抗力，"
+  },
+  {
+   "page": 132,
+   "marker_line": 4702,
+   "content_start_line": 4703,
+   "content_end_line": 4741,
+   "chars": 1589,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "的机制为晶状体脱位引起的瞳孔阻滞，进而房水循环受阻，眼压升高；而开角型青光眼是因晶状体后脱位合并"
+  },
+  {
+   "page": 133,
+   "marker_line": 4743,
+   "content_start_line": 4744,
+   "content_end_line": 4778,
+   "chars": 1365,
+   "headings": [
+    "二、 交感性眼炎",
+    "（一） 形成原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "《道路交通事故受伤人员伤残评定》（GB18667-2002）对于外伤性青光眼无具体规定。"
+  },
+  {
+   "page": 134,
+   "marker_line": 4780,
+   "content_start_line": 4781,
+   "content_end_line": 4803,
+   "chars": 467,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "眼外肌直接损伤与支配眼外肌的眼神经损伤，所导致的眼肌麻痹临床表现特征相似，法医学鉴定中需注意确定"
+  },
+  {
+   "page": 135,
+   "marker_line": 4805,
+   "content_start_line": 4806,
+   "content_end_line": 4836,
+   "chars": 915,
+   "headings": [
+    "第七章 耳鼻咽喉损伤",
+    "学习提要",
+    "第一节 耳 损 伤",
+    "一、 概述"
+   ],
+   "first_text": "【掌握内容】耳鼻咽喉损伤的概念；耳鼻咽喉常见损伤的原因和机制及法医学鉴定。"
+  },
+  {
+   "page": 136,
+   "marker_line": 4838,
+   "content_start_line": 4839,
+   "content_end_line": 4871,
+   "chars": 2870,
+   "headings": [
+    "（三） 听力障碍的分级与分类"
+   ],
+   "first_text": "膜损伤多为血性，颞骨骨折伴有脑脊液耳漏时，溢液可呈淡红色或者水样液体。"
+  },
+  {
+   "page": 137,
+   "marker_line": 4873,
+   "content_start_line": 4874,
+   "content_end_line": 4910,
+   "chars": 1552,
+   "headings": [
+    "（四） 法医学检查"
+   ],
+   "first_text": "为内耳（迷路）震荡伤。"
+  },
+  {
+   "page": 138,
+   "marker_line": 4912,
+   "content_start_line": 4913,
+   "content_end_line": 4945,
+   "chars": 1478,
+   "headings": [
+    "二、 外耳损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "外耳分为耳廓和外耳道。耳廓主要由弹性软骨作为支架，表面覆以薄层皮肤，由耳轮、对耳轮、耳屏、对耳屏"
+  },
+  {
+   "page": 139,
+   "marker_line": 4947,
+   "content_start_line": 4948,
+   "content_end_line": 4980,
+   "chars": 3137,
+   "headings": [
+    "三、 中耳损伤",
+    "（一） 鼓膜损伤",
+    "3. 法医学鉴定"
+   ],
+   "first_text": "《道路交通事故受伤人员伤残评定》（GB18667-2002）规定，一侧耳廓缺失（或畸形）10%以"
+  },
+  {
+   "page": 140,
+   "marker_line": 4982,
+   "content_start_line": 4983,
+   "content_end_line": 5019,
+   "chars": 2602,
+   "headings": [
+    "（二） 听骨链损伤（injuries of auditory ossicular chain）",
+    "3. 法医学鉴定",
+    "四、 内耳损伤",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "鉴别要点直接外力间接外力穿孔部位不定，多位于紧张部后方多位于紧张部前下方穿孔形态圆形、卵圆形，边"
+  },
+  {
+   "page": 141,
+   "marker_line": 5021,
+   "content_start_line": 5022,
+   "content_end_line": 5050,
+   "chars": 1682,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "经颅骨传导至内耳造成耳石移位，迷路水肿、出血或迷路窗破裂等。"
+  },
+  {
+   "page": 142,
+   "marker_line": 5052,
+   "content_start_line": 5053,
+   "content_end_line": 5093,
+   "chars": 1540,
+   "headings": [
+    "（四） 损伤转归",
+    "（五） 损伤程度和伤残等级",
+    "五、 颞骨骨折",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "有关。患者常呈单耳或双耳全聋或重度聋，伴神态紊乱或淡漠寡言，无耳鸣、眩晕等前庭症状，在不同时间内"
+  },
+  {
+   "page": 143,
+   "marker_line": 5095,
+   "content_start_line": 5096,
+   "content_end_line": 5138,
+   "chars": 1327,
+   "headings": [
+    "（三） 法医学鉴定",
+    "第二节 鼻 损 伤",
+    "一、 概述",
+    "（一） 损伤分类"
+   ],
+   "first_text": "蓝色，唾液中可带血；鼓膜破裂时，有血液自外耳道流出，如脑膜破裂，则有脑脊液耳漏，长期脑脊液耳漏可"
+  },
+  {
+   "page": 144,
+   "marker_line": 5140,
+   "content_start_line": 5141,
+   "content_end_line": 5183,
+   "chars": 1214,
+   "headings": [
+    "二、 外鼻软组织损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "2. 辅助检查 怀疑有鼻骨骨折、鼻窦骨折者，行 X 线拍片或 CT 扫描，均有较高的诊断率，尤其"
+  },
+  {
+   "page": 145,
+   "marker_line": 5185,
+   "content_start_line": 5186,
+   "content_end_line": 5228,
+   "chars": 1404,
+   "headings": [
+    "（三） 法医学鉴定",
+    "四、 鼻中隔损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "1. 损伤认定 根据鼻部外伤史和伤后临床表现认定。影像学检查是判断鼻骨骨折、鼻骨骨折的类型与程度"
+  },
+  {
+   "page": 146,
+   "marker_line": 5230,
+   "content_start_line": 5231,
+   "content_end_line": 5271,
+   "chars": 1441,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "第三节 咽喉损伤",
+    "一、 概述"
+   ],
+   "first_text": "maxillary sinus）、筛窦骨折（fracture of ethmoidal sinu"
+  },
+  {
+   "page": 147,
+   "marker_line": 5273,
+   "content_start_line": 5274,
+   "content_end_line": 5314,
+   "chars": 1401,
+   "headings": [
+    "（二） 主要症状和体征",
+    "（三） 法医学检查",
+    "二、 闭合性咽喉损伤",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "1. 咽喉疼痛 咽喉部挫伤、撕裂伤或软骨骨折均产生疼痛。疼痛可单独发生，也可伴有吞咽困难、呼吸困"
+  },
+  {
+   "page": 148,
+   "marker_line": 5316,
+   "content_start_line": 5317,
+   "content_end_line": 5351,
+   "chars": 1415,
+   "headings": [
+    "三、 开放性咽喉损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "较好，如果喉部损伤涉及声带、喉返神经等需要一个康复过程。同样，因咽喉部损伤引起吞咽困难、呼吸困难"
+  },
+  {
+   "page": 149,
+   "marker_line": 5353,
+   "content_start_line": 5354,
+   "content_end_line": 5394,
+   "chars": 1313,
+   "headings": [
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "本章小结"
+   ],
+   "first_text": "多见于高温气体、液体或强酸、强碱等化学性物质造成咽喉腔内部烫伤或烧灼伤。直接喉镜、支气管镜、气管"
+  },
+  {
+   "page": 150,
+   "marker_line": 5396,
+   "content_start_line": 5397,
+   "content_end_line": 5405,
+   "chars": 84,
+   "headings": [],
+   "first_text": "3. 迷路震荡的法医学鉴定原则。"
+  },
+  {
+   "page": 151,
+   "marker_line": 5407,
+   "content_start_line": 5408,
+   "content_end_line": 5448,
+   "chars": 874,
+   "headings": [
+    "第八章 口腔颌面部损伤",
+    "学习提要",
+    "第一节 概 述",
+    "一、 损伤分类"
+   ],
+   "first_text": "【掌握内容】口腔颌面部损伤的分类、口腔颌面部常见损伤的法医学鉴定。"
+  },
+  {
+   "page": 152,
+   "marker_line": 5450,
+   "content_start_line": 5451,
+   "content_end_line": 5493,
+   "chars": 1202,
+   "headings": [
+    "三、 法医学检查",
+    "第二节 口腔损伤",
+    "一、 口唇损伤",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "1. 一般检查 注意口腔与颌面部有无肿胀、出血、破裂以及瘢痕等。"
+  },
+  {
+   "page": 153,
+   "marker_line": 5495,
+   "content_start_line": 5496,
+   "content_end_line": 5542,
+   "chars": 1358,
+   "headings": [
+    "（三） 法医学鉴定",
+    "二、 舌损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "1. 损伤认定 根据外伤史和临床表现即可认定。"
+  },
+  {
+   "page": 154,
+   "marker_line": 5544,
+   "content_start_line": 5545,
+   "content_end_line": 5587,
+   "chars": 1526,
+   "headings": [
+    "（二） 损伤类型",
+    "（三） 临床表现",
+    "（四） 法医学鉴定"
+   ],
+   "first_text": "出，直接外力作用发生损伤的机会相对较多，间接外力作用时（如外力撞击颏部），损伤多发生在磨牙。牙损"
+  },
+  {
+   "page": 155,
+   "marker_line": 5589,
+   "content_start_line": 5590,
+   "content_end_line": 5622,
+   "chars": 1441,
+   "headings": [
+    "四、 牙槽骨骨折",
+    "（一） 损伤原因与机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "因此，法医学鉴定时首先应确定损伤前牙齿的状况，排除被鉴定人原有的蛀齿、牙周炎以及牙齿原本松动等。"
+  },
+  {
+   "page": 156,
+   "marker_line": 5624,
+   "content_start_line": 5625,
+   "content_end_line": 5667,
+   "chars": 1344,
+   "headings": [
+    "（三） 法医学鉴定",
+    "第三节 颌面部损伤",
+    "一、 颌面部软组织损伤",
+    "（一） 损伤原因与机制"
+   ],
+   "first_text": "1. 损伤认定 根据颌面部外伤史、临床表现、X线检查认定。由于牙周病等可以导致牙齿的松动与脱落，"
+  },
+  {
+   "page": 157,
+   "marker_line": 5669,
+   "content_start_line": 5670,
+   "content_end_line": 5706,
+   "chars": 1533,
+   "headings": [
+    "二、 面神经损伤",
+    "（一） 损伤原因与机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "睑外翻或者缺失；③外耳缺失；④鼻缺失；⑤上、下唇外翻或者小口畸形；⑥颈颏粘连。中度：具有以下6项"
+  },
+  {
+   "page": 158,
+   "marker_line": 5708,
+   "content_start_line": 5709,
+   "content_end_line": 5747,
+   "chars": 1553,
+   "headings": [
+    "三、 颌面骨与关节损伤",
+    "（一） 颌骨骨折"
+   ],
+   "first_text": "（1）完全性面瘫：是指面神经5个分支（颞支、颧支、颊支、下颌缘支和颈支）支配的全部颜面肌肉瘫痪，"
+  },
+  {
+   "page": 159,
+   "marker_line": 5749,
+   "content_start_line": 5750,
+   "content_end_line": 5786,
+   "chars": 1535,
+   "headings": [
+    "3. 临床表现",
+    "4. 法医学鉴定",
+    "（二） 颧骨与颧弓骨折",
+    "2. 临床表现"
+   ],
+   "first_text": "（1）软组织损伤：损伤局部可见红肿、疼痛、功能障碍。上颌骨骨折累及眶下壁时，眶内及眶周组织出血、"
+  },
+  {
+   "page": 160,
+   "marker_line": 5788,
+   "content_start_line": 5789,
+   "content_end_line": 5829,
+   "chars": 1539,
+   "headings": [
+    "3. 法医学鉴定",
+    "（三） 颞下颌关节损伤"
+   ],
+   "first_text": "（2）复视：颧骨骨折移位后，可因眼球移位、外展肌渗血和局部水肿及撕裂的眼下斜肌嵌入骨折线中，限制"
+  },
+  {
+   "page": 161,
+   "marker_line": 5831,
+   "content_start_line": 5832,
+   "content_end_line": 5856,
+   "chars": 643,
+   "headings": [
+    "本章小结",
+    "思考题"
+   ],
+   "first_text": "本章主要介绍了口腔颌面部损伤分类、损伤原因及机制、临床表现与法医学鉴定。"
+  },
+  {
+   "page": 162,
+   "marker_line": 5858,
+   "content_start_line": 5859,
+   "content_end_line": 5899,
+   "chars": 879,
+   "headings": [
+    "第九章 颈部损伤",
+    "学习提要",
+    "第一节 概 述",
+    "一、 损伤分类"
+   ],
+   "first_text": "【掌握内容】颈部常见损伤的原因与机制；临床表现与法医学鉴定。"
+  },
+  {
+   "page": 163,
+   "marker_line": 5901,
+   "content_start_line": 5902,
+   "content_end_line": 5946,
+   "chars": 1209,
+   "headings": [
+    "三、 法医学检查",
+    "（一） 一般检查",
+    "（二） 辅助检查",
+    "第二节 颈部软组织损伤"
+   ],
+   "first_text": "颈部外观有无异常、颈部活动有无异常、颈部有无损伤和瘢痕、吞咽和呼吸功能是否正常。"
+  },
+  {
+   "page": 164,
+   "marker_line": 5948,
+   "content_start_line": 5949,
+   "content_end_line": 5997,
+   "chars": 1431,
+   "headings": [
+    "二、 颈部血管损伤",
+    "（一） 颈部大血管损伤",
+    "3. 法医学鉴定",
+    "（二） 颈部动静脉瘘"
+   ],
+   "first_text": "颈部大血管包括颈总动脉、颈内动脉、颈外动脉、颈内静脉及椎动脉等，这些血管因口径较大，并且距心脏较"
+  },
+  {
+   "page": 165,
+   "marker_line": 5999,
+   "content_start_line": 6000,
+   "content_end_line": 6042,
+   "chars": 1471,
+   "headings": [
+    "3. 法医学鉴定",
+    "三、 颈部神经损伤",
+    "（一） 损伤原因与机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "在二者之间形成血肿，血肿机化后形成贯通动、静脉之间的囊或管则称为间接瘘。"
+  },
+  {
+   "page": 166,
+   "marker_line": 6044,
+   "content_start_line": 6045,
+   "content_end_line": 6087,
+   "chars": 1241,
+   "headings": [
+    "（三） 法医学鉴定",
+    "第三节 食管损伤",
+    "一、 损伤原因与机制",
+    "二、 临床表现"
+   ],
+   "first_text": "外展，发声不受影响，但伴有严重的呼吸困难。"
+  },
+  {
+   "page": 167,
+   "marker_line": 6089,
+   "content_start_line": 6090,
+   "content_end_line": 6124,
+   "chars": 1254,
+   "headings": [
+    "第四节 气管损伤",
+    "一、 损伤原因与机制",
+    "二、 临床表现",
+    "三、 法医学鉴定"
+   ],
+   "first_text": "《道路交通事故受伤人员伤残评定》（GB 18667-2002）对食管损伤无具体规定，如遗留吞咽功"
+  },
+  {
+   "page": 168,
+   "marker_line": 6126,
+   "content_start_line": 6127,
+   "content_end_line": 6159,
+   "chars": 1357,
+   "headings": [
+    "第五节 甲状腺与甲状旁腺损伤",
+    "一、 损伤原因与机制",
+    "二、 临床表现",
+    "三、 法医学鉴定"
+   ],
+   "first_text": "《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）规定，支气管成形术为"
+  },
+  {
+   "page": 169,
+   "marker_line": 6161,
+   "content_start_line": 6162,
+   "content_end_line": 6202,
+   "chars": 1213,
+   "headings": [
+    "第六节 颈部扼勒伤",
+    "一、 损伤原因与机制",
+    "二、 临床表现",
+    "三、 法医学鉴定"
+   ],
+   "first_text": "甲状腺功能减退根据程度分为：①重度：临床症状严重；T3、T4 或者 FT3、FT4 低于正常值，"
+  },
+  {
+   "page": 170,
+   "marker_line": 6204,
+   "content_start_line": 6205,
+   "content_end_line": 6233,
+   "chars": 565,
+   "headings": [
+    "本章小结",
+    "思考题"
+   ],
+   "first_text": "本章主要概述了颈部损伤的原因、分类、主要症状与体征、法医学检查方法以及损伤认定、鉴定时机、伤病鉴"
+  },
+  {
+   "page": 171,
+   "marker_line": 6235,
+   "content_start_line": 6236,
+   "content_end_line": 6268,
+   "chars": 859,
+   "headings": [
+    "第十章 胸部损伤",
+    "学习提要",
+    "第一节 概 述",
+    "一、 损伤分类"
+   ],
+   "first_text": "【掌握内容】胸部损伤的主要症状与体征、胸部常见损伤的法医学鉴定。"
+  },
+  {
+   "page": 172,
+   "marker_line": 6270,
+   "content_start_line": 6271,
+   "content_end_line": 6315,
+   "chars": 1336,
+   "headings": [
+    "三、 法医学检查",
+    "（一） 一般检查",
+    "（二） 辅助检查",
+    "第二节 胸壁损伤"
+   ],
+   "first_text": "肺门的肺实质或气管、较大的支气管损伤，伤后出血早且量多；肺冲击伤的咯血常为血性泡沫样。"
+  },
+  {
+   "page": 173,
+   "marker_line": 6317,
+   "content_start_line": 6318,
+   "content_end_line": 6356,
+   "chars": 1439,
+   "headings": [
+    "（三） 法医学鉴定",
+    "二、 乳房损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "1. 损伤认定 胸壁软组织损伤主要根据体表局部所见认定，但要注意鉴别和排除胸壁涂敷某些颜料或药物"
+  },
+  {
+   "page": 174,
+   "marker_line": 6358,
+   "content_start_line": 6359,
+   "content_end_line": 6397,
+   "chars": 1355,
+   "headings": [
+    "三、 胸骨和肋骨骨折",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "胸骨、12对肋骨及12个胸椎共同构成骨性胸廓，保护胸腔内器官，并参与呼吸运动。骨性胸廓结构受损，"
+  },
+  {
+   "page": 175,
+   "marker_line": 6399,
+   "content_start_line": 6400,
+   "content_end_line": 6446,
+   "chars": 1355,
+   "headings": [
+    "四、 锁骨与肩胛骨骨折",
+    "（一） 锁骨骨折",
+    "3. 法医学鉴定",
+    "（二） 肩胛骨骨折"
+   ],
+   "first_text": "X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以上骨折评定为Ⅷ级伤残。"
+  },
+  {
+   "page": 176,
+   "marker_line": 6448,
+   "content_start_line": 6449,
+   "content_end_line": 6479,
+   "chars": 1357,
+   "headings": [
+    "第三节 肺 损 伤",
+    "一、 机械性肺损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "肺是气体交换的器官，全身的静脉血在肺泡毛细血管处交换成动脉血，将氧气带到全身各个器官。肺占据胸腔"
+  },
+  {
+   "page": 177,
+   "marker_line": 6481,
+   "content_start_line": 6482,
+   "content_end_line": 6514,
+   "chars": 1490,
+   "headings": [
+    "二、 肺烧伤",
+    "（一） 损伤原因与机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "3. 损伤程度与伤残等级 首先需要明确原发性损伤的部位、类型、范围，注意损伤治疗期间有无明显的呼"
+  },
+  {
+   "page": 178,
+   "marker_line": 6516,
+   "content_start_line": 6517,
+   "content_end_line": 6545,
+   "chars": 1413,
+   "headings": [
+    "第四节 胸膜腔损伤",
+    "一、 外伤性气胸",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "胸膜腔是由壁层胸膜与脏层胸膜共同组成的一个潜在性空腔，正常情况下腔内不含有气体，只有微量液体存在"
+  },
+  {
+   "page": 179,
+   "marker_line": 6547,
+   "content_start_line": 6548,
+   "content_end_line": 6588,
+   "chars": 1479,
+   "headings": [
+    "（三） 法医学鉴定",
+    "二、 外伤性血胸",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "1. 损伤认定 根据外伤史，临床表现、特别是影像学检查以及手术所见确认，对无明显外伤征象的单纯闭"
+  },
+  {
+   "page": 180,
+   "marker_line": 6590,
+   "content_start_line": 6591,
+   "content_end_line": 6627,
+   "chars": 1419,
+   "headings": [
+    "第五节 纵隔器官损伤",
+    "一、 心脏损伤",
+    "（一） 心肌挫伤"
+   ],
+   "first_text": "碍等依照相关标准进行评定。"
+  },
+  {
+   "page": 181,
+   "marker_line": 6629,
+   "content_start_line": 6630,
+   "content_end_line": 6668,
+   "chars": 1468,
+   "headings": [
+    "（二） 心内结构损伤",
+    "3. 法医学鉴定",
+    "（三） 心贯穿伤"
+   ],
+   "first_text": "《道路交通事故受伤人员伤残评定》（GB18667-2002）规定，心功能不全，心功能Ⅰ级为Ⅸ级伤"
+  },
+  {
+   "page": 182,
+   "marker_line": 6670,
+   "content_start_line": 6671,
+   "content_end_line": 6711,
+   "chars": 1393,
+   "headings": [
+    "二、 气管、支气管损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "气管与喉连接，起于环状软骨下缘（平第6颈椎体下缘），向下至胸骨角平面（平第4胸椎体下缘）分出各级"
+  },
+  {
+   "page": 183,
+   "marker_line": 6713,
+   "content_start_line": 6714,
+   "content_end_line": 6752,
+   "chars": 1413,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "四、 胸导管损伤",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "可引起纵隔气肿、急性纵隔炎、纵隔脓肿等。如果合并气管破裂，则可形成食管气管瘘。"
+  },
+  {
+   "page": 184,
+   "marker_line": 6754,
+   "content_start_line": 6755,
+   "content_end_line": 6795,
+   "chars": 1248,
+   "headings": [
+    "（三） 法医学鉴定",
+    "五、 纵隔气肿",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "1. 损伤认定 主要依据外伤史、伤后症状和体征以及影像学检查所见认定，胸腔抽出乳糜液为确诊的依据"
+  },
+  {
+   "page": 185,
+   "marker_line": 6797,
+   "content_start_line": 6798,
+   "content_end_line": 6836,
+   "chars": 1428,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "二、 胸腔大血管损伤",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "破裂部位是膈肌的顶部、左膈的后部和食管的裂孔处。"
+  },
+  {
+   "page": 186,
+   "marker_line": 6838,
+   "content_start_line": 6839,
+   "content_end_line": 6869,
+   "chars": 1554,
+   "headings": [
+    "（三） 法医学鉴定",
+    "本章小结"
+   ],
+   "first_text": "X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >8cm $（纵隔/胸比率 $ >0."
+  },
+  {
+   "page": 187,
+   "marker_line": 6871,
+   "content_start_line": 6872,
+   "content_end_line": 6890,
+   "chars": 311,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "发性损伤的性质、部位、程度以及临床演变的过程。"
+  },
+  {
+   "page": 188,
+   "marker_line": 6892,
+   "content_start_line": 6893,
+   "content_end_line": 6929,
+   "chars": 839,
+   "headings": [
+    "第十一章 腹部损伤",
+    "学习提要",
+    "第一节 概 述",
+    "一、 损伤分类"
+   ],
+   "first_text": "【掌握内容】腹部损伤的分类、腹部损伤的法医学检查、腹腔器官与大血管损伤的法医学鉴定。"
+  },
+  {
+   "page": 189,
+   "marker_line": 6931,
+   "content_start_line": 6932,
+   "content_end_line": 6972,
+   "chars": 1181,
+   "headings": [
+    "第二节 腹壁损伤",
+    "一、 损伤原因和机制",
+    "二、 临床表现",
+    "三、 法医学鉴定"
+   ],
+   "first_text": "1. 一般检查 注意腹壁有无创口或瘢痕，根据解剖标志准确的描述和记录损伤的部位、大小和性状，并拍"
+  },
+  {
+   "page": 190,
+   "marker_line": 6974,
+   "content_start_line": 6975,
+   "content_end_line": 7017,
+   "chars": 1279,
+   "headings": [
+    "第三节 腹部空腔器官与大血管损伤",
+    "一、 胃损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "定或治疗终止后进行鉴定。"
+  },
+  {
+   "page": 191,
+   "marker_line": 7019,
+   "content_start_line": 7020,
+   "content_end_line": 7058,
+   "chars": 1438,
+   "headings": [
+    "二、 十二指肠损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "可以进一步明确。"
+  },
+  {
+   "page": 192,
+   "marker_line": 7060,
+   "content_start_line": 7061,
+   "content_end_line": 7093,
+   "chars": 1419,
+   "headings": [
+    "（三） 法医学鉴定",
+    "三、 小肠损伤",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "和右腰部疼痛，疼痛向肩胛、会阴及大腿内侧扩散且进行性加重；少数伤者可出现右侧睾丸疼痛和阴茎异常勃"
+  },
+  {
+   "page": 193,
+   "marker_line": 7095,
+   "content_start_line": 7096,
+   "content_end_line": 7134,
+   "chars": 1453,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "（1）直接暴力损伤：根据作用方式分为：①挤压伤：外力垂直作用于腹壁，将肠管挤压在较坚硬的脊椎体及"
+  },
+  {
+   "page": 194,
+   "marker_line": 7136,
+   "content_start_line": 7137,
+   "content_end_line": 7179,
+   "chars": 1441,
+   "headings": [
+    "四、 结肠与直肠损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "以上并有回盲部，经过机体的代偿，仍能维持营养的消化、吸收。末段回肠对蛋白质、脂肪、碳水化合物有良"
+  },
+  {
+   "page": 195,
+   "marker_line": 7181,
+   "content_start_line": 7182,
+   "content_end_line": 7218,
+   "chars": 1411,
+   "headings": [
+    "五、 肝外胆道损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "3. 损伤程度与伤残等级 《人体损伤程度鉴定标准》规定，肠挫伤为轻伤二级；肠道非全层破裂为轻伤一"
+  },
+  {
+   "page": 196,
+   "marker_line": 7220,
+   "content_start_line": 7221,
+   "content_end_line": 7261,
+   "chars": 2903,
+   "headings": [
+    "六、 腹部大血管损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "《道路交通事故受伤人员伤残评定》（GB18667-2002）规定，胆囊破裂修补为X级伤残；胆囊切"
+  },
+  {
+   "page": 197,
+   "marker_line": 7263,
+   "content_start_line": 7264,
+   "content_end_line": 7302,
+   "chars": 1410,
+   "headings": [
+    "第四节 腹腔实质性器官损伤",
+    "一、 肝损伤",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "合血管造影、CT等影像学检查来判断，腹腔探查术可以确认腹主动脉壁的挫伤与外伤性动脉瘤。"
+  },
+  {
+   "page": 198,
+   "marker_line": 7304,
+   "content_start_line": 7305,
+   "content_end_line": 7341,
+   "chars": 1515,
+   "headings": [
+    "（二） 损伤类型",
+    "（三） 临床表现",
+    "（四） 法医学鉴定"
+   ],
+   "first_text": "刺创和枪弹创是造成肝开放性损伤最常见的原因。尖锐的刺器进入肝内时，由于呼吸引起肝的移动，常使创口"
+  },
+  {
+   "page": 199,
+   "marker_line": 7343,
+   "content_start_line": 7344,
+   "content_end_line": 7390,
+   "chars": 1339,
+   "headings": [
+    "二、 脾损伤",
+    "（一） 损伤原因和机制",
+    "（二） 损伤类型",
+    "（三） 临床表现"
+   ],
+   "first_text": "《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）规定，肝挫伤、包膜下"
+  },
+  {
+   "page": 200,
+   "marker_line": 7392,
+   "content_start_line": 7393,
+   "content_end_line": 7433,
+   "chars": 1466,
+   "headings": [
+    "三、 胰腺损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "病理性脾大发生破裂者，与病理性肝破裂者相似，应注意分析外伤与脾破裂之间的因果关系，综合评定。"
+  },
+  {
+   "page": 201,
+   "marker_line": 7435,
+   "content_start_line": 7436,
+   "content_end_line": 7474,
+   "chars": 1462,
+   "headings": [
+    "四、 肾损伤",
+    "（一） 损伤原因和机制",
+    "（二） 损伤类型"
+   ],
+   "first_text": "常、胰腺破裂、出血以及腹内积液等，但“阴性”结论并不能除外胰腺损伤。"
+  },
+  {
+   "page": 202,
+   "marker_line": 7476,
+   "content_start_line": 7477,
+   "content_end_line": 7509,
+   "chars": 1584,
+   "headings": [
+    "（三） 临床表现",
+    "（四） 法医学鉴定"
+   ],
+   "first_text": "肾实质，累及肾包膜与集合系统，若肾被膜破裂，则形成肾周血肿；如肾盂肾盏黏膜破裂，则有尿外渗，出现"
+  },
+  {
+   "page": 203,
+   "marker_line": 7511,
+   "content_start_line": 7512,
+   "content_end_line": 7544,
+   "chars": 2630,
+   "headings": [
+    "本章小结",
+    "思考题"
+   ],
+   "first_text": "不全失代偿期为四级伤残；一侧肾切除，对侧肾功能不全失代偿期为三级伤残；孤肾部分切除后，肾功能不全"
+  },
+  {
+   "page": 204,
+   "marker_line": 7546,
+   "content_start_line": 7547,
+   "content_end_line": 7581,
+   "chars": 786,
+   "headings": [
+    "第十二章 盆与会阴部损伤",
+    "学习提要",
+    "第一节 概 述",
+    "一、 损伤分类"
+   ],
+   "first_text": "【掌握内容】 盆与会阴部损伤的分类、检查方法和法医学意义；骨盆骨折与会阴部损伤的法医学鉴定。"
+  },
+  {
+   "page": 205,
+   "marker_line": 7583,
+   "content_start_line": 7584,
+   "content_end_line": 7624,
+   "chars": 1286,
+   "headings": [
+    "三、 法医学检查",
+    "（一） 一般检查",
+    "（二） 辅助检查",
+    "第二节 骨盆骨折"
+   ],
+   "first_text": "通过询问被盗定人受伤经过、伤后临床表现、治疗过程等，可以帮助了解损伤机制、目前的症状和体征。在一"
+  },
+  {
+   "page": 206,
+   "marker_line": 7626,
+   "content_start_line": 7627,
+   "content_end_line": 7667,
+   "chars": 1387,
+   "headings": [
+    "二、 骨盆骨折的类型",
+    "（一） 根据外力的方向",
+    "（二） 根据骨盆环的完整性",
+    "三、 临床表现"
+   ],
+   "first_text": "白；作用于骨盆的挤压性暴力，则远离着力部位，即受力变形最严重处的骨折脱位、耻骨联合分离和骶髂关节"
+  },
+  {
+   "page": 207,
+   "marker_line": 7669,
+   "content_start_line": 7670,
+   "content_end_line": 7704,
+   "chars": 1333,
+   "headings": [
+    "四、 法医学鉴定",
+    "第三节 输尿管损伤",
+    "一、 损伤原因和机制"
+   ],
+   "first_text": "1. 损伤认定 根据外伤史、临床表现和影像学检查认定。常规 X 线片可以了解骨盆的整体情况，大多"
+  },
+  {
+   "page": 208,
+   "marker_line": 7706,
+   "content_start_line": 7707,
+   "content_end_line": 7741,
+   "chars": 1216,
+   "headings": [
+    "二、 临床表现",
+    "三、 法医学鉴定",
+    "第四节 膀胱损伤",
+    "一、 损伤原因和机制"
+   ],
+   "first_text": "1. 无尿 若发生在两侧输尿管梗阻或输尿管断裂则无尿，一侧输尿管创伤，有时会引起对侧肾反射性肾功"
+  },
+  {
+   "page": 209,
+   "marker_line": 7743,
+   "content_start_line": 7744,
+   "content_end_line": 7784,
+   "chars": 1247,
+   "headings": [
+    "二、 临床表现",
+    "三、 法医学鉴定",
+    "第五节 尿道损伤"
+   ],
+   "first_text": "膀胱损伤（bladder injury）通常分为开放性损伤和闭合性损伤。"
+  },
+  {
+   "page": 210,
+   "marker_line": 7786,
+   "content_start_line": 7787,
+   "content_end_line": 7827,
+   "chars": 1269,
+   "headings": [
+    "一、 损伤原因和机制",
+    "（一） 男性尿道损伤",
+    "（二） 女性尿道损伤",
+    "（三） 儿童尿道损伤"
+   ],
+   "first_text": "由于上述解剖学特点，尿道损伤多发生在男性，女性损伤则相对少见。尿道损伤可分为尿道挫伤、尿道破裂和"
+  },
+  {
+   "page": 211,
+   "marker_line": 7829,
+   "content_start_line": 7830,
+   "content_end_line": 7870,
+   "chars": 1403,
+   "headings": [
+    "（二） 损伤转归",
+    "（三） 损伤程度与伤残等级",
+    "第六节 阴茎损伤",
+    "一、 损伤原因和机制"
+   ],
+   "first_text": "口滴血并不能排除尿道损伤的诊断，手术探查所见是尿道损伤的确认依据。对于未经手术探查尿道损伤认定困"
+  },
+  {
+   "page": 212,
+   "marker_line": 7872,
+   "content_start_line": 7873,
+   "content_end_line": 7905,
+   "chars": 1363,
+   "headings": [
+    "二、 临床表现",
+    "三、 法医学鉴定",
+    "第七节 阴囊损伤"
+   ],
+   "first_text": "血液循环受阻，进而导致阴茎组织水肿、缺血与坏死等。环状物有金属环、螺丝帽、丝线、橡皮筋等，多见于"
+  },
+  {
+   "page": 213,
+   "marker_line": 7907,
+   "content_start_line": 7908,
+   "content_end_line": 7942,
+   "chars": 1317,
+   "headings": [
+    "一、 损伤原因和机制",
+    "二、 临床表现",
+    "三、 法医学鉴定",
+    "第八节 睾丸及其附件损伤"
+   ],
+   "first_text": "缝处向深部发出阴囊隔，将阴囊内腔分为左、右两部，容纳睾丸、附睾及精索下段。"
+  },
+  {
+   "page": 214,
+   "marker_line": 7944,
+   "content_start_line": 7945,
+   "content_end_line": 7981,
+   "chars": 1336,
+   "headings": [
+    "二、 临床表现",
+    "三、 法医学鉴定",
+    "第九节 阴道、子宫及其附件损伤"
+   ],
+   "first_text": "丸破裂、睾丸脱位等。"
+  },
+  {
+   "page": 215,
+   "marker_line": 7983,
+   "content_start_line": 7984,
+   "content_end_line": 8018,
+   "chars": 1389,
+   "headings": [
+    "一、 损伤原因和机制",
+    "二、 临床表现",
+    "三、 法医学鉴定"
+   ],
+   "first_text": "卵果皿官与仲经通过卵果系膜经卵巢进入卵巢，外侧以骨盆漏斗韧带连于盆壁，内层以子宫卵巢韧带与子宫相"
+  },
+  {
+   "page": 216,
+   "marker_line": 8020,
+   "content_start_line": 8021,
+   "content_end_line": 8051,
+   "chars": 1376,
+   "headings": [
+    "第十节 会阴部软组织损伤",
+    "一、 损伤原因和机制",
+    "二、 临床表现"
+   ],
+   "first_text": "他脏器损伤，主要根据手术探查认定。"
+  },
+  {
+   "page": 217,
+   "marker_line": 8053,
+   "content_start_line": 8054,
+   "content_end_line": 8090,
+   "chars": 962,
+   "headings": [
+    "三、 法医学鉴定",
+    "本章小结",
+    "思考题"
+   ],
+   "first_text": "1. 损伤认定 根据外伤史和临床表现认定，必要时可行B超、CT或磁共振检查确认。由于会阴部损伤多"
+  },
+  {
+   "page": 218,
+   "marker_line": 8092,
+   "content_start_line": 8093,
+   "content_end_line": 8129,
+   "chars": 741,
+   "headings": [
+    "第十三章 四肢损伤",
+    "学习提要",
+    "第一节 概 述",
+    "一、 损伤分类"
+   ],
+   "first_text": "【掌握内容】体表软组织损伤、血管损伤、周围神经损伤、骨与关节损伤的法医学鉴定要点。"
+  },
+  {
+   "page": 219,
+   "marker_line": 8131,
+   "content_start_line": 8132,
+   "content_end_line": 8168,
+   "chars": 1696,
+   "headings": [
+    "（二） 辅助检查"
+   ],
+   "first_text": "细描述，创口或瘢痕的大小需要用标尺准确测量，并拍照留存。"
+  },
+  {
+   "page": 220,
+   "marker_line": 8170,
+   "content_start_line": 8171,
+   "content_end_line": 8207,
+   "chars": 1729,
+   "headings": [
+    "四、 肢体功能障碍评定的基本原则",
+    "（一） 肢体缺失与全身功能障碍的关系",
+    "（二） 关节功能障碍程度测量与换算"
+   ],
+   "first_text": "诱发电位。"
+  },
+  {
+   "page": 221,
+   "marker_line": 8209,
+   "content_start_line": 8210,
+   "content_end_line": 8246,
+   "chars": 1414,
+   "headings": [
+    "第二节 四肢软组织损伤",
+    "一、 体表软组织损伤",
+    "（一） 损伤原因与机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "3. 下肢各关节运动功能障碍的评估与换算 髋关节占下肢功能的 100%，膝关节占下肢功能的 90"
+  },
+  {
+   "page": 222,
+   "marker_line": 8248,
+   "content_start_line": 8249,
+   "content_end_line": 8283,
+   "chars": 1588,
+   "headings": [
+    "（三） 法医学鉴定",
+    "二、 血管损伤"
+   ],
+   "first_text": "和 MRI 检查可见肌肉、肌腱等软组织断裂以及水肿、出血等改变。开放性损伤，可见肌肉、肌腱完全或"
+  },
+  {
+   "page": 223,
+   "marker_line": 8285,
+   "content_start_line": 8286,
+   "content_end_line": 8326,
+   "chars": 1381,
+   "headings": [
+    "（一） 损伤原因与机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "第三节 周围神经损伤"
+   ],
+   "first_text": "血管损伤根据血管壁结构是否完整分为血管开放性损伤和血管闭合性损伤，闭合性损伤又分为血管痉挛、血管"
+  },
+  {
+   "page": 224,
+   "marker_line": 8328,
+   "content_start_line": 8329,
+   "content_end_line": 8361,
+   "chars": 1458,
+   "headings": [
+    "一、 损伤类型",
+    "二、 损伤修复",
+    "（一） 神经纤维变性",
+    "（二） 神经纤维再生"
+   ],
+   "first_text": "脊神经是由运动、感觉、交感神经三种神经纤维组成的混合性神经，共31对，借主司运动的前根和主司感觉"
+  },
+  {
+   "page": 225,
+   "marker_line": 8363,
+   "content_start_line": 8364,
+   "content_end_line": 8396,
+   "chars": 1574,
+   "headings": [
+    "三、 臂丛神经损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "位生长或受瘢痕干扰，神经功能难以自行恢复；如果伤后时间过长（一般超过2年的话），神经肌肉接头处的"
+  },
+  {
+   "page": 226,
+   "marker_line": 8398,
+   "content_start_line": 8399,
+   "content_end_line": 8439,
+   "chars": 1326,
+   "headings": [
+    "四、 腋神经损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "状和体征。临床上主要是臂丛神经受压的表现，如不同程度的肢体疼痛、麻木、感觉减退、握物无力、手部肌"
+  },
+  {
+   "page": 227,
+   "marker_line": 8441,
+   "content_start_line": 8442,
+   "content_end_line": 8482,
+   "chars": 1406,
+   "headings": [
+    "（三） 法医学鉴定",
+    "六、 桡神经损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "1. 损伤认定 根据外伤史、临床表现、电生理检查及手术所见确认。肌皮神经损伤的典型体征为肱二头肌"
+  },
+  {
+   "page": 228,
+   "marker_line": 8484,
+   "content_start_line": 8485,
+   "content_end_line": 8519,
+   "chars": 1405,
+   "headings": [
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "八、 尺神经损伤"
+   ],
+   "first_text": "旋前圆肌和旋前方肌具有前臂的旋前和屈曲功能，桡侧腕屈肌和掌长肌具有屈腕和外展功能，指浅屈肌具有屈"
+  },
+  {
+   "page": 229,
+   "marker_line": 8521,
+   "content_start_line": 8522,
+   "content_end_line": 8562,
+   "chars": 1451,
+   "headings": [
+    "（三） 法医学鉴定",
+    "九、 坐骨神经损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "1. 损伤认定 根据外伤史、损伤部位、临床表现、电生理检查以及手术所见等确认。尺神经损伤后，因大"
+  },
+  {
+   "page": 230,
+   "marker_line": 8564,
+   "content_start_line": 8565,
+   "content_end_line": 8607,
+   "chars": 1322,
+   "headings": [
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "十一、 胫神经损伤"
+   ],
+   "first_text": "腓浅神经和腓深神经。腓浅神经肌支支配腓骨长肌和腓骨短肌（外展和提举足外缘），皮支分布于小腿外侧、"
+  },
+  {
+   "page": 231,
+   "marker_line": 8609,
+   "content_start_line": 8610,
+   "content_end_line": 8644,
+   "chars": 1288,
+   "headings": [
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "第四节 四肢骨骨折"
+   ],
+   "first_text": "面，在髂窝发出髂肌支与腰大肌支后经腹股沟韧带与髂肌之间进入股三角，与股动脉伴行，穿出腹股沟后发出"
+  },
+  {
+   "page": 232,
+   "marker_line": 8646,
+   "content_start_line": 8647,
+   "content_end_line": 8689,
+   "chars": 1411,
+   "headings": [
+    "（二） 根据骨折的程度",
+    "（三） 根据骨折的形态",
+    "（四） 根据骨折的时间",
+    "二、 骨折的愈合"
+   ],
+   "first_text": "3. 肌肉拉力 肌肉突然猛烈收缩，可拉断肌肉或肌腱附着处的骨质。此外，骨骼的隆起部位多是强大肌肉"
+  },
+  {
+   "page": 233,
+   "marker_line": 8691,
+   "content_start_line": 8692,
+   "content_end_line": 8730,
+   "chars": 1407,
+   "headings": [
+    "三、 肱骨骨折",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "2. 骨折的间接愈合又称二期愈合，是骨折愈合的常见方式，其特点是通过血肿诱导、骨折断端间隙加宽、"
+  },
+  {
+   "page": 234,
+   "marker_line": 8732,
+   "content_start_line": 8733,
+   "content_end_line": 8775,
+   "chars": 1438,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "五、 手骨骨折",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "2. 桡骨骨折 直接暴力、间接暴力均可引起桡骨骨折，特别是桡骨远端骨折 3cm 以内是骨松质与骨"
+  },
+  {
+   "page": 235,
+   "marker_line": 8777,
+   "content_start_line": 8778,
+   "content_end_line": 8816,
+   "chars": 1347,
+   "headings": [
+    "（三） 法医学鉴定",
+    "六、 股骨骨折",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "1. 损伤认定 根据外伤史，临床表现以及影像学检查等认定。部分手骨骨折伤后骨折线不明显，待2周后"
+  },
+  {
+   "page": 236,
+   "marker_line": 8818,
+   "content_start_line": 8819,
+   "content_end_line": 8857,
+   "chars": 1503,
+   "headings": [
+    "七、 胫腓骨骨折",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "股骨颈的外展嵌插骨折，由于有时局部疼痛、症状和体征等可不明显，因此当X线检查显示不清或骨折线隐匿"
+  },
+  {
+   "page": 237,
+   "marker_line": 8859,
+   "content_start_line": 8860,
+   "content_end_line": 8892,
+   "chars": 1551,
+   "headings": [
+    "八、 足部骨折",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "2. 损伤转归 胫腓骨骨折的并发症和后遗症主要有：① 胫骨的滋养动脉从胫骨干上、中 1/3 交界"
+  },
+  {
+   "page": 238,
+   "marker_line": 8894,
+   "content_start_line": 8895,
+   "content_end_line": 8937,
+   "chars": 1403,
+   "headings": [
+    "九、 骨骺损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "2. 损伤程度与伤残等级《人体损伤程度鉴定标准》规定，距骨、跟骨、骰骨、楔骨或者足舟骨骨折，两跖"
+  },
+  {
+   "page": 239,
+   "marker_line": 8939,
+   "content_start_line": 8940,
+   "content_end_line": 8980,
+   "chars": 1276,
+   "headings": [
+    "第五节 关节损伤",
+    "一、 损伤类型",
+    "二、 肩锁关节脱位",
+    "（一） 损伤原因和机制"
+   ],
+   "first_text": "关节由覆盖关节骨端软骨、滑膜滑液、纤维囊、关节内外韧带、关节内软骨盘等组成，分为关节囊、关节面和"
+  },
+  {
+   "page": 240,
+   "marker_line": 8982,
+   "content_start_line": 8983,
+   "content_end_line": 9017,
+   "chars": 1416,
+   "headings": [
+    "三、 肩关节脱位",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "2. 损伤转归 肩锁关节脱位的后遗症包括永久肩锁关节脱位或半脱位、关节僵硬、肩锁关节周围骨化等。"
+  },
+  {
+   "page": 241,
+   "marker_line": 9019,
+   "content_start_line": 9020,
+   "content_end_line": 9064,
+   "chars": 1399,
+   "headings": [
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "五、 腕关节脱位"
+   ],
+   "first_text": "肘活动方能完成，因此屈肘较伸肘重要。此外，前臂的旋转活动对手功能的发挥也极为重要，只有内、外旋转"
+  },
+  {
+   "page": 242,
+   "marker_line": 9066,
+   "content_start_line": 9067,
+   "content_end_line": 9105,
+   "chars": 1390,
+   "headings": [
+    "六、 髋关节脱位",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "2. 损伤程度与伤残等级《人体损伤程度鉴定标准》规定，腕关节脱位、月骨脱位为轻伤二级。"
+  },
+  {
+   "page": 243,
+   "marker_line": 9107,
+   "content_start_line": 9108,
+   "content_end_line": 9148,
+   "chars": 1494,
+   "headings": [
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "构成，髌股关节有髌骨和股骨滑车构成。膝关节内的交叉韧带和半月板等具有增加膝关节稳定性的作用。半月"
+  },
+  {
+   "page": 244,
+   "marker_line": 9150,
+   "content_start_line": 9151,
+   "content_end_line": 9193,
+   "chars": 1421,
+   "headings": [
+    "八、 踝关节损伤",
+    "（一） 损伤原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "踝关节是屈成关节，由胫骨的下关节面和内踝关节面、腓骨外踝关节面、距骨滑车的上关节面和内、外侧关节"
+  },
+  {
+   "page": 245,
+   "marker_line": 9195,
+   "content_start_line": 9196,
+   "content_end_line": 9238,
+   "chars": 1416,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "二、 损伤性骨化",
+    "（一） 原因和机制"
+   ],
+   "first_text": "障碍，缺血4～12小时即发生不可逆的功能障碍，最终肌肉因缺血坏死、机化，形成特有的畸形。"
+  },
+  {
+   "page": 246,
+   "marker_line": 9240,
+   "content_start_line": 9241,
+   "content_end_line": 9281,
+   "chars": 1448,
+   "headings": [
+    "（三） 法医学鉴定",
+    "四、 关节强直",
+    "（一） 原因和机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "1. 损伤认定 主要根据外伤史、临床表现和影像学检查认定。创伤性关节炎的基本病变为关节软骨的退行"
+  },
+  {
+   "page": 247,
+   "marker_line": 9283,
+   "content_start_line": 9284,
+   "content_end_line": 9326,
+   "chars": 1286,
+   "headings": [
+    "五、 缺血性骨坏死",
+    "（一） 原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "骨缺血性坏死（avascular bone necrosis）是指滋养骨的血液供应被破坏继而导致"
+  },
+  {
+   "page": 248,
+   "marker_line": 9328,
+   "content_start_line": 9329,
+   "content_end_line": 9367,
+   "chars": 1637,
+   "headings": [
+    "（一） 原因与机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "七、 骨折不愈合"
+   ],
+   "first_text": "骨折复位不佳、固定不牢、过早拆除外固定以及骨骺损伤等是骨折畸形愈合的常见原因。骨折重叠错位、对线"
+  },
+  {
+   "page": 249,
+   "marker_line": 9369,
+   "content_start_line": 9370,
+   "content_end_line": 9408,
+   "chars": 1430,
+   "headings": [
+    "（二） 临床表现",
+    "（三） 法医学鉴定",
+    "八、 外伤性骨髓炎",
+    "（一） 原因与机制"
+   ],
+   "first_text": "足、骨折端间隙较大或存在骨缺损；②骨折内固定手术复位时，由于广泛的骨膜剥离以及在置入内固定物的过"
+  },
+  {
+   "page": 250,
+   "marker_line": 9410,
+   "content_start_line": 9411,
+   "content_end_line": 9455,
+   "chars": 1328,
+   "headings": [
+    "（三） 法医学鉴定",
+    "九、 肢体缺失",
+    "（一） 原因",
+    "（二） 临床表现"
+   ],
+   "first_text": "缺损及感染性骨不连或骨缺损是慢性骨髓炎的特征性表现。当脓肿穿破骨质、骨膜至皮下时，即有波动，穿破"
+  },
+  {
+   "page": 251,
+   "marker_line": 9457,
+   "content_start_line": 9458,
+   "content_end_line": 9494,
+   "chars": 1489,
+   "headings": [
+    "（一） 原因",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "手功能障碍可由手部软组织损伤（皮肤瘢痕、肌腱、神经损伤）、手部骨折以及掌指关节和指间关节损伤等导"
+  },
+  {
+   "page": 252,
+   "marker_line": 9496,
+   "content_start_line": 9497,
+   "content_end_line": 9533,
+   "chars": 1407,
+   "headings": [
+    "十一、 足功能障碍",
+    "（一） 原因",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "足具有稳定、承重以及行走的功能，特别是足弓具有缓冲人体直立、行走及负重时地面对人体产生的震荡的作"
+  },
+  {
+   "page": 253,
+   "marker_line": 9535,
+   "content_start_line": 9536,
+   "content_end_line": 9570,
+   "chars": 1354,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "小、形态的检查、记录与拍照。对于创口长度与瘢痕长度不一致的损伤程度评定，原则上以创口的长度评定损"
+  },
+  {
+   "page": 254,
+   "marker_line": 9572,
+   "content_start_line": 9573,
+   "content_end_line": 9605,
+   "chars": 903,
+   "headings": [
+    "第十四章 非法性行为与反常性行为",
+    "学习提要",
+    "第一节 概 述",
+    "一、 性器官的解剖与生理"
+   ],
+   "first_text": "【掌握内容】非法性行为、性犯罪、反常性行为与强奸的概念；强奸案件被害人的临床表现；强奸案件的法医"
+  },
+  {
+   "page": 255,
+   "marker_line": 9607,
+   "content_start_line": 9608,
+   "content_end_line": 9648,
+   "chars": 1411,
+   "headings": [
+    "（二） 女性生殖器官"
+   ],
+   "first_text": "4. 精囊腺 为一长椭圆形的囊状器官，左、右各一，位于输精管壶腹的外侧，前列腺的上方，膀胱底与直"
+  },
+  {
+   "page": 256,
+   "marker_line": 9650,
+   "content_start_line": 9651,
+   "content_end_line": 9685,
+   "chars": 1391,
+   "headings": [
+    "二、 正常性生理反应及过程",
+    "三、 非法性行为",
+    "四、 性犯罪",
+    "五、 反常性行为"
+   ],
+   "first_text": "基础上有1～2条或2～3条浅表的自然切迹，而且深度可不一致。"
+  },
+  {
+   "page": 257,
+   "marker_line": 9687,
+   "content_start_line": 9688,
+   "content_end_line": 9716,
+   "chars": 1409,
+   "headings": [
+    "第二节 强 奸",
+    "一、 概述",
+    "（一） 强奸的定义",
+    "（二） 强奸的本质与特征"
+   ],
+   "first_text": "常或者满足性欲方式的异常，包括同性恋、异性装扮癖、恋物癖、露阴癖、窥阴癖、性虐待癖、性受虐癖、恋"
+  },
+  {
+   "page": 258,
+   "marker_line": 9718,
+   "content_start_line": 9719,
+   "content_end_line": 9755,
+   "chars": 1282,
+   "headings": [
+    "（三） 强奸的刑事责任",
+    "二、 被害人的临床表现",
+    "（一） 躯体损伤",
+    "（二） 精神创伤"
+   ],
+   "first_text": "中华人民共和国刑法第二百三十六条规定“以暴力、胁迫或者其他手段强奸妇女的，处三年以上十年以下有期"
+  },
+  {
+   "page": 259,
+   "marker_line": 9757,
+   "content_start_line": 9758,
+   "content_end_line": 9788,
+   "chars": 1589,
+   "headings": [
+    "（二） 现场勘验",
+    "（三） 身体检查"
+   ],
+   "first_text": "强奸案可发生在室内，也可在室外，农村则多发生在野外僻静处。如现场在室内，应观察家具、物件等陈设是"
+  },
+  {
+   "page": 260,
+   "marker_line": 9790,
+   "content_start_line": 9791,
+   "content_end_line": 9823,
+   "chars": 1506,
+   "headings": [
+    "（四） 注意事项"
+   ],
+   "first_text": "4）处女膜自然切迹与破裂的区别：检查处女膜时，必须严格区别处女膜的自然切迹与处女膜的破裂。"
+  },
+  {
+   "page": 261,
+   "marker_line": 9825,
+   "content_start_line": 9826,
+   "content_end_line": 9858,
+   "chars": 1443,
+   "headings": [
+    "第三节 猥亵行为",
+    "一、 概念"
+   ],
+   "first_text": "2. 性传播疾病的检验 强奸时可感染性传播疾病（sexually transmitted dis"
+  },
+  {
+   "page": 262,
+   "marker_line": 9860,
+   "content_start_line": 9861,
+   "content_end_line": 9895,
+   "chars": 1308,
+   "headings": [
+    "二、 表现形式",
+    "三、 法医学鉴定",
+    "第四节 反常性行为",
+    "一、 概念"
+   ],
+   "first_text": "猥亵常常是成人对儿童或男性对女性身体所进行的猥亵，其表现形式多种多样，如为满足性欲，强行与妇女或"
+  },
+  {
+   "page": 263,
+   "marker_line": 9897,
+   "content_start_line": 9898,
+   "content_end_line": 9952,
+   "chars": 1067,
+   "headings": [
+    "（二） 异装癖",
+    "（三） 恋物癖",
+    "（四） 露阴癖",
+    "（五） 窥阴癖"
+   ],
+   "first_text": "为了满足自身性要求和性刺激目的而装扮异性的行为，若装扮异性受到干扰，就会遭受强烈的心理打击，男性"
+  },
+  {
+   "page": 264,
+   "marker_line": 9954,
+   "content_start_line": 9955,
+   "content_end_line": 9973,
+   "chars": 460,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "人类社会在长期生活实践过程中，对自身性活动的认识逐渐发展形成了一定的性禁忌，有些性行为受法律规范"
+  },
+  {
+   "page": 265,
+   "marker_line": 9975,
+   "content_start_line": 9976,
+   "content_end_line": 10004,
+   "chars": 953,
+   "headings": [
+    "第十五章 性功能障碍",
+    "学习提要",
+    "第一节 概 述",
+    "一、 男性性生理反应"
+   ],
+   "first_text": "【掌握内容】性功能障碍的概念：阴茎勃起功能障碍的原因与诊断标准。"
+  },
+  {
+   "page": 266,
+   "marker_line": 10006,
+   "content_start_line": 10007,
+   "content_end_line": 10037,
+   "chars": 1457,
+   "headings": [
+    "二、 女性性生理反应",
+    "三、 性功能障碍"
+   ],
+   "first_text": "阴茎勃起分为反射性勃起、心理性勃起和夜间勃起三种。"
+  },
+  {
+   "page": 267,
+   "marker_line": 10039,
+   "content_start_line": 10040,
+   "content_end_line": 10080,
+   "chars": 1391,
+   "headings": [
+    "第二节 男性性功能障碍",
+    "一、 分类与类型",
+    "（一） 性欲障碍",
+    "（二） 阴茎勃起功能障碍"
+   ],
+   "first_text": "男性性功能障碍包括性欲障碍、阴茎勃起功能障碍、射精障碍和性感觉障碍，其中最常见的是勃起功能障碍和"
+  },
+  {
+   "page": 268,
+   "marker_line": 10082,
+   "content_start_line": 10083,
+   "content_end_line": 10117,
+   "chars": 1661,
+   "headings": [
+    "（一） 原因与机制",
+    "（二） 临床检查",
+    "4. 实验室检查"
+   ],
+   "first_text": "1. 心理性 ED 包括心理性、精神性或功能性因素。主要有性知识缺乏、错误的性教育、家庭矛盾或配"
+  },
+  {
+   "page": 269,
+   "marker_line": 10119,
+   "content_start_line": 10120,
+   "content_end_line": 10144,
+   "chars": 1879,
+   "headings": [
+    "7. 阴茎血管功能检查"
+   ],
+   "first_text": "5. 夜间阴茎勃起试验（nocturnal penile tumescence testing,"
+  },
+  {
+   "page": 270,
+   "marker_line": 10146,
+   "content_start_line": 10147,
+   "content_end_line": 10179,
+   "chars": 1736,
+   "headings": [
+    "（三） 法医学鉴定",
+    "2. 阴茎勃起功能障碍程度的判定"
+   ],
+   "first_text": "reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌群收缩并通过肌电图记"
+  },
+  {
+   "page": 271,
+   "marker_line": 10181,
+   "content_start_line": 10182,
+   "content_end_line": 10224,
+   "chars": 1173,
+   "headings": [
+    "三、 早泄",
+    "（一） 原因和机制",
+    "（二） 临床表现",
+    "（三） 法医学鉴定"
+   ],
+   "first_text": "朴吗啡）、中枢调节剂（如曲唑酮）、周围启动剂（如前列腺E2）、周围调节剂（如西地那非，国内名万艾"
+  },
+  {
+   "page": 272,
+   "marker_line": 10226,
+   "content_start_line": 10227,
+   "content_end_line": 10271,
+   "chars": 1419,
+   "headings": [
+    "（二） 性唤起障碍",
+    "（三） 性高潮障碍",
+    "（四） 性交障碍",
+    "二、 临床检查"
+   ],
+   "first_text": "性唤起障碍（sexual arousal disorder）是指女性对性刺激持续性缺乏反应，主观"
+  },
+  {
+   "page": 273,
+   "marker_line": 10273,
+   "content_start_line": 10274,
+   "content_end_line": 10314,
+   "chars": 1182,
+   "headings": [
+    "三、 法医学鉴定",
+    "（一） 女性性功能障碍的认定",
+    "（二） 损伤程度与伤残等级",
+    "本章小结"
+   ],
+   "first_text": "激素的检测应包括促黄体激素（LH）、促卵泡激素（FSH）、促乳激素（PRL）、雌激素（E_{2}"
+  },
+  {
+   "page": 274,
+   "marker_line": 10316,
+   "content_start_line": 10317,
+   "content_end_line": 10349,
+   "chars": 880,
+   "headings": [
+    "第十六章 妊娠、分娩、流产",
+    "学习提要",
+    "第一节 妊 娠",
+    "一、 概述"
+   ],
+   "first_text": "【掌握内容】妊娠、分娩与流产的概念；外伤性流产的法医学鉴定。"
+  },
+  {
+   "page": 275,
+   "marker_line": 10351,
+   "content_start_line": 10352,
+   "content_end_line": 10386,
+   "chars": 1497,
+   "headings": [
+    "二、 临床表现",
+    "（一） 主要症状与体征",
+    "（二） 辅助检查",
+    "三、 法医学鉴定"
+   ],
+   "first_text": "末次月经的第一天开始计算，直至分娩止。实际上每一个妇女的妊娠期可因个人的因素而有所变动，由于对成"
+  },
+  {
+   "page": 276,
+   "marker_line": 10388,
+   "content_start_line": 10389,
+   "content_end_line": 10419,
+   "chars": 2576,
+   "headings": [
+    "（三） 妊娠时间的推定",
+    "（四） 胚胎停育与死胎"
+   ],
+   "first_text": "破裂，因此有时可能涉及破裂与暴力之间因果关系问题。"
+  },
+  {
+   "page": 277,
+   "marker_line": 10421,
+   "content_start_line": 10422,
+   "content_end_line": 10458,
+   "chars": 1347,
+   "headings": [
+    "第二节 分 娩",
+    "一、 概述",
+    "二、 临床表现",
+    "（一） 产程"
+   ],
+   "first_text": "2. 发育停滞与死胎的判定 B 超检查可见妊娠囊内胎芽或胎儿形态不整，无胎心搏动，或妊娠囊枯萎。"
+  },
+  {
+   "page": 278,
+   "marker_line": 10460,
+   "content_start_line": 10461,
+   "content_end_line": 10505,
+   "chars": 1195,
+   "headings": [
+    "三、 法医学鉴定",
+    "（一） 分娩的认定",
+    "（二） 未产妇与经产妇的鉴别",
+    "（三） 分娩时间的推定"
+   ],
+   "first_text": "根据产后征象（即产褥期征象）结合妊娠经过以及娩产过程等认定妇女是否分娩。"
+  },
+  {
+   "page": 279,
+   "marker_line": 10507,
+   "content_start_line": 10508,
+   "content_end_line": 10540,
+   "chars": 1560,
+   "headings": [
+    "（二） 主要症状与体征"
+   ],
+   "first_text": "胚胎因素导致的流产，多为空孕囊或已退化的胚胎，少数发育至妊娠足月也多为畸形儿、代谢异常儿或功能缺"
+  },
+  {
+   "page": 280,
+   "marker_line": 10542,
+   "content_start_line": 10543,
+   "content_end_line": 10583,
+   "chars": 1471,
+   "headings": [
+    "（三） 流产的类型",
+    "（四） 流产的检查",
+    "二、 外伤性流产",
+    "（一） 原因与机制"
+   ],
+   "first_text": "临床上根据流产的时间、程度以及感染和既往流产的情况将流产分为先兆流产、难免流产、不全流产和完全流"
+  },
+  {
+   "page": 281,
+   "marker_line": 10585,
+   "content_start_line": 10586,
+   "content_end_line": 10618,
+   "chars": 1487,
+   "headings": [
+    "（三） 法医学鉴定",
+    "第四节 非法终止妊娠",
+    "一、 非法终止妊娠的常见方法"
+   ],
+   "first_text": "1. 外伤性流产的认定 根据妊娠临床体检的资料、流产的临床表现以及胚胎病理学检查结果，分析判定是"
+  },
+  {
+   "page": 282,
+   "marker_line": 10620,
+   "content_start_line": 10621,
+   "content_end_line": 10661,
+   "chars": 1289,
+   "headings": [
+    "二、 非法终止妊娠的不良后果",
+    "三、 法医学鉴定",
+    "本章小结"
+   ],
+   "first_text": "铅、汞、亚砷酸等引发流产；使用能损害血管壁使胎盘血循环障碍的药物，如磷、砷等引发流产；还有一些对"
+  },
+  {
+   "page": 283,
+   "marker_line": 10663,
+   "content_start_line": 10664,
+   "content_end_line": 10694,
+   "chars": 836,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "胚胎停育是指妊娠早期胚胎因某种原因所导致的发育停止。死胎是指妊娠20周后胎儿在子宫内死亡，如果胎"
+  },
+  {
+   "page": 284,
+   "marker_line": 10696,
+   "content_start_line": 10697,
+   "content_end_line": 10725,
+   "chars": 939,
+   "headings": [
+    "第十七章 虐待",
+    "学习提要",
+    "第一节 概 述",
+    "一、 虐待的概念"
+   ],
+   "first_text": "【掌握内容】虐待的概念与类型；常见的虐待方式；虐待的主要症状与体征；虐待的法医学检查；虐待儿童的"
+  },
+  {
+   "page": 285,
+   "marker_line": 10727,
+   "content_start_line": 10728,
+   "content_end_line": 10764,
+   "chars": 1421,
+   "headings": [
+    "三、 虐待的类型",
+    "四、 虐待的形式"
+   ],
+   "first_text": "者强迫作过度劳动等方法，从肉体上和精神上进行摧残迫害，情节恶劣的行为。"
+  },
+  {
+   "page": 286,
+   "marker_line": 10766,
+   "content_start_line": 10767,
+   "content_end_line": 10805,
+   "chars": 2923,
+   "headings": [
+    "五、 主要症状与体征",
+    "（一） 损伤",
+    "（二） 营养不良",
+    "六、 法医学检查"
+   ],
+   "first_text": "性通过口腔、肛门进行性行为，将异物置入生殖道、肛门和直肠内等。"
+  },
+  {
+   "page": 287,
+   "marker_line": 10807,
+   "content_start_line": 10808,
+   "content_end_line": 10836,
+   "chars": 1475,
+   "headings": [
+    "第二节 虐待儿童",
+    "一、 概述",
+    "二、 原因",
+    "三、 手段与方式"
+   ],
+   "first_text": "2. 身体检查 详细检查全身有无损伤，损伤的种类和形状，并用文字和拍照方法记录损伤的具体部位、数"
+  },
+  {
+   "page": 288,
+   "marker_line": 10838,
+   "content_start_line": 10839,
+   "content_end_line": 10875,
+   "chars": 1386,
+   "headings": [
+    "四、 临床表现",
+    "（一） 软组织损伤",
+    "（二） 骨折与关节损伤",
+    "（三） 眼损伤"
+   ],
+   "first_text": "3. 性侵害 包括向儿童暴露生殖器，在儿童面前手淫，对儿童进行性挑逗，触摸或抚弄儿童的身体（包括"
+  },
+  {
+   "page": 289,
+   "marker_line": 10877,
+   "content_start_line": 10878,
+   "content_end_line": 10916,
+   "chars": 1401,
+   "headings": [
+    "（四） 颅脑损伤",
+    "（五） 性器官损伤",
+    "（六） 发育障碍",
+    "（七） 精神异常"
+   ],
+   "first_text": "常引起视网膜脱离，出血也可进入玻璃体内或视神经鞘内，引起上述部位继发性出血。"
+  },
+  {
+   "page": 290,
+   "marker_line": 10918,
+   "content_start_line": 10919,
+   "content_end_line": 10945,
+   "chars": 1336,
+   "headings": [
+    "第三节 虐待老人",
+    "一、 概述",
+    "二、 原因",
+    "三、 手段与方式"
+   ],
+   "first_text": "老年人由于生理的自然衰老和社会变迁过程中利益分配关系的重新调整等原因，满足自身基本需求和权益诉求"
+  },
+  {
+   "page": 291,
+   "marker_line": 10947,
+   "content_start_line": 10948,
+   "content_end_line": 10984,
+   "chars": 1288,
+   "headings": [
+    "四、 临床表现",
+    "（一） 软组织损伤",
+    "（二） 骨折",
+    "（三） 营养不良"
+   ],
+   "first_text": "老年人多存在机体生理功能衰退，在暴力作用下，会表现出多种形式的损害后果，不仅包括擦伤、挫伤、撕裂"
+  },
+  {
+   "page": 292,
+   "marker_line": 10986,
+   "content_start_line": 10987,
+   "content_end_line": 11015,
+   "chars": 605,
+   "headings": [
+    "（二） 损伤程度与伤残等级",
+    "本章小结",
+    "思考题"
+   ],
+   "first_text": "根据损伤当时的情况、损伤的并发症和后遗症依据相关的鉴定标准评定损伤程度和伤残等级。"
+  },
+  {
+   "page": 293,
+   "marker_line": 11017,
+   "content_start_line": 11018,
+   "content_end_line": 11050,
+   "chars": 875,
+   "headings": [
+    "第十八章 诈病与造作伤",
+    "学习提要",
+    "第一节 诈 病",
+    "一、 概述"
+   ],
+   "first_text": "【掌握内容】诈病及造作伤的概念、特点与法医学鉴定要点；诈聋、诈盲的特点与鉴定要点；造作伤的特点与"
+  },
+  {
+   "page": 294,
+   "marker_line": 11052,
+   "content_start_line": 11053,
+   "content_end_line": 11091,
+   "chars": 1329,
+   "headings": [
+    "（三） 法医学检查",
+    "二、 伪装疼痛",
+    "三、 伪装血尿",
+    "四、 伪聋（诈聋）"
+   ],
+   "first_text": "诈病者可发生在除婴幼儿以外的任何年龄，伪装的症状与体征，与伪装者本人的医学知识、过去患病的经历或"
+  },
+  {
+   "page": 295,
+   "marker_line": 11093,
+   "content_start_line": 11094,
+   "content_end_line": 11132,
+   "chars": 1339,
+   "headings": [
+    "五、 伪盲（诈盲）",
+    "2. 伪盲的检查方法",
+    "六、 伪装瘫痪（诈瘫）"
+   ],
+   "first_text": "1. 伪聋的特点 伪聋者可伪装成单耳聋或双耳聋，由于伪装单耳聋不易被识破，又不明显影响日常工作和"
+  },
+  {
+   "page": 296,
+   "marker_line": 11134,
+   "content_start_line": 11135,
+   "content_end_line": 11171,
+   "chars": 1238,
+   "headings": [
+    "七、 伪装抽搐",
+    "八、 伪装失语",
+    "九、 伪装神经症",
+    "第二节 造作伤"
+   ],
+   "first_text": "伪装瘫痪者无神经系统的定位体征，肌肉无萎缩。影像学检查无器质性病变所见，运动诱发电位、肌电图和神"
+  },
+  {
+   "page": 297,
+   "marker_line": 11173,
+   "content_start_line": 11174,
+   "content_end_line": 11204,
+   "chars": 1358,
+   "headings": [
+    "一、 造作伤的目的与动机",
+    "二、 造作伤的特点",
+    "三、 造作伤的法医学鉴定"
+   ],
+   "first_text": "1. 逃避责任 为了逃避法律责任，如监守自盗者称为保卫公款、公物而受伤；为了逃避法定义务，不去从"
+  },
+  {
+   "page": 298,
+   "marker_line": 11206,
+   "content_start_line": 11207,
+   "content_end_line": 11237,
+   "chars": 1519,
+   "headings": [
+    "本章小结"
+   ],
+   "first_text": "4. 损伤检查 损伤性质、损伤部位、损伤类型、损伤程度以及损伤机制和成伤方式是判断造作伤的重要依"
+  },
+  {
+   "page": 299,
+   "marker_line": 11239,
+   "content_start_line": 11240,
+   "content_end_line": 11252,
+   "chars": 149,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "感觉。但癔症患者多数不承认自己有病，而诈病者对症状常过分夸大、渲染，唯恐别人以为自己“正常”；癔"
+  },
+  {
+   "page": 300,
+   "marker_line": 11254,
+   "content_start_line": 11255,
+   "content_end_line": 11281,
+   "chars": 956,
+   "headings": [
+    "第十九章 医疗损害及其司法鉴定",
+    "学习提要",
+    "第一节 概 述",
+    "一、 医疗损害的概念"
+   ],
+   "first_text": "【掌握内容】医患关系、医疗纠纷、医疗事故、医疗过错、医疗损害及医疗损害司法鉴定的概念；医患双方的"
+  },
+  {
+   "page": 301,
+   "marker_line": 11283,
+   "content_start_line": 11284,
+   "content_end_line": 11326,
+   "chars": 1489,
+   "headings": [
+    "二、 医疗损害的法律责任",
+    "（一） 医患法律关系的认定",
+    "（二） 医方的权利与义务",
+    "（三） 患方的权利与义务"
+   ],
+   "first_text": "3. 医疗事故（medical negligence）是指医疗机构及其医务人员在医疗活动中，违反"
+  },
+  {
+   "page": 302,
+   "marker_line": 11328,
+   "content_start_line": 11329,
+   "content_end_line": 11367,
+   "chars": 1175,
+   "headings": [
+    "（四） 医疗损害赔偿责任",
+    "第二节 医疗损害的司法鉴定",
+    "一、 医疗损害司法鉴定的概念",
+    "二、 医疗过错行为的认定"
+   ],
+   "first_text": "者有权复印或者复制其门诊病历、住院志、体温单、医嘱单、化验单（检验报告）、医学影像检查资料、特殊"
+  },
+  {
+   "page": 303,
+   "marker_line": 11369,
+   "content_start_line": 11370,
+   "content_end_line": 11406,
+   "chars": 1442,
+   "headings": [
+    "（二） 分析与判断医疗过错行为的方法",
+    "（三） 分析与判断医疗过错行为的注意事项",
+    "三、 医疗损害的内容与后果",
+    "（一） 医疗损害的内容"
+   ],
+   "first_text": "3. 未尽到注意义务 医务人员在诊疗活动中未尽到密切注意病情变化，积极防范医疗风险，避免不良后果"
+  },
+  {
+   "page": 304,
+   "marker_line": 11408,
+   "content_start_line": 11409,
+   "content_end_line": 11441,
+   "chars": 1505,
+   "headings": [
+    "（二） 医疗损害的后果",
+    "四、 医疗过错行为与医疗损害后果之间因果关系的判定"
+   ],
+   "first_text": "是名誉权、隐私权与肖像权都会造成患者及其亲属的精神损害，因此精神损害作为医疗损害的间接后果，同样"
+  },
+  {
+   "page": 305,
+   "marker_line": 11443,
+   "content_start_line": 11444,
+   "content_end_line": 11488,
+   "chars": 1426,
+   "headings": [
+    "（一） 医疗损害因果关系的定性判定",
+    "（二） 医疗损害因果关系的定量判定",
+    "（三） 医疗损害因果关系与损害赔偿责任判定应注意的问题",
+    "五、 医疗损害司法鉴定的程序"
+   ],
+   "first_text": "1. 确定医疗损害的参与因素 通过仔细审阅病历以及辅助检查等鉴定资料，寻找可能造成患者损害后果的"
+  },
+  {
+   "page": 306,
+   "marker_line": 11490,
+   "content_start_line": 11491,
+   "content_end_line": 11531,
+   "chars": 1193,
+   "headings": [
+    "（二） 鉴定的受理",
+    "本章小结",
+    "思考题"
+   ],
+   "first_text": "1. 资料审查 司法机关对于所提交的司法鉴定资料等必须进行审查，以确保鉴定资料的合法性、相关性和"
+  },
+  {
+   "page": 307,
+   "marker_line": 11533,
+   "content_start_line": 11534,
+   "content_end_line": 11602,
+   "chars": 1321,
+   "headings": [
+    "参考文献"
+   ],
+   "first_text": "1. 邓振华，陈国弟. 临床法医学理论与实践. 成都：四川大学出版社，2004"
+  },
+  {
+   "page": 308,
+   "marker_line": 11604,
+   "content_start_line": 11605,
+   "content_end_line": 11629,
+   "chars": 847,
+   "headings": [],
+   "first_text": "34. 魏仁国，谭利华. 肺压缩容积影像学测量方法. 医学综述，2011，17（23）：3639"
+  },
+  {
+   "page": 309,
+   "marker_line": 11631,
+   "content_start_line": 11632,
+   "content_end_line": 11740,
+   "chars": 997,
+   "headings": [
+    "中英文名对照索引",
+    "A",
+    "B",
+    "C"
+   ],
+   "first_text": "Barthel 指数评定标准"
+  },
+  {
+   "page": 310,
+   "marker_line": 11742,
+   "content_start_line": 11743,
+   "content_end_line": 11921,
+   "chars": 1312,
+   "headings": [
+    "D",
+    "E",
+    "F"
+   ],
+   "first_text": "迟发性损伤"
+  },
+  {
+   "page": 311,
+   "marker_line": 11923,
+   "content_start_line": 11924,
+   "content_end_line": 12069,
+   "chars": 1510,
+   "headings": [
+    "G"
+   ],
+   "first_text": "肺损伤"
+  },
+  {
+   "page": 312,
+   "marker_line": 12071,
+   "content_start_line": 12072,
+   "content_end_line": 12208,
+   "chars": 1499,
+   "headings": [],
+   "first_text": "关节脱位"
+  },
+  {
+   "page": 313,
+   "marker_line": 12210,
+   "content_start_line": 12211,
+   "content_end_line": 12316,
+   "chars": 1459,
+   "headings": [],
+   "first_text": "继发性损伤"
+  },
+  {
+   "page": 314,
+   "marker_line": 12318,
+   "content_start_line": 12319,
+   "content_end_line": 12366,
+   "chars": 1448,
+   "headings": [],
+   "first_text": "恋童癖 pedophilia 238"
+  },
+  {
+   "page": 315,
+   "marker_line": 12368,
+   "content_start_line": 12369,
+   "content_end_line": 12491,
+   "chars": 1077,
+   "headings": [],
+   "first_text": "女性性交障碍"
+  },
+  {
+   "page": 316,
+   "marker_line": 12493,
+   "content_start_line": 12494,
+   "content_end_line": 12561,
+   "chars": 1448,
+   "headings": [
+    "T"
+   ],
+   "first_text": "上颌骨骨折 maxillary fracture 134"
+  },
+  {
+   "page": 317,
+   "marker_line": 12563,
+   "content_start_line": 12564,
+   "content_end_line": 12705,
+   "chars": 1354,
+   "headings": [
+    "W",
+    "X"
+   ],
+   "first_text": "同性恋"
+  },
+  {
+   "page": 318,
+   "marker_line": 12707,
+   "content_start_line": 12708,
+   "content_end_line": 12783,
+   "chars": 1307,
+   "headings": [
+    "Y"
+   ],
+   "first_text": "先兆流产 threatened abortion 256"
+  },
+  {
+   "page": 319,
+   "marker_line": 12785,
+   "content_start_line": 12786,
+   "content_end_line": 12849,
+   "chars": 1545,
+   "headings": [],
+   "first_text": "眼球穿通伤 ocular perforating injury 10"
+  },
+  {
+   "page": 320,
+   "marker_line": 12851,
+   "content_start_line": 12852,
+   "content_end_line": 12876,
+   "chars": 707,
+   "headings": [],
+   "first_text": "正中神经损伤 median nerve injury 204"
+  },
+  {
+   "page": 321,
+   "marker_line": 12878,
+   "content_start_line": 12879,
+   "content_end_line": 12933,
+   "chars": 526,
+   "headings": [
+    "供法医学类专业用"
+   ],
+   "first_text": "1. 法医学概论"
+  },
+  {
+   "page": 322,
+   "marker_line": 12935,
+   "content_start_line": 12936,
+   "content_end_line": 12951,
+   "chars": 86,
+   "headings": [],
+   "first_text": "[General Information]"
+  }
+ ]
+}

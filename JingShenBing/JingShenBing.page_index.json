@@ -1,0 +1,3428 @@
+{
+ "source": "G:\\github_storages\\github_OCRkyozai\\JingShenBing\\JingShenBing.md",
+ "output": "G:\\github_storages\\github_OCRkyozai\\JingShenBing\\JingShenBing.paged.md",
+ "index": "G:\\github_storages\\github_OCRkyozai\\JingShenBing\\JingShenBing.page_index.json",
+ "separator_count": 282,
+ "page_count": 283,
+ "expected_page_count": 283,
+ "marker_template": "<!-- PDF p{page}/{total} -->",
+ "chars": {
+  "total": 443011,
+  "min": 48,
+  "max": 11457,
+  "avg": 1565.4
+ },
+ "marker_count_written": 283,
+ "source_bytes": 1142371,
+ "output_bytes": 1148489,
+ "warnings": [
+  "PDF 实际页数: 283"
+ ],
+ "errors": [],
+ "ok": true,
+ "pages": [
+  {
+   "page": 1,
+   "marker_line": 1,
+   "content_start_line": 2,
+   "content_end_line": 11,
+   "chars": 48,
+   "headings": [
+    "供法医学类专业用",
+    "法医精神病学"
+   ],
+   "first_text": "第 $ ^{4} $版"
+  },
+  {
+   "page": 2,
+   "marker_line": 13,
+   "content_start_line": 14,
+   "content_end_line": 38,
+   "chars": 201,
+   "headings": [
+    "法医精神病学",
+    "第4版"
+   ],
+   "first_text": "主 编 胡泽卿"
+  },
+  {
+   "page": 3,
+   "marker_line": 40,
+   "content_start_line": 41,
+   "content_end_line": 91,
+   "chars": 604,
+   "headings": [
+    "图书在版编目(CIP)数据",
+    "法医精神病学"
+   ],
+   "first_text": "法医精神病学 / 胡泽卿主编. —4 版. —北京：人民卫生出版社，2016"
+  },
+  {
+   "page": 4,
+   "marker_line": 93,
+   "content_start_line": 94,
+   "content_end_line": 102,
+   "chars": 551,
+   "headings": [
+    "全国高等医学院校法医学专业第五轮规划教材修订说明"
+   ],
+   "first_text": "20世纪80年代，我国在医学院校中设置了法医学专业，并于1988年首次编写了成套的法医学专业卫生"
+  },
+  {
+   "page": 5,
+   "marker_line": 104,
+   "content_start_line": 105,
+   "content_end_line": 110,
+   "chars": 9297,
+   "headings": [
+    "第5轮法医学专业教材目录"
+   ],
+   "first_text": "1. 法医学概论第5版主编丁梅2. 法医病理学第5版主编丛斌副主编官大威王振原高彩荣刘敏3. 法"
+  },
+  {
+   "page": 6,
+   "marker_line": 112,
+   "content_start_line": 113,
+   "content_end_line": 141,
+   "chars": 131,
+   "headings": [
+    "全国高等学校法医学专业第五轮",
+    "规划教材编审委员会",
+    "顾 问",
+    "副主任委员"
+   ],
+   "first_text": "石鹏建 陈贤义"
+  },
+  {
+   "page": 7,
+   "marker_line": 143,
+   "content_start_line": 144,
+   "content_end_line": 153,
+   "chars": 545,
+   "headings": [
+    "主编简介"
+   ],
+   "first_text": "胡泽卿，博士，四川大学法医精神病学教研室主任，教授，博士生导师。兼任中国法医学会法医精神病学专委"
+  },
+  {
+   "page": 8,
+   "marker_line": 155,
+   "content_start_line": 156,
+   "content_end_line": 174,
+   "chars": 1035,
+   "headings": [
+    "副主编简介"
+   ],
+   "first_text": "$ \\begin{array}{l}\\angle1=90^{\\circ} \\quad \\angl"
+  },
+  {
+   "page": 9,
+   "marker_line": 176,
+   "content_start_line": 177,
+   "content_end_line": 189,
+   "chars": 563,
+   "headings": [
+    "前言"
+   ],
+   "first_text": "在过去的五年多时间里，国家颁布了《中华人民共和国精神卫生法》《中华人民共和国侵权责任法》等与法医"
+  },
+  {
+   "page": 10,
+   "marker_line": 191,
+   "content_start_line": 192,
+   "content_end_line": 229,
+   "chars": 428,
+   "headings": [
+    "目录"
+   ],
+   "first_text": "第一章 绪论"
+  },
+  {
+   "page": 11,
+   "marker_line": 231,
+   "content_start_line": 232,
+   "content_end_line": 274,
+   "chars": 946,
+   "headings": [],
+   "first_text": "四、补充鉴定、重新鉴定与复核鉴定 ..... 32"
+  },
+  {
+   "page": 12,
+   "marker_line": 276,
+   "content_start_line": 277,
+   "content_end_line": 320,
+   "chars": 944,
+   "headings": [
+    "第四章 精神病学基础 ..... 77"
+   ],
+   "first_text": "第四章 精神病学基础 ..... 77"
+  },
+  {
+   "page": 13,
+   "marker_line": 322,
+   "content_start_line": 323,
+   "content_end_line": 366,
+   "chars": 711,
+   "headings": [
+    "第六章 与法律相关的行为问题……210"
+   ],
+   "first_text": "第四节 应激相关障碍……139"
+  },
+  {
+   "page": 14,
+   "marker_line": 368,
+   "content_start_line": 369,
+   "content_end_line": 410,
+   "chars": 967,
+   "headings": [
+    "第七章 精神障碍的伪装、造作性障碍、瞒病、诬攀和假坦白 ..... 226"
+   ],
+   "first_text": "三、攻击暴力行为个体的一般特点 ..... 212"
+  },
+  {
+   "page": 15,
+   "marker_line": 412,
+   "content_start_line": 413,
+   "content_end_line": 432,
+   "chars": 405,
+   "headings": [
+    "目录"
+   ],
+   "first_text": "第九章 精神卫生立法和法医学咨询.....247"
+  },
+  {
+   "page": 16,
+   "marker_line": 434,
+   "content_start_line": 435,
+   "content_end_line": 465,
+   "chars": 1017,
+   "headings": [
+    "第一章 绪论",
+    "学习目标",
+    "第一节 法医精神病学的概念"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 17,
+   "marker_line": 467,
+   "content_start_line": 468,
+   "content_end_line": 496,
+   "chars": 1331,
+   "headings": [
+    "第二节 法医精神病学的发展简史",
+    "知识拓展"
+   ],
+   "first_text": "少年违法犯罪并非精神障碍，但这些人可能存在一定程度的精神健康问题和社会适应问题，常影响社会治安或"
+  },
+  {
+   "page": 18,
+   "marker_line": 498,
+   "content_start_line": 499,
+   "content_end_line": 507,
+   "chars": 1983,
+   "headings": [],
+   "first_text": "“心神耗弱”者，有或有部分责任能力。在这之前几年，有关精神病人处理的条文已开始陆续出现于当时的民"
+  },
+  {
+   "page": 19,
+   "marker_line": 509,
+   "content_start_line": 510,
+   "content_end_line": 516,
+   "chars": 2144,
+   "headings": [],
+   "first_text": "态，而疾病如此严重，以致损害了理智、良知和判断；由于不可抗拒和不可控制的冲动而杀人，则此种行为并"
+  },
+  {
+   "page": 20,
+   "marker_line": 518,
+   "content_start_line": 519,
+   "content_end_line": 533,
+   "chars": 1763,
+   "headings": [
+    "第三节 与法医精神病学相关的主要学科"
+   ],
+   "first_text": "枷锁，恢复其人身自由。但是，直到1890年英国颁布《精神病人法》才第一次以法律来保障精神病人的权"
+  },
+  {
+   "page": 21,
+   "marker_line": 535,
+   "content_start_line": 536,
+   "content_end_line": 556,
+   "chars": 1626,
+   "headings": [
+    "第四节 法医精神病学工作者应有的品质和技能"
+   ],
+   "first_text": "实加以认定，并根据法学标准对被鉴定人行为时的辨认能力、控制能力、理解能力或自我保护能力进行推断；"
+  },
+  {
+   "page": 22,
+   "marker_line": 558,
+   "content_start_line": 559,
+   "content_end_line": 613,
+   "chars": 1141,
+   "headings": [
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "非。既要维护国家利益、社会安定和公民权利，又要维护精神障碍者的合法权益；应该坚决反对受控于诉讼一"
+  },
+  {
+   "page": 23,
+   "marker_line": 615,
+   "content_start_line": 616,
+   "content_end_line": 626,
+   "chars": 93,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "1. 法医精神病学是怎样产生的？"
+  },
+  {
+   "page": 24,
+   "marker_line": 628,
+   "content_start_line": 629,
+   "content_end_line": 653,
+   "chars": 918,
+   "headings": [
+    "第二章 法学基础",
+    "学习目标",
+    "案例2-1",
+    "第一节 两大法系"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 25,
+   "marker_line": 655,
+   "content_start_line": 656,
+   "content_end_line": 672,
+   "chars": 1739,
+   "headings": [
+    "一、 大陆法系",
+    "二、 普通法法系"
+   ],
+   "first_text": "加拿大是典型的普通法系国家，但英国的苏格兰、美国的路易斯安那州和加拿大的魁北克则采用大陆法系的法"
+  },
+  {
+   "page": 26,
+   "marker_line": 674,
+   "content_start_line": 675,
+   "content_end_line": 695,
+   "chars": 1613,
+   "headings": [
+    "三、 两大法系的比较",
+    "4. 司法鉴定的比较"
+   ],
+   "first_text": "大陆法系与普通法法系的本质、经济基础和基本原则是相同或相通的。但由于各自产生和发展的历史传统不同"
+  },
+  {
+   "page": 27,
+   "marker_line": 697,
+   "content_start_line": 698,
+   "content_end_line": 718,
+   "chars": 1524,
+   "headings": [
+    "第二节 罪与非罪",
+    "一、 犯罪的概念"
+   ],
+   "first_text": "面的问题时，可以根据检察院的要求，或者依自己的职权，或者依当事人的要求，命令进行鉴定。”可见，当"
+  },
+  {
+   "page": 28,
+   "marker_line": 720,
+   "content_start_line": 721,
+   "content_end_line": 743,
+   "chars": 1460,
+   "headings": [
+    "二、 犯罪构成"
+   ],
+   "first_text": "依据，由此可见所谓犯罪是国家以法律规定的具有社会危害性并应当受到刑罚处罚的行为。"
+  },
+  {
+   "page": 29,
+   "marker_line": 745,
+   "content_start_line": 746,
+   "content_end_line": 768,
+   "chars": 1708,
+   "headings": [],
+   "first_text": "受到侵害，而犯罪对象则不一定，如盗走别人的财物（汽车）会侵害主人的财产所有权，但财物（汽车）并未"
+  },
+  {
+   "page": 30,
+   "marker_line": 770,
+   "content_start_line": 771,
+   "content_end_line": 791,
+   "chars": 1653,
+   "headings": [
+    "第三节 法医精神学鉴定的法律依据",
+    "一、 国内、外与精神病人责任能力相关的法律规定及演变",
+    "（一） 英国"
+   ],
+   "first_text": "的发生。间接故意是行为人明知自己的行为会发生危害社会的结果，对危害结果不反对也不设法阻止，即放任"
+  },
+  {
+   "page": 31,
+   "marker_line": 793,
+   "content_start_line": 794,
+   "content_end_line": 812,
+   "chars": 1983,
+   "headings": [],
+   "first_text": "到父亲的餐盘里，而自己被烧得哇哇嚎叫。Onslow对其给予了充分的同情并竭力干预。后来，大法官T"
+  },
+  {
+   "page": 32,
+   "marker_line": 814,
+   "content_start_line": 815,
+   "content_end_line": 837,
+   "chars": 1812,
+   "headings": [
+    "（二） 美国"
+   ],
+   "first_text": "在被告身边，被告仍会实施其犯罪行为，法庭认为，只有在这种情况下，冲动才是不可抗拒的。"
+  },
+  {
+   "page": 33,
+   "marker_line": 839,
+   "content_start_line": 840,
+   "content_end_line": 858,
+   "chars": 1865,
+   "headings": [
+    "（三） 德国"
+   ],
+   "first_text": "为的性质或认识其错误具有坚实的科学基础，是可信赖的，并提出其评定标准：被指控刑事犯罪的人因精神错"
+  },
+  {
+   "page": 34,
+   "marker_line": 860,
+   "content_start_line": 861,
+   "content_end_line": 875,
+   "chars": 1964,
+   "headings": [],
+   "first_text": "逊母亲结束了她几个孩子的性命，在对其进行审判时，当地的法官咨询了威登堡（Wittenberg）大"
+  },
+  {
+   "page": 35,
+   "marker_line": 877,
+   "content_start_line": 878,
+   "content_end_line": 898,
+   "chars": 1686,
+   "headings": [
+    "（四） 中国"
+   ],
+   "first_text": "他严重的情绪异常的行为无罪。”第二十一条规定了限制责任能力的情况。"
+  },
+  {
+   "page": 36,
+   "marker_line": 900,
+   "content_start_line": 901,
+   "content_end_line": 919,
+   "chars": 1731,
+   "headings": [
+    "二、 民事行为能力的法律依据"
+   ],
+   "first_text": "神状态与精神错乱之间有过渡状态，不加区别，不利于案件公正、合理的判决。"
+  },
+  {
+   "page": 37,
+   "marker_line": 921,
+   "content_start_line": 922,
+   "content_end_line": 936,
+   "chars": 1670,
+   "headings": [],
+   "first_text": "准分为：支配权、请求权、变动权等。"
+  },
+  {
+   "page": 38,
+   "marker_line": 938,
+   "content_start_line": 939,
+   "content_end_line": 961,
+   "chars": 1509,
+   "headings": [
+    "第四节 医学伦理学、医疗行为规范与法律",
+    "一、 医学伦理学"
+   ],
+   "first_text": "的间歇期，精神症状消失；③虽患有精神疾病，但其病理精神活动具有明显局限性，并对所进行的民事活动具"
+  },
+  {
+   "page": 39,
+   "marker_line": 963,
+   "content_start_line": 964,
+   "content_end_line": 986,
+   "chars": 1507,
+   "headings": [
+    "二、 职业道德",
+    "三、 医疗行为与医患关系"
+   ],
+   "first_text": "尊重患者原则：首先是对患者人格的尊重，在人格上医患双方是平等的。我国《宪法》和《民法通则》规定，"
+  },
+  {
+   "page": 40,
+   "marker_line": 988,
+   "content_start_line": 989,
+   "content_end_line": 1011,
+   "chars": 1540,
+   "headings": [
+    "四、 患者的权利和义务",
+    "（一） 患者的权利",
+    "1. 生命健康权",
+    "2. 知情权与知情同意权"
+   ],
+   "first_text": "法律所赋予的权利包含两个方面：行为权和接受权。行为权是有资格去做某事或用某种方式去做某事的权利。"
+  },
+  {
+   "page": 41,
+   "marker_line": 1013,
+   "content_start_line": 1014,
+   "content_end_line": 1046,
+   "chars": 1490,
+   "headings": [
+    "3. 隐私权",
+    "（二） 患者的义务"
+   ],
+   "first_text": "义务，造成患者损害的，医疗机构应当承担赔偿责任。”《精神卫生法》（2013年5月1日）第三十七条"
+  },
+  {
+   "page": 42,
+   "marker_line": 1048,
+   "content_start_line": 1049,
+   "content_end_line": 1109,
+   "chars": 1101,
+   "headings": [
+    "五、 医生的权利和义务",
+    "（一） 医师在执业活动中享有下列权利",
+    "（二） 医师在执业活动中需履行下列义务",
+    "本章小结"
+   ],
+   "first_text": "在医患关系中，医师的义务对应于患者的权利。医务人员涵盖医院内的所有工作人员，不同的职业，权利、义"
+  },
+  {
+   "page": 43,
+   "marker_line": 1111,
+   "content_start_line": 1112,
+   "content_end_line": 1122,
+   "chars": 104,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "1. 根据犯罪构成要件，讨论精神病人的在疾病不同时期（发作期或缓解期）违法行为发生时的犯罪构成的"
+  },
+  {
+   "page": 44,
+   "marker_line": 1124,
+   "content_start_line": 1125,
+   "content_end_line": 1147,
+   "chars": 1036,
+   "headings": [
+    "第三章 法医精神病学鉴定",
+    "学习目标",
+    "案例3-1"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 45,
+   "marker_line": 1149,
+   "content_start_line": 1150,
+   "content_end_line": 1186,
+   "chars": 1227,
+   "headings": [
+    "第一节 鉴定的目的和组织",
+    "一、 刑事案件中法医精神病学鉴定的目的",
+    "二、 民事案件中法医精神病学鉴定的目的",
+    "三、 其他方面法医精神病学鉴定的目的"
+   ],
+   "first_text": "讨论分析：被鉴定人自幼性格内向孤僻、气量狭隘。自1983年考入大学读书后，人格表现与过去有明显改"
+  },
+  {
+   "page": 46,
+   "marker_line": 1188,
+   "content_start_line": 1189,
+   "content_end_line": 1215,
+   "chars": 1404,
+   "headings": [
+    "第二节 鉴定程序和方式",
+    "一、 鉴定程序",
+    "二、 鉴定方式"
+   ],
+   "first_text": "《机构登记管理办法》和《司法鉴定人管理办法》。《司法鉴定机构登记管理办法》对鉴定机构的设立条件、"
+  },
+  {
+   "page": 47,
+   "marker_line": 1217,
+   "content_start_line": 1218,
+   "content_end_line": 1260,
+   "chars": 1281,
+   "headings": [
+    "（二） 间接鉴定",
+    "三、 鉴定材料准备",
+    "四、 补充鉴定、重新鉴定与复核鉴定"
+   ],
+   "first_text": "亦称缺席鉴定，被鉴定人因种种原因不能到场，仅根据委托单位提供的资料做出书面鉴定。如确定已亡故的被"
+  },
+  {
+   "page": 48,
+   "marker_line": 1262,
+   "content_start_line": 1263,
+   "content_end_line": 1309,
+   "chars": 1220,
+   "headings": [
+    "（二） 重新鉴定",
+    "（三） 复核鉴定",
+    "第三节 鉴定条件、方法和鉴定人",
+    "一、 鉴定条件"
+   ],
+   "first_text": "2. 原鉴定项目有遗漏。"
+  },
+  {
+   "page": 49,
+   "marker_line": 1311,
+   "content_start_line": 1312,
+   "content_end_line": 1364,
+   "chars": 1248,
+   "headings": [
+    "三、 鉴定人的资格、权利和义务",
+    "（一） 鉴定人的资格",
+    "（二） 鉴定人的权利",
+    "（三） 鉴定人的义务"
+   ],
+   "first_text": "检查、智力检查等，均应列为常规；必要时进行颅脑CT、MRI等特殊检查，以便排除隐蔽的脑器质性疾病"
+  },
+  {
+   "page": 50,
+   "marker_line": 1366,
+   "content_start_line": 1367,
+   "content_end_line": 1407,
+   "chars": 1157,
+   "headings": [
+    "第四节 鉴定书的制作和鉴定档案管理",
+    "一、 鉴定书的内容",
+    "二、 鉴定书的制作要求",
+    "三、 鉴定档案管理"
+   ],
+   "first_text": "鉴定书是鉴定人通过法定鉴定程序而认定被鉴定人的精神状态，即是否患有精神障碍，以及是否具有刑事责任"
+  },
+  {
+   "page": 51,
+   "marker_line": 1409,
+   "content_start_line": 1410,
+   "content_end_line": 1442,
+   "chars": 1402,
+   "headings": [
+    "第五节 对鉴定意见的质证、审查和争议",
+    "一、 审查鉴定书的合法性",
+    "二、 审查鉴定书的科学性和可靠性"
+   ],
+   "first_text": "的业务水平和鉴定质量。"
+  },
+  {
+   "page": 52,
+   "marker_line": 1444,
+   "content_start_line": 1445,
+   "content_end_line": 1469,
+   "chars": 1245,
+   "headings": [
+    "第六节 刑事责任能力的评定",
+    "案例3-2",
+    "一、 刑事责任能力的概念",
+    "知识拓展"
+   ],
+   "first_text": "一致性，意见清楚、逻辑性强、令人信服。"
+  },
+  {
+   "page": 53,
+   "marker_line": 1471,
+   "content_start_line": 1472,
+   "content_end_line": 1496,
+   "chars": 1518,
+   "headings": [
+    "二、 刑事责任能力的评定依据",
+    "知识拓展",
+    "（一） 医学要件——刑法“精神病人”范围",
+    "（二） 法学要件——辨认与控制能力"
+   ],
+   "first_text": "影响刑事责任能力的因素有年龄、精神状态和生理缺陷，需要司法鉴定确定的只是不同精神状态下涉案行为人"
+  },
+  {
+   "page": 54,
+   "marker_line": 1498,
+   "content_start_line": 1499,
+   "content_end_line": 1521,
+   "chars": 1645,
+   "headings": [
+    "（三） 刑事责任能力评定标准"
+   ],
+   "first_text": "杀人是为了帮助他们解脱痛苦。"
+  },
+  {
+   "page": 55,
+   "marker_line": 1523,
+   "content_start_line": 1524,
+   "content_end_line": 1554,
+   "chars": 1422,
+   "headings": [
+    "知识链接",
+    "三、 刑事责任能力的分类",
+    "（一） 完全刑事责任能力",
+    "（二） 限定（制）责任能力"
+   ],
+   "first_text": "《精神疾病司法鉴定暂行规定》第十九条刑事案件被鉴定人责任能力的评定："
+  },
+  {
+   "page": 56,
+   "marker_line": 1556,
+   "content_start_line": 1557,
+   "content_end_line": 1575,
+   "chars": 1589,
+   "headings": [
+    "知识拓展",
+    "四、 评定刑事责任能力要注意的问题",
+    "（一） 要正确理解刑法第十八条含意"
+   ],
+   "first_text": "《中华人民共和国刑事诉讼法》第二百八十四条规定：“实施暴力行为，危害公共安全或者严重危害公民人身"
+  },
+  {
+   "page": 57,
+   "marker_line": 1577,
+   "content_start_line": 1578,
+   "content_end_line": 1590,
+   "chars": 1679,
+   "headings": [
+    "（二） 严格按《指南》评定吸毒所致精神障碍者责任能力",
+    "案例3-3"
+   ],
+   "first_text": "毒品是一类强大的精神活性物质，由于医生处方不当或个人反复使用也会导致依赖综合征和其他精神障碍，如"
+  },
+  {
+   "page": 58,
+   "marker_line": 1592,
+   "content_start_line": 1593,
+   "content_end_line": 1621,
+   "chars": 1333,
+   "headings": [
+    "3. 鉴定分析",
+    "第七节 民事行为能力的评定",
+    "案例3-4"
+   ],
+   "first_text": "辅助检查：精神病人责任能力评定量表测评为10分，属无责任能力范围。"
+  },
+  {
+   "page": 59,
+   "marker_line": 1623,
+   "content_start_line": 1624,
+   "content_end_line": 1654,
+   "chars": 1278,
+   "headings": [
+    "一、 民事行为能力的概念",
+    "知识链接",
+    "知识拓展",
+    "二、 民事行为能力的种类"
+   ],
+   "first_text": "民事行为能力(civil capacity)，是指民事主体以自己的行为参加民事法律关系，从而取得"
+  },
+  {
+   "page": 60,
+   "marker_line": 1656,
+   "content_start_line": 1657,
+   "content_end_line": 1685,
+   "chars": 1540,
+   "headings": [
+    "（二） 限制民事行为能力",
+    "（三） 无民事行为能力",
+    "三、 精神病人民事行为能力的评定",
+    "（一） 评定的法律依据与评定原则"
+   ],
+   "first_text": "并理智处理自己事务，能够预期行为可能发生的后果及对自己的影响，也就具有完全行为能力。同样，如果精"
+  },
+  {
+   "page": 61,
+   "marker_line": 1687,
+   "content_start_line": 1688,
+   "content_end_line": 1712,
+   "chars": 1388,
+   "headings": [
+    "知识拓展",
+    "（二） 评定实务"
+   ],
+   "first_text": "（3）虽患有精神疾病，但其病理性精神活动具有明显局限性，并对他所进行的民事活动具有辨认能力和能保"
+  },
+  {
+   "page": 62,
+   "marker_line": 1714,
+   "content_start_line": 1715,
+   "content_end_line": 1745,
+   "chars": 1364,
+   "headings": [
+    "知识链接",
+    "案例3-5"
+   ],
+   "first_text": "《民事诉讼法》第四节认定公民无民事行为能力、限制民事行为能力案件"
+  },
+  {
+   "page": 63,
+   "marker_line": 1747,
+   "content_start_line": 1748,
+   "content_end_line": 1770,
+   "chars": 1529,
+   "headings": [
+    "案例3-6"
+   ],
+   "first_text": "4. 鉴定分析 据家属反映及病历记载，被鉴定人既往有高血压和脑梗死病史，2012年起智能、记忆逐"
+  },
+  {
+   "page": 64,
+   "marker_line": 1772,
+   "content_start_line": 1773,
+   "content_end_line": 1795,
+   "chars": 1357,
+   "headings": [
+    "第八节 其他法律能力的评定",
+    "一、 诉讼能力",
+    "二、 受审能力"
+   ],
+   "first_text": "4. 分析说明 据送检材料及调查所得：被鉴定人2002年曾有脑梗，多次脑梗复诊，2010年即表现"
+  },
+  {
+   "page": 65,
+   "marker_line": 1797,
+   "content_start_line": 1798,
+   "content_end_line": 1814,
+   "chars": 1595,
+   "headings": [
+    "三、 服刑能力"
+   ],
+   "first_text": "他不能理智地对起诉进行辩护。”美国关于受审能力评定在宪法、联邦法律中都有规定。1791年修改的美"
+  },
+  {
+   "page": 66,
+   "marker_line": 1816,
+   "content_start_line": 1817,
+   "content_end_line": 1831,
+   "chars": 1700,
+   "headings": [
+    "四、 作证能力",
+    "五、 性自我防卫能力"
+   ],
+   "first_text": "作证能力（competence of testimony）是指任何公民自己看到或听到的真实情况，"
+  },
+  {
+   "page": 67,
+   "marker_line": 1833,
+   "content_start_line": 1834,
+   "content_end_line": 1862,
+   "chars": 1375,
+   "headings": [
+    "（一） 关于性自我防卫能力鉴定范围的界限",
+    "（二） 关于被害精神障碍妇女是否主动与被动",
+    "（三） 关于“明知”与“不明知”",
+    "（四） 性自我防卫能力的分级"
+   ],
+   "first_text": "医学标准：被鉴定人是否符合ICD-10或CCMD-3的诊断标准。法学标准：即性受害时的精神状态，"
+  },
+  {
+   "page": 68,
+   "marker_line": 1864,
+   "content_start_line": 1865,
+   "content_end_line": 1885,
+   "chars": 1497,
+   "headings": [
+    "第九节 精神损伤和精神伤残的评定",
+    "案例3-7"
+   ],
+   "first_text": "邱某，女，一年半前（4岁半时）因“精神发育迟滞”在某儿康中心做训练期间，被该中心老师王某“摔打”"
+  },
+  {
+   "page": 69,
+   "marker_line": 1887,
+   "content_start_line": 1888,
+   "content_end_line": 1914,
+   "chars": 1679,
+   "headings": [
+    "一、 基本概念及相互关系",
+    "（一） 基本概念",
+    "（二） 相互关系"
+   ],
+   "first_text": "国法制化进程可以看出，我国法律越来越重视人的精神损害诉讼及其相关问题。"
+  },
+  {
+   "page": 70,
+   "marker_line": 1916,
+   "content_start_line": 1917,
+   "content_end_line": 1943,
+   "chars": 1560,
+   "headings": [
+    "二、 精神损伤与伤残的伤害因素",
+    "（一） 器质性伤害因素",
+    "（二） 非器质性伤害因素"
+   ],
+   "first_text": "精神损伤与精神伤残的评定有着密切联系，而且经常会有些重叠或相互转化的情况，主要表现在以下几个方面"
+  },
+  {
+   "page": 71,
+   "marker_line": 1945,
+   "content_start_line": 1946,
+   "content_end_line": 1970,
+   "chars": 1526,
+   "headings": [
+    "三、 精神损伤与伤残的表现形式",
+    "四、 精神损伤与伤残的鉴定目的和原则",
+    "（一） 精神损伤或伤残的性质",
+    "（二） 伤害因素与精神损伤或伤残的关联"
+   ],
+   "first_text": "精神应激因素也像理化、生物因素一样，通过改变机体免疫系统功能和代谢、激素与内分泌系统等，间接引起"
+  },
+  {
+   "page": 72,
+   "marker_line": 1972,
+   "content_start_line": 1973,
+   "content_end_line": 1997,
+   "chars": 1606,
+   "headings": [],
+   "first_text": "（2）目前还没有足够的医学证据表明其他影响因素在被鉴定人所患精神障碍中的作用，而伤害因素在该精神"
+  },
+  {
+   "page": 73,
+   "marker_line": 1999,
+   "content_start_line": 2000,
+   "content_end_line": 2024,
+   "chars": 1553,
+   "headings": [
+    "知识拓展",
+    "（三） 精神损伤和伤残的程度及预后"
+   ],
+   "first_text": "随着社会法制化的进程，对关联关系的划分要求越来越细，不仅将原来三分法中的部分关联关系细分为大部分"
+  },
+  {
+   "page": 74,
+   "marker_line": 2026,
+   "content_start_line": 2027,
+   "content_end_line": 2037,
+   "chars": 4001,
+   "headings": [],
+   "first_text": "导致的器质性精神障碍一般其颅脑损伤或躯体损伤程度足以构成严重的躯体损伤，即其颅脑或躯体损伤足以达"
+  },
+  {
+   "page": 75,
+   "marker_line": 2039,
+   "content_start_line": 2040,
+   "content_end_line": 2054,
+   "chars": 1623,
+   "headings": [
+    "案例3-8"
+   ],
+   "first_text": "无论是损伤标准还是伤残标准，均限定在器质性障碍的范畴，精神损伤和精神伤残也是如此，只有当与伤害因"
+  },
+  {
+   "page": 76,
+   "marker_line": 2056,
+   "content_start_line": 2057,
+   "content_end_line": 2083,
+   "chars": 1599,
+   "headings": [],
+   "first_text": "鉴定意见：①周某的精神状态符合《中国精神障碍分类与诊断标准（第3版）》中“神经症”的诊断标准（部"
+  },
+  {
+   "page": 77,
+   "marker_line": 2085,
+   "content_start_line": 2086,
+   "content_end_line": 2094,
+   "chars": 4613,
+   "headings": [],
+   "first_text": "程度的评定。该标准对精神障碍护理依赖程度的评估内容和评分方法做了具体规定，包括“进食、修饰、更衣"
+  },
+  {
+   "page": 78,
+   "marker_line": 2096,
+   "content_start_line": 2097,
+   "content_end_line": 2110,
+   "chars": 3670,
+   "headings": [
+    "第十节 劳动能力的评定"
+   ],
+   "first_text": "续表"
+  },
+  {
+   "page": 79,
+   "marker_line": 2112,
+   "content_start_line": 2113,
+   "content_end_line": 2139,
+   "chars": 1629,
+   "headings": [
+    "一、 非因工伤、因病丧失劳动能力程度评定",
+    "（一） 基本概念",
+    "（二） 评定标准",
+    "（三） 程度评定"
+   ],
+   "first_text": "定依据《职工非因工伤残或因病丧失劳动能力程度鉴定标准》；各类残疾人的劳动能力评定依据《第二次全国"
+  },
+  {
+   "page": 80,
+   "marker_line": 2141,
+   "content_start_line": 2142,
+   "content_end_line": 2184,
+   "chars": 1609,
+   "headings": [
+    "（四） 注意事项"
+   ],
+   "first_text": "（2）慢性器质性精神障碍，经系统治疗2年仍有下述症状之一，并严重影响职业功能者：①痴呆（中度智能"
+  },
+  {
+   "page": 81,
+   "marker_line": 2186,
+   "content_start_line": 2187,
+   "content_end_line": 2201,
+   "chars": 1658,
+   "headings": [
+    "案例分析与知识链接3-9"
+   ],
+   "first_text": "受损者”情形规定只能评定为“部分丧失劳动能力”，也就是说，无论被鉴定人的病情严重程度是否达到“完"
+  },
+  {
+   "page": 82,
+   "marker_line": 2203,
+   "content_start_line": 2204,
+   "content_end_line": 2226,
+   "chars": 1395,
+   "headings": [
+    "二、 残疾人等级评定",
+    "（一） 基本概念",
+    "（二） 评定标准"
+   ],
+   "first_text": "（2）被鉴定人的劳动能力状况：①患精神分裂症8年；②系统治疗7年（住院10余次），虽无明显精神病"
+  },
+  {
+   "page": 83,
+   "marker_line": 2228,
+   "content_start_line": 2229,
+   "content_end_line": 2251,
+   "chars": 4244,
+   "headings": [
+    "（三） 等级评定"
+   ],
+   "first_text": "根据中国残疾人联合会对残疾人的分类，本节采用狭义的精神残疾概念。"
+  },
+  {
+   "page": 84,
+   "marker_line": 2253,
+   "content_start_line": 2254,
+   "content_end_line": 2261,
+   "chars": 11457,
+   "headings": [
+    "知识拓展"
+   ],
+   "first_text": "世界卫生组织残疾评定量表（WHO DAS-Ⅱ）是目前国际上通用的残疾程度量化评估工具，每个条目的"
+  },
+  {
+   "page": 85,
+   "marker_line": 2263,
+   "content_start_line": 2264,
+   "content_end_line": 2279,
+   "chars": 6801,
+   "headings": [
+    "（四） 注意事项"
+   ],
+   "first_text": "续表"
+  },
+  {
+   "page": 86,
+   "marker_line": 2281,
+   "content_start_line": 2282,
+   "content_end_line": 2304,
+   "chars": 1449,
+   "headings": [
+    "案例分析与知识链接3-10"
+   ],
+   "first_text": "神功能大体评定量表等）来辅助评定。"
+  },
+  {
+   "page": 87,
+   "marker_line": 2306,
+   "content_start_line": 2307,
+   "content_end_line": 2325,
+   "chars": 1564,
+   "headings": [
+    "第十一节 医疗纠纷的评定",
+    "一、 医疗纠纷的概念",
+    "二、 我国与医疗纠纷及鉴定相关的法律规定"
+   ],
+   "first_text": "通过本节的学习，你应该掌握医疗纠纷的概念；了解我国医疗纠纷的法律规定和不同法系处理医疗纠纷的情况"
+  },
+  {
+   "page": 88,
+   "marker_line": 2327,
+   "content_start_line": 2328,
+   "content_end_line": 2346,
+   "chars": 1689,
+   "headings": [
+    "三、 国外医疗纠纷处理与鉴定的法规",
+    "四、 我国医疗纠纷的解决途径与分类"
+   ],
+   "first_text": "条例所规定的赔偿标准进行计算，又有依据民法通则所规定的人身损害赔偿标准进行计算。"
+  },
+  {
+   "page": 89,
+   "marker_line": 2348,
+   "content_start_line": 2349,
+   "content_end_line": 2371,
+   "chars": 1598,
+   "headings": [
+    "五、 我国医疗纠纷鉴定",
+    "案例3-11"
+   ],
+   "first_text": "民法院提起诉讼的方式，由法院按照法定程序解决医疗纠纷。"
+  },
+  {
+   "page": 90,
+   "marker_line": 2373,
+   "content_start_line": 2374,
+   "content_end_line": 2400,
+   "chars": 1436,
+   "headings": [
+    "本章小结"
+   ],
+   "first_text": "精神病医院称：精神病医院的医疗行为均是按照相应的法律法规进行，行为规范。"
+  },
+  {
+   "page": 91,
+   "marker_line": 2402,
+   "content_start_line": 2403,
+   "content_end_line": 2455,
+   "chars": 751,
+   "headings": [
+    "第三章 法医精神病学鉴定",
+    "关键术语：",
+    "思考题"
+   ],
+   "first_text": "民事行为能力即一个人的行为能否发生民事法律效力的资格。"
+  },
+  {
+   "page": 92,
+   "marker_line": 2457,
+   "content_start_line": 2458,
+   "content_end_line": 2484,
+   "chars": 987,
+   "headings": [
+    "第四章 精神病学基础",
+    "学习目标",
+    "案例4-1"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 93,
+   "marker_line": 2486,
+   "content_start_line": 2487,
+   "content_end_line": 2511,
+   "chars": 1467,
+   "headings": [
+    "第一节 精神检查技巧",
+    "一、 精神检查的准备"
+   ],
+   "first_text": "了鞋子。他认为那些人为了长期监视他已花了很大力气及用了几百万元，有时他认为这些都是为了揭露他的“"
+  },
+  {
+   "page": 94,
+   "marker_line": 2513,
+   "content_start_line": 2514,
+   "content_end_line": 2538,
+   "chars": 1560,
+   "headings": [
+    "二、 精神检查的交谈形式和基本步骤",
+    "三、 精神检查的晤谈技巧",
+    "（一） 一般技巧"
+   ],
+   "first_text": "5. 身份公开 关于检查者是否应当公开身份的问题，多年来一直存在争论。随着法制进程的深入，保护犯"
+  },
+  {
+   "page": 95,
+   "marker_line": 2540,
+   "content_start_line": 2541,
+   "content_end_line": 2567,
+   "chars": 1566,
+   "headings": [
+    "（二） 特殊技巧"
+   ],
+   "first_text": "存在特殊的运动性幻觉：一闭眼就感到自己坐在飞机上呼啸升空。专注的倾听还可以使被鉴定人感到受到尊重"
+  },
+  {
+   "page": 96,
+   "marker_line": 2569,
+   "content_start_line": 2570,
+   "content_end_line": 2614,
+   "chars": 1232,
+   "headings": [
+    "四、 精神检查的基本内容",
+    "（一） 一般表现（整体精神状况）",
+    "（二） 认识活动",
+    "（三） 情感活动"
+   ],
+   "first_text": "5. 故意刺激 主要是为了观察被鉴定人的情感反应。正常情感具有波动性，即对内外刺激（思维和环境变"
+  },
+  {
+   "page": 97,
+   "marker_line": 2616,
+   "content_start_line": 2617,
+   "content_end_line": 2667,
+   "chars": 1088,
+   "headings": [
+    "六、 不合作被鉴定人的精神检查",
+    "第二节 常见精神症状及其评估",
+    "一、 精神症状的评价要点",
+    "（一） 精神症状的共性特点"
+   ],
+   "first_text": "精神障碍患者只要缺乏自知力就可能表现出不同程度的不合作。临床上因患着严重的不合作，以致于难以按常"
+  },
+  {
+   "page": 98,
+   "marker_line": 2669,
+   "content_start_line": 2670,
+   "content_end_line": 2698,
+   "chars": 1719,
+   "headings": [
+    "二、 常见精神症状及评价",
+    "（一） 感知觉障碍（disturbances of sensation and perception）"
+   ],
+   "first_text": "3. 时间 症状开始的时间，总共持续多长时间。如果是间断性的，间隔时间和发作时间。"
+  },
+  {
+   "page": 99,
+   "marker_line": 2700,
+   "content_start_line": 2701,
+   "content_end_line": 2727,
+   "chars": 1685,
+   "headings": [
+    "（二） 思维障碍（disturbances of thinking）"
+   ],
+   "first_text": "有两个特殊的幻听在鉴定中也比较常见："
+  },
+  {
+   "page": 100,
+   "marker_line": 2729,
+   "content_start_line": 2730,
+   "content_end_line": 2762,
+   "chars": 1555,
+   "headings": [],
+   "first_text": "但是当给出一个开放性问题（如谈谈你最近的情况）时，思维破裂者的言语仍然混乱，而思维松弛者则认真回"
+  },
+  {
+   "page": 101,
+   "marker_line": 2764,
+   "content_start_line": 2765,
+   "content_end_line": 2787,
+   "chars": 1797,
+   "headings": [],
+   "first_text": "A. 被害妄想(delusion of persecution): 是最常见的妄想。患者坚信自己"
+  },
+  {
+   "page": 102,
+   "marker_line": 2789,
+   "content_start_line": 2790,
+   "content_end_line": 2826,
+   "chars": 1687,
+   "headings": [],
+   "first_text": "I. 钟情妄想（delusion of being love）：患者坚信自己被异性所钟情，对方的"
+  },
+  {
+   "page": 103,
+   "marker_line": 2828,
+   "content_start_line": 2829,
+   "content_end_line": 2857,
+   "chars": 1566,
+   "headings": [
+    "（三） 情感障碍（affective disorder）"
+   ],
+   "first_text": "因素造成智能发育受阻，使智能始终停留在低下水平，明显低于同龄的正常少儿。临床上分为轻度、中度、重"
+  },
+  {
+   "page": 104,
+   "marker_line": 2859,
+   "content_start_line": 2860,
+   "content_end_line": 2896,
+   "chars": 1564,
+   "headings": [
+    "（四） 意志障碍（disturbances of volition）",
+    "（五） 动作和行为障碍"
+   ],
+   "first_text": "“自由浮动”的特征，即无时无刻无定所地发生，没有明确对象和具体内容的恐惧，这是与恐惧症的根本区别"
+  },
+  {
+   "page": 105,
+   "marker_line": 2898,
+   "content_start_line": 2899,
+   "content_end_line": 2931,
+   "chars": 1529,
+   "headings": [
+    "（六） 意识障碍"
+   ],
+   "first_text": "目前已经比较少见。"
+  },
+  {
+   "page": 106,
+   "marker_line": 2933,
+   "content_start_line": 2934,
+   "content_end_line": 2970,
+   "chars": 1397,
+   "headings": [
+    "三、 常见精神症状综合征及评价",
+    "第三节 精神障碍的病因和发病机制",
+    "一、 精神障碍的生物学因素"
+   ],
+   "first_text": "精神症状极少孤立存在，多数情况下以一些症状共同组成综合征的形式而出现，精神科临床诊断更多依据综合"
+  },
+  {
+   "page": 107,
+   "marker_line": 2972,
+   "content_start_line": 2973,
+   "content_end_line": 3001,
+   "chars": 1490,
+   "headings": [
+    "2. 素质因素 素质因素包括以下几个方面：",
+    "二、 精神障碍的心理-社会因素",
+    "（一） 心理因素"
+   ],
+   "first_text": "生同类精神疾病的现象比普通人口中的发病率明显增高，而且血缘愈近，发病率愈高。遗传因素对疾病发生的"
+  },
+  {
+   "page": 108,
+   "marker_line": 3003,
+   "content_start_line": 3004,
+   "content_end_line": 3042,
+   "chars": 1392,
+   "headings": [
+    "（二） 社会因素",
+    "第四节 精神障碍的分类与诊断标准",
+    "一、 与分类和诊断标准有关的基本概念"
+   ],
+   "first_text": "（2）人际关系问题：与老师、同学、同事或上下级之间人际关系长期紧张，晋升、奖金评定以及各种福利待"
+  },
+  {
+   "page": 109,
+   "marker_line": 3044,
+   "content_start_line": 3045,
+   "content_end_line": 3079,
+   "chars": 2329,
+   "headings": [
+    "二、 精神障碍分类的基本原则",
+    "三、 主要的精神障碍分类和诊断系统"
+   ],
+   "first_text": "分为精神病性和非精神病性两大类。前者即通常所称的精神病（psychosis），如精神分裂症、偏执"
+  },
+  {
+   "page": 110,
+   "marker_line": 3081,
+   "content_start_line": 3082,
+   "content_end_line": 3117,
+   "chars": 876,
+   "headings": [],
+   "first_text": "续表"
+  },
+  {
+   "page": 111,
+   "marker_line": 3119,
+   "content_start_line": 3120,
+   "content_end_line": 3141,
+   "chars": 4865,
+   "headings": [
+    "3. ICD-10的主要特点",
+    "四、 精神障碍诊断标准的基本要素"
+   ],
+   "first_text": "ICD-10CCMD-3F62持久的人格改变(不是由于疾病所致)62性心理障碍F63习惯与冲动障"
+  },
+  {
+   "page": 112,
+   "marker_line": 3143,
+   "content_start_line": 3144,
+   "content_end_line": 3176,
+   "chars": 1301,
+   "headings": [
+    "第五节 精神障碍的诊断",
+    "一、 精神障碍诊断的复杂性",
+    "二、 鉴定诊断过程中的注意事项"
+   ],
+   "first_text": "1. 症状学标准 规定诊断某种精神障碍所必须具备的精神症状的要求，有些标准具体到症状数目和比例。"
+  },
+  {
+   "page": 113,
+   "marker_line": 3178,
+   "content_start_line": 3179,
+   "content_end_line": 3205,
+   "chars": 1284,
+   "headings": [
+    "三、 诊断的思路和步骤"
+   ],
+   "first_text": "和基本技能（如症状学知识和精神检查技巧），都必须经过严格的临床训练才能掌握。对精神症状的识别和理"
+  },
+  {
+   "page": 114,
+   "marker_line": 3207,
+   "content_start_line": 3208,
+   "content_end_line": 3236,
+   "chars": 1277,
+   "headings": [
+    "四、 心理测量的应用与注意事项",
+    "五、 诊断标准的应用与注意事项",
+    "应当努力避免两种对诊断标准的错误运用：",
+    "第六节 精神障碍的实验室检查"
+   ],
+   "first_text": "临床应用的心理测量工具多数是量表（rating scale）。精神科量表大致有3类：一是症状量表"
+  },
+  {
+   "page": 115,
+   "marker_line": 3238,
+   "content_start_line": 3239,
+   "content_end_line": 3259,
+   "chars": 1736,
+   "headings": [
+    "（二） 计算机体层成像",
+    "（三） 磁共振成像",
+    "1. 大脑物理成像"
+   ],
+   "first_text": "查中特别要注意骨折线与正常颅缝、血管沟进行鉴别，避免将正常的生理性结构混淆为颅骨骨折。同时，应注"
+  },
+  {
+   "page": 116,
+   "marker_line": 3261,
+   "content_start_line": 3262,
+   "content_end_line": 3276,
+   "chars": 1896,
+   "headings": [],
+   "first_text": "体积的萎缩，结合神经心理测验轻度认知的损害，有助于AD的早期诊断。另外，海马亦为脑内易发癫痫活动"
+  },
+  {
+   "page": 117,
+   "marker_line": 3278,
+   "content_start_line": 3279,
+   "content_end_line": 3299,
+   "chars": 1620,
+   "headings": [
+    "二、 生物电检查",
+    "（一） 脑电图与脑电地形图",
+    "（二） 脑诱发电位",
+    "（三） 事件相关电位"
+   ],
+   "first_text": "个参数相结合，可更准确地反映大脑白质的形态学改变和阐述病变的发生机制。DTI通过测定各向异性的强"
+  },
+  {
+   "page": 118,
+   "marker_line": 3301,
+   "content_start_line": 3302,
+   "content_end_line": 3314,
+   "chars": 1826,
+   "headings": [
+    "（四） 多道生理测试仪"
+   ],
+   "first_text": "些电位变化反映了与感觉、运动或认知事件相关联的神经元活动。ERP技术的最显著优势在于它具有很高时"
+  },
+  {
+   "page": 119,
+   "marker_line": 3316,
+   "content_start_line": 3317,
+   "content_end_line": 3339,
+   "chars": 1089,
+   "headings": [
+    "三、 心理测量技术",
+    "（一） 投射测验与人格测验"
+   ],
+   "first_text": "心理学评定工具，主要涉及对伪装精神病和伪装认知损害相关诈病或主观努力程度的测查。对伪装精神病的甄"
+  },
+  {
+   "page": 120,
+   "marker_line": 3341,
+   "content_start_line": 3342,
+   "content_end_line": 3356,
+   "chars": 1793,
+   "headings": [
+    "（二） 非必选测验和必选测验"
+   ],
+   "first_text": "目，主要用来揭示受试的一些人格特征及判断答卷的有效性。测验的内容范围很广，包括身体状况、精神状态"
+  },
+  {
+   "page": 121,
+   "marker_line": 3358,
+   "content_start_line": 3359,
+   "content_end_line": 3377,
+   "chars": 1542,
+   "headings": [
+    "（三） 神经心理学测验"
+   ],
+   "first_text": "颅脑损伤患者的“注意/专心指数”（attention/concentration index）和"
+  },
+  {
+   "page": 122,
+   "marker_line": 3379,
+   "content_start_line": 3380,
+   "content_end_line": 3394,
+   "chars": 1791,
+   "headings": [
+    "四、 其他实验室检查",
+    "（一） 精神活性物质的定性与定量",
+    "（二） 脑脊液与血清检查"
+   ],
+   "first_text": "临床医生作出脑病损病灶的定位甚至定性诊断。近年来，现代颅脑成像技术已取代神经心理学测验的这一传统"
+  },
+  {
+   "page": 123,
+   "marker_line": 3396,
+   "content_start_line": 3397,
+   "content_end_line": 3425,
+   "chars": 1449,
+   "headings": [
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "断价值。"
+  },
+  {
+   "page": 124,
+   "marker_line": 3427,
+   "content_start_line": 3428,
+   "content_end_line": 3514,
+   "chars": 1003,
+   "headings": [],
+   "first_text": "思维奔逸（fight of thought）"
+  },
+  {
+   "page": 125,
+   "marker_line": 3516,
+   "content_start_line": 3517,
+   "content_end_line": 3535,
+   "chars": 288,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "必选测验（forced-choice testing，FCT）"
+  },
+  {
+   "page": 126,
+   "marker_line": 3537,
+   "content_start_line": 3538,
+   "content_end_line": 3566,
+   "chars": 767,
+   "headings": [
+    "第五章 各种精神障碍的法医学问题",
+    "学习目标",
+    "第一节 精神分裂症",
+    "案例5-1"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 127,
+   "marker_line": 3568,
+   "content_start_line": 3569,
+   "content_end_line": 3607,
+   "chars": 1265,
+   "headings": [
+    "一、 临床学",
+    "（一） 流行病学",
+    "（二） 病因与发病机制",
+    "1. 生物学因素"
+   ],
+   "first_text": "分析：①被鉴定人李某患精神分裂症，虽治疗痊愈出院，但出院后未坚持服药，仍表现被动、意志活动贫乏，"
+  },
+  {
+   "page": 128,
+   "marker_line": 3609,
+   "content_start_line": 3610,
+   "content_end_line": 3666,
+   "chars": 1283,
+   "headings": [
+    "（三） 临床表现",
+    "1. 起病形式及早期症状",
+    "2. 特征性症状",
+    "3. 其他常见症状"
+   ],
+   "first_text": "2）脑电及眼动异常：精神分裂症的眼动功能异常主要表现为快速扫视系统在追踪目标时脱抑制，而睡眠脑电"
+  },
+  {
+   "page": 129,
+   "marker_line": 3668,
+   "content_start_line": 3669,
+   "content_end_line": 3725,
+   "chars": 1299,
+   "headings": [],
+   "first_text": "（3）紧张型：起病较急，以紧张综合征为主，其中紧张性木僵较常见。"
+  },
+  {
+   "page": 130,
+   "marker_line": 3727,
+   "content_start_line": 3728,
+   "content_end_line": 3760,
+   "chars": 1511,
+   "headings": [
+    "二、 治疗",
+    "三、 法医学问题",
+    "（一） 刑事法律能力",
+    "1. 精神分裂症的危害行为"
+   ],
+   "first_text": "精神分裂症以药物治疗为主，不同时期或特点可配以电休克治疗、心理治疗或文娱治疗。"
+  },
+  {
+   "page": 131,
+   "marker_line": 3762,
+   "content_start_line": 3763,
+   "content_end_line": 3781,
+   "chars": 1702,
+   "headings": [],
+   "first_text": "（2）强奸、猥亵等性侵犯行为：也是一种较为常见的危害行为，以青春型、慢性或残留性精神分裂症多见，"
+  },
+  {
+   "page": 132,
+   "marker_line": 3783,
+   "content_start_line": 3784,
+   "content_end_line": 3810,
+   "chars": 1524,
+   "headings": [
+    "案例5-2",
+    "（二） 民事法律能力"
+   ],
+   "first_text": "稍次于病前水平的工作，社会适应能力能力尚好，但偶有精神病性症状出现；还有表现为临床症状基本缓解，"
+  },
+  {
+   "page": 133,
+   "marker_line": 3812,
+   "content_start_line": 3813,
+   "content_end_line": 3839,
+   "chars": 1522,
+   "headings": [
+    "案例5-3"
+   ],
+   "first_text": "能力人，可以进行与他的健康状态相适应的民事活动，其他活动由他的法定代理人代理，或者经他的法定代理"
+  },
+  {
+   "page": 134,
+   "marker_line": 3841,
+   "content_start_line": 3842,
+   "content_end_line": 3870,
+   "chars": 1359,
+   "headings": [
+    "案例5-4"
+   ],
+   "first_text": "鉴定检查仍然存在夸大、非血统及被害妄想，并称丈夫要对其迫害，想把她搞成无行为能力的人等。情绪爱激"
+  },
+  {
+   "page": 135,
+   "marker_line": 3872,
+   "content_start_line": 3873,
+   "content_end_line": 3905,
+   "chars": 1286,
+   "headings": [
+    "案例5-5",
+    "（三） 其他相关法律问题",
+    "案例5-6"
+   ],
+   "first_text": "有些患者虽然处于疾病的严重阶段，但其对某一民事行为的意思表达并不受病理性认知影响，且符合一般的常"
+  },
+  {
+   "page": 136,
+   "marker_line": 3907,
+   "content_start_line": 3908,
+   "content_end_line": 3934,
+   "chars": 1414,
+   "headings": [
+    "案例5-7"
+   ],
+   "first_text": "鉴定结论：被鉴定人檀某精神分裂症（不全缓解期），无性自我防卫能力。"
+  },
+  {
+   "page": 137,
+   "marker_line": 3936,
+   "content_start_line": 3937,
+   "content_end_line": 3963,
+   "chars": 1132,
+   "headings": [
+    "案例5-8"
+   ],
+   "first_text": "分析：①被鉴定人柳某1999年某日行车摔下事件前精神正常，无精神分裂症依据；②柳某是安全员，行车"
+  },
+  {
+   "page": 138,
+   "marker_line": 3965,
+   "content_start_line": 3966,
+   "content_end_line": 4010,
+   "chars": 1234,
+   "headings": [
+    "案例5-9",
+    "第二节 心境障碍",
+    "一、 临床学",
+    "（一） 流行病学"
+   ],
+   "first_text": "秦某，男，21岁，学生，未婚，人身损害赔偿。"
+  },
+  {
+   "page": 139,
+   "marker_line": 4012,
+   "content_start_line": 4013,
+   "content_end_line": 4053,
+   "chars": 1386,
+   "headings": [
+    "（3） 脑生理学异常：",
+    "（三） 临床表现"
+   ],
+   "first_text": "据为："
+  },
+  {
+   "page": 140,
+   "marker_line": 4055,
+   "content_start_line": 4056,
+   "content_end_line": 4108,
+   "chars": 1363,
+   "headings": [
+    "（四） 病程及预后",
+    "（五） 临床类型及诊断",
+    "1. 躁狂",
+    "（1） 躁狂发作："
+   ],
+   "first_text": "（4）罪恶观念与妄想：常反省自己的过去，夸大自己的责任、缺点、错误而感内疚，自责自罪，有时达罪恶"
+  },
+  {
+   "page": 141,
+   "marker_line": 4110,
+   "content_start_line": 4111,
+   "content_end_line": 4171,
+   "chars": 1261,
+   "headings": [
+    "3. 双相障碍（bipolar/affective disorder）",
+    "4. 持续性心境障碍"
+   ],
+   "first_text": "体重明显减轻；⑨性欲减退。"
+  },
+  {
+   "page": 142,
+   "marker_line": 4173,
+   "content_start_line": 4174,
+   "content_end_line": 4216,
+   "chars": 1432,
+   "headings": [
+    "5. 其他待分类的心境障碍",
+    "（六） 治疗",
+    "二、 法医学问题",
+    "（一） 刑事法律能力"
+   ],
+   "first_text": "歇期。"
+  },
+  {
+   "page": 143,
+   "marker_line": 4218,
+   "content_start_line": 4219,
+   "content_end_line": 4241,
+   "chars": 1670,
+   "headings": [],
+   "first_text": "大多数投案自首，或停留的作案现场，或自杀、潜逃者极为罕见。"
+  },
+  {
+   "page": 144,
+   "marker_line": 4243,
+   "content_start_line": 4244,
+   "content_end_line": 4274,
+   "chars": 1402,
+   "headings": [
+    "案例5-10",
+    "案例5-11"
+   ],
+   "first_text": "罗某，男，21岁，高中，未婚，无业。"
+  },
+  {
+   "page": 145,
+   "marker_line": 4276,
+   "content_start_line": 4277,
+   "content_end_line": 4303,
+   "chars": 1315,
+   "headings": [
+    "案例5-12"
+   ],
+   "first_text": "鉴定意见：被鉴定人蒋某患躁狂发作，作案时辨认和控制能力削弱，有限制责任能力。"
+  },
+  {
+   "page": 146,
+   "marker_line": 4305,
+   "content_start_line": 4306,
+   "content_end_line": 4340,
+   "chars": 1299,
+   "headings": [
+    "案例5-13",
+    "案例5-14"
+   ],
+   "first_text": "易某，男，32岁，工人，已婚。"
+  },
+  {
+   "page": 147,
+   "marker_line": 4342,
+   "content_start_line": 4343,
+   "content_end_line": 4365,
+   "chars": 1379,
+   "headings": [
+    "（二） 民事法律能力",
+    "案例5-15"
+   ],
+   "first_text": "心境障碍患者涉及民事法律能力问题的案例，近十年来也呈明显增加趋势，常见的案例涉及患者的婚姻能力，"
+  },
+  {
+   "page": 148,
+   "marker_line": 4367,
+   "content_start_line": 4368,
+   "content_end_line": 4394,
+   "chars": 1344,
+   "headings": [
+    "案例5-16",
+    "（三） 其他相关法律问题"
+   ],
+   "first_text": "3. 特定民事行为能力 在心境障碍患者民事行为能力评定中绝大部分属于此类，它包括：①心境障碍患者"
+  },
+  {
+   "page": 149,
+   "marker_line": 4396,
+   "content_start_line": 4397,
+   "content_end_line": 4425,
+   "chars": 1308,
+   "headings": [
+    "案例5-17",
+    "案例5-18"
+   ],
+   "first_text": "周某，女，34岁，会计，已婚。"
+  },
+  {
+   "page": 150,
+   "marker_line": 4427,
+   "content_start_line": 4428,
+   "content_end_line": 4458,
+   "chars": 1192,
+   "headings": [
+    "案例5-19",
+    "第三节 偏执性精神障碍",
+    "一、 临床学",
+    "（一） 流行病学"
+   ],
+   "first_text": "分析：①华某首次躁狂发作前精神状态完全正常，未见精神异常表现依据；②华某于被打后三日急性起病，且"
+  },
+  {
+   "page": 151,
+   "marker_line": 4460,
+   "content_start_line": 4461,
+   "content_end_line": 4507,
+   "chars": 1199,
+   "headings": [
+    "（二） 病因与发病机制",
+    "（三） 临床表现",
+    "（四） 病程及预后",
+    "（五） 诊断"
+   ],
+   "first_text": "目前本病病因不明，没有明显的遗传和器质性因素。"
+  },
+  {
+   "page": 152,
+   "marker_line": 4509,
+   "content_start_line": 4510,
+   "content_end_line": 4546,
+   "chars": 1306,
+   "headings": [
+    "1. 偏执性精神障碍与危害行为",
+    "案例5-20"
+   ],
+   "first_text": "（1）危害行为类型：偏执性精神障碍在妄想的直接影响下可以出现各种不同程度的危害行为。"
+  },
+  {
+   "page": 153,
+   "marker_line": 4548,
+   "content_start_line": 4549,
+   "content_end_line": 4575,
+   "chars": 1288,
+   "headings": [
+    "（二） 民事行为能力",
+    "案例5-21",
+    "（三） 其他相关法律问题"
+   ],
+   "first_text": "偏执性精神障碍患者涉及民事法律能力问题的鉴定近些年来，也时有所见，主要涉及离婚诉讼、行政诉讼和财"
+  },
+  {
+   "page": 154,
+   "marker_line": 4577,
+   "content_start_line": 4578,
+   "content_end_line": 4606,
+   "chars": 1463,
+   "headings": [
+    "第四节 应激相关障碍",
+    "一、 临床学",
+    "（一） 病因与发病机制",
+    "（二） 临床类型"
+   ],
+   "first_text": "应激相关障碍（stress-related disorders）是一组主要由严重的应激性生活事件"
+  },
+  {
+   "page": 155,
+   "marker_line": 4608,
+   "content_start_line": 4609,
+   "content_end_line": 4633,
+   "chars": 1608,
+   "headings": [],
+   "first_text": "兴奋不像躁狂症那样具有情感、言语和行为的协调性，而是表现为兴奋、激越或叫喊，过度乱动，无目的的漫"
+  },
+  {
+   "page": 156,
+   "marker_line": 4635,
+   "content_start_line": 4636,
+   "content_end_line": 4656,
+   "chars": 1720,
+   "headings": [],
+   "first_text": "2. 创伤后应激障碍（post-trauma stress disorder，PTSD）遭受异乎"
+  },
+  {
+   "page": 157,
+   "marker_line": 4658,
+   "content_start_line": 4659,
+   "content_end_line": 4689,
+   "chars": 1542,
+   "headings": [
+    "二、 法医学问题",
+    "（一） 司法鉴定要点",
+    "（二） 刑事责任能力评定"
+   ],
+   "first_text": "妄想、思维紊乱、自言自语、行为失去自我控制的现象，俗称“入魔”。"
+  },
+  {
+   "page": 158,
+   "marker_line": 4691,
+   "content_start_line": 4692,
+   "content_end_line": 4710,
+   "chars": 1576,
+   "headings": [
+    "案例5-22"
+   ],
+   "first_text": "析，可评定为限定刑事责任能力。心因性意识模糊状态，由于意识模糊，对周围事物不能清楚地感知，行为具"
+  },
+  {
+   "page": 159,
+   "marker_line": 4712,
+   "content_start_line": 4713,
+   "content_end_line": 4731,
+   "chars": 1420,
+   "headings": [
+    "案例5-23"
+   ],
+   "first_text": "“主要是两个念头，一是想叫小刘回头，夫妻到老，一是如果达不到这个目的，就想与她同归于尽。”他对自"
+  },
+  {
+   "page": 160,
+   "marker_line": 4733,
+   "content_start_line": 4734,
+   "content_end_line": 4760,
+   "chars": 1473,
+   "headings": [
+    "案例5-24",
+    "案例5-25"
+   ],
+   "first_text": "张某，男，44岁，小学文化，农民。因伤害案被刑事拘留。"
+  },
+  {
+   "page": 161,
+   "marker_line": 4762,
+   "content_start_line": 4763,
+   "content_end_line": 4789,
+   "chars": 1305,
+   "headings": [
+    "（三） 民事行为能力评定",
+    "（四） 精神损伤评定",
+    "案例5-26",
+    "第五节 癔症"
+   ],
+   "first_text": "由于应激所致精神障碍预后较好，在法律上涉及行为能力问题者较少。一般不需要进行宣告民事行为能力的评"
+  },
+  {
+   "page": 162,
+   "marker_line": 4791,
+   "content_start_line": 4792,
+   "content_end_line": 4814,
+   "chars": 1625,
+   "headings": [
+    "一、 临床学",
+    "（一） 病因与发病机制",
+    "（二） 临床表现"
+   ],
+   "first_text": "心理社会因素是引起癌症的重要原因。情感反应强烈、表情夸张、自我中心、富于幻想、极具表演性人格特征"
+  },
+  {
+   "page": 163,
+   "marker_line": 4816,
+   "content_start_line": 4817,
+   "content_end_line": 4849,
+   "chars": 1676,
+   "headings": [
+    "3. 几种特殊类型"
+   ],
+   "first_text": "记忆、行为、偏好，可以与该患者的病前人格完全不同。从一种人格向另一种的转变，开始时通常很突然，与"
+  },
+  {
+   "page": 164,
+   "marker_line": 4851,
+   "content_start_line": 4852,
+   "content_end_line": 4896,
+   "chars": 1428,
+   "headings": [
+    "（三） 病程和预后",
+    "（四） 诊断与鉴别诊断",
+    "二、 法医学问题",
+    "（一） 司法鉴定要点"
+   ],
+   "first_text": "病程特点。症状多变，病程冗长，有的是原发疾病或外伤症状的持久化或加重。因个体要求赔偿，而使症状固"
+  },
+  {
+   "page": 165,
+   "marker_line": 4898,
+   "content_start_line": 4899,
+   "content_end_line": 4925,
+   "chars": 1449,
+   "headings": [
+    "（二） 刑事责任能力评定",
+    "案例5-27",
+    "（三） 民事行为能力评定"
+   ],
+   "first_text": "况，进行分析处理，不能千篇一律地按照同一的模式。总之，对癔症患者刑事责任能力评定的关键，是根据被"
+  },
+  {
+   "page": 166,
+   "marker_line": 4927,
+   "content_start_line": 4928,
+   "content_end_line": 4958,
+   "chars": 1297,
+   "headings": [
+    "（四） 其他相关法律问题",
+    "案例5-28",
+    "第六节 神经症",
+    "一、 临床学"
+   ],
+   "first_text": "一些人在犯罪后被拘禁、审讯及服刑时出现Ganser综合征、童样痴呆、癔症性遗忘、癔症性木僵、癔症"
+  },
+  {
+   "page": 167,
+   "marker_line": 4960,
+   "content_start_line": 4961,
+   "content_end_line": 4989,
+   "chars": 1689,
+   "headings": [
+    "（二） 临床类型"
+   ],
+   "first_text": "以上这些均说明遗传因素、易感素质与个性特征在本病的发病过程中起主要作用。"
+  },
+  {
+   "page": 168,
+   "marker_line": 4991,
+   "content_start_line": 4992,
+   "content_end_line": 5018,
+   "chars": 1771,
+   "headings": [],
+   "first_text": "摆脱；或追根究底地反复思考一些毫无意义的问题；或莫名其妙地出现与自己意愿相反的可怕念头等。"
+  },
+  {
+   "page": 169,
+   "marker_line": 5020,
+   "content_start_line": 5021,
+   "content_end_line": 5045,
+   "chars": 1349,
+   "headings": [
+    "（三） 诊断和鉴别诊断",
+    "二、 法医学问题",
+    "（一） 刑事责任能力评定",
+    "案例5-29"
+   ],
+   "first_text": "弱，主要临床特征是精神易兴奋和易疲劳，以及紧张、烦恼、易激惹等情绪症状和肌肉紧张性疼痛、睡眠障碍"
+  },
+  {
+   "page": 170,
+   "marker_line": 5047,
+   "content_start_line": 5048,
+   "content_end_line": 5066,
+   "chars": 1545,
+   "headings": [
+    "（二） 民事行为能力评定",
+    "（三） 其他相关法律问题",
+    "第七节 颅脑创伤后精神障碍"
+   ],
+   "first_text": "鉴定时，王某神志清楚，主动接触，情感活跃，表情自然流露，言语正常，没有查出幻觉、妄想。王某叙及个"
+  },
+  {
+   "page": 171,
+   "marker_line": 5068,
+   "content_start_line": 5069,
+   "content_end_line": 5097,
+   "chars": 1626,
+   "headings": [
+    "一、 临床学",
+    "（一） 颅脑损伤的分类",
+    "（二） 病因与病理",
+    "（三） 临床表现"
+   ],
+   "first_text": "0.30%、器质性癔症样综合征0.89%、器质性焦虑症0.15%、强迫症0.44%、脑外伤后（含"
+  },
+  {
+   "page": 172,
+   "marker_line": 5099,
+   "content_start_line": 5100,
+   "content_end_line": 5112,
+   "chars": 1881,
+   "headings": [],
+   "first_text": "国精神障碍分类与诊断标准（第三版）》（CCMD-3）对颅脑创伤所致精神障碍有独立分类，但以“脑外"
+  },
+  {
+   "page": 173,
+   "marker_line": 5114,
+   "content_start_line": 5115,
+   "content_end_line": 5135,
+   "chars": 1665,
+   "headings": [
+    "二、 法医学问题",
+    "（一） 刑事责任能力"
+   ],
+   "first_text": "5. 脑外伤所致器质性情感障碍（F06.3）指以器质性情感高涨或低落为主要临床表现的器质性综合征"
+  },
+  {
+   "page": 174,
+   "marker_line": 5137,
+   "content_start_line": 5138,
+   "content_end_line": 5162,
+   "chars": 1560,
+   "headings": [
+    "案例5-30",
+    "（二） 民事行为能力"
+   ],
+   "first_text": "有不少学者认为，评定颅脑创伤患者的责任能力时，不可对脑损伤因素的作用估计过高，不应过多地评定为无"
+  },
+  {
+   "page": 175,
+   "marker_line": 5164,
+   "content_start_line": 5165,
+   "content_end_line": 5189,
+   "chars": 1471,
+   "headings": [
+    "案例5-31",
+    "（三） 精神障碍与颅脑创伤的关联关系"
+   ],
+   "first_text": "能力。"
+  },
+  {
+   "page": 176,
+   "marker_line": 5191,
+   "content_start_line": 5192,
+   "content_end_line": 5212,
+   "chars": 1540,
+   "headings": [
+    "案例5-32"
+   ],
+   "first_text": "时有发生。"
+  },
+  {
+   "page": 177,
+   "marker_line": 5214,
+   "content_start_line": 5215,
+   "content_end_line": 5247,
+   "chars": 1360,
+   "headings": [
+    "第八节 癫痫性精神障碍",
+    "一、 临床学",
+    "【病因和发病机制】",
+    "（一） 遗传因素"
+   ],
+   "first_text": "黄某在此次脑外伤后的初期虽有运动性失语等神经系统损害表现，但经及时治疗后，症状逐渐缓解，头颅CT"
+  },
+  {
+   "page": 178,
+   "marker_line": 5249,
+   "content_start_line": 5250,
+   "content_end_line": 5286,
+   "chars": 1562,
+   "headings": [
+    "（五） 癫痫性精神障碍的发生机制",
+    "【临床表现】",
+    "（一） 发作期精神障碍"
+   ],
+   "first_text": "染、中毒、代谢障碍引起的全身性疾病，如染色体异常、皮质发育不良、脑瘤、颅脑损伤、中枢神经系统感染"
+  },
+  {
+   "page": 179,
+   "marker_line": 5288,
+   "content_start_line": 5289,
+   "content_end_line": 5313,
+   "chars": 1834,
+   "headings": [
+    "（二） 发作前后（peri-ictal）精神障碍",
+    "（三） 发作间歇期（inter-ictal）精神障碍"
+   ],
+   "first_text": "的环境中有一种似乎过去早已体验过的感觉，称为熟悉感[又称似曾相识感（déjà vu）]；或在一个"
+  },
+  {
+   "page": 180,
+   "marker_line": 5315,
+   "content_start_line": 5316,
+   "content_end_line": 5334,
+   "chars": 1741,
+   "headings": [
+    "二、 法医学问题"
+   ],
+   "first_text": "人格改变、癫痫性痴呆。发作间歇期精神病比发作时及发作后的精神障碍相对较少见，在非选择的病例中约占"
+  },
+  {
+   "page": 181,
+   "marker_line": 5336,
+   "content_start_line": 5337,
+   "content_end_line": 5367,
+   "chars": 1509,
+   "headings": [
+    "（一） 刑事责任能力",
+    "案例5-33"
+   ],
+   "first_text": "民高三倍。Gunn（1969年）检查英国监狱内的犯人，发现每1000人中癫痫患者78人，显然高于"
+  },
+  {
+   "page": 182,
+   "marker_line": 5369,
+   "content_start_line": 5370,
+   "content_end_line": 5388,
+   "chars": 1309,
+   "headings": [
+    "案例5-34"
+   ],
+   "first_text": "精神检查：神清，年貌相符，衣着欠整洁，接触被动，注意力欠集中，思维显黏滞，存病理性赘述，能简单讲"
+  },
+  {
+   "page": 183,
+   "marker_line": 5390,
+   "content_start_line": 5391,
+   "content_end_line": 5421,
+   "chars": 1436,
+   "headings": [
+    "2. 限制责任能力判定实例与分析",
+    "案例5-35",
+    "3. 完全责任能力判定实例与分析",
+    "案例5-36"
+   ],
+   "first_text": "刘某，男，36岁，已婚，初中文化，工人。"
+  },
+  {
+   "page": 184,
+   "marker_line": 5423,
+   "content_start_line": 5424,
+   "content_end_line": 5448,
+   "chars": 1253,
+   "headings": [
+    "（二） 民事行为能力",
+    "案例5-37",
+    "（三） 精神损伤评定",
+    "第九节 其他脑器质性精神障碍"
+   ],
+   "first_text": "鉴定意见：被鉴定人许某患有癫痫，但作案时无精神病，应具有完全刑事责任能力。"
+  },
+  {
+   "page": 185,
+   "marker_line": 5450,
+   "content_start_line": 5451,
+   "content_end_line": 5479,
+   "chars": 1414,
+   "headings": [
+    "一、 临床学",
+    "（一） 阿尔茨海默病（Alzheimer's disease，AD）",
+    "案例5-38",
+    "案例5-39"
+   ],
+   "first_text": "阿尔茨海默病(Alzheimer's disease, AD)，又称为老年性痴呆(senile "
+  },
+  {
+   "page": 186,
+   "marker_line": 5481,
+   "content_start_line": 5482,
+   "content_end_line": 5512,
+   "chars": 1598,
+   "headings": [
+    "（二） 脑血管病所致精神障碍（cerebrovascular disease psychosis）",
+    "（三） 颅内感染所致精神障碍（intracranial infection psychosis）"
+   ],
+   "first_text": "精神检查：意识清醒，扶入检查室，精神欠佳，目光呆滞，接触困难，难以进行有效的言语沟通，仅有零乱的"
+  },
+  {
+   "page": 187,
+   "marker_line": 5514,
+   "content_start_line": 5515,
+   "content_end_line": 5543,
+   "chars": 1659,
+   "headings": [
+    "（四） 中毒所致精神障碍（toxic psychosis）",
+    "二、 法医学问题"
+   ],
+   "first_text": "等，还有一些不明病因的脑部疾病。由上述感染源直接侵犯脑组织导致的精神障碍称为颅内感染所致精神障碍"
+  },
+  {
+   "page": 188,
+   "marker_line": 5545,
+   "content_start_line": 5546,
+   "content_end_line": 5576,
+   "chars": 1345,
+   "headings": [
+    "案例5-40",
+    "第十节 物质依赖及酒中毒性精神障碍",
+    "一、 临床学",
+    "（一） 概述"
+   ],
+   "first_text": "为无刑事责任能力和无民事行为能力。"
+  },
+  {
+   "page": 189,
+   "marker_line": 5578,
+   "content_start_line": 5579,
+   "content_end_line": 5599,
+   "chars": 1824,
+   "headings": [
+    "（二） 常见精神活性物质所致精神障碍"
+   ],
+   "first_text": "物质依赖（substance dependence）是指反复使用某种物质而导致躯体或心理上对该物"
+  },
+  {
+   "page": 190,
+   "marker_line": 5601,
+   "content_start_line": 5602,
+   "content_end_line": 5624,
+   "chars": 1660,
+   "headings": [],
+   "first_text": "痛大发作，有的出现高热谵妄。苯二氮䓬类戒断症状虽不像巴比妥类那样严重，但易感素质者（如既往依赖者"
+  },
+  {
+   "page": 191,
+   "marker_line": 5626,
+   "content_start_line": 5627,
+   "content_end_line": 5653,
+   "chars": 1730,
+   "headings": [
+    "二、 法医学问题",
+    "（一） 物质依赖与犯罪"
+   ],
+   "first_text": "1）急性酒精中毒：临床上常把急性酒精中毒分为单纯醉酒、复杂性醉酒和病理性醉酒三类。"
+  },
+  {
+   "page": 192,
+   "marker_line": 5655,
+   "content_start_line": 5656,
+   "content_end_line": 5674,
+   "chars": 1579,
+   "headings": [
+    "（二） 物质依赖者的刑事责任能力评定",
+    "（三） 酒精中毒与犯罪",
+    "知识拓展：",
+    "醉酒肇事相关法律规定"
+   ],
+   "first_text": "瘾者会不惜一切手段从事各种违法犯罪活动。如诈骗、盗窃、抢劫、贩毒、赌博、嫖娼和卖淫，甚至伤害、凶"
+  },
+  {
+   "page": 193,
+   "marker_line": 5676,
+   "content_start_line": 5677,
+   "content_end_line": 5699,
+   "chars": 2111,
+   "headings": [
+    "参考文献",
+    "（四） 酒精中毒时的刑事责任能力评定"
+   ],
+   "first_text": "地区醉酒驾驶标准上海0.03%浙江0.02%四川0.03%重庆0.01%"
+  },
+  {
+   "page": 194,
+   "marker_line": 5701,
+   "content_start_line": 5702,
+   "content_end_line": 5726,
+   "chars": 1348,
+   "headings": [
+    "案例5-41",
+    "第十一节 精神发育迟滞"
+   ],
+   "first_text": "妄想）时，由于意识障碍或受幻觉妄想的支配所产生的危害行为应评定为无责任能力。慢性酒精中毒患者可出"
+  },
+  {
+   "page": 195,
+   "marker_line": 5728,
+   "content_start_line": 5729,
+   "content_end_line": 5753,
+   "chars": 1585,
+   "headings": [
+    "一、 临床学",
+    "（一） 病因",
+    "（二） 临床表现"
+   ],
+   "first_text": "根据世界卫生组织1985年的调查结果，轻度的精神发育迟滞的患病率为3%，中度及中度以上精神发育迟"
+  },
+  {
+   "page": 196,
+   "marker_line": 5755,
+   "content_start_line": 5756,
+   "content_end_line": 5784,
+   "chars": 3326,
+   "headings": [
+    "（三） 诊断",
+    "二、 法医学问题",
+    "（一） 性自我防卫能力的评定"
+   ],
+   "first_text": "此外，部分患者临床表现处于精神发育迟滞与正常智力的过渡状态，可伴有轻度的社会适应不良。称为边缘智"
+  },
+  {
+   "page": 197,
+   "marker_line": 5786,
+   "content_start_line": 5787,
+   "content_end_line": 5798,
+   "chars": 5853,
+   "headings": [
+    "知识拓展"
+   ],
+   "first_text": "育迟滞患者出于谋财和满足性欲的目的，和多名异性发生关系，如事态败露，则百般推托，称己“智力差，脑"
+  },
+  {
+   "page": 198,
+   "marker_line": 5800,
+   "content_start_line": 5801,
+   "content_end_line": 5825,
+   "chars": 1480,
+   "headings": [
+    "评分细则"
+   ],
+   "first_text": "CSSDS用于评定女性被害人的性自卫能力时，须同智能测验、社会适应能力评定（一般用“成人智残量表"
+  },
+  {
+   "page": 199,
+   "marker_line": 5827,
+   "content_start_line": 5828,
+   "content_end_line": 5848,
+   "chars": 1438,
+   "headings": [],
+   "first_text": "主动告发，则评定为3分，提示后能够正确理解并强调当时是害怕而不敢告发等，评2分，反复提示后仍回答"
+  },
+  {
+   "page": 200,
+   "marker_line": 5850,
+   "content_start_line": 5851,
+   "content_end_line": 5875,
+   "chars": 1400,
+   "headings": [
+    "案例5-42",
+    "案例5-43",
+    "案例5-44"
+   ],
+   "first_text": "张某，女，34岁，已婚。"
+  },
+  {
+   "page": 201,
+   "marker_line": 5877,
+   "content_start_line": 5878,
+   "content_end_line": 5908,
+   "chars": 1393,
+   "headings": [
+    "案例5-45",
+    "（二） 精神发育迟滞患者违法犯罪的特点",
+    "（三） 精神发育迟滞患者危害行为的常见类型"
+   ],
+   "first_text": "鉴定意见：李某某为精神发育迟滞（轻度）患者。评定为性自我防卫能力削弱。"
+  },
+  {
+   "page": 202,
+   "marker_line": 5910,
+   "content_start_line": 5911,
+   "content_end_line": 5941,
+   "chars": 1173,
+   "headings": [
+    "案例5-46",
+    "案例5-47",
+    "案例5-48",
+    "（四） 责任能力的评定"
+   ],
+   "first_text": "1. 偷窃 最常见。通常动机很单纯，或为食欲，或为满足虚荣心，或仅出于一时的报复心理。起初多为偷"
+  },
+  {
+   "page": 203,
+   "marker_line": 5943,
+   "content_start_line": 5944,
+   "content_end_line": 5964,
+   "chars": 1386,
+   "headings": [
+    "案例5-49",
+    "案例5-50"
+   ],
+   "first_text": "智力低下的程度无疑是责任能力评定的重要参考依据，但绝不应该单纯按智商高低来评定责任能力，仍应当按"
+  },
+  {
+   "page": 204,
+   "marker_line": 5966,
+   "content_start_line": 5967,
+   "content_end_line": 5995,
+   "chars": 1439,
+   "headings": [
+    "案例5-51",
+    "第十二节 人格障碍",
+    "一、 病因与发病机制",
+    "（一） 生物学因素"
+   ],
+   "first_text": "男，27岁，离婚。因强奸未遂被拘留。"
+  },
+  {
+   "page": 205,
+   "marker_line": 5997,
+   "content_start_line": 5998,
+   "content_end_line": 6022,
+   "chars": 1687,
+   "headings": [
+    "4. 神经影像学研究",
+    "（二） 心理社会学因素"
+   ],
+   "first_text": "逃避伤害、神经过敏等）相关。"
+  },
+  {
+   "page": 206,
+   "marker_line": 6024,
+   "content_start_line": 6025,
+   "content_end_line": 6045,
+   "chars": 4006,
+   "headings": [
+    "二、 临床类型"
+   ],
+   "first_text": "通过观察、模仿，即可学得许多情绪反应与行为方式，包括一些社会适应不良的行为，并可通过条件反射机制"
+  },
+  {
+   "page": 207,
+   "marker_line": 6047,
+   "content_start_line": 6048,
+   "content_end_line": 6072,
+   "chars": 1785,
+   "headings": [
+    "（一） 偏执型人格障碍",
+    "（二） 分裂样人格障碍",
+    "（三） 社交紊乱型人格障碍",
+    "（四） 情绪不稳定型人格障碍"
+   ],
+   "first_text": "偏执型人格障碍（paranoid personality disorder）常常表现为不信任其他"
+  },
+  {
+   "page": 208,
+   "marker_line": 6074,
+   "content_start_line": 6075,
+   "content_end_line": 6093,
+   "chars": 1764,
+   "headings": [
+    "（五） 表演型（性）人格障碍",
+    "（六） 强迫型（性）人格障碍"
+   ],
+   "first_text": "后果。冲动性攻击发作过后患者立即会感到某种紧张状态的缓和或释放，此后会对自己刚才的行为感到懊悔、"
+  },
+  {
+   "page": 209,
+   "marker_line": 6095,
+   "content_start_line": 6096,
+   "content_end_line": 6120,
+   "chars": 1655,
+   "headings": [
+    "（七） 焦虑（回避）型人格障碍",
+    "（八） 依赖型（性）人格障碍",
+    "三、 人格障碍的法医学问题",
+    "（一） 非自愿住院"
+   ],
+   "first_text": "临床特征往往在社交环境和人际关系中表现得比较突出，其最大特点是行为退缩、自卑心理，面对挑战多采取"
+  },
+  {
+   "page": 210,
+   "marker_line": 6122,
+   "content_start_line": 6123,
+   "content_end_line": 6147,
+   "chars": 3786,
+   "headings": [
+    "（二） 责任能力评定"
+   ],
+   "first_text": "但在传统上，无论是医学的观点还是法学的观点都不太认可人格障碍为一类“可以救药的”严重精神疾病，加"
+  },
+  {
+   "page": 211,
+   "marker_line": 6149,
+   "content_start_line": 6150,
+   "content_end_line": 6170,
+   "chars": 1435,
+   "headings": [
+    "案例5-52"
+   ],
+   "first_text": "免除责任能力，无异纵容他们违法，可能导致犯罪率的上升。某些国家曾在一段时期内放松过对人格障碍者的"
+  },
+  {
+   "page": 212,
+   "marker_line": 6172,
+   "content_start_line": 6173,
+   "content_end_line": 6199,
+   "chars": 1404,
+   "headings": [
+    "第十三节 性功能和性心理障碍",
+    "一、 性心理障碍",
+    "（一） 易性症",
+    "案例5-53"
+   ],
+   "first_text": "人类社会赖以两性活动得以发展，种族得以延续。不同的社会和民族在不同的历史时期，对于性行为正常与否"
+  },
+  {
+   "page": 213,
+   "marker_line": 6201,
+   "content_start_line": 6202,
+   "content_end_line": 6224,
+   "chars": 1268,
+   "headings": [
+    "（二） 恋物癖",
+    "案例5-54",
+    "（三） 露阴症"
+   ],
+   "first_text": "夫妻感情不好，经常口角，仍眷恋曾某。此时其妹与妹夫感情不好，患者即从中挑拨离间，希望妹妹离婚，改"
+  },
+  {
+   "page": 214,
+   "marker_line": 6226,
+   "content_start_line": 6227,
+   "content_end_line": 6253,
+   "chars": 1221,
+   "headings": [
+    "案例5-55",
+    "（四） 窥阴症",
+    "案例5-56"
+   ],
+   "first_text": "刘某，男，36岁，已婚，小学文化，工人。"
+  },
+  {
+   "page": 215,
+   "marker_line": 6255,
+   "content_start_line": 6256,
+   "content_end_line": 6278,
+   "chars": 1482,
+   "headings": [
+    "（五） 性施虐症和性受虐症",
+    "案例5-57"
+   ],
+   "first_text": "在性生活中，向性对象同时施加肉体上或精神上的痛苦，作为达到性满足的惯用和偏爱方式称为性施虐症（s"
+  },
+  {
+   "page": 216,
+   "marker_line": 6280,
+   "content_start_line": 6281,
+   "content_end_line": 6305,
+   "chars": 1523,
+   "headings": [
+    "（六） 恋兽癖",
+    "（七） 恋尸癖",
+    "二、 性功能障碍",
+    "第十四节 冲动控制障碍"
+   ],
+   "first_text": "指和动物（主要是家畜）反复的发生性活动，借此获得性满足，主要发生于少年，精神发育迟滞患者常见。恋"
+  },
+  {
+   "page": 217,
+   "marker_line": 6307,
+   "content_start_line": 6308,
+   "content_end_line": 6330,
+   "chars": 1677,
+   "headings": [
+    "一、 临床学",
+    "（一） 病理性赌博",
+    "（二） 病理性纵火"
+   ],
+   "first_text": "病理性赌博（pathological gambling）的主要特征是不能抗拒赌博的冲动，尽管明知"
+  },
+  {
+   "page": 218,
+   "marker_line": 6332,
+   "content_start_line": 6333,
+   "content_end_line": 6357,
+   "chars": 1653,
+   "headings": [
+    "（三） 病理性偷窃",
+    "（四） 拔毛症（拔毛狂）",
+    "（五） 间发（歇）性暴怒障碍"
+   ],
+   "first_text": "或报复。不是由于幻觉、妄想或躁狂发作所产生。尽管纵火是由于不可克制的冲动，但事先可有计划和准备。"
+  },
+  {
+   "page": 219,
+   "marker_line": 6359,
+   "content_start_line": 6360,
+   "content_end_line": 6382,
+   "chars": 1584,
+   "headings": [
+    "二、 法医学问题",
+    "案例5-58"
+   ],
+   "first_text": "迄今为止，间发性暴怒障碍的病因与发病机制尚不明确。多数意见认为这一障碍与脑器质性损害有关。有研究"
+  },
+  {
+   "page": 220,
+   "marker_line": 6384,
+   "content_start_line": 6385,
+   "content_end_line": 6423,
+   "chars": 1208,
+   "headings": [
+    "第十五节 特殊精神病理状态",
+    "一、 病理性激情",
+    "（一） 临床学",
+    "2. 临床表现"
+   ],
+   "first_text": "本次鉴定时精神状况检查：意识清晰，定向力完整。交谈接触可，对答切题中肯。承认反复多次盗窃的事实，"
+  },
+  {
+   "page": 221,
+   "marker_line": 6425,
+   "content_start_line": 6426,
+   "content_end_line": 6458,
+   "chars": 1436,
+   "headings": [
+    "3. 诊断 诊断标准：",
+    "（二） 法医学问题",
+    "案例5-59"
+   ],
+   "first_text": "（5）自主神经系统变化：患者常伴面色苍白或潮红，大汗淋漓，双眼凝视，肌肉震颤等。另可伴有幻觉、妄"
+  },
+  {
+   "page": 222,
+   "marker_line": 6460,
+   "content_start_line": 6461,
+   "content_end_line": 6493,
+   "chars": 1324,
+   "headings": [
+    "二、 病理性半醒状态",
+    "（一） 临床学",
+    "3. 诊断标准",
+    "（二） 法医学问题"
+   ],
+   "first_text": "病理性半醒状态（pathological semi-awakening state）是一种睡眠和"
+  },
+  {
+   "page": 223,
+   "marker_line": 6495,
+   "content_start_line": 6496,
+   "content_end_line": 6536,
+   "chars": 1288,
+   "headings": [
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "鉴定检查中，意识清晰，对答切题，未发现精神病性症状。对作案动机过程仍叙述不清，情感反应适切，情绪"
+  },
+  {
+   "page": 224,
+   "marker_line": 6538,
+   "content_start_line": 6539,
+   "content_end_line": 6623,
+   "chars": 1191,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "分离障碍（dissociative disorder）"
+  },
+  {
+   "page": 225,
+   "marker_line": 6625,
+   "content_start_line": 6626,
+   "content_end_line": 6652,
+   "chars": 893,
+   "headings": [
+    "第六章 与法律相关的行为问题",
+    "学习目标",
+    "案例6-1"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 226,
+   "marker_line": 6654,
+   "content_start_line": 6655,
+   "content_end_line": 6683,
+   "chars": 1335,
+   "headings": [
+    "第一节 攻击暴力行为",
+    "一、 攻击暴力行为的定义",
+    "知识拓展",
+    "二、 流行病学资料"
+   ],
+   "first_text": "简要分析：据提供的材料及本次鉴定时检查，被鉴定人为中年男性，既往有精神分裂症病史十余年，对治疗依"
+  },
+  {
+   "page": 227,
+   "marker_line": 6685,
+   "content_start_line": 6686,
+   "content_end_line": 6722,
+   "chars": 1641,
+   "headings": [
+    "三、 攻击暴力行为个体的一般特点",
+    "四、 攻击暴力行为的相关因素",
+    "（一） 社会学因素"
+   ],
+   "first_text": "从80年代到90年代暴力行为发生率本身没有增加，只是致命性暴力犯罪有所增加。其原因可能与美国武器"
+  },
+  {
+   "page": 228,
+   "marker_line": 6724,
+   "content_start_line": 6725,
+   "content_end_line": 6743,
+   "chars": 1790,
+   "headings": [
+    "（二） 心理学因素",
+    "（三） 生物学因素"
+   ],
+   "first_text": "②攻击行为与个体对挫折的主观体验有关。意料之外的、与个体需求密切相关的挫折易引起攻击行为；③攻击"
+  },
+  {
+   "page": 229,
+   "marker_line": 6745,
+   "content_start_line": 6746,
+   "content_end_line": 6770,
+   "chars": 1788,
+   "headings": [
+    "五、 攻击暴力行为的评估和预测",
+    "（一） 攻击暴力行为的线索",
+    "（二） 攻击暴力行为的心理学评估"
+   ],
+   "first_text": "腺素（NE）、5-羟色胺（5-HT）等物质与攻击行为的产生与抑制有关。近二十年，动物和人体研究均"
+  },
+  {
+   "page": 230,
+   "marker_line": 6772,
+   "content_start_line": 6773,
+   "content_end_line": 6805,
+   "chars": 1491,
+   "headings": [
+    "（三） 减点-攻击反应测定（point-subtraction aggression paradigm，PSAP）",
+    "（四） 攻击暴力行为的预测与评估",
+    "知识拓展",
+    "六、 攻击暴力行为的处理"
+   ],
+   "first_text": "1992年由美国得克萨斯州立大学Cherek DR医生设计，常用来测定攻击反应。这被认为是一种直"
+  },
+  {
+   "page": 231,
+   "marker_line": 6807,
+   "content_start_line": 6808,
+   "content_end_line": 6852,
+   "chars": 1354,
+   "headings": [
+    "（一） 攻击暴力患者的急诊处理",
+    "2. 攻击暴力行为患者的处理原则",
+    "（二） 攻击暴力行为患者的治疗"
+   ],
+   "first_text": "在精神科门诊或急诊室接诊有暴力或潜在暴力行为的患者时，首要任务是保证病人、工作人员和自己的安全，"
+  },
+  {
+   "page": 232,
+   "marker_line": 6854,
+   "content_start_line": 6855,
+   "content_end_line": 6889,
+   "chars": 1361,
+   "headings": [
+    "第二节 自杀",
+    "一、 自杀概述",
+    "（一） 自杀的分类",
+    "（二） 自杀的相关因素"
+   ],
+   "first_text": "尔；选择性五羟色胺再摄取抑制剂（SSRI）如盐酸氟西汀；小剂量非典型性抗精神病药如奥氮平、利培酮"
+  },
+  {
+   "page": 233,
+   "marker_line": 6891,
+   "content_start_line": 6892,
+   "content_end_line": 6924,
+   "chars": 1511,
+   "headings": [
+    "2. 心理因素",
+    "3. 生物学因素",
+    "（三） 自杀未遂的处理和自杀预防"
+   ],
+   "first_text": "（3）职业、社会阶层：一些职业如药剂师、医生在传统上被认为是自杀危险性较高的群体。"
+  },
+  {
+   "page": 234,
+   "marker_line": 6926,
+   "content_start_line": 6927,
+   "content_end_line": 6953,
+   "chars": 1661,
+   "headings": [
+    "二、 自杀的法医精神病学问题",
+    "（一） 心理验尸",
+    "（二） 杀人后自杀"
+   ],
+   "first_text": "患有精神障碍、酒和物质滥用、躯体慢性严重疾病、负性生活事件、自杀工具的易获得性、就业状况、生活质"
+  },
+  {
+   "page": 235,
+   "marker_line": 6955,
+   "content_start_line": 6956,
+   "content_end_line": 6974,
+   "chars": 1605,
+   "headings": [
+    "第三节 被害人的精神卫生问题",
+    "一、 被害人与被害人学"
+   ],
+   "first_text": "在伦敦地区的78个案例，结果表明：作案者多为女性，出自较高社会阶层，与其他杀人犯相比较少有犯罪前"
+  },
+  {
+   "page": 236,
+   "marker_line": 6976,
+   "content_start_line": 6977,
+   "content_end_line": 6999,
+   "chars": 1563,
+   "headings": [
+    "二、 被害人的精神伤害",
+    "（一） 被害人的精神伤害的相关因素",
+    "（二） 被害人精神伤害的表现形式"
+   ],
+   "first_text": "被害人的权利和利益的保护逐渐得到重视。1981年，美国总统罗纳德·里根宣布4月8日至14日为被害"
+  },
+  {
+   "page": 237,
+   "marker_line": 7001,
+   "content_start_line": 7002,
+   "content_end_line": 7028,
+   "chars": 1703,
+   "headings": [
+    "（三） 被害人的精神障碍"
+   ],
+   "first_text": "对于心理上的伤害，由于害怕被他人认为患有精神疾病，而不愿及时咨询和治疗。"
+  },
+  {
+   "page": 238,
+   "marker_line": 7030,
+   "content_start_line": 7031,
+   "content_end_line": 7053,
+   "chars": 1611,
+   "headings": [
+    "三、 被害人的精神损害赔偿和精神损伤赔偿",
+    "四、 被害人援助"
+   ],
+   "first_text": "7. 物质滥用 在遭受被害事件后，被害人群中烟酒、药物等物质依赖或滥用的发生率显著增高，原有物质"
+  },
+  {
+   "page": 239,
+   "marker_line": 7055,
+   "content_start_line": 7056,
+   "content_end_line": 7106,
+   "chars": 1380,
+   "headings": [
+    "本章小结",
+    "关键术语："
+   ],
+   "first_text": "association of victim support schemes, NAVSS), 由"
+  },
+  {
+   "page": 240,
+   "marker_line": 7108,
+   "content_start_line": 7109,
+   "content_end_line": 7117,
+   "chars": 74,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "1. 如何提高评估、预测重性精神障碍患者攻击暴力行为的准确性？"
+  },
+  {
+   "page": 241,
+   "marker_line": 7119,
+   "content_start_line": 7120,
+   "content_end_line": 7144,
+   "chars": 793,
+   "headings": [
+    "第七章 精神障碍的伪装、造作性障碍、瞒病、诬攀和假坦白",
+    "学习目标",
+    "案例7-1"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 242,
+   "marker_line": 7146,
+   "content_start_line": 7147,
+   "content_end_line": 7167,
+   "chars": 1432,
+   "headings": [
+    "第一节 伪装精神障碍的概念与表现形式",
+    "一、 伪装及伪装精神障碍的概念",
+    "二、 伪装精神障碍的类型",
+    "（一） 按照案件的性质"
+   ],
+   "first_text": "广义地说，伪装是一种有目的的、以某种手段或方式来掩盖真相的行为，它不单单指伪装疾病，还包括伪装身"
+  },
+  {
+   "page": 243,
+   "marker_line": 7169,
+   "content_start_line": 7170,
+   "content_end_line": 7206,
+   "chars": 1459,
+   "headings": [
+    "（二） 按照伪装的时间段",
+    "（三） 按照伪装的程度",
+    "（四） 按照精神障碍的表现形式"
+   ],
+   "first_text": "2. 民事案件中的伪装 包括交通事故、工伤、保险理赔评残中的伪装。由于民事案件涉及赔偿问题，鉴定"
+  },
+  {
+   "page": 244,
+   "marker_line": 7208,
+   "content_start_line": 7209,
+   "content_end_line": 7233,
+   "chars": 1608,
+   "headings": [
+    "三、 伪装精神障碍的常见表现形式",
+    "（一） 伪装精神症状"
+   ],
+   "first_text": "（4）伪装意志行为障碍：表现为各种行为障碍，如：冷淡、不关心（对外界发生的事情漠不关心，不闻不问"
+  },
+  {
+   "page": 245,
+   "marker_line": 7235,
+   "content_start_line": 7236,
+   "content_end_line": 7260,
+   "chars": 1396,
+   "headings": [
+    "（二） 伪装认知功能低下"
+   ],
+   "first_text": "（4）症状因所处环境和对象不同而改变：当检查人员在场时不吃不喝，不语不动，表情呆板，但检查人员离"
+  },
+  {
+   "page": 246,
+   "marker_line": 7262,
+   "content_start_line": 7263,
+   "content_end_line": 7297,
+   "chars": 1273,
+   "headings": [
+    "第二节 伪装精神障碍的诊断与评估",
+    "一、 伪装疾病的诊断标准",
+    "二、 伪装精神障碍的评估",
+    "（一） 经验性评估"
+   ],
+   "first_text": "《中国精神障碍分类与诊断标准第三版（CCMD-3）》关于“诈病”的诊断标准指出，诈病具有以下特点"
+  },
+  {
+   "page": 247,
+   "marker_line": 7299,
+   "content_start_line": 7300,
+   "content_end_line": 7358,
+   "chars": 1367,
+   "headings": [
+    "（二） 定性评估",
+    "1. 言语特征主要包括以下表现",
+    "2. 非言语特征主要包括以下表现"
+   ],
+   "first_text": "伪装痴呆或伪装精神病也有一定的规律性和表现特征，因而，可以凭借这些规律和特征作出大体估计和判断。"
+  },
+  {
+   "page": 248,
+   "marker_line": 7360,
+   "content_start_line": 7361,
+   "content_end_line": 7377,
+   "chars": 1753,
+   "headings": [
+    "（三） 定量评估"
+   ],
+   "first_text": "困难，影响因素更多，某些情绪障碍（抑郁、焦虑）及假性痴呆（癔症）等都可以有类似表现。因此，定性评"
+  },
+  {
+   "page": 249,
+   "marker_line": 7379,
+   "content_start_line": 7380,
+   "content_end_line": 7400,
+   "chars": 1857,
+   "headings": [],
+   "first_text": "成一个新的效度指标，即将两个量表的原始分相减即得。当K-F指数大于10，则认为剖图提示夸大精神病"
+  },
+  {
+   "page": 250,
+   "marker_line": 7402,
+   "content_start_line": 7403,
+   "content_end_line": 7429,
+   "chars": 2009,
+   "headings": [],
+   "first_text": "心指数”（attention/concentration index）和“一般记忆指数”（gen"
+  },
+  {
+   "page": 251,
+   "marker_line": 7431,
+   "content_start_line": 7432,
+   "content_end_line": 7448,
+   "chars": 1676,
+   "headings": [
+    "知识拓展"
+   ],
+   "first_text": "智力或记忆低下的可能性。假阳性率和假阴性率分别为8%和15%，判定的总正确率为90%。"
+  },
+  {
+   "page": 252,
+   "marker_line": 7450,
+   "content_start_line": 7451,
+   "content_end_line": 7463,
+   "chars": 1556,
+   "headings": [],
+   "first_text": "例如：一桩杀人案件，罪犯用菜刀砍死了被害人。设计的其中一组问题可包括这样一些内容：①被害人是被木"
+  },
+  {
+   "page": 253,
+   "marker_line": 7465,
+   "content_start_line": 7466,
+   "content_end_line": 7488,
+   "chars": 1488,
+   "headings": [
+    "第三节 造作性障碍、瞒病、诬攀与假坦白",
+    "一、 造作性障碍"
+   ],
+   "first_text": "说谎和伪装虽有联系，但有区别，当运用测谎设备来检测伪装时，需要对实验范式加以改编。国内已有学者（"
+  },
+  {
+   "page": 254,
+   "marker_line": 7490,
+   "content_start_line": 7491,
+   "content_end_line": 7517,
+   "chars": 1486,
+   "headings": [
+    "二、 瞒病",
+    "三、 诬攀",
+    "四、 假坦白",
+    "本章小结"
+   ],
+   "first_text": "忍受痛苦（伪装时来自各方面的痛苦，包括医疗痛苦）而放弃其伪装行为。"
+  },
+  {
+   "page": 255,
+   "marker_line": 7519,
+   "content_start_line": 7520,
+   "content_end_line": 7540,
+   "chars": 674,
+   "headings": [
+    "关键术语",
+    "思考题",
+    "1. $ x_{1}=x_{2}=-1 $"
+   ],
+   "first_text": "伪装（fake）"
+  },
+  {
+   "page": 256,
+   "marker_line": 7542,
+   "content_start_line": 7543,
+   "content_end_line": 7567,
+   "chars": 809,
+   "headings": [
+    "第八章 精神障碍者鉴定后的处理",
+    "学习目标",
+    "案例8-1",
+    "第一节 不同鉴定结论的精神障碍者处理"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 257,
+   "marker_line": 7569,
+   "content_start_line": 7570,
+   "content_end_line": 7586,
+   "chars": 1654,
+   "headings": [
+    "二、 部分责任能力和完全责任能力的精神障碍者处理",
+    "三、 无民事行为能力或限制民事行为能力者的监护"
+   ],
+   "first_text": "碍者处理的基本思路，既要保障社会安全，又要对其所患精神障碍进行医学治疗。发达国家为此而花费不少的"
+  },
+  {
+   "page": 258,
+   "marker_line": 7588,
+   "content_start_line": 7589,
+   "content_end_line": 7611,
+   "chars": 1524,
+   "headings": [
+    "四、 现存问题",
+    "第二节 强制医疗",
+    "一、 强制医疗的性质和裁决机关"
+   ],
+   "first_text": "存在法定监护和指定监护两种方式。法定监护是指法律直接规定的负有监护责任的人所进行的监护。指定监护"
+  },
+  {
+   "page": 259,
+   "marker_line": 7613,
+   "content_start_line": 7614,
+   "content_end_line": 7634,
+   "chars": 1529,
+   "headings": [
+    "二、 强制医疗的适用对象",
+    "三、 强制医疗的实施",
+    "四、 强制医疗的期限"
+   ],
+   "first_text": "的决定。2013年新《刑事诉讼法》第二百八十五条规定：“对精神病人强制医疗的，由人民法院决定。公"
+  },
+  {
+   "page": 260,
+   "marker_line": 7636,
+   "content_start_line": 7637,
+   "content_end_line": 7663,
+   "chars": 1362,
+   "headings": [
+    "第三节 建立危险精神病人监管体系",
+    "一、 监护人看管",
+    "二、 政府监管",
+    "三、 社区精神卫生服务"
+   ],
+   "first_text": "碍的彻底治愈，而更重要的是取决于社会危险性的消除。法律可以不规定强制医疗的期限，但是应当建立定期"
+  },
+  {
+   "page": 261,
+   "marker_line": 7665,
+   "content_start_line": 7666,
+   "content_end_line": 7690,
+   "chars": 546,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "政府机构的管理人员、精神卫生人员以及群众共同组成覆盖全社会的防护网，其作用是普及精神卫生知识、预"
+  },
+  {
+   "page": 262,
+   "marker_line": 7692,
+   "content_start_line": 7693,
+   "content_end_line": 7713,
+   "chars": 1003,
+   "headings": [
+    "第九章 精神卫生立法和法医学咨询",
+    "学习目标",
+    "案例9-1",
+    "第一节 精神卫生立法概述"
+   ],
+   "first_text": "通过本章学习，你应该能够："
+  },
+  {
+   "page": 263,
+   "marker_line": 7715,
+   "content_start_line": 7716,
+   "content_end_line": 7740,
+   "chars": 1644,
+   "headings": [
+    "一、 精神卫生立法的目的和意义",
+    "二、 精神卫生立法发展史"
+   ],
+   "first_text": "护为基础的。其基本理念是：精神障碍患者应当最大范围地享有与其他人一样的权益，对患者权利的任何限制"
+  },
+  {
+   "page": 264,
+   "marker_line": 7742,
+   "content_start_line": 7743,
+   "content_end_line": 7757,
+   "chars": 1784,
+   "headings": [
+    "三、 精神卫生法具体内容的发展演变"
+   ],
+   "first_text": "以来，精神卫生立法在全球形成了高潮。世界卫生组织在1950年代中期和1970年代中期，分别对各国"
+  },
+  {
+   "page": 265,
+   "marker_line": 7759,
+   "content_start_line": 7760,
+   "content_end_line": 7784,
+   "chars": 1708,
+   "headings": [
+    "（一） 体现对人的尊重",
+    "（二） 重视患者基本权利的保护",
+    "（三） 法律适用范围的扩展"
+   ],
+   "first_text": "速度更是明显加快。"
+  },
+  {
+   "page": 266,
+   "marker_line": 7786,
+   "content_start_line": 7787,
+   "content_end_line": 7807,
+   "chars": 1675,
+   "headings": [
+    "（四） 法律的修订与补充密切适应社会发展",
+    "第二节 精神卫生立法的基本要求"
+   ],
+   "first_text": "2. 精神卫生审议仲裁机构的设立 作为患者非自愿医疗的救济措施，许多精神卫生法中都有设立诸如“精"
+  },
+  {
+   "page": 267,
+   "marker_line": 7809,
+   "content_start_line": 7810,
+   "content_end_line": 7830,
+   "chars": 1715,
+   "headings": [
+    "（一） 最少限制的选择",
+    "（二） 隐私保护",
+    "（三） 知情同意"
+   ],
+   "first_text": "言》。指出精神障碍患者享有与其他公民同等的基本权利，包括受到尊重和人道的、良好的待遇，享受各种医"
+  },
+  {
+   "page": 268,
+   "marker_line": 7832,
+   "content_start_line": 7833,
+   "content_end_line": 7861,
+   "chars": 1485,
+   "headings": [
+    "（四） 知情同意能力",
+    "（五） 自愿和非自愿入院（voluntary and involuntary admission）",
+    "（六） 定期复核机制",
+    "第三节 中国精神卫生立法的主要内容"
+   ],
+   "first_text": "患者权益、防止滥用强制措施。"
+  },
+  {
+   "page": 269,
+   "marker_line": 7863,
+   "content_start_line": 7864,
+   "content_end_line": 7890,
+   "chars": 1544,
+   "headings": [
+    "（二） 法律调整范围较广",
+    "（三） 重点是对精神卫生服务对象合法权益的保护",
+    "二、 重点内容",
+    "（一） 精神障碍的诊断"
+   ],
+   "first_text": "我国有1600万重性精神疾病患者，各地的流行病学调查数据显示，任一种类的精神障碍患病率平均在17"
+  },
+  {
+   "page": 270,
+   "marker_line": 7892,
+   "content_start_line": 7893,
+   "content_end_line": 7935,
+   "chars": 1432,
+   "headings": [
+    "（四） 医学鉴定",
+    "（五） 知情同意和隐私保护",
+    "（六） 精神卫生问题的法医学咨询",
+    "三、 对司法、行政等部门提供法医学咨询服务"
+   ],
+   "first_text": "医生评估后认为需要住院治疗，则即便监护人不肯办理住院手续，也要由患者所在单位、村（居）委会代为办"
+  },
+  {
+   "page": 271,
+   "marker_line": 7937,
+   "content_start_line": 7938,
+   "content_end_line": 7988,
+   "chars": 1165,
+   "headings": [
+    "五、 对律师、诉讼代理人和辩护人提供法医学咨询服务",
+    "六、 对其他精神卫生专业人员提供法医学咨询服务",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "2. 在民事案件中患者的行为能力问题。"
+  },
+  {
+   "page": 272,
+   "marker_line": 7990,
+   "content_start_line": 7991,
+   "content_end_line": 8039,
+   "chars": 1078,
+   "headings": [
+    "附录 法医精神病学鉴定意见书举例",
+    "×××××法医学技术鉴定中心 法医精神病学鉴定意见书"
+   ],
+   "first_text": "✗ 法技精（2007）字第233号"
+  },
+  {
+   "page": 273,
+   "marker_line": 8041,
+   "content_start_line": 8042,
+   "content_end_line": 8054,
+   "chars": 641,
+   "headings": [],
+   "first_text": "精神检查：步行入室，意识清楚。问其为什么杀人，称“我自杀过好几次，自己没有勇气，杀人能枪毙。”“"
+  },
+  {
+   "page": 274,
+   "marker_line": 8056,
+   "content_start_line": 8057,
+   "content_end_line": 8119,
+   "chars": 1966,
+   "headings": [
+    "主要参考文献"
+   ],
+   "first_text": "1. 中华医学会精神科学会. 中国精神障碍分类与诊断标准. 第3版. 济南：山东科学技术出版社，"
+  },
+  {
+   "page": 275,
+   "marker_line": 8121,
+   "content_start_line": 8122,
+   "content_end_line": 8130,
+   "chars": 435,
+   "headings": [],
+   "first_text": "31. Slovenko R. Psychiatry and criminal culpabil"
+  },
+  {
+   "page": 276,
+   "marker_line": 8132,
+   "content_start_line": 8133,
+   "content_end_line": 8217,
+   "chars": 761,
+   "headings": [
+    "中英文名对照索引",
+    "A",
+    "B"
+   ],
+   "first_text": "阿尔茨海默病"
+  },
+  {
+   "page": 277,
+   "marker_line": 8219,
+   "content_start_line": 8220,
+   "content_end_line": 8260,
+   "chars": 1039,
+   "headings": [
+    "D"
+   ],
+   "first_text": "癫痫 epilepsy 162"
+  },
+  {
+   "page": 278,
+   "marker_line": 8262,
+   "content_start_line": 8263,
+   "content_end_line": 8306,
+   "chars": 1110,
+   "headings": [],
+   "first_text": "精神卫生法 mental health law 253"
+  },
+  {
+   "page": 279,
+   "marker_line": 8308,
+   "content_start_line": 8309,
+   "content_end_line": 8357,
+   "chars": 1104,
+   "headings": [],
+   "first_text": "恋尸癖 necrophilia 201"
+  },
+  {
+   "page": 280,
+   "marker_line": 8359,
+   "content_start_line": 8360,
+   "content_end_line": 8397,
+   "chars": 1018,
+   "headings": [],
+   "first_text": "情感性障碍 affective disorders 123"
+  },
+  {
+   "page": 281,
+   "marker_line": 8399,
+   "content_start_line": 8400,
+   "content_end_line": 8443,
+   "chars": 1041,
+   "headings": [
+    "X"
+   ],
+   "first_text": "物质依赖"
+  },
+  {
+   "page": 282,
+   "marker_line": 8445,
+   "content_start_line": 8446,
+   "content_end_line": 8473,
+   "chars": 663,
+   "headings": [
+    "2"
+   ],
+   "first_text": "造作性障碍 factitious disorder 149"
+  },
+  {
+   "page": 283,
+   "marker_line": 8475,
+   "content_start_line": 8476,
+   "content_end_line": 8535,
+   "chars": 709,
+   "headings": [
+    "供法医学类专业用"
+   ],
+   "first_text": "1. 法医学概论"
+  }
+ ]
+}

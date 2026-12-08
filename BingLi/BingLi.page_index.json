@@ -1,0 +1,6467 @@
+{
+ "source": "G:\\github_storages\\github_OCRkyozai\\BingLi\\BingLi.md",
+ "output": "G:\\github_storages\\github_OCRkyozai\\BingLi\\BingLi.paged.md",
+ "index": "G:\\github_storages\\github_OCRkyozai\\BingLi\\BingLi.page_index.json",
+ "separator_count": 529,
+ "page_count": 530,
+ "expected_page_count": 530,
+ "marker_template": "<!-- PDF p{page}/{total} -->",
+ "chars": {
+  "total": 823554,
+  "min": 37,
+  "max": 15307,
+  "avg": 1553.9
+ },
+ "marker_count_written": 530,
+ "source_bytes": 1993930,
+ "output_bytes": 2005482,
+ "warnings": [
+  "PDF 实际页数: 530"
+ ],
+ "errors": [],
+ "ok": true,
+ "pages": [
+  {
+   "page": 1,
+   "marker_line": 1,
+   "content_start_line": 2,
+   "content_end_line": 11,
+   "chars": 43,
+   "headings": [
+    "法医病理学"
+   ],
+   "first_text": "供法医学类专业用"
+  },
+  {
+   "page": 2,
+   "marker_line": 13,
+   "content_start_line": 14,
+   "content_end_line": 48,
+   "chars": 286,
+   "headings": [
+    "法医病理学",
+    "第5版",
+    "编者（按姓氏笔画排序）"
+   ],
+   "first_text": "主 编 丛 斌"
+  },
+  {
+   "page": 3,
+   "marker_line": 50,
+   "content_start_line": 51,
+   "content_end_line": 103,
+   "chars": 597,
+   "headings": [
+    "图书在版编目(CIP)数据",
+    "法医病理学"
+   ],
+   "first_text": "法医病理学/丛斌主编. —5版. —北京：人民卫生出版社，2016"
+  },
+  {
+   "page": 4,
+   "marker_line": 105,
+   "content_start_line": 106,
+   "content_end_line": 114,
+   "chars": 551,
+   "headings": [
+    "全国高等医学院校法医学专业第五轮规划教材修订说明"
+   ],
+   "first_text": "20世纪80年代，我国在医学院校中设置了法医学专业，并于1988年首次编写了成套的法医学专业卫生"
+  },
+  {
+   "page": 5,
+   "marker_line": 116,
+   "content_start_line": 117,
+   "content_end_line": 122,
+   "chars": 9297,
+   "headings": [
+    "第5轮法医学专业教材目录"
+   ],
+   "first_text": "1. 法医学概论第5版主编丁梅2. 法医病理学第5版主编丛斌副主编官大威王振原高彩荣刘敏3. 法"
+  },
+  {
+   "page": 6,
+   "marker_line": 124,
+   "content_start_line": 125,
+   "content_end_line": 151,
+   "chars": 129,
+   "headings": [
+    "全国高等学校法医学专业第五轮",
+    "规划教材编审委员会",
+    "顾 问",
+    "委员"
+   ],
+   "first_text": "石鹏建 陈贤义"
+  },
+  {
+   "page": 7,
+   "marker_line": 153,
+   "content_start_line": 154,
+   "content_end_line": 163,
+   "chars": 564,
+   "headings": [
+    "主编简介"
+   ],
+   "first_text": "丛斌，中国工程院院士，博士，教授，主任法医师，博士生导师。全国人大常委、法律委员会副主任委员，九"
+  },
+  {
+   "page": 8,
+   "marker_line": 165,
+   "content_start_line": 166,
+   "content_end_line": 182,
+   "chars": 814,
+   "headings": [
+    "副主编简介"
+   ],
+   "first_text": "官大威，医学博士，教授，博士生导师，现任中国医科大学法医学院院长，兼任《中国法医学杂志》副主编兼"
+  },
+  {
+   "page": 9,
+   "marker_line": 184,
+   "content_start_line": 185,
+   "content_end_line": 201,
+   "chars": 747,
+   "headings": [
+    "副主编简介"
+   ],
+   "first_text": "高彩荣，教授，医学博士，博士生导师。现任山西医科大学法医学院法医病理学教研室主任，中国法医学教育"
+  },
+  {
+   "page": 10,
+   "marker_line": 203,
+   "content_start_line": 204,
+   "content_end_line": 220,
+   "chars": 993,
+   "headings": [
+    "前言"
+   ],
+   "first_text": "《法医病理学》全国统编教材分别于1989年、1995年、2004年、2009年先后4次出版。第1"
+  },
+  {
+   "page": 11,
+   "marker_line": 222,
+   "content_start_line": 223,
+   "content_end_line": 260,
+   "chars": 483,
+   "headings": [
+    "目录"
+   ],
+   "first_text": "第一章 绪论"
+  },
+  {
+   "page": 12,
+   "marker_line": 262,
+   "content_start_line": 263,
+   "content_end_line": 305,
+   "chars": 827,
+   "headings": [
+    "第三章 死后变化 ..... 37"
+   ],
+   "first_text": "四、脑死亡的脑形态学改变 ..... 25"
+  },
+  {
+   "page": 13,
+   "marker_line": 307,
+   "content_start_line": 308,
+   "content_end_line": 348,
+   "chars": 871,
+   "headings": [
+    "第四章 死亡时间推断 …… 66"
+   ],
+   "first_text": "三、其他自然环境因素对尸体的毁坏 …… 60"
+  },
+  {
+   "page": 14,
+   "marker_line": 350,
+   "content_start_line": 351,
+   "content_end_line": 393,
+   "chars": 572,
+   "headings": [
+    "第六章 钝器损伤……98"
+   ],
+   "first_text": "第六章 钝器损伤……98"
+  },
+  {
+   "page": 15,
+   "marker_line": 395,
+   "content_start_line": 396,
+   "content_end_line": 439,
+   "chars": 714,
+   "headings": [
+    "第八章 火器损伤……125"
+   ],
+   "first_text": "第八章 火器损伤……125"
+  },
+  {
+   "page": 16,
+   "marker_line": 441,
+   "content_start_line": 442,
+   "content_end_line": 485,
+   "chars": 693,
+   "headings": [
+    "第十一章 机械性损伤的法医学鉴定 217"
+   ],
+   "first_text": "第三节 航空事故损伤 210"
+  },
+  {
+   "page": 17,
+   "marker_line": 487,
+   "content_start_line": 488,
+   "content_end_line": 531,
+   "chars": 734,
+   "headings": [
+    "第十三章 机械性窒息……271"
+   ],
+   "first_text": "第六节 创伤后心功能不全……262"
+  },
+  {
+   "page": 18,
+   "marker_line": 533,
+   "content_start_line": 534,
+   "content_end_line": 575,
+   "chars": 928,
+   "headings": [
+    "第十四章 高温与低温损伤 ..... 316"
+   ],
+   "first_text": "四、扼死的法医学鉴定 ..... 294"
+  },
+  {
+   "page": 19,
+   "marker_line": 577,
+   "content_start_line": 578,
+   "content_end_line": 620,
+   "chars": 692,
+   "headings": [
+    "第十五章 电流损伤及其他物理因素损伤……333"
+   ],
+   "first_text": "第二节 中暑死……325"
+  },
+  {
+   "page": 20,
+   "marker_line": 622,
+   "content_start_line": 623,
+   "content_end_line": 666,
+   "chars": 867,
+   "headings": [
+    "第十七章 猝死 ..... 374"
+   ],
+   "first_text": "二、新生儿存活时间的确定 ..... 369"
+  },
+  {
+   "page": 21,
+   "marker_line": 668,
+   "content_start_line": 669,
+   "content_end_line": 713,
+   "chars": 771,
+   "headings": [
+    "第十八章 医疗纠纷 419"
+   ],
+   "first_text": "一、低血糖症 411"
+  },
+  {
+   "page": 22,
+   "marker_line": 715,
+   "content_start_line": 716,
+   "content_end_line": 732,
+   "chars": 310,
+   "headings": [],
+   "first_text": "七、法医病理学选择性检查 451"
+  },
+  {
+   "page": 23,
+   "marker_line": 734,
+   "content_start_line": 735,
+   "content_end_line": 759,
+   "chars": 1008,
+   "headings": [
+    "第一章 绪论",
+    "学习目标",
+    "第一节 法医病理学的研究内容",
+    "一、 法医病理学的研究内容及科研模式"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 24,
+   "marker_line": 761,
+   "content_start_line": 762,
+   "content_end_line": 786,
+   "chars": 1665,
+   "headings": [
+    "（二） 法医转化医学科研模式",
+    "知识链接",
+    "转化医学",
+    "二、 法医病理学尸体检验及其相关法律制度"
+   ],
+   "first_text": "⑧危害公共安全的烈性传染病的死亡；⑦吸毒死亡；⑧实施人工流产或非法堕胎的死亡；⑨其他可能涉及法律"
+  },
+  {
+   "page": 25,
+   "marker_line": 788,
+   "content_start_line": 789,
+   "content_end_line": 807,
+   "chars": 1838,
+   "headings": [],
+   "first_text": "死亡是否涉及法律问题。法医病理学尸体检验需要解决的具体问题如下。"
+  },
+  {
+   "page": 26,
+   "marker_line": 809,
+   "content_start_line": 810,
+   "content_end_line": 826,
+   "chars": 1787,
+   "headings": [
+    "（二） 法医病理学尸体检验的相关法律制度"
+   ],
+   "first_text": "决的是，查明死者的姓名、年龄、性别和种族，进而了解其死前行踪及其社会关系。根据尸体的身长、性别、"
+  },
+  {
+   "page": 27,
+   "marker_line": 828,
+   "content_start_line": 829,
+   "content_end_line": 847,
+   "chars": 1604,
+   "headings": [
+    "第二节 法医病理学发展史",
+    "一、 古代法医病理学",
+    "（一） 中国古代法医病理学"
+   ],
+   "first_text": "公布的数字估算，一个50万人口的城市，每年法医尸体解剖数达500~800例，100万人口的城市约"
+  },
+  {
+   "page": 28,
+   "marker_line": 849,
+   "content_start_line": 850,
+   "content_end_line": 870,
+   "chars": 1949,
+   "headings": [
+    "（二） 国外法医病理学",
+    "二、 近现代法医病理学",
+    "（一） 近代人体解剖的发展对医学和法医学发展的贡献"
+   ],
+   "first_text": "位有致命之伤为“要害致命”，可据之得出检验结论，清代还颁布了与“检尸法式”相当的检尸文件“尸格”"
+  },
+  {
+   "page": 29,
+   "marker_line": 872,
+   "content_start_line": 873,
+   "content_end_line": 891,
+   "chars": 1871,
+   "headings": [
+    "（二） 组织病理学发展推进了法医病理学的发展"
+   ],
+   "first_text": "1772年，法国的法医学家报告了颅内的对冲性损伤。1814—1815年，巴黎的法医学家M.P.O"
+  },
+  {
+   "page": 30,
+   "marker_line": 893,
+   "content_start_line": 894,
+   "content_end_line": 924,
+   "chars": 1393,
+   "headings": [
+    "第三节 法医病理学鉴定及档案、标本管理",
+    "一、 现场勘查记录",
+    "（一） 案情调查",
+    "（二） 现场勘查"
+   ],
+   "first_text": "在分子水平开展病理学研究的新途径之一。基因芯片可直接检测和鉴定基因缺陷，用于诊断基因缺陷引起的遗"
+  },
+  {
+   "page": 31,
+   "marker_line": 926,
+   "content_start_line": 927,
+   "content_end_line": 953,
+   "chars": 1508,
+   "headings": [
+    "二、 尸体检验记录",
+    "三、 法医病理学检验鉴定注意事项",
+    "（一） 系统全面尸体剖验",
+    "（二） 详尽肉眼观察"
+   ],
+   "first_text": "纽扣、腰带、鞋带等观察其是否完好和系着状态。如衣着有破损，应鉴别其新旧，新的破损还应查明其与尸体"
+  },
+  {
+   "page": 32,
+   "marker_line": 955,
+   "content_start_line": 956,
+   "content_end_line": 984,
+   "chars": 1552,
+   "headings": [
+    "（五） 剖验记录要翔实",
+    "（六） 拍照要清晰",
+    "（七） 审慎采用辅助检验结果",
+    "（八） 鉴定意见科学、客观、求是"
+   ],
+   "first_text": "的不同要求提取。例如，病理组织学检材（组织块）的提取必须建立在肉眼观察的基础上，如果肉眼观察没有"
+  },
+  {
+   "page": 33,
+   "marker_line": 986,
+   "content_start_line": 987,
+   "content_end_line": 1013,
+   "chars": 1572,
+   "headings": [
+    "五、 法医病理学档案及标本管理",
+    "（一） 档案管理",
+    "（二） 标本管理"
+   ],
+   "first_text": "3. 基本情况 写明委托人、委托鉴定事项、受理日期、鉴定材料、鉴定日期、鉴定地点、在场人员、被鉴"
+  },
+  {
+   "page": 34,
+   "marker_line": 1015,
+   "content_start_line": 1016,
+   "content_end_line": 1046,
+   "chars": 1418,
+   "headings": [
+    "第四节 法医病理学工作者的培训、职业要求、工作条件和保护",
+    "一、 法医病理学工作者的培训",
+    "（一） 国外法医病理学工作者的培训",
+    "（二） 我国法医病理学专业人员培训"
+   ],
+   "first_text": "我国1979年9月修订发布《解剖尸体规则》第7条规定：“凡病理解剖或法医解剖的尸体，可以留取部分"
+  },
+  {
+   "page": 35,
+   "marker_line": 1048,
+   "content_start_line": 1049,
+   "content_end_line": 1069,
+   "chars": 1618,
+   "headings": [
+    "（二） 树立良好的职业道德",
+    "（三） 培养科学思维方法",
+    "三、 法医病理学工作者必要的工作条件与保护",
+    "（一） 法医病理学工作者必要的工作条件"
+   ],
+   "first_text": "等都要妥善保存，尸体解剖时取得的内脏器官组织要及时用足量的固定液固定。需送其他单位复查或咨询时，"
+  },
+  {
+   "page": 36,
+   "marker_line": 1071,
+   "content_start_line": 1072,
+   "content_end_line": 1090,
+   "chars": 1666,
+   "headings": [
+    "第五节 法医病理学鉴定人出庭作证注意事项"
+   ],
+   "first_text": "（1）接触腐败的尸体：尸体腐败后会产生硫化氢，这是一种神经毒，接触上呼吸道黏膜或眼结膜后与组织细"
+  },
+  {
+   "page": 37,
+   "marker_line": 1092,
+   "content_start_line": 1093,
+   "content_end_line": 1129,
+   "chars": 1346,
+   "headings": [
+    "一、 出庭作证的主要法律依据",
+    "（一） 《刑事诉讼法》",
+    "（二） 《民事诉讼法》",
+    "（三） 《全国人大常委会关于司法鉴定管理问题的决定》"
+   ],
+   "first_text": "本案无关或涉及不宜公开的国家机密和个人隐私等问题的提问情形时，鉴定人有权要求并经审判长准许而拒绝"
+  },
+  {
+   "page": 38,
+   "marker_line": 1131,
+   "content_start_line": 1132,
+   "content_end_line": 1168,
+   "chars": 1451,
+   "headings": [
+    "（四） 法庭核对鉴定人身份及资格",
+    "（五） 鉴定人的权利义务告知",
+    "（六） 鉴定人庭前保证",
+    "（七） 询问鉴定人"
+   ],
+   "first_text": "称为证据开示，也称为证据交换，是指在庭审前诉讼双方获取或了解对方的信息和证据的程序，一般由法官主"
+  },
+  {
+   "page": 39,
+   "marker_line": 1170,
+   "content_start_line": 1171,
+   "content_end_line": 1195,
+   "chars": 1473,
+   "headings": [
+    "知识拓展",
+    "专家辅助人制度",
+    "（二） 鉴定人出庭作证的工作基础"
+   ],
+   "first_text": "4. 形成补充鉴定书或意见书 如果发现自己原来的鉴定中存在某些不足之处，一定要进行补充完善，形成"
+  },
+  {
+   "page": 40,
+   "marker_line": 1197,
+   "content_start_line": 1198,
+   "content_end_line": 1234,
+   "chars": 1493,
+   "headings": [
+    "（三） 法庭上向鉴定人提出的常见质证意见",
+    "（四） 鉴定人出庭作证的言行举止",
+    "本章小结"
+   ],
+   "first_text": "2. 树立接受审查意识 鉴定人从受理案件起，在思想上就应当树立“接受法庭审查”的意识，以此要求自"
+  },
+  {
+   "page": 41,
+   "marker_line": 1236,
+   "content_start_line": 1237,
+   "content_end_line": 1273,
+   "chars": 506,
+   "headings": [
+    "关键术语",
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "实的病理学基础。还应了解和掌握其他医学学科的知识，解释和论证案件中死者的死亡过程和机制。在实际鉴"
+  },
+  {
+   "page": 42,
+   "marker_line": 1275,
+   "content_start_line": 1276,
+   "content_end_line": 1294,
+   "chars": 1086,
+   "headings": [
+    "第二章 死亡",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 43,
+   "marker_line": 1296,
+   "content_start_line": 1297,
+   "content_end_line": 1327,
+   "chars": 1378,
+   "headings": [
+    "第一节 生命与死亡的基本理论",
+    "一、 生命的本质、生命器官与生命体征",
+    "（一） 生命的本质",
+    "（二） 人体的生命器官和生命活动"
+   ],
+   "first_text": "人体是生与死的矛盾统一体，生是偶然性，死是必然性。没有生命的诞生就没有死亡，而没有死亡也就无所谓"
+  },
+  {
+   "page": 44,
+   "marker_line": 1329,
+   "content_start_line": 1330,
+   "content_end_line": 1364,
+   "chars": 1453,
+   "headings": [
+    "（三） 人体死亡",
+    "第二节 死亡的分类及诊断标准",
+    "一、 死亡的分类",
+    "（一） 自然死亡"
+   ],
+   "first_text": "1. 累积性衰老是一个漫长的过程，是一些轻度或微量变化长期逐步累积的结果，而并非一朝一夕所致。"
+  },
+  {
+   "page": 45,
+   "marker_line": 1366,
+   "content_start_line": 1367,
+   "content_end_line": 1393,
+   "chars": 1495,
+   "headings": [
+    "（二） 非自然死亡",
+    "二、 死亡的诊断标准",
+    "（一） 心性死亡",
+    "（二） 肺性死亡"
+   ],
+   "first_text": "称为病死。大多数病死者在死亡前接受过一定的临床检查、诊断、治疗和预后估计，死亡经医生证明，一般不"
+  },
+  {
+   "page": 46,
+   "marker_line": 1395,
+   "content_start_line": 1396,
+   "content_end_line": 1418,
+   "chars": 1427,
+   "headings": [
+    "（三） 脑死亡",
+    "第三节 脑 死 亡",
+    "一、 脑死亡的定义及分类",
+    "二、 脑死亡的临床意义"
+   ],
+   "first_text": "1968年，美国哈佛大学医学院特设委员会对死亡的定义和标准提出了新观点，把死亡规定为不可逆转的昏"
+  },
+  {
+   "page": 47,
+   "marker_line": 1420,
+   "content_start_line": 1421,
+   "content_end_line": 1461,
+   "chars": 1230,
+   "headings": [
+    "三、 脑死亡的诊断标准",
+    "四、 脑死亡的脑形态学改变",
+    "知识链接",
+    "国外脑死亡的诊断标准"
+   ],
+   "first_text": "2008年5月，世界卫生组织执委会第123届会议讨论了人体细胞组织和器官移植问题，形成了《世界卫"
+  },
+  {
+   "page": 48,
+   "marker_line": 1463,
+   "content_start_line": 1464,
+   "content_end_line": 1506,
+   "chars": 1083,
+   "headings": [
+    "英联邦皇家学院标准（1976年）",
+    "五、 脑死亡与持续性植物状态",
+    "第四节 死亡的发生经过与假死",
+    "一、 死亡发生的一般经过"
+   ],
+   "first_text": "1. 符合下列情况者，应考虑诊断脑死亡"
+  },
+  {
+   "page": 49,
+   "marker_line": 1508,
+   "content_start_line": 1509,
+   "content_end_line": 1539,
+   "chars": 1557,
+   "headings": [
+    "（二） 临床死亡期",
+    "（三） 生物学死亡期",
+    "二、 假死",
+    "（一） 假死的原因"
+   ],
+   "first_text": "谵妄、视觉消失，常不能辨认亲友或看不见人。听力可维持较久，听到呼唤声可出现眨眼和嘴唇微启反应，可"
+  },
+  {
+   "page": 50,
+   "marker_line": 1541,
+   "content_start_line": 1542,
+   "content_end_line": 1578,
+   "chars": 1308,
+   "headings": [
+    "（二） 假死的诊断与鉴别诊断",
+    "第五节 死因分析",
+    "一、 法医学死亡原因分析",
+    "知识拓展"
+   ],
+   "first_text": "温包括人工降温、低温治疗、低温麻醉以及身体寒冷、冷冻；严重晕厥、电休克、脑震荡、脑出血、癫痫发作"
+  },
+  {
+   "page": 51,
+   "marker_line": 1580,
+   "content_start_line": 1581,
+   "content_end_line": 1615,
+   "chars": 1548,
+   "headings": [
+    "（一） 根本死因",
+    "（二） 直接死因",
+    "（三） 辅助死因",
+    "（四） 死亡诱因"
+   ],
+   "first_text": "根本死因（underlying or primary cause of death）或称为原发性"
+  },
+  {
+   "page": 52,
+   "marker_line": 1617,
+   "content_start_line": 1618,
+   "content_end_line": 1660,
+   "chars": 1574,
+   "headings": [
+    "（一） 即时死亡及其常见机制",
+    "（二） 急性死亡及其常见机制",
+    "（三） 亚急性死亡及其常见机制"
+   ],
+   "first_text": "死亡速度的快慢与死因及死亡机制有关。死亡机制（mechanism of death）是指由损伤或"
+  },
+  {
+   "page": 53,
+   "marker_line": 1662,
+   "content_start_line": 1663,
+   "content_end_line": 1693,
+   "chars": 1608,
+   "headings": [
+    "（四） 慢性死亡及其常见机制",
+    "（五） 应激性死亡"
+   ],
+   "first_text": "慢性死亡（chronic death）指损伤或疾病发生3周以后发生的死亡，有的可能在几个月、几年"
+  },
+  {
+   "page": 54,
+   "marker_line": 1695,
+   "content_start_line": 1696,
+   "content_end_line": 1722,
+   "chars": 1657,
+   "headings": [
+    "三、 死亡方式"
+   ],
+   "first_text": "暴力性死亡如何得以实现，称为死亡方式（manner of death）。死亡方式的鉴定是法医病理"
+  },
+  {
+   "page": 55,
+   "marker_line": 1724,
+   "content_start_line": 1725,
+   "content_end_line": 1751,
+   "chars": 1584,
+   "headings": [
+    "四、 死因分析的注意事项",
+    "（一） 全面系统的尸体剖验的重要性",
+    "（二） 死因分析方法"
+   ],
+   "first_text": "伤及下肢大血管引起失血休克死亡，检察官认为加害人无主观故意，是无意杀人，因为伤的是肢体而非重要器"
+  },
+  {
+   "page": 56,
+   "marker_line": 1753,
+   "content_start_line": 1754,
+   "content_end_line": 1772,
+   "chars": 1563,
+   "headings": [
+    "（三） 正确区分死因与死亡机制",
+    "第六节 死亡及尸体的管理制度",
+    "一、 死亡确认"
+   ],
+   "first_text": "像临床医生在体检前采集病史一样，从而在头脑中形成有关死因和死亡方式的几种可能或假设，使法医尸检能"
+  },
+  {
+   "page": 57,
+   "marker_line": 1774,
+   "content_start_line": 1775,
+   "content_end_line": 1809,
+   "chars": 1373,
+   "headings": [
+    "二、 尸体解剖",
+    "三、 尸体管理",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "否属于正常死亡的，由公安部门出具死亡证明。公安机关一般由当地派出所民警到场了解情况后即填写，不一"
+  },
+  {
+   "page": 58,
+   "marker_line": 1811,
+   "content_start_line": 1812,
+   "content_end_line": 1836,
+   "chars": 244,
+   "headings": [
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "假死（apparent death）"
+  },
+  {
+   "page": 59,
+   "marker_line": 1838,
+   "content_start_line": 1839,
+   "content_end_line": 1875,
+   "chars": 889,
+   "headings": [
+    "第三章 死后变化",
+    "学习目标",
+    "章前案例",
+    "一、 简要案情"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 60,
+   "marker_line": 1877,
+   "content_start_line": 1878,
+   "content_end_line": 1906,
+   "chars": 1334,
+   "headings": [
+    "第一节 死后变化的影响因素、分类及法医学意义",
+    "一、 死后变化的影响因素",
+    "（一） 外界环境因素",
+    "（二） 尸体本身的内在因素"
+   ],
+   "first_text": "由此可见，某种(些)死后变化可能成为发现案件疑点的线索或突破口，对查明死因和死亡方式等相关问题有"
+  },
+  {
+   "page": 61,
+   "marker_line": 1908,
+   "content_start_line": 1909,
+   "content_end_line": 1957,
+   "chars": 1327,
+   "headings": [
+    "（三） 其他因素",
+    "二、 死后变化的分类",
+    "（一） 按死后经过时间分类",
+    "（二） 按死后变化发生的部位分类"
+   ],
+   "first_text": "1. 尸体被冷藏或冷冻 尸体被冷藏后其死后变化的发生、发展都较慢，被冷冻者更慢，尤其对尸斑的颜色"
+  },
+  {
+   "page": 62,
+   "marker_line": 1959,
+   "content_start_line": 1960,
+   "content_end_line": 2002,
+   "chars": 1318,
+   "headings": [
+    "第二节 早期死后变化",
+    "一、 超生反应",
+    "3. 法医学意义"
+   ],
+   "first_text": "的姿态，对分析是自杀、他杀具有重要意义。"
+  },
+  {
+   "page": 63,
+   "marker_line": 2004,
+   "content_start_line": 2005,
+   "content_end_line": 2049,
+   "chars": 1365,
+   "headings": [
+    "二、 肌肉松弛",
+    "三、 皮革样化",
+    "2. 常见部位",
+    "3. 法医学意义"
+   ],
+   "first_text": "（2）各器官组织超生反应持续的时间有一定的差异性，据此有助于推测死亡时间。"
+  },
+  {
+   "page": 64,
+   "marker_line": 2051,
+   "content_start_line": 2052,
+   "content_end_line": 2080,
+   "chars": 1546,
+   "headings": [
+    "五、 尸冷",
+    "六、 尸斑"
+   ],
+   "first_text": "加，角膜开始混浊，并随水分的增多而加重，直至完全不透明。此外，亦与角膜的pH、离子含量和蛋白质的"
+  },
+  {
+   "page": 65,
+   "marker_line": 2082,
+   "content_start_line": 2083,
+   "content_end_line": 2105,
+   "chars": 1525,
+   "headings": [],
+   "first_text": "壁和周围组织扩散和浸润的结果。Adamo等认为除血红蛋白的扩散和浸润外，还因血浆逸出血管后血液浓"
+  },
+  {
+   "page": 66,
+   "marker_line": 2107,
+   "content_start_line": 2108,
+   "content_end_line": 2128,
+   "chars": 3356,
+   "headings": [
+    "6. 影响尸斑的因素"
+   ],
+   "first_text": "肢的低下部位未受压处。悬垂或直立位（如缢死尸体）时，尸斑见于腹、腰部裤带的上缘区、双上肢的腕关节"
+  },
+  {
+   "page": 67,
+   "marker_line": 2130,
+   "content_start_line": 2131,
+   "content_end_line": 2181,
+   "chars": 1410,
+   "headings": [
+    "七、 内部器官血液坠积",
+    "2. 各器官的血液坠积",
+    "八、 尸僵"
+   ],
+   "first_text": "8. 法医学意义 在各种早期死后变化中，以尸斑的法医学意义最为重要。"
+  },
+  {
+   "page": 68,
+   "marker_line": 2183,
+   "content_start_line": 2184,
+   "content_end_line": 2214,
+   "chars": 1471,
+   "headings": [
+    "6. 影响尸僵的因素",
+    "7. 法医学意义",
+    "九、 尸体痉挛"
+   ],
+   "first_text": "部心肌开始出现尸僵，7～8小时累及全心，持续1天左右。发生尸僵的心脏变硬、体积缩小，心血被挤出，"
+  },
+  {
+   "page": 69,
+   "marker_line": 2216,
+   "content_start_line": 2217,
+   "content_end_line": 2237,
+   "chars": 1368,
+   "headings": [
+    "十、 自溶和自家消化"
+   ],
+   "first_text": "溺死者右手紧抓一束麻绳"
+  },
+  {
+   "page": 70,
+   "marker_line": 2239,
+   "content_start_line": 2240,
+   "content_end_line": 2266,
+   "chars": 1702,
+   "headings": [],
+   "first_text": "浆染成污紫红色，核溶解、消失（见文末彩图3-3）。进一步发展后，胰腺的组织结构不能辨认。"
+  },
+  {
+   "page": 71,
+   "marker_line": 2268,
+   "content_start_line": 2269,
+   "content_end_line": 2295,
+   "chars": 1438,
+   "headings": [
+    "6. 影响自溶的因素",
+    "第三节 晚期死后变化",
+    "一、 毁坏型晚期死后变化"
+   ],
+   "first_text": "胃的自家消化多见于胃体部的胃黏膜，其程度不一、大小不等；表现为黏膜膨胀、松软、皱襞消失，颜色污垢"
+  },
+  {
+   "page": 72,
+   "marker_line": 2297,
+   "content_start_line": 2298,
+   "content_end_line": 2324,
+   "chars": 1556,
+   "headings": [
+    "（一） 腐败"
+   ],
+   "first_text": "1. 定义 蛋白质因腐败细菌的作用而逐渐分解和消失的过程称为腐败（putrefaction）。实"
+  },
+  {
+   "page": 73,
+   "marker_line": 2326,
+   "content_start_line": 2327,
+   "content_end_line": 2347,
+   "chars": 1531,
+   "headings": [
+    "案例3-1",
+    "“棺内分娩”"
+   ],
+   "first_text": "（6）泡沫器官：因腐败气体使尸体发生腐败的器官形成大小不等的海绵样空泡，称为泡沫器官（foami"
+  },
+  {
+   "page": 74,
+   "marker_line": 2349,
+   "content_start_line": 2350,
+   "content_end_line": 2390,
+   "chars": 1452,
+   "headings": [
+    "6. 法医学意义",
+    "（二） 霉尸",
+    "3. 法医学意义",
+    "（三） 白骨化"
+   ],
+   "first_text": "（1）外界环境：主要与温度、湿度和空气流通等有关。腐败细菌生长繁殖的适宜温度是20～35℃。此时"
+  },
+  {
+   "page": 75,
+   "marker_line": 2392,
+   "content_start_line": 2393,
+   "content_end_line": 2427,
+   "chars": 1438,
+   "headings": [
+    "二、 保存型尸体",
+    "（一） 干尸（木乃伊）",
+    "4. 法医学意义",
+    "（二） 尸蜡"
+   ],
+   "first_text": "（3）死后白骨化时间不长的骨髓可用于硅藻检查。"
+  },
+  {
+   "page": 76,
+   "marker_line": 2429,
+   "content_start_line": 2430,
+   "content_end_line": 2476,
+   "chars": 1223,
+   "headings": [
+    "4. 法医学意义",
+    "（三） 泥炭鞣尸",
+    "（四） 特殊型古尸",
+    "（五） 浸软"
+   ],
+   "first_text": "3. 尸蜡的尸体征象 尸蜡可大体保持尸体原形。常见于面部、臀部、女性乳房及四肢等处。一般呈灰白色"
+  },
+  {
+   "page": 77,
+   "marker_line": 2478,
+   "content_start_line": 2479,
+   "content_end_line": 2509,
+   "chars": 1423,
+   "headings": [
+    "知识拓展",
+    "1. 湖南长沙马王堆古尸",
+    "2. 湖北江陵古尸",
+    "3. 法医学意义"
+   ],
+   "first_text": "第三度浸软：浸软到达深部组织，呈血性胎儿外观；真皮呈暗红褐色，胸、腹腔含血性浆液，内部器官膨胀、"
+  },
+  {
+   "page": 78,
+   "marker_line": 2511,
+   "content_start_line": 2512,
+   "content_end_line": 2530,
+   "chars": 1782,
+   "headings": [
+    "（二） DNA及RNA降解",
+    "（三） 其他死后化学变化"
+   ],
+   "first_text": "间规律发生降解。例如热休克蛋白和肌钙蛋白I（TnI）。Preuss J报道，检测热休克蛋白70（"
+  },
+  {
+   "page": 79,
+   "marker_line": 2532,
+   "content_start_line": 2533,
+   "content_end_line": 2561,
+   "chars": 1615,
+   "headings": [
+    "二、 影响死后化学变化和分子变化的因素",
+    "（一） 环境因素及个体差异"
+   ],
+   "first_text": "（2）乳酸、尿酸、肌酐、尿素氮、非蛋白氮、氨基酸氮和次黄嘌呤等，随时间变化也有逐渐降解的趋势。"
+  },
+  {
+   "page": 80,
+   "marker_line": 2563,
+   "content_start_line": 2564,
+   "content_end_line": 2590,
+   "chars": 1620,
+   "headings": [
+    "（二） 提取样本时间",
+    "（三） 取材部位和方法",
+    "（四） 检测技术和方法",
+    "三、 法医学意义"
+   ],
+   "first_text": "由于死后化学变化和分子变化是随着死后经过时间而不断变化的，因此，同一个体在死后不同时间采取样本进"
+  },
+  {
+   "page": 81,
+   "marker_line": 2592,
+   "content_start_line": 2593,
+   "content_end_line": 2617,
+   "chars": 1283,
+   "headings": [
+    "第五节 动物、昆虫及其他环境因素对尸体的毁坏",
+    "一、 动物对尸体的毁坏"
+   ],
+   "first_text": "分子变化。除了检测血糖和胰岛素水平、离子通道疾病和基因突变等可推断生前所患疾病或损伤外，还有一些"
+  },
+  {
+   "page": 82,
+   "marker_line": 2619,
+   "content_start_line": 2620,
+   "content_end_line": 2646,
+   "chars": 1537,
+   "headings": [
+    "二、 昆虫对尸体的毁坏",
+    "三、 其他自然环境因素对尸体的毁坏"
+   ],
+   "first_text": "3. 豺狼 多群居于山区和丘陵，不仅可毁坏地面的尸体，还可对埋葬较浅的非棺葬尸体造成破坏。其损伤"
+  },
+  {
+   "page": 83,
+   "marker_line": 2648,
+   "content_start_line": 2649,
+   "content_end_line": 2681,
+   "chars": 1315,
+   "headings": [
+    "第六节 死后人为现象",
+    "一、 死后人为现象分类",
+    "二、 濒死期的人为现象",
+    "（一） 抢救过程中的人为现象"
+   ],
+   "first_text": "2. 铁路、公路等道路上的尸体 车道上的尸体易发生死后交通车辆所致的生前伤或（和）死后伤，如碾压"
+  },
+  {
+   "page": 84,
+   "marker_line": 2683,
+   "content_start_line": 2684,
+   "content_end_line": 2724,
+   "chars": 1314,
+   "headings": [
+    "（二） 变动尸体体位时的人为现象",
+    "三、 尸体停放、搬运和冷藏过程中的人为现象",
+    "（一） 尸体停放时的人为现象",
+    "（二） 尸体搬运时的人为现象"
+   ],
+   "first_text": "1. 胸外心脏按压 临床抢救过程中最常见的人为现象是在对患者进行胸外按压时，如用力较大可致肋骨或"
+  },
+  {
+   "page": 85,
+   "marker_line": 2726,
+   "content_start_line": 2727,
+   "content_end_line": 2769,
+   "chars": 1354,
+   "headings": [
+    "（一） 切开胸、腹壁时的人为现象",
+    "（二） 打开胸腔时的人为现象",
+    "（三） 检查颈部时的人为现象",
+    "（四） 取出颈、胸部器官时的人为现象"
+   ],
+   "first_text": "尸解直线切开胸、腹壁和打开腹腔时，由于用力或刀法不对，可致肝、胃、肠和膀胱和子宫等器官组织的划伤"
+  },
+  {
+   "page": 86,
+   "marker_line": 2771,
+   "content_start_line": 2772,
+   "content_end_line": 2810,
+   "chars": 1371,
+   "headings": [
+    "（三） 取材",
+    "六、 病理组织学制片过程中的人为现象",
+    "本章小结"
+   ],
+   "first_text": "组织收缩过甚，难以制成高质量的切片，且不易被观察、诊断。"
+  },
+  {
+   "page": 87,
+   "marker_line": 2812,
+   "content_start_line": 2813,
+   "content_end_line": 2871,
+   "chars": 1703,
+   "headings": [
+    "关键术语",
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "死后变化（postmortem changes）"
+  },
+  {
+   "page": 88,
+   "marker_line": 2873,
+   "content_start_line": 2874,
+   "content_end_line": 2894,
+   "chars": 1111,
+   "headings": [
+    "第四章 死亡时间推断",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 89,
+   "marker_line": 2896,
+   "content_start_line": 2897,
+   "content_end_line": 2919,
+   "chars": 1433,
+   "headings": [
+    "第一节 死后早期死亡时间的推断",
+    "一、 根据尸温推断早期死亡时间",
+    "（一） 尸温的测量",
+    "知识拓展"
+   ],
+   "first_text": "死亡时间推断历来是法医病理学研究的热点问题，中外法医学者提出了许多研究方法或学说，迄今为止，仍然"
+  },
+  {
+   "page": 90,
+   "marker_line": 2921,
+   "content_start_line": 2922,
+   "content_end_line": 2952,
+   "chars": 1366,
+   "headings": [
+    "（二） 死亡时的尸体温度",
+    "（三） 尸体冷却规律",
+    "（四） 根据尸温推断死亡时间的原则及方法"
+   ],
+   "first_text": "直肠温度在活体间有一定差异，不同个体直肠温度可波动在34.2～37.6℃，平均36.9℃。如上所"
+  },
+  {
+   "page": 91,
+   "marker_line": 2954,
+   "content_start_line": 2955,
+   "content_end_line": 2979,
+   "chars": 8836,
+   "headings": [
+    "案例4-1",
+    "二、 根据其他各种早期尸体现象综合推断早期死亡时间"
+   ],
+   "first_text": "以春秋季节为准，尸体颜面、手足等裸露部分有冷却感，为死后1～2小时或以上，着衣部分皮肤有冷却感，"
+  },
+  {
+   "page": 92,
+   "marker_line": 2981,
+   "content_start_line": 2982,
+   "content_end_line": 3002,
+   "chars": 4717,
+   "headings": [
+    "三、 根据超生反应推断早期死亡时间",
+    "（一） 根据机械刺激后肌肉兴奋性推断死亡时间",
+    "（二） 根据电刺激后肌肉兴奋性推断死亡时间"
+   ],
+   "first_text": "尸体现象TSD尸斑开始出现0.5~2小时出现，指压能褪色（按压者指甲变色为度）0.5~4小时开始"
+  },
+  {
+   "page": 93,
+   "marker_line": 3004,
+   "content_start_line": 3005,
+   "content_end_line": 3043,
+   "chars": 4059,
+   "headings": [
+    "（三） 根据虹膜对药物反应推断死亡时间",
+    "四、 根据离子浓度推断早期死亡时间",
+    "（一） 血液"
+   ],
+   "first_text": "激肌肉组织引起肌肉收缩，称为骨骼肌的直接兴奋性（direct electrical excita"
+  },
+  {
+   "page": 94,
+   "marker_line": 3045,
+   "content_start_line": 3046,
+   "content_end_line": 3080,
+   "chars": 2405,
+   "headings": [
+    "（二） 脑脊液",
+    "（三） 玻璃体液",
+    "五、 根据酶的测定推断早期死亡时间"
+   ],
+   "first_text": "用该方法推断死亡时间在1.5～4小时的绝对误差为 $ \\pm45 $分钟，死亡时间在4～20小时"
+  },
+  {
+   "page": 95,
+   "marker_line": 3082,
+   "content_start_line": 3083,
+   "content_end_line": 3101,
+   "chars": 1626,
+   "headings": [
+    "知识拓展",
+    "六、 根据 DNA、RNA 检测推断早期死亡时间"
+   ],
+   "first_text": "1. 肝酶活性的改变 取死后6、12、18、24、36、48小时鼠肝与人肝组织观察各种酶的活性变"
+  },
+  {
+   "page": 96,
+   "marker_line": 3103,
+   "content_start_line": 3104,
+   "content_end_line": 3128,
+   "chars": 1602,
+   "headings": [
+    "七、 根据胃、肠内容物消化程度推断早期死亡时间",
+    "八、 根据膀胱尿量推断早期死亡时间",
+    "九、 综合参数法推断早期死亡时间"
+   ],
+   "first_text": "中，DNA含量是恒定的。机体死亡后，由于自溶作用，细胞形态结构崩解，在脱氧核糖核酸酶的作用下，核"
+  },
+  {
+   "page": 97,
+   "marker_line": 3130,
+   "content_start_line": 3131,
+   "content_end_line": 3139,
+   "chars": 349,
+   "headings": [],
+   "first_text": "重的尸体身着3层衣服的情况下，从矫正参数表读出的矫正值为1.3，将原尸重 $ 70kg \\tim"
+  },
+  {
+   "page": 98,
+   "marker_line": 3141,
+   "content_start_line": 3142,
+   "content_end_line": 3150,
+   "chars": 1011,
+   "headings": [],
+   "first_text": "$ \\begin{array}{l}\\angle2=90^{\\circ} \\quad \\angl"
+  },
+  {
+   "page": 99,
+   "marker_line": 3152,
+   "content_start_line": 3153,
+   "content_end_line": 3165,
+   "chars": 4174,
+   "headings": [],
+   "first_text": "干衣着/被盖暴露在空气中矫正参数全湿衣着/被盖\\n尸体表面湿暴露在空气中暴露在水中0.35裸尸流"
+  },
+  {
+   "page": 100,
+   "marker_line": 3167,
+   "content_start_line": 3168,
+   "content_end_line": 3189,
+   "chars": 15307,
+   "headings": [
+    "第二节 死后晚期死亡时间推断",
+    "一、 根据尸体腐败程度推断死亡时间",
+    "（一） 根据各种晚期尸体现象推断死亡时间"
+   ],
+   "first_text": "干衣着/被盖暴露在空气中矫正参数全湿衣着/被盖\\n尸体表面湿暴露在空气中暴露在水中1～2层薄衣流"
+  },
+  {
+   "page": 101,
+   "marker_line": 3191,
+   "content_start_line": 3192,
+   "content_end_line": 3220,
+   "chars": 3294,
+   "headings": [
+    "（二） 根据尸体肌肉电导率推断死亡时间",
+    "（三） 利用尸体细菌群落演替推断死亡时间",
+    "二、 根据嗜尸昆虫数据推断死亡时间",
+    "（一） 尸体腐败阶段的划分及昆虫的演替"
+   ],
+   "first_text": "晚期尸体现象推断死亡时间腹右下部呈青绿色，皮肤出现轻度腐败静脉网2天左右尸表出现腐败气水泡2～3"
+  },
+  {
+   "page": 102,
+   "marker_line": 3222,
+   "content_start_line": 3223,
+   "content_end_line": 3253,
+   "chars": 1473,
+   "headings": [
+    "（二） 与尸体有关的重要昆虫的生物、生态学规律",
+    "知识链接"
+   ],
+   "first_text": "昆虫，如丽蝇及其相关种类包括丝光绿蝇、大头金蝇、红头丽蝇和反吐丽蝇等可在死后10分钟内到达尸体并"
+  },
+  {
+   "page": 103,
+   "marker_line": 3255,
+   "content_start_line": 3256,
+   "content_end_line": 3282,
+   "chars": 1612,
+   "headings": [
+    "（三） 昆虫标本采集、保存和种类鉴定",
+    "（四） 根据昆虫数据推断死亡时间的方法"
+   ],
+   "first_text": "将采集到的成虫分成两份，一份放入装有二甲苯和乙醇的毒瓶内毒死，然后转入75%乙醇瓶内保存；另一份"
+  },
+  {
+   "page": 104,
+   "marker_line": 3284,
+   "content_start_line": 3285,
+   "content_end_line": 3299,
+   "chars": 5322,
+   "headings": [
+    "三、 根据植物生长规律推断死亡时间"
+   ],
+   "first_text": "体长值，而后体长不再变化处于平台期，在临近化蛹前，幼虫体长会缩短至最大体长的约2/3。幼虫生长受"
+  },
+  {
+   "page": 105,
+   "marker_line": 3301,
+   "content_start_line": 3302,
+   "content_end_line": 3334,
+   "chars": 2203,
+   "headings": [
+    "四、 根据现场遗留物推断死亡时间",
+    "五、 白骨化尸体死亡时间推断"
+   ],
+   "first_text": "1. 尸体周围折断的植物 植物折断、拔起后用来遮盖隐蔽尸体，被拔或折断后的植物就会停止生长，停顿"
+  },
+  {
+   "page": 106,
+   "marker_line": 3336,
+   "content_start_line": 3337,
+   "content_end_line": 3381,
+   "chars": 1492,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "密切相关的因素主要是蛋白质 $ (X_{1}) $，其次是甘油三酯 $ (X_{2}) $。所得"
+  },
+  {
+   "page": 107,
+   "marker_line": 3383,
+   "content_start_line": 3384,
+   "content_end_line": 3400,
+   "chars": 772,
+   "headings": [
+    "参考文献"
+   ],
+   "first_text": "1. 赵子琴. 法医病理学. 第4版. 北京：人民卫生出版社，2009."
+  },
+  {
+   "page": 108,
+   "marker_line": 3402,
+   "content_start_line": 3403,
+   "content_end_line": 3425,
+   "chars": 818,
+   "headings": [
+    "第五章 机械性损伤概论",
+    "学习目标",
+    "章前案例",
+    "第一节 机械性损伤的形成机制、影响因素和分类"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 109,
+   "marker_line": 3427,
+   "content_start_line": 3428,
+   "content_end_line": 3466,
+   "chars": 1251,
+   "headings": [
+    "一、 机械性损伤的形成机制和影响因素",
+    "（一） 机械性损伤的形成方式",
+    "知识拓展",
+    "（二） 机械性损伤形成机制"
+   ],
+   "first_text": "1. 运动的物体作用于（打击）相对静止的人体 如用棍棒、砖石或斧锤打击人体的某个部位。此时物体是"
+  },
+  {
+   "page": 110,
+   "marker_line": 3468,
+   "content_start_line": 3469,
+   "content_end_line": 3487,
+   "chars": 1761,
+   "headings": [],
+   "first_text": "1. 作用力的大小 力的大小是由物体的能量转换决定的。物体损伤，无论是通过物体变形还是通过物体运"
+  },
+  {
+   "page": 111,
+   "marker_line": 3489,
+   "content_start_line": 3490,
+   "content_end_line": 3524,
+   "chars": 1332,
+   "headings": [
+    "二、 机械性损伤的分类",
+    "第二节 机械性损伤的基本形态",
+    "一、 擦伤",
+    "（一） 擦伤的形态"
+   ],
+   "first_text": "角化程度、不同的皮纹方向和不同的皮下组织结构。因此，在外力相同的情况下不同部位的皮肤形成的损伤也"
+  },
+  {
+   "page": 112,
+   "marker_line": 3526,
+   "content_start_line": 3527,
+   "content_end_line": 3567,
+   "chars": 1462,
+   "headings": [
+    "（二） 擦伤的法医学意义",
+    "（三） 擦伤的类型"
+   ],
+   "first_text": "薄，表面水分易于蒸发而变干燥，死后可迅速出现皮革样化。因此，常可真实地反映出某些致伤物的特殊痕迹"
+  },
+  {
+   "page": 113,
+   "marker_line": 3569,
+   "content_start_line": 3570,
+   "content_end_line": 3604,
+   "chars": 1222,
+   "headings": [
+    "二、 挫伤",
+    "（一） 挫伤的形态"
+   ],
+   "first_text": "车辆轮胎撞击在右腰部形成与轮胎花纹一致的撞痕"
+  },
+  {
+   "page": 114,
+   "marker_line": 3606,
+   "content_start_line": 3607,
+   "content_end_line": 3639,
+   "chars": 1085,
+   "headings": [
+    "（二） 挫伤的法医学意义",
+    "三、 创",
+    "（一） 创的组成"
+   ],
+   "first_text": "右小腿前内侧点片状皮内出血，由自行车轮胎撞擦所致"
+  },
+  {
+   "page": 115,
+   "marker_line": 3641,
+   "content_start_line": 3642,
+   "content_end_line": 3668,
+   "chars": 1330,
+   "headings": [
+    "（二） 创的类型"
+   ],
+   "first_text": "面称创壁；各创壁之间形成的潜在腔隙称创腔；创腔底部未断裂的组织称创底。一般除圆形创口（如枪弹创）"
+  },
+  {
+   "page": 116,
+   "marker_line": 3670,
+   "content_start_line": 3671,
+   "content_end_line": 3697,
+   "chars": 1436,
+   "headings": [
+    "四、 其他类型的损伤",
+    "（一） 骨、关节损伤",
+    "（二） 内脏器官破裂",
+    "（三） 肢体断离"
+   ],
+   "first_text": "1. 骨折（Fracture）骨组织解剖结构的连续性和完整性中断称骨折。骨折可发生于全身各部位骨"
+  },
+  {
+   "page": 117,
+   "marker_line": 3699,
+   "content_start_line": 3700,
+   "content_end_line": 3740,
+   "chars": 1396,
+   "headings": [
+    "二、 机械性损伤检查的内容和要求",
+    "三、 机械性损伤检查的基本步骤"
+   ],
+   "first_text": "免遗漏。每一损伤均应分别记录，形态一致的多个损伤可以分组描述。"
+  },
+  {
+   "page": 118,
+   "marker_line": 3742,
+   "content_start_line": 3743,
+   "content_end_line": 3793,
+   "chars": 1053,
+   "headings": [
+    "四、 机械性损伤法医学鉴定的任务",
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "检查时将两创缘皮肤向中心挤压，可见创口呈细条状裂开，显示出创角一钝一锐"
+  },
+  {
+   "page": 119,
+   "marker_line": 3795,
+   "content_start_line": 3796,
+   "content_end_line": 3816,
+   "chars": 271,
+   "headings": [
+    "参考文献"
+   ],
+   "first_text": "3. 挫伤有哪些法医学意义？"
+  },
+  {
+   "page": 120,
+   "marker_line": 3818,
+   "content_start_line": 3819,
+   "content_end_line": 3845,
+   "chars": 909,
+   "headings": [
+    "第六章 钝器损伤",
+    "学习目标",
+    "章前案例",
+    "第一节 棍 棒 伤"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 121,
+   "marker_line": 3847,
+   "content_start_line": 3848,
+   "content_end_line": 3878,
+   "chars": 1491,
+   "headings": [
+    "一、 圆柱形棍棒伤",
+    "二、 方柱形棍棒伤",
+    "三、 不规则形棍棒损伤"
+   ],
+   "first_text": "由于圆柱形棍棒表面是圆弧形，打击在人体上仅有部分接触，且各部位的压强也不同，因而形成的损伤有其特"
+  },
+  {
+   "page": 122,
+   "marker_line": 3880,
+   "content_start_line": 3881,
+   "content_end_line": 3907,
+   "chars": 1110,
+   "headings": [
+    "第二节 砖、石损伤",
+    "一、 砖头伤",
+    "二、 石头伤"
+   ],
+   "first_text": "砖头（brick）、石块（stone）打击造成的损伤统称砖石伤。砖、石类是常见的建筑材料，容易获"
+  },
+  {
+   "page": 123,
+   "marker_line": 3909,
+   "content_start_line": 3910,
+   "content_end_line": 3928,
+   "chars": 1513,
+   "headings": [
+    "第三节 斧锤损伤",
+    "一、 斧背伤"
+   ],
+   "first_text": "1. 山石伤山石表面凹凸不平，并有不规则的棱边和棱角，其大小和重量不等，硬度不同，故形成的损伤形"
+  },
+  {
+   "page": 124,
+   "marker_line": 3930,
+   "content_start_line": 3931,
+   "content_end_line": 3961,
+   "chars": 885,
+   "headings": [
+    "二、 锤击伤"
+   ],
+   "first_text": "斧背致左颞部颅骨形成孔状骨折，骨折区大于斧背面积"
+  },
+  {
+   "page": 125,
+   "marker_line": 3963,
+   "content_start_line": 3964,
+   "content_end_line": 3988,
+   "chars": 1111,
+   "headings": [
+    "知识拓展",
+    "钝器致伤物推断"
+   ],
+   "first_text": "见表皮剥脱、皮下出血。重力打击可形成圆形或类圆形凹陷骨折，甚至孔状骨折，可用几何学方法根据损伤大"
+  },
+  {
+   "page": 126,
+   "marker_line": 3990,
+   "content_start_line": 3991,
+   "content_end_line": 4013,
+   "chars": 1101,
+   "headings": [
+    "第四节 徒手伤",
+    "一、 手所致的损伤"
+   ],
+   "first_text": "形成与羊角末端形态近似的挫裂创；打击力大时，亦可形成形态近似的凹陷骨折或孔状骨折。鸭嘴状锤背打击"
+  },
+  {
+   "page": 127,
+   "marker_line": 4015,
+   "content_start_line": 4016,
+   "content_end_line": 4038,
+   "chars": 1459,
+   "headings": [
+    "知识链接",
+    "拳击伤",
+    "二、 足所致损伤"
+   ],
+   "first_text": "成眼部钝性损伤。有时较大的力量可造成头部剧烈旋转而引起颈椎错位、骨折、脑挫伤或蛛网膜下腔出血。有"
+  },
+  {
+   "page": 128,
+   "marker_line": 4040,
+   "content_start_line": 4041,
+   "content_end_line": 4065,
+   "chars": 1306,
+   "headings": [
+    "三、 肘、膝、头所致的损伤",
+    "案例6-1",
+    "四、 咬伤",
+    "第五节 高坠伤"
+   ],
+   "first_text": "1. 肘击伤 肘击伤多在受伤局部形成类圆形皮下出血，重者可致肋骨、颅骨骨折、内脏器官破裂或穿孔，"
+  },
+  {
+   "page": 129,
+   "marker_line": 4067,
+   "content_start_line": 4068,
+   "content_end_line": 4104,
+   "chars": 1400,
+   "headings": [
+    "一、 影响高坠损伤的因素",
+    "（一） 体重与高度",
+    "（二） 地面（物体）情况",
+    "（三） 接触方式和着地部位"
+   ],
+   "first_text": "杀后，伪装自杀或意外事故的案例报道。高坠伤的形态及损伤程度受坠落高度、体重、坠落过程中有无阻挡物"
+  },
+  {
+   "page": 130,
+   "marker_line": 4106,
+   "content_start_line": 4107,
+   "content_end_line": 4141,
+   "chars": 1422,
+   "headings": [
+    "三、 尸体检验",
+    "（一） 衣物检查",
+    "（二） 尸体外表检查",
+    "（三） 解剖所见"
+   ],
+   "first_text": "物的方法分析尸体上的损伤与地面形态有无矛盾，借以判断案情。有时，在尸体周围可找到坠落者的物品，如"
+  },
+  {
+   "page": 131,
+   "marker_line": 4143,
+   "content_start_line": 4144,
+   "content_end_line": 4176,
+   "chars": 1384,
+   "headings": [
+    "四、 高坠伤的特点",
+    "五、 实验室检验",
+    "六、 鉴定"
+   ],
+   "first_text": "高坠死亡者常发生心脏破裂与大血管断裂。心脏破裂常发生在左心室或左右心房间隔。主动脉断裂常发生在根"
+  },
+  {
+   "page": 132,
+   "marker_line": 4178,
+   "content_start_line": 4179,
+   "content_end_line": 4199,
+   "chars": 1499,
+   "headings": [
+    "第六节 挤压伤",
+    "一、 挤压伤的特点",
+    "二、 挤压综合征",
+    "三、 挤压伤的法医学鉴定"
+   ],
+   "first_text": "狭义的挤压伤（crush injury）是指人体肌肉丰满的部位受重物挤压一段时间后，筋膜间隔内的"
+  },
+  {
+   "page": 133,
+   "marker_line": 4201,
+   "content_start_line": 4202,
+   "content_end_line": 4240,
+   "chars": 1252,
+   "headings": [
+    "第七节 摔 跌 伤",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "典型刺创，这种损伤在搅拌机中无法形成，排除了意外事故死亡的可能。"
+  },
+  {
+   "page": 134,
+   "marker_line": 4242,
+   "content_start_line": 4243,
+   "content_end_line": 4263,
+   "chars": 259,
+   "headings": [
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "1. 棍棒伤的特征是什么？"
+  },
+  {
+   "page": 135,
+   "marker_line": 4265,
+   "content_start_line": 4266,
+   "content_end_line": 4286,
+   "chars": 1110,
+   "headings": [
+    "第七章 锐器损伤",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 136,
+   "marker_line": 4288,
+   "content_start_line": 4289,
+   "content_end_line": 4311,
+   "chars": 1016,
+   "headings": [
+    "知识链接",
+    "第一节 刺器及刺创",
+    "一、 刺器"
+   ],
+   "first_text": "璃片、金属片、磁片及木刺等。法医学上按使用方式不同，一般将锐器分为刺器、砍器、切器及剪器等基本类"
+  },
+  {
+   "page": 137,
+   "marker_line": 4313,
+   "content_start_line": 4314,
+   "content_end_line": 4368,
+   "chars": 1423,
+   "headings": [
+    "（一） 无刃刺器",
+    "（二） 有刃刺器",
+    "二、 刺创",
+    "（一） 概念"
+   ],
+   "first_text": "无刃刺器指仅有锋利尖端而无刃缘的致伤物，如缝衣针、铁钉、骨针及铁锥等。在法医实际工作中不多见。"
+  },
+  {
+   "page": 138,
+   "marker_line": 4370,
+   "content_start_line": 4371,
+   "content_end_line": 4407,
+   "chars": 1337,
+   "headings": [
+    "（三） 刺创的检验和鉴定",
+    "1. 刺创的检验"
+   ],
+   "first_text": "的变异刺入口，亦可出现钝圆的“丁”字形创口；有的创口则由于在同一部位多次刺入而造成（图7-4）。"
+  },
+  {
+   "page": 139,
+   "marker_line": 4409,
+   "content_start_line": 4410,
+   "content_end_line": 4440,
+   "chars": 1393,
+   "headings": [
+    "知识拓展",
+    "2. 刺创的法医学鉴定"
+   ],
+   "first_text": "与皮肤上刺创口对比。浆膜或器官包膜表面的刺入口对推测刺器的宽度和刃口锐利程度有较大帮助。"
+  },
+  {
+   "page": 140,
+   "marker_line": 4442,
+   "content_start_line": 4443,
+   "content_end_line": 4481,
+   "chars": 1298,
+   "headings": [
+    "第二节 切器及切创",
+    "一、 切器",
+    "二、 切创",
+    "（一） 概念"
+   ],
+   "first_text": "意外刺创致死者偶见，如针刺哑门穴过深，伤及延髓可导致死亡等。"
+  },
+  {
+   "page": 141,
+   "marker_line": 4483,
+   "content_start_line": 4484,
+   "content_end_line": 4520,
+   "chars": 2276,
+   "headings": [
+    "（四） 切创的法医学鉴定"
+   ],
+   "first_text": "因，在临死前故意将切器丢弃或隐藏在现场附近。小的切器也可能掉在尸体旁血泊中被清除掉。因此，不能仅"
+  },
+  {
+   "page": 142,
+   "marker_line": 4522,
+   "content_start_line": 4523,
+   "content_end_line": 4555,
+   "chars": 1120,
+   "headings": [
+    "第三节 砍器及砍创",
+    "一、 砍器",
+    "二、 砍创",
+    "（二） 砍创的形态特征"
+   ],
+   "first_text": "意外切创虽时有发生，但通常不需法医学鉴定。有的自伤（造作伤）者，为了个人的某种目的，在自己身上致"
+  },
+  {
+   "page": 143,
+   "marker_line": 4557,
+   "content_start_line": 4558,
+   "content_end_line": 4584,
+   "chars": 1488,
+   "headings": [
+    "（三） 砍创的法医学鉴定",
+    "案例7-1"
+   ],
+   "first_text": "伴有擦伤；如倾斜砍击，砍器体部常与创口一侧的创缘摩擦而形成较宽的擦伤，而另一侧创缘则可能向上翘起"
+  },
+  {
+   "page": 144,
+   "marker_line": 4586,
+   "content_start_line": 4587,
+   "content_end_line": 4623,
+   "chars": 1137,
+   "headings": [
+    "第四节 剪器及剪创",
+    "一、 剪创的形态特征"
+   ],
+   "first_text": "他杀（包括伤害）砍创较多见，以头面、胸、颈等部居多，且程度重，分布凌乱。被害人前臂和双手常见抵抗"
+  },
+  {
+   "page": 145,
+   "marker_line": 4625,
+   "content_start_line": 4626,
+   "content_end_line": 4674,
+   "chars": 1404,
+   "headings": [
+    "二、 剪创的法医学鉴定",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "⑤当夹剪时被剪处的皮肤出现皱褶，则一次夹剪，可形成几个大小不等的“V”字形创口。"
+  },
+  {
+   "page": 146,
+   "marker_line": 4676,
+   "content_start_line": 4677,
+   "content_end_line": 4707,
+   "chars": 667,
+   "headings": [
+    "思考题",
+    "参考文献",
+    "$ 3 \\times 3 \\times 1 \\times 3 \\times 3 \\times 3 $"
+   ],
+   "first_text": "1. 锐器创的共同特征有哪些？"
+  },
+  {
+   "page": 147,
+   "marker_line": 4709,
+   "content_start_line": 4710,
+   "content_end_line": 4728,
+   "chars": 1310,
+   "headings": [
+    "第八章 火器损伤",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 148,
+   "marker_line": 4730,
+   "content_start_line": 4731,
+   "content_end_line": 4763,
+   "chars": 1280,
+   "headings": [
+    "第一节 枪弹损伤概述",
+    "知识链接",
+    "一、 枪弹的类型、结构及发射原理和过程",
+    "（一） 枪械的类型"
+   ],
+   "first_text": "弹损伤和爆炸损伤杀伤力强，是影响社会治安的重要因素。法医病理学主要探讨人体上膛线枪管枪弹创和散弹"
+  },
+  {
+   "page": 149,
+   "marker_line": 4765,
+   "content_start_line": 4766,
+   "content_end_line": 4825,
+   "chars": 1476,
+   "headings": [
+    "（二） 枪械的构造",
+    "（三） 枪弹的种类和结构",
+    "1. 枪弹的种类"
+   ],
+   "first_text": "（5）自制枪：指民间私人制作或改制的枪械，无特定标准，但可以致人伤害。"
+  },
+  {
+   "page": 150,
+   "marker_line": 4827,
+   "content_start_line": 4828,
+   "content_end_line": 4880,
+   "chars": 1465,
+   "headings": [
+    "（四） 枪弹发射的原理和过程"
+   ],
+   "first_text": "（A）手枪的内部构造：1. 击锤；2. 击针；3. 弹膛；4. 套管；5. 枪管；6. 弹匣；7"
+  },
+  {
+   "page": 151,
+   "marker_line": 4882,
+   "content_start_line": 4883,
+   "content_end_line": 4920,
+   "chars": 1762,
+   "headings": [
+    "二、 枪弹的损伤机制",
+    "（一） 弹头直接撞击作用",
+    "（二） 瞬时空腔效应"
+   ],
+   "first_text": "之喷出，此时火药气流速度为1300m/s左右，大于子弹初速，推动弹头速度继续增加。弹头底面离开枪"
+  },
+  {
+   "page": 152,
+   "marker_line": 4922,
+   "content_start_line": 4923,
+   "content_end_line": 4941,
+   "chars": 1696,
+   "headings": [
+    "（三） 压力波的致伤作用"
+   ],
+   "first_text": "解剖见原发创道周围约10cm范围内有大量坏死组织，其间可夹杂有正常组织。血管损伤以内膜破裂、内膜"
+  },
+  {
+   "page": 153,
+   "marker_line": 4943,
+   "content_start_line": 4944,
+   "content_end_line": 4984,
+   "chars": 1451,
+   "headings": [
+    "三、 枪弹创的类型",
+    "（一） 按枪的种类分类",
+    "（二） 按枪弹入体前的经过分类",
+    "（三） 按射击距离分类"
+   ],
+   "first_text": "高速枪弹创，可以出现不同程度的颅内出血；肝、脾裂伤或包膜下血肿等远隔损伤。胸壁致伤时，压力波作用"
+  },
+  {
+   "page": 154,
+   "marker_line": 4986,
+   "content_start_line": 4987,
+   "content_end_line": 5009,
+   "chars": 1441,
+   "headings": [],
+   "first_text": "1. 贯通性枪弹创；2. 盲管性枪弹创；3. 回旋枪弹创；"
+  },
+  {
+   "page": 155,
+   "marker_line": 5011,
+   "content_start_line": 5012,
+   "content_end_line": 5044,
+   "chars": 1384,
+   "headings": [
+    "第二节 枪弹损伤的形态特征",
+    "一、 典型枪弹创的形态特征",
+    "（一） 典型枪弹创的形态特点"
+   ],
+   "first_text": "枪弹创（gunshot wound）是由枪支发射的弹头或其他投射物所致的身体损伤。分典型枪弹创及"
+  },
+  {
+   "page": 156,
+   "marker_line": 5046,
+   "content_start_line": 5047,
+   "content_end_line": 5078,
+   "chars": 1715,
+   "headings": [],
+   "first_text": "穿，在创口中央皮肤形成缺损，缺损边缘皮肤内卷，故整个创口类似旋涡漏斗状。创口边缘整齐或略呈小锯齿"
+  },
+  {
+   "page": 157,
+   "marker_line": 5080,
+   "content_start_line": 5081,
+   "content_end_line": 5111,
+   "chars": 1400,
+   "headings": [],
+   "first_text": "胞残留，创口中心表皮细胞缺如。基底细胞肿胀和空泡变性。真皮内胶原纤维肿胀、融合或均质化，嗜碱性或"
+  },
+  {
+   "page": 158,
+   "marker_line": 5113,
+   "content_start_line": 5114,
+   "content_end_line": 5144,
+   "chars": 1321,
+   "headings": [],
+   "first_text": "找到弹头。少数情况下，由于弹头止于体腔、血管或胃肠道等空腔和组织间隙时，弹头可游走到远离射创管的"
+  },
+  {
+   "page": 159,
+   "marker_line": 5146,
+   "content_start_line": 5147,
+   "content_end_line": 5167,
+   "chars": 3933,
+   "headings": [
+    "（二） 枪弹创的非典型形态特征"
+   ],
+   "first_text": "硬物衬垫等。若弹头以一定速度直穿过组织，其射入口和射出口的大小常相似。若弹头在通过人体时碰到骨而"
+  },
+  {
+   "page": 160,
+   "marker_line": 5169,
+   "content_start_line": 5170,
+   "content_end_line": 5194,
+   "chars": 1457,
+   "headings": [],
+   "first_text": "3. 射出口处出现挫伤 弹头在穿出皮肤前将皮肤组织向外挤压，此时如皮肤外有硬质物体衬垫，如背靠墙"
+  },
+  {
+   "page": 161,
+   "marker_line": 5196,
+   "content_start_line": 5197,
+   "content_end_line": 5225,
+   "chars": 1613,
+   "headings": [
+    "（三） 散弹枪弹创"
+   ],
+   "first_text": "（4）毛根部出血：头部的枪弹损伤常引起射入口周围毛根、毛囊的出血，当头发被剃除后仅见到小点状的出"
+  },
+  {
+   "page": 162,
+   "marker_line": 5227,
+   "content_start_line": 5228,
+   "content_end_line": 5248,
+   "chars": 1718,
+   "headings": [
+    "（四） 颅骨枪弹损伤"
+   ],
+   "first_text": "皮肤裂创；同时可造成深部组织的严重崩裂，将头皮和颅骨炸开，颅骨碎片和脑组织可喷溅至远处。这种严重"
+  },
+  {
+   "page": 163,
+   "marker_line": 5250,
+   "content_start_line": 5251,
+   "content_end_line": 5269,
+   "chars": 1410,
+   "headings": [],
+   "first_text": "折同时产生，后者则示放射状骨折稍后于孔状骨折的发生。由于放射状骨折线的长短直接与弹头所具能量大小"
+  },
+  {
+   "page": 164,
+   "marker_line": 5271,
+   "content_start_line": 5272,
+   "content_end_line": 5298,
+   "chars": 1295,
+   "headings": [
+    "二、 非典型枪弹损伤",
+    "知识拓展",
+    "第三节 枪弹损伤的法医学鉴定",
+    "一、 枪弹损伤的认定与枪支的识别"
+   ],
+   "first_text": "反。另外，锁孔状骨折在射入口处可能有较明显的外板斜面特征。这是由于弹头切线射击时受力方向不同的结"
+  },
+  {
+   "page": 165,
+   "marker_line": 5300,
+   "content_start_line": 5301,
+   "content_end_line": 5319,
+   "chars": 1468,
+   "headings": [
+    "三、 射击角度的鉴定",
+    "（一） 根据射入口形态推断射击角度"
+   ],
+   "first_text": "口；再根据射入口、射创管和射出口各自的形态特点，三者的相互关系以及发射枪支和子弹的特性，作出射击"
+  },
+  {
+   "page": 166,
+   "marker_line": 5321,
+   "content_start_line": 5322,
+   "content_end_line": 5358,
+   "chars": 1476,
+   "headings": [
+    "（二） 相似三角形三角函数计算法推算射击角度",
+    "（三） 射入口推断法推算射击角度"
+   ],
+   "first_text": "利用相似三角形对应角相同的原理，通过三角函数计算得出射击角度是一种经典的方法。但它需具备两个基本"
+  },
+  {
+   "page": 167,
+   "marker_line": 5360,
+   "content_start_line": 5361,
+   "content_end_line": 5387,
+   "chars": 1721,
+   "headings": [
+    "四、 射击距离的鉴定",
+    "（一） 根据射入口形态推断射击距离",
+    "（二） 根据射击残留物推断射击距离"
+   ],
+   "first_text": "触瞬间所呈的互相关系，所以受干扰影响因素较少。但其缺陷在于对以较小射击角度（即较大的命中角度）射"
+  },
+  {
+   "page": 168,
+   "marker_line": 5389,
+   "content_start_line": 5390,
+   "content_end_line": 5416,
+   "chars": 1721,
+   "headings": [
+    "（三） 根据人体血和碎组织的回溅推断射击距离"
+   ],
+   "first_text": "残留物准确推断射击距离的统一标准和模式。尽管如此，射击残留物仍不失为推断射击距离最好的评判指标之"
+  },
+  {
+   "page": 169,
+   "marker_line": 5418,
+   "content_start_line": 5419,
+   "content_end_line": 5453,
+   "chars": 1531,
+   "headings": [
+    "（四） 射击距离的公式计算法",
+    "（五） 射击实验推断射击距离",
+    "五、 枪弹损伤致伤方式的鉴定",
+    "（一） 射击部位"
+   ],
+   "first_text": "射击距离的公式计算法一般针对远距离射击，射入口和射击残留物等特征无法反映射击距离时。这种利用数学"
+  },
+  {
+   "page": 170,
+   "marker_line": 5455,
+   "content_start_line": 5456,
+   "content_end_line": 5490,
+   "chars": 1358,
+   "headings": [
+    "（三） 射击者手上的射击残留物",
+    "（四） 致命伤次数",
+    "六、 各种物证的发现、提取和送检",
+    "第四节 爆炸损伤"
+   ],
+   "first_text": "远距离射击常为他人所为（他杀或意外）。鉴定时要考虑到装消音器枪的枪弹、跳弹、弹头穿过中间障碍物以"
+  },
+  {
+   "page": 171,
+   "marker_line": 5492,
+   "content_start_line": 5493,
+   "content_end_line": 5521,
+   "chars": 1516,
+   "headings": [
+    "一、 爆炸的类型及特征",
+    "（一） 爆炸的类型",
+    "（二） 爆炸的特征"
+   ],
+   "first_text": "致的人体损伤和爆炸损伤。在法医学实践中，爆炸损伤多见于意外事故，如矿井瓦斯爆炸，油罐爆炸，易燃品"
+  },
+  {
+   "page": 172,
+   "marker_line": 5523,
+   "content_start_line": 5524,
+   "content_end_line": 5564,
+   "chars": 1515,
+   "headings": [
+    "二、 爆炸损伤的形成机制",
+    "（一） 冲击波",
+    "1. 超压的致伤机制",
+    "（二） 高温"
+   ],
+   "first_text": "理性爆炸最慢。在炸药量相当的情况下，爆速越快，危害越大。"
+  },
+  {
+   "page": 173,
+   "marker_line": 5566,
+   "content_start_line": 5567,
+   "content_end_line": 5595,
+   "chars": 1270,
+   "headings": [
+    "（三） 投射物",
+    "三、 爆炸损伤的类型及形态特征"
+   ],
+   "first_text": "爆炸所产生的投射物有原发性和继发性之分。原发性投射物指炸药本身、炸药内的填充物、包裹炸药的物质，"
+  },
+  {
+   "page": 174,
+   "marker_line": 5597,
+   "content_start_line": 5598,
+   "content_end_line": 5618,
+   "chars": 1666,
+   "headings": [
+    "四、 爆炸损伤的法医学鉴定",
+    "（一） 爆炸现场的勘查"
+   ],
+   "first_text": "擦伤、皮内皮下出血、挫裂创及皮肤撕脱伤等，撕脱较多时，似衣襟状，常见于腋窝及胸腹部。严重冲击波伤"
+  },
+  {
+   "page": 175,
+   "marker_line": 5620,
+   "content_start_line": 5621,
+   "content_end_line": 5659,
+   "chars": 1527,
+   "headings": [
+    "（二） 尸体检验及法医学分析"
+   ],
+   "first_text": "待救援工作完成后，对尸体进行现场检验。法医对爆炸现场的勘查具有非常重要的意义，它以爆炸损伤的勘验"
+  },
+  {
+   "page": 176,
+   "marker_line": 5661,
+   "content_start_line": 5662,
+   "content_end_line": 5684,
+   "chars": 1468,
+   "headings": [
+    "案例8-1",
+    "本章小结"
+   ],
+   "first_text": "索沟和中毒等，据此查明有无用其他手段杀人后利用爆炸破坏现场，伪造死因和案件性质，甚至毁尸灭迹的情"
+  },
+  {
+   "page": 177,
+   "marker_line": 5686,
+   "content_start_line": 5687,
+   "content_end_line": 5733,
+   "chars": 658,
+   "headings": [
+    "关键术语",
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "损伤；枪弹损伤的法医学鉴定，包括枪弹损伤的认定与枪支的识别、射击方向的判定、射击角度的鉴定、射击"
+  },
+  {
+   "page": 178,
+   "marker_line": 5735,
+   "content_start_line": 5736,
+   "content_end_line": 5756,
+   "chars": 1039,
+   "headings": [
+    "第九章 身体各部位机械性损伤",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 179,
+   "marker_line": 5758,
+   "content_start_line": 5759,
+   "content_end_line": 5789,
+   "chars": 1503,
+   "headings": [
+    "第一节 颅脑、脊柱与脊髓损伤",
+    "一、 头皮损伤",
+    "（一） 头皮损伤机制",
+    "（二） 头皮损伤的形态改变"
+   ],
+   "first_text": "颅脑损伤（head injuries）是最常见的机械性损伤，在暴力性死亡中占首要位置。头部作为一"
+  },
+  {
+   "page": 180,
+   "marker_line": 5791,
+   "content_start_line": 5792,
+   "content_end_line": 5817,
+   "chars": 1549,
+   "headings": [
+    "二、 颅骨骨折",
+    "（一） 颅骨骨折机制"
+   ],
+   "first_text": "骨衬垫，钝器可造成头皮裂创。表现为头皮组织断裂，伴有不同程度的出血。它与锐器造成的砍创或切创不同"
+  },
+  {
+   "page": 181,
+   "marker_line": 5819,
+   "content_start_line": 5820,
+   "content_end_line": 5852,
+   "chars": 1629,
+   "headings": [
+    "2. 影响颅骨骨折的因素"
+   ],
+   "first_text": "时矢状径与左右径增大（图9-2）。颅骨整体变形的结果，将使远离暴力作用点的颅骨部分凸出，发生弯曲"
+  },
+  {
+   "page": 182,
+   "marker_line": 5854,
+   "content_start_line": 5855,
+   "content_end_line": 5893,
+   "chars": 1470,
+   "headings": [
+    "（二） 颅骨骨折类型"
+   ],
+   "first_text": "颅骨骨折（fractures of the skull）占颅脑损伤的15%～20%，骨折可发生于"
+  },
+  {
+   "page": 183,
+   "marker_line": 5895,
+   "content_start_line": 5896,
+   "content_end_line": 5932,
+   "chars": 952,
+   "headings": [
+    "（三） 颅骨骨折法医学鉴定"
+   ],
+   "first_text": "高坠致颅盖骨粉碎性骨折"
+  },
+  {
+   "page": 184,
+   "marker_line": 5934,
+   "content_start_line": 5935,
+   "content_end_line": 5985,
+   "chars": 1255,
+   "headings": [
+    "2. 推断作用力方向",
+    "3. 推断打击次数及其顺序",
+    "三、 颅内血肿",
+    "（一） 硬膜外血肿"
+   ],
+   "first_text": "(2) 线状骨折的内板骨折最严重处。"
+  },
+  {
+   "page": 185,
+   "marker_line": 5987,
+   "content_start_line": 5988,
+   "content_end_line": 6010,
+   "chars": 3580,
+   "headings": [
+    "（二） 硬膜下血肿"
+   ],
+   "first_text": "（3）脑膜前动脉损伤：额骨骨折，伤及筛前动脉及其分支，可出现额极部和额底部硬膜外血肿。"
+  },
+  {
+   "page": 186,
+   "marker_line": 6012,
+   "content_start_line": 6013,
+   "content_end_line": 6039,
+   "chars": 1606,
+   "headings": [
+    "2. 病理学变化",
+    "（三） 蛛网膜下腔出血"
+   ],
+   "first_text": "（2）皮质血管破裂：在蛛网膜颗粒处，硬脑膜与软脑膜紧密相连，头部外伤时使该处的皮质血管发生撕裂，"
+  },
+  {
+   "page": 187,
+   "marker_line": 6041,
+   "content_start_line": 6042,
+   "content_end_line": 6070,
+   "chars": 1148,
+   "headings": [
+    "3. 法医学鉴定注意事项",
+    "（四） 脑内血肿"
+   ],
+   "first_text": "（3）多呈非对称性分布：但枕部着力时可在两额极或颞极部出现对称性分布。通常出血量不很多，也很少出"
+  },
+  {
+   "page": 188,
+   "marker_line": 6072,
+   "content_start_line": 6073,
+   "content_end_line": 6093,
+   "chars": 1670,
+   "headings": [
+    "四、 脑损伤",
+    "（一） 原发性脑损伤",
+    "1. 原发性脑损伤形成机制"
+   ],
+   "first_text": "脑损伤（brain injury）是颅脑损伤中最重要的损伤。根据脑组织是否与外界大气相通，脑损伤"
+  },
+  {
+   "page": 189,
+   "marker_line": 6095,
+   "content_start_line": 6096,
+   "content_end_line": 6130,
+   "chars": 1416,
+   "headings": [
+    "2. 原发性脑损伤类型及病变特征"
+   ],
+   "first_text": "常见于静止的头部受暴力打击时造成"
+  },
+  {
+   "page": 190,
+   "marker_line": 6132,
+   "content_start_line": 6133,
+   "content_end_line": 6145,
+   "chars": 1959,
+   "headings": [],
+   "first_text": "本身一般不引起死亡，严重者多超越了“震荡”的范畴，因发生脑内组织损伤而致死。"
+  },
+  {
+   "page": 191,
+   "marker_line": 6147,
+   "content_start_line": 6148,
+   "content_end_line": 6176,
+   "chars": 1452,
+   "headings": [],
+   "first_text": "于血栓或血管痉挛的病变相鉴别。③裂隙：多见于5个月以下的小儿，因其颅骨尚软，脑内水分多，常不形成"
+  },
+  {
+   "page": 192,
+   "marker_line": 6178,
+   "content_start_line": 6179,
+   "content_end_line": 6207,
+   "chars": 1542,
+   "headings": [
+    "知识拓展",
+    "（二） 继发性脑损伤"
+   ],
+   "first_text": "弥漫性轴索损伤根据伤情的严重程度可分为轻、中、重三型。"
+  },
+  {
+   "page": 193,
+   "marker_line": 6209,
+   "content_start_line": 6210,
+   "content_end_line": 6236,
+   "chars": 1744,
+   "headings": [
+    "（3） 脑疝的病理学变化"
+   ],
+   "first_text": "分积聚在脑细胞和间质内，引起脑体积增大，重量增加。临床上，只要有脑实质的损伤均会有脑水肿反应，只"
+  },
+  {
+   "page": 194,
+   "marker_line": 6238,
+   "content_start_line": 6239,
+   "content_end_line": 6265,
+   "chars": 1661,
+   "headings": [
+    "五、 脊柱与脊髓损伤",
+    "（一） 脊柱损伤"
+   ],
+   "first_text": "或受压迫致使出血、水肿及坏死。对血管的影响因脑部的部位不同，相应部位的血管受累也有差异。海马沟回"
+  },
+  {
+   "page": 195,
+   "marker_line": 6267,
+   "content_start_line": 6268,
+   "content_end_line": 6300,
+   "chars": 1641,
+   "headings": [
+    "（二） 脊髓损伤",
+    "1. 原发性脊髓损伤",
+    "2. 继发性脊髓损伤"
+   ],
+   "first_text": "脊髓损伤（injuries of the spinal cord）是指椎管内脊髓、神经根、马尾神"
+  },
+  {
+   "page": 196,
+   "marker_line": 6302,
+   "content_start_line": 6303,
+   "content_end_line": 6329,
+   "chars": 1565,
+   "headings": [
+    "第二节 躯干及四肢损伤",
+    "一、 胸部损伤",
+    "（一） 肋骨骨折"
+   ],
+   "first_text": "压迫，出现继发性脊髓损害，导致：①创伤性脊髓病；②创伤性椎管狭窄症；③创伤后脊髓空洞症。"
+  },
+  {
+   "page": 197,
+   "marker_line": 6331,
+   "content_start_line": 6332,
+   "content_end_line": 6360,
+   "chars": 1249,
+   "headings": [
+    "4. 法医学鉴定注意事项",
+    "（二） 肺损伤"
+   ],
+   "first_text": "交通事故：方向盘挤压胸部所致"
+  },
+  {
+   "page": 198,
+   "marker_line": 6362,
+   "content_start_line": 6363,
+   "content_end_line": 6389,
+   "chars": 1670,
+   "headings": [
+    "2. 肺裂创 肺裂创（pulmonary laceration）是指肺组织的结构完整性破坏。其损伤类型如下。",
+    "（三） 心脏损伤",
+    "（1） 损伤机制"
+   ],
+   "first_text": "后，变形的胸廓可迅速弹回原位，在产生胸内负压的一瞬间，又可导致原损伤区的附加损伤。肺挫伤的严重程"
+  },
+  {
+   "page": 199,
+   "marker_line": 6391,
+   "content_start_line": 6392,
+   "content_end_line": 6428,
+   "chars": 1600,
+   "headings": [
+    "（2） 常见损伤类型",
+    "（四） 大血管损伤"
+   ],
+   "first_text": "在胸骨和脊柱间受到挤压造成心肌的挫伤，同时可见胸壁、心外膜也有损伤；或由外力引起胸骨或肋骨骨折，"
+  },
+  {
+   "page": 200,
+   "marker_line": 6430,
+   "content_start_line": 6431,
+   "content_end_line": 6455,
+   "chars": 1572,
+   "headings": [
+    "二、 腹部损伤",
+    "（一） 胃肠损伤"
+   ],
+   "first_text": "的减速运动所致；也可因挥鞭样损伤使颈椎过度后伸致无名动脉自主动脉弓处撕裂，短时间内死于出血性休克"
+  },
+  {
+   "page": 201,
+   "marker_line": 6457,
+   "content_start_line": 6458,
+   "content_end_line": 6484,
+   "chars": 1453,
+   "headings": [
+    "（二） 肝损伤",
+    "（三） 脾损伤",
+    "2. 脾破裂分类"
+   ],
+   "first_text": "肝损伤（injuries of the liver）是指肝组织受外力作用发生破裂、挫碎和（或）周"
+  },
+  {
+   "page": 202,
+   "marker_line": 6486,
+   "content_start_line": 6487,
+   "content_end_line": 6505,
+   "chars": 1736,
+   "headings": [
+    "（四） 胰腺伤"
+   ],
+   "first_text": "脾脏损伤在一定条件下可互相转化，尤其是中央型破裂发展成被膜下破裂，而被膜下破裂可形成真性破裂。"
+  },
+  {
+   "page": 203,
+   "marker_line": 6507,
+   "content_start_line": 6508,
+   "content_end_line": 6540,
+   "chars": 1391,
+   "headings": [
+    "知识链接",
+    "复合型损伤的临床特点",
+    "三、 骨盆及四肢损伤",
+    "（一） 骨盆损伤"
+   ],
+   "first_text": "据，如腹壁的挫伤，胰腺周围组织的外伤出血，临近器官的挫伤等；③外伤发生前无胰腺疾病征象；④外伤后"
+  },
+  {
+   "page": 204,
+   "marker_line": 6542,
+   "content_start_line": 6543,
+   "content_end_line": 6577,
+   "chars": 1544,
+   "headings": [
+    "7. 骨盆骨折常见的并发症"
+   ],
+   "first_text": "盆前部为联接弓，即副弓，一条经两侧耻骨体及耻骨上肢与骶骨弓连接，另一条经两侧耻骨下支及坐骨与骶坐"
+  },
+  {
+   "page": 205,
+   "marker_line": 6579,
+   "content_start_line": 6580,
+   "content_end_line": 6612,
+   "chars": 1622,
+   "headings": [
+    "（二） 上肢损伤",
+    "1. 骨折",
+    "（三） 下肢损伤"
+   ],
+   "first_text": "上肢损伤（injuries of the upper limbs）是指由钝性外力、锐器、火器等暴"
+  },
+  {
+   "page": 206,
+   "marker_line": 6614,
+   "content_start_line": 6615,
+   "content_end_line": 6669,
+   "chars": 1424,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "节退行性改变才易发生脱位。髋关节脱位分为前脱位、后脱位及中心脱位3种类型，以后脱位最多见，占髋关"
+  },
+  {
+   "page": 207,
+   "marker_line": 6671,
+   "content_start_line": 6672,
+   "content_end_line": 7156,
+   "chars": 6256,
+   "headings": [],
+   "first_text": "5. Spitz WU. Medicolegal Investigation of Death "
+  },
+  {
+   "page": 208,
+   "marker_line": 7158,
+   "content_start_line": 7159,
+   "content_end_line": 7179,
+   "chars": 1005,
+   "headings": [
+    "第十章 交通损伤",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 209,
+   "marker_line": 7181,
+   "content_start_line": 7182,
+   "content_end_line": 7200,
+   "chars": 6114,
+   "headings": [
+    "第一节 道路交通事故损伤"
+   ],
+   "first_text": "交通损伤（traffic injury 或 injury in traffic）指在交通运输过程"
+  },
+  {
+   "page": 210,
+   "marker_line": 7202,
+   "content_start_line": 7203,
+   "content_end_line": 7223,
+   "chars": 1561,
+   "headings": [
+    "酒精、药物滥用与交通事故",
+    "一、 机动车交通事故损伤",
+    "（一） 机动车交通事故损伤形成机制"
+   ],
+   "first_text": "自1886年世界上第一辆汽车在德国诞生以来，已有4000多万人死于道路交通事故。据统计，目前全世"
+  },
+  {
+   "page": 211,
+   "marker_line": 7225,
+   "content_start_line": 7226,
+   "content_end_line": 7252,
+   "chars": 1476,
+   "headings": [],
+   "first_text": "（1）碰撞伤：指机动车碰撞人体或机动车碰撞其他物体时骤然减速导致车内人员碰撞车内构件的损伤。包括"
+  },
+  {
+   "page": 212,
+   "marker_line": 7254,
+   "content_start_line": 7255,
+   "content_end_line": 7273,
+   "chars": 1133,
+   "headings": [],
+   "first_text": "一辆凸头运钞车的保险杠及发动机罩前端撞击受害人右侧膝关节和右髂臀部形成直撞伤，右足跟与地面作用形"
+  },
+  {
+   "page": 213,
+   "marker_line": 7275,
+   "content_start_line": 7276,
+   "content_end_line": 7304,
+   "chars": 1622,
+   "headings": [
+    "（二） 机动车交通事故损伤特征"
+   ],
+   "first_text": "典型的车内碰撞过程（图10-3），事故发生时，车内相对静止的人体因惯性向前和反弹向后的运动，与其"
+  },
+  {
+   "page": 214,
+   "marker_line": 7306,
+   "content_start_line": 7307,
+   "content_end_line": 7338,
+   "chars": 1181,
+   "headings": [],
+   "first_text": "距地面50cm左右高处（以小轿车类为例）的人体下肢形成横带状的表皮剥脱性撞痕、皮下出血和骨折。皮"
+  },
+  {
+   "page": 215,
+   "marker_line": 7340,
+   "content_start_line": 7341,
+   "content_end_line": 7362,
+   "chars": 1377,
+   "headings": [],
+   "first_text": "成的损伤。其位置常较高，多造成人体躯干与下肢的结合部位，肩背区及头部的损伤。表现为局部软组织挫伤"
+  },
+  {
+   "page": 216,
+   "marker_line": 7364,
+   "content_start_line": 7365,
+   "content_end_line": 7393,
+   "chars": 1751,
+   "headings": [],
+   "first_text": "现在人体四肢与躯干相连部位如腹股沟、腋前、颈部，以及腹部、腘窝等身体屈侧部位，皮肤表面可见多数微"
+  },
+  {
+   "page": 217,
+   "marker_line": 7395,
+   "content_start_line": 7396,
+   "content_end_line": 7423,
+   "chars": 1385,
+   "headings": [],
+   "first_text": "廓前缘。颅骨多呈严重粉碎性骨折、颅腔崩溃、碎骨片不能复原，脑组织挫碎，大多或全部溅出。头部扁平变"
+  },
+  {
+   "page": 218,
+   "marker_line": 7425,
+   "content_start_line": 7426,
+   "content_end_line": 7459,
+   "chars": 1358,
+   "headings": [],
+   "first_text": "伤者右前臂被一夏利轿车右前轮碾压，形成闭合性皮肤撕脱伤，伤后20余天受损皮肤发暗、起水疱（A图）"
+  },
+  {
+   "page": 219,
+   "marker_line": 7461,
+   "content_start_line": 7462,
+   "content_end_line": 7494,
+   "chars": 1641,
+   "headings": [
+    "（6） 砸压伤与挤压伤"
+   ],
+   "first_text": "侧位着地可引起肩关节和锁骨骨折。臀部着地可引起骶髂关节骨折或脱位。其中头部着地最多见，所形成的颅"
+  },
+  {
+   "page": 220,
+   "marker_line": 7496,
+   "content_start_line": 7497,
+   "content_end_line": 7523,
+   "chars": 1410,
+   "headings": [],
+   "first_text": "驾驶室空间较小、部件多，前有挡风玻璃、方向盘和各种仪表盘，下有油门、刹车制动踏板及离合器踏板，左"
+  },
+  {
+   "page": 221,
+   "marker_line": 7525,
+   "content_start_line": 7526,
+   "content_end_line": 7552,
+   "chars": 1265,
+   "headings": [],
+   "first_text": "皮肤上出现与方向盘形状一致的弧形表皮剥脱或皮下出血，有时因向侧方移动而形成片状擦伤。因衣着的影响"
+  },
+  {
+   "page": 222,
+   "marker_line": 7554,
+   "content_start_line": 7555,
+   "content_end_line": 7583,
+   "chars": 1380,
+   "headings": [
+    "（2） 乘员的损伤"
+   ],
+   "first_text": "驾驶员下肢的另一类损伤是：膝部和小腿胫前区在车辆碰撞时向前移动，与仪表盘架的下方相撞击，形成擦伤"
+  },
+  {
+   "page": 223,
+   "marker_line": 7585,
+   "content_start_line": 7586,
+   "content_end_line": 7610,
+   "chars": 1643,
+   "headings": [
+    "（三） 摩托车交通事故损伤",
+    "1. 摩托车损伤的致伤机制"
+   ],
+   "first_text": "次是胸颈和躯干部。表现为：①前额和下颌部与前方座位靠背碰撞，造成前额的横行挫裂创，颅前窝或颅中窝"
+  },
+  {
+   "page": 224,
+   "marker_line": 7612,
+   "content_start_line": 7613,
+   "content_end_line": 7645,
+   "chars": 1543,
+   "headings": [
+    "2. 摩托车损伤的特征",
+    "二、 非机动车交通事故损伤",
+    "（1） 骑行被撞"
+   ],
+   "first_text": "从轿车顶上翻过后摔落地上；如果是碰撞轿车侧面时，驾驶员可飞擦过轿车顶部摔下。④摩托车在发生碰撞事"
+  },
+  {
+   "page": 225,
+   "marker_line": 7647,
+   "content_start_line": 7648,
+   "content_end_line": 7670,
+   "chars": 1662,
+   "headings": [
+    "三、 道路交通损伤的法医学鉴定"
+   ],
+   "first_text": "损伤的高度位置与脚踏板的离地高度有关。摔跌伤发生在直撞伤的对侧，常表现为严重的颅脑损伤、四肢骨折"
+  },
+  {
+   "page": 226,
+   "marker_line": 7672,
+   "content_start_line": 7673,
+   "content_end_line": 7697,
+   "chars": 1277,
+   "headings": [
+    "2. 尸体检验中个体损伤特征的认定",
+    "知识拓展",
+    "交通事故物证检验与应用"
+   ],
+   "first_text": "（1）驾驶员的认定：在交通伤亡案件中，为明确事故原因和划分责任，常要明确伤亡者谁是驾驶员。如车祸"
+  },
+  {
+   "page": 227,
+   "marker_line": 7699,
+   "content_start_line": 7700,
+   "content_end_line": 7718,
+   "chars": 1709,
+   "headings": [],
+   "first_text": "辆和关联人、物的重要依据。交通事故物证包括三类：一类是痕迹物证，它分为地面痕迹，车体痕迹，人体痕"
+  },
+  {
+   "page": 228,
+   "marker_line": 7720,
+   "content_start_line": 7721,
+   "content_end_line": 7740,
+   "chars": 1509,
+   "headings": [
+    "4. 死亡方式的判断"
+   ],
+   "first_text": "等物体复制成三维仿真模型，并将其拖拽到仿真现场的 $ 360^{\\circ} $全景图像中，通过"
+  },
+  {
+   "page": 229,
+   "marker_line": 7742,
+   "content_start_line": 7743,
+   "content_end_line": 7757,
+   "chars": 1674,
+   "headings": [
+    "第二节 铁路交通事故损伤"
+   ],
+   "first_text": "（2）利用交通工具进行自杀：利用交通工具进行自杀在实践中不多见。常见的方式有：①自己驾驶车辆造成"
+  },
+  {
+   "page": 230,
+   "marker_line": 7759,
+   "content_start_line": 7760,
+   "content_end_line": 7784,
+   "chars": 3598,
+   "headings": [
+    "一、 铁路交通事故损伤的原因",
+    "二、 铁路交通事故的损伤机制与特征",
+    "（一） 车外人员的损伤"
+   ],
+   "first_text": "年份事故发生件数（万件）死亡（万人）19990.87210.560720001.33840.89"
+  },
+  {
+   "page": 231,
+   "marker_line": 7786,
+   "content_start_line": 7787,
+   "content_end_line": 7812,
+   "chars": 1226,
+   "headings": [],
+   "first_text": "A. 肢体碾轧离断创面骨折端整齐；B. 碾轧离断肢体边缘由铁轨形成边缘整齐的碾轧挫伤带"
+  },
+  {
+   "page": 232,
+   "marker_line": 7814,
+   "content_start_line": 7815,
+   "content_end_line": 7843,
+   "chars": 1366,
+   "headings": [
+    "（二） 车内乘员的损伤",
+    "三、 铁路交通事故损伤的法医学鉴定",
+    "第三节 航空事故损伤"
+   ],
+   "first_text": "事故列车内乘客的死亡率较汽车约小60倍。主要发生于两种情况：一是列车突然刹车减速；二是列车脱轨后"
+  },
+  {
+   "page": 233,
+   "marker_line": 7845,
+   "content_start_line": 7846,
+   "content_end_line": 7870,
+   "chars": 3085,
+   "headings": [
+    "一、 航空事故的损伤机制"
+   ],
+   "first_text": "年份事故发生数（起）死亡人数（人）1999662200055220010020023134200"
+  },
+  {
+   "page": 234,
+   "marker_line": 7872,
+   "content_start_line": 7873,
+   "content_end_line": 7893,
+   "chars": 1558,
+   "headings": [
+    "二、 航空事故损伤的特征",
+    "三、 航空事故的个人识别"
+   ],
+   "first_text": "飞机内壁某些合成材料燃烧产生的大量氮氧化物或氰化物、氯化物，可导致人体吸入性窒息或中毒死亡。"
+  },
+  {
+   "page": 235,
+   "marker_line": 7895,
+   "content_start_line": 7896,
+   "content_end_line": 7928,
+   "chars": 1579,
+   "headings": [
+    "四、 航空事故的法医学鉴定",
+    "1. 航空事故的法医学鉴定程序"
+   ],
+   "first_text": "不同原因的空难，识别方法不尽相同。如1997年深圳“5·8”空难事故个人识别中，依据体貌特征鉴别"
+  },
+  {
+   "page": 236,
+   "marker_line": 7930,
+   "content_start_line": 7931,
+   "content_end_line": 7959,
+   "chars": 4171,
+   "headings": [
+    "第四节 船舶事故损伤",
+    "一、 船舶事故的损伤机制与特征"
+   ],
+   "first_text": "船舶事故损伤（shipwreck injury）泛指在水域中的船只和船上设施对人体造成的损伤，一"
+  },
+  {
+   "page": 237,
+   "marker_line": 7961,
+   "content_start_line": 7962,
+   "content_end_line": 7990,
+   "chars": 1142,
+   "headings": [
+    "二、 船舶事故的个人识别和法医学鉴定",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "A. 螺旋桨结构；B. 螺旋桨损伤 螺旋桨致头部皮肤缺损边缘多处、平行、间距与方向一致的损伤"
+  },
+  {
+   "page": 238,
+   "marker_line": 7992,
+   "content_start_line": 7993,
+   "content_end_line": 8043,
+   "chars": 1441,
+   "headings": [
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "道路交通事故损伤（road traffic accident injury）"
+  },
+  {
+   "page": 239,
+   "marker_line": 8045,
+   "content_start_line": 8046,
+   "content_end_line": 8070,
+   "chars": 1040,
+   "headings": [
+    "第十一章 机械性损伤的法医学鉴定",
+    "学习目标",
+    "章前案例",
+    "第一节 致伤物推断和认定"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 240,
+   "marker_line": 8072,
+   "content_start_line": 8073,
+   "content_end_line": 8087,
+   "chars": 1760,
+   "headings": [
+    "一、 致伤物的推断",
+    "（一） 根据损伤形态推断致伤物"
+   ],
+   "first_text": "场情况，对致伤物的类型、大小、质地、重量、作用面形状、作用方向及作用力大小等特点进行分析推断的过"
+  },
+  {
+   "page": 241,
+   "marker_line": 8089,
+   "content_start_line": 8090,
+   "content_end_line": 8116,
+   "chars": 1105,
+   "headings": [],
+   "first_text": "1. 颈部砍切创；2. 玻璃瓶断端"
+  },
+  {
+   "page": 242,
+   "marker_line": 8118,
+   "content_start_line": 8119,
+   "content_end_line": 8139,
+   "chars": 1287,
+   "headings": [],
+   "first_text": "及有否缺损等情况，因此可进行对比鉴定，同时要注意提取咬痕部位的拭子备 DNA 检验。如咬者某一牙"
+  },
+  {
+   "page": 243,
+   "marker_line": 8141,
+   "content_start_line": 8142,
+   "content_end_line": 8173,
+   "chars": 1304,
+   "headings": [],
+   "first_text": "挫伤。直径1.5～3cm的圆形或弧形挫伤常为圆形锤面击伤（见文末彩图11-2），如在颅顶伴有该处"
+  },
+  {
+   "page": 244,
+   "marker_line": 8175,
+   "content_start_line": 8176,
+   "content_end_line": 8206,
+   "chars": 1421,
+   "headings": [],
+   "first_text": "7）大面积皮内出血和皮下出血：体表伴有散在点状挫伤或梳状擦痕，应由较大的平面拍击所致，如木板砖块"
+  },
+  {
+   "page": 245,
+   "marker_line": 8208,
+   "content_start_line": 8209,
+   "content_end_line": 8244,
+   "chars": 1389,
+   "headings": [],
+   "first_text": "4）角形挫裂创：系由带有棱角的致伤物造成。创缘不规则，挫伤明显，创腔大而深，颅骨粉碎骨折，创腔内"
+  },
+  {
+   "page": 246,
+   "marker_line": 8246,
+   "content_start_line": 8247,
+   "content_end_line": 8273,
+   "chars": 1421,
+   "headings": [
+    "2. 锐器创致伤物的推断"
+   ],
+   "first_text": "态的致伤物造成，也可由不具有此特征的致伤物所造成。因此，推断此类挫裂创的致伤物时应慎重考虑。"
+  },
+  {
+   "page": 247,
+   "marker_line": 8275,
+   "content_start_line": 8276,
+   "content_end_line": 8307,
+   "chars": 1450,
+   "headings": [],
+   "first_text": "（3）推断刺创的致伤物：刺器所致创口，一般能反映出刺器横断面的形状，可依此推断刺器的横断面形状。"
+  },
+  {
+   "page": 248,
+   "marker_line": 8309,
+   "content_start_line": 8310,
+   "content_end_line": 8336,
+   "chars": 1632,
+   "headings": [],
+   "first_text": "9）衣着检查：若系双刃刺器造成衣服的破口，两角尖细，纤维断端整齐，毛边较少，将破口闭合，呈现出棉"
+  },
+  {
+   "page": 249,
+   "marker_line": 8338,
+   "content_start_line": 8339,
+   "content_end_line": 8380,
+   "chars": 1409,
+   "headings": [
+    "（二） 根据创内异物推断致伤物的性质"
+   ],
+   "first_text": "（1）扁平骨枪弹创：扁平骨上发现圆形缺损，提示该损伤系枪弹所致（图11-13）。圆形缺损的直径，"
+  },
+  {
+   "page": 250,
+   "marker_line": 8382,
+   "content_start_line": 8383,
+   "content_end_line": 8413,
+   "chars": 1481,
+   "headings": [
+    "（三） 根据死（伤）者受伤时的衣着痕迹推断致伤物类型",
+    "（四） 根据现场情况推断致伤物种类",
+    "（五） 推测致伤物的质地",
+    "知识拓展"
+   ],
+   "first_text": "除人体头面部、手部等暴露部分外，致伤物作用于人体时首先通过衣服。因此，在推断致伤物时，衣着的检查"
+  },
+  {
+   "page": 251,
+   "marker_line": 8415,
+   "content_start_line": 8416,
+   "content_end_line": 8438,
+   "chars": 1368,
+   "headings": [
+    "二、 致伤物的认定",
+    "（一） 根据损伤的形态特征认定"
+   ],
+   "first_text": "2. 硅橡胶法 取适量硅橡胶置玻璃板上，滴加适量的触媒剂及交联剂，调匀，铺在伤痕上待成型固定后，"
+  },
+  {
+   "page": 252,
+   "marker_line": 8440,
+   "content_start_line": 8441,
+   "content_end_line": 8463,
+   "chars": 1096,
+   "headings": [
+    "案例11-1",
+    "（二） 根据创☐中异物认定"
+   ],
+   "first_text": "面的形态一致、特征相符的骨折。根据该损伤的形态特征，可以推断该致伤物为一具有圆形的打击面，有一定"
+  },
+  {
+   "page": 253,
+   "marker_line": 8465,
+   "content_start_line": 8466,
+   "content_end_line": 8488,
+   "chars": 1222,
+   "headings": [
+    "案例11-2",
+    "（三） 根据嫌疑致伤物上的附着物检验认定"
+   ],
+   "first_text": "部可因受阻力而折断残留在体内；刃缘较薄的切器用于砍切时，遇及骨骼可使刃缘折断，碎断的刃缘可镶嵌于"
+  },
+  {
+   "page": 254,
+   "marker_line": 8490,
+   "content_start_line": 8491,
+   "content_end_line": 8517,
+   "chars": 1173,
+   "headings": [
+    "三、 衣着上损伤的检验",
+    "第二节 损伤时间推断"
+   ],
+   "first_text": "遗留在尸体上的致伤物，附有血痕、毛发"
+  },
+  {
+   "page": 255,
+   "marker_line": 8519,
+   "content_start_line": 8520,
+   "content_end_line": 8540,
+   "chars": 1709,
+   "headings": [
+    "一、 生前伤的诊断",
+    "（一） 生前伤的肉眼所见"
+   ],
+   "first_text": "中的重要内容之一。在暴力性伤害死亡的案件中，对尸体上的损伤，首先要确定是生前伤抑或是死后伤。如为"
+  },
+  {
+   "page": 256,
+   "marker_line": 8542,
+   "content_start_line": 8543,
+   "content_end_line": 8565,
+   "chars": 1656,
+   "headings": [
+    "（二） 生前伤组织学改变"
+   ],
+   "first_text": "等均可发生收缩，使创口移开。创口组织收缩的程度及创口移开的形状，与局部组织的组织结构有关。如皮纹"
+  },
+  {
+   "page": 257,
+   "marker_line": 8567,
+   "content_start_line": 8568,
+   "content_end_line": 8592,
+   "chars": 3406,
+   "headings": [],
+   "first_text": "程及血栓的组成、形态、大小与损伤部位和损伤局部血流速度有关。动脉和心室血流速度较快，受损时可形成"
+  },
+  {
+   "page": 258,
+   "marker_line": 8594,
+   "content_start_line": 8595,
+   "content_end_line": 8613,
+   "chars": 1394,
+   "headings": [],
+   "first_text": "引起肝内门静脉分支的栓塞。在有房间隔或室间隔缺损者，心腔内的栓子可由压力高的一侧通过缺损进入另一"
+  },
+  {
+   "page": 259,
+   "marker_line": 8615,
+   "content_start_line": 8616,
+   "content_end_line": 8636,
+   "chars": 1719,
+   "headings": [],
+   "first_text": "的动脉栓塞，栓子绝大多数来自左心的血栓，如亚急性细菌性心内膜炎时心瓣膜赘生物、二尖瓣狭窄时左心房"
+  },
+  {
+   "page": 260,
+   "marker_line": 8638,
+   "content_start_line": 8639,
+   "content_end_line": 8663,
+   "chars": 1635,
+   "headings": [
+    "（三） 生前伤生物化学改变"
+   ],
+   "first_text": "附，借阿米巴样运动游出血管进入组织间隙，在趋化因子如补体成分、白三烯、细胞因子等作用下游向坏死变"
+  },
+  {
+   "page": 261,
+   "marker_line": 8665,
+   "content_start_line": 8666,
+   "content_end_line": 8686,
+   "chars": 1722,
+   "headings": [],
+   "first_text": "调节。使机体内炎症介质处于动态平衡。迄今，由于实验方法及条件的限制，在法医病理学领域中仅对少数炎"
+  },
+  {
+   "page": 262,
+   "marker_line": 8688,
+   "content_start_line": 8689,
+   "content_end_line": 8711,
+   "chars": 1633,
+   "headings": [
+    "（四） 全身生活反应",
+    "（五） 濒死伤的诊断",
+    "二、 伤后存活时间的估计",
+    "（一） 根据组织学改变估计"
+   ],
+   "first_text": "间质细胞和平滑肌细胞中，为结缔组织基质的重要成分。组织纤维连接蛋白来源于网状内皮细胞，培养的成纤"
+  },
+  {
+   "page": 263,
+   "marker_line": 8713,
+   "content_start_line": 8714,
+   "content_end_line": 8742,
+   "chars": 1576,
+   "headings": [
+    "（二） 根据酶组织化学改变和生物化学方法估计",
+    "（三） 炎症介质的生化方法检测"
+   ],
+   "first_text": "1. 伤后存活 4 小时以内 损伤局部的炎症反应尚不明显，显微镜下的形态学变化除充血、水肿外，无"
+  },
+  {
+   "page": 264,
+   "marker_line": 8744,
+   "content_start_line": 8745,
+   "content_end_line": 8763,
+   "chars": 1735,
+   "headings": [
+    "（四） 几种常见损伤的伤后存活时间估计"
+   ],
+   "first_text": "由于损伤局部主要表现为炎症反应过程，而炎症介质又是炎症反应不可或缺的化学物质。它出现于伤后的最早"
+  },
+  {
+   "page": 265,
+   "marker_line": 8765,
+   "content_start_line": 8766,
+   "content_end_line": 8788,
+   "chars": 1505,
+   "headings": [
+    "第三节 机械性损伤的死亡原因",
+    "一、 机械性损伤的常见致死原因",
+    "（一） 原发性外伤死因"
+   ],
+   "first_text": "5. 血栓及栓塞 在法医学实践中，鉴定血栓形成的时间有重要意义。利用血栓机化可鉴定血栓形成的时间"
+  },
+  {
+   "page": 266,
+   "marker_line": 8790,
+   "content_start_line": 8791,
+   "content_end_line": 8813,
+   "chars": 1554,
+   "headings": [
+    "知识链接",
+    "（二） 外伤后继发性死因"
+   ],
+   "first_text": "出血是指心脏破裂或血管断裂，血液进入组织间隙、体腔或者流至体外。其中，心血管系统内的血液流出，进"
+  },
+  {
+   "page": 267,
+   "marker_line": 8815,
+   "content_start_line": 8816,
+   "content_end_line": 8842,
+   "chars": 1484,
+   "headings": [
+    "案例11-3",
+    "二、 损伤、疾病与死亡的关系"
+   ],
+   "first_text": "肪栓子可阻塞肺动脉分支的血管腔，并可进一步通过肺毛细血管或房室间隔缺损进入大循环，引起肺外器官特"
+  },
+  {
+   "page": 268,
+   "marker_line": 8844,
+   "content_start_line": 8845,
+   "content_end_line": 8873,
+   "chars": 1514,
+   "headings": [
+    "（一） 死亡系机械性损伤所致，与疾病无关",
+    "（二） 死亡系疾病引起，与机械性损伤无关",
+    "案例11-4",
+    "（三） 损伤与疾病并存，共同作用致死"
+   ],
+   "first_text": "导致机体死亡的案例中，有相当一部分案例机体同时存在一些疾病，准确评价损伤、疾病与死亡的关系，对于"
+  },
+  {
+   "page": 269,
+   "marker_line": 8875,
+   "content_start_line": 8876,
+   "content_end_line": 8898,
+   "chars": 1504,
+   "headings": [
+    "案例11-5",
+    "案例11-6",
+    "（四） 死亡过程中损伤与疾病有因果关系"
+   ],
+   "first_text": "1. 损伤起主要作用，疾病起次要作用 损伤属于条件致命伤，一般不至于直接致命。疾病常为慢性病，基"
+  },
+  {
+   "page": 270,
+   "marker_line": 8900,
+   "content_start_line": 8901,
+   "content_end_line": 8921,
+   "chars": 1484,
+   "headings": [
+    "案例11-7",
+    "（五） 伤病因果关系鉴定中要注意的问题",
+    "（六） 医疗因素和死亡的关系"
+   ],
+   "first_text": "颅脑损伤。有时从尸体上难以区分疾病发作与致命性损伤的先后关系，也难以确定其因果关系，必须结合案情"
+  },
+  {
+   "page": 271,
+   "marker_line": 8923,
+   "content_start_line": 8924,
+   "content_end_line": 8948,
+   "chars": 1353,
+   "headings": [
+    "三、 致命伤后行为能力",
+    "案例11-8",
+    "案例11-9"
+   ],
+   "first_text": "在违反诊疗规范的过错，如有医疗过错，再进一步分析该过错在患者死亡结局中是否起作用，起到何种作用。"
+  },
+  {
+   "page": 272,
+   "marker_line": 8950,
+   "content_start_line": 8951,
+   "content_end_line": 9005,
+   "chars": 1503,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "本章主要介绍了致伤物的推断和认定、机械性损伤时间的推断和机械性损伤的死因及死亡方式分析。根据损伤"
+  },
+  {
+   "page": 273,
+   "marker_line": 9007,
+   "content_start_line": 9008,
+   "content_end_line": 9012,
+   "chars": 259,
+   "headings": [],
+   "first_text": "International Journal of Legal Medicine, 2006, 1"
+  },
+  {
+   "page": 274,
+   "marker_line": 9014,
+   "content_start_line": 9015,
+   "content_end_line": 9039,
+   "chars": 930,
+   "headings": [
+    "第十二章 机械性损伤并发症",
+    "学习目标",
+    "章前案例",
+    "第一节 损伤并发症概述"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 275,
+   "marker_line": 9041,
+   "content_start_line": 9042,
+   "content_end_line": 9078,
+   "chars": 1446,
+   "headings": [
+    "一、 损伤并发症的特征和原因",
+    "（一） 损伤并发症的特点",
+    "（二） 损伤并发症发生原因",
+    "二、 损伤并发症的鉴定"
+   ],
+   "first_text": "中或在损伤的医疗过程中发生了与原发性外伤之间存在直接因果关系的一种或几种不良后果。损伤并发症常见"
+  },
+  {
+   "page": 276,
+   "marker_line": 9080,
+   "content_start_line": 9081,
+   "content_end_line": 9107,
+   "chars": 1377,
+   "headings": [
+    "知识拓展",
+    "原发性损伤、继发性损伤、并发症与合并症",
+    "（四） 评估介入因素",
+    "第二节 休 克"
+   ],
+   "first_text": "床医学原则和规范，从损伤并发症发生的原因、发生机制和疾病性质等多方面来综合评定伤病关系。"
+  },
+  {
+   "page": 277,
+   "marker_line": 9109,
+   "content_start_line": 9110,
+   "content_end_line": 9142,
+   "chars": 1407,
+   "headings": [
+    "一、 休克形成机制",
+    "二、 休克病理变化",
+    "三、 休克的法医学鉴定",
+    "（一） 查明原发性损伤"
+   ],
+   "first_text": "和内脏损害的综合征。休克的发生原因主要有失血、创伤、损伤感染、心脏疾患、过敏等。在法医学实践中，"
+  },
+  {
+   "page": 278,
+   "marker_line": 9144,
+   "content_start_line": 9145,
+   "content_end_line": 9169,
+   "chars": 1453,
+   "headings": [
+    "（二） 确证创伤后发生休克",
+    "（三） 排除其他并发症死因",
+    "（四） 伤病关系和介入因素评估",
+    "第三节 栓 塞"
+   ],
+   "first_text": "鉴定外伤并发休克死亡，必须排除致死性原发性损伤，如严重颅脑损伤致死等。此外，鉴于引起休克的原因和"
+  },
+  {
+   "page": 279,
+   "marker_line": 9171,
+   "content_start_line": 9172,
+   "content_end_line": 9202,
+   "chars": 1416,
+   "headings": [
+    "（一） 发生机制",
+    "（二） 病理变化",
+    "（三） 法医学鉴定",
+    "二、 脂肪栓塞"
+   ],
+   "first_text": "血栓形成是血栓栓塞的前提条件。血栓形成的主要因素为血管内皮损伤、血液高凝状态和血流缓慢或涡流。机"
+  },
+  {
+   "page": 280,
+   "marker_line": 9204,
+   "content_start_line": 9205,
+   "content_end_line": 9233,
+   "chars": 1612,
+   "headings": [
+    "（三） 法医学鉴定",
+    "三、 空气栓塞",
+    "（一） 发生机制",
+    "（二） 病理变化"
+   ],
+   "first_text": "数量减少，第5～7天可以从肺内消失。直径小于 $ 20\\mu m $的脂滴或脂肪栓子，能通过肺组"
+  },
+  {
+   "page": 281,
+   "marker_line": 9235,
+   "content_start_line": 9236,
+   "content_end_line": 9256,
+   "chars": 1516,
+   "headings": [
+    "第四节 挤压综合征",
+    "一、 挤压综合征形成原因和死亡机制",
+    "二、 挤压综合征病理变化",
+    "（一） 挤压伤局部病理变化"
+   ],
+   "first_text": "挤压综合征（crush syndrome）是指人体躯干、四肢等肌肉丰富的部位受到长时间严重挤压，"
+  },
+  {
+   "page": 282,
+   "marker_line": 9258,
+   "content_start_line": 9259,
+   "content_end_line": 9287,
+   "chars": 1471,
+   "headings": [
+    "（三） 其他器官病理变化",
+    "三、 挤压综合征的法医学鉴定",
+    "（一） 鉴定要点",
+    "（二） 鉴定中应注意的问题"
+   ],
+   "first_text": "透明管型，甚至可以从破坏的肾小管处突入周围组织中。坏死肾小管及其周围组织有炎症细胞浸润。伤后存活"
+  },
+  {
+   "page": 283,
+   "marker_line": 9289,
+   "content_start_line": 9290,
+   "content_end_line": 9316,
+   "chars": 1605,
+   "headings": [
+    "一、 急性呼吸窘迫综合征的发生原因及机制",
+    "二、 急性呼吸窘迫综合征的病理学改变",
+    "三、 急性呼吸窘迫综合征的法医学鉴定",
+    "（一） 原因鉴定"
+   ],
+   "first_text": "ARDS 的发生原因多见于创伤、休克、感染、吸入有毒气体、误吸、代谢紊乱等。在法医学领域，机械性"
+  },
+  {
+   "page": 284,
+   "marker_line": 9318,
+   "content_start_line": 9319,
+   "content_end_line": 9345,
+   "chars": 1412,
+   "headings": [
+    "（三） 介入因素评估",
+    "第六节 创伤后心功能不全",
+    "一、 创伤后心功能不全的发生原因和机制",
+    "二、 创伤后心功能不全的病理学变化"
+   ],
+   "first_text": "4. 终末期极度呼吸困难和严重发绀，出现精神症状，如嗜睡、谵妄、昏迷等。X线胸片示融合大片状浸润"
+  },
+  {
+   "page": 285,
+   "marker_line": 9347,
+   "content_start_line": 9348,
+   "content_end_line": 9374,
+   "chars": 1496,
+   "headings": [
+    "三、 创伤后心功能不全的法医学鉴定",
+    "（一） 死亡原因鉴定",
+    "（二） 心功能不全的鉴定",
+    "（三） 心脏原发性疾病参与度的评估"
+   ],
+   "first_text": "纤维长轴垂直、宽窄不一、疏密不一、深红染色，与许多粗大颗粒相间分布，是心肌纤维凝固性坏死的早期变"
+  },
+  {
+   "page": 286,
+   "marker_line": 9376,
+   "content_start_line": 9377,
+   "content_end_line": 9399,
+   "chars": 1778,
+   "headings": [
+    "一、 多器官功能障碍综合征的发生原因及机制",
+    "二、 多器官功能障碍综合征的病理学变化"
+   ],
+   "first_text": "点是原发性因素启动 MODS 发生后，即使原发性因素消失，MODS 的发展进程仍在继续乃至引起死"
+  },
+  {
+   "page": 287,
+   "marker_line": 9401,
+   "content_start_line": 9402,
+   "content_end_line": 9422,
+   "chars": 1726,
+   "headings": [
+    "三、 多器官功能障碍综合征的法医学鉴定",
+    "（一） MODS的鉴定"
+   ],
+   "first_text": "形成。此时肺毛细血管内皮细胞和肺泡Ⅰ型上皮水肿。稍后（第2天），发生肺泡水肿和透明膜，肺泡壁增厚"
+  },
+  {
+   "page": 288,
+   "marker_line": 9424,
+   "content_start_line": 9425,
+   "content_end_line": 9445,
+   "chars": 1657,
+   "headings": [
+    "（二） 原因鉴定",
+    "知识链接",
+    "外伤并发症的发展概况",
+    "（三） 易发因素的鉴定"
+   ],
+   "first_text": "障碍诊断标准：a. 意识出现淡漠或躁动、嗜睡、浅昏迷、深昏迷；b. 格拉斯哥昏迷评分（GCS）≤"
+  },
+  {
+   "page": 289,
+   "marker_line": 9447,
+   "content_start_line": 9448,
+   "content_end_line": 9474,
+   "chars": 1433,
+   "headings": [
+    "第八节 颅脑损伤后并发症及后遗症",
+    "一、 外伤性脑脊液漏",
+    "二、 外伤后颅骨骨髓炎",
+    "三、 外伤后颅内脓肿"
+   ],
+   "first_text": "和抗癌药导致免疫功能低下的患者等。对于基础性疾病的确定并不困难，但对基础疾病在 MODS 发生中"
+  },
+  {
+   "page": 290,
+   "marker_line": 9476,
+   "content_start_line": 9477,
+   "content_end_line": 9509,
+   "chars": 1354,
+   "headings": [
+    "（一） 硬脑膜外脓肿",
+    "（二） 硬脑膜下脓肿",
+    "（三） 脑脓肿",
+    "四、 化脓性脑膜炎"
+   ],
+   "first_text": "开放性颅骨骨折或头皮缺损，颅骨外露；或头皮、骨膜下血肿伴感染致使颅骨感染，再向内形成硬膜外脓肿。"
+  },
+  {
+   "page": 291,
+   "marker_line": 9511,
+   "content_start_line": 9512,
+   "content_end_line": 9536,
+   "chars": 1394,
+   "headings": [
+    "八、 法医学鉴定",
+    "（一） 颅脑损伤并发症",
+    "（二） 颅脑损伤与原有基础疾病的关系",
+    "本章小结"
+   ],
+   "first_text": "使觉醒刺激向上传导，使皮质处于抑制状态，称为去大脑皮质综合征。临床表现为意识和思维能力丧失，对外"
+  },
+  {
+   "page": 292,
+   "marker_line": 9538,
+   "content_start_line": 9539,
+   "content_end_line": 9573,
+   "chars": 524,
+   "headings": [
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "休克（shock）"
+  },
+  {
+   "page": 293,
+   "marker_line": 9575,
+   "content_start_line": 9576,
+   "content_end_line": 9594,
+   "chars": 1097,
+   "headings": [
+    "第十三章 机械性窒息",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 294,
+   "marker_line": 9596,
+   "content_start_line": 9597,
+   "content_end_line": 9635,
+   "chars": 1462,
+   "headings": [
+    "第一节 机械性窒息概述",
+    "一、 机械性窒息的概念及分类"
+   ],
+   "first_text": "机体与外界环境之间的气体交换过程，称为呼吸。通过呼吸，机体摄取氧气，排出二氧化碳。因此，呼吸是维"
+  },
+  {
+   "page": 295,
+   "marker_line": 9637,
+   "content_start_line": 9638,
+   "content_end_line": 9676,
+   "chars": 1223,
+   "headings": [
+    "知识拓展",
+    "二、 机械性窒息的病理生理变化",
+    "（一） 呼吸系统功能障碍"
+   ],
+   "first_text": "群挤压或踩踏等引起的窒息。"
+  },
+  {
+   "page": 296,
+   "marker_line": 9678,
+   "content_start_line": 9679,
+   "content_end_line": 9705,
+   "chars": 1602,
+   "headings": [
+    "（二） 中枢神经系统功能障碍",
+    "（三） 血液循环障碍",
+    "（四） 肌肉功能失常"
+   ],
+   "first_text": "2. 吸气性呼吸困难期 此期由于体内缺氧和二氧化碳潴留刺激延髓呼吸中枢，呼吸加深，频率加快，吸气"
+  },
+  {
+   "page": 297,
+   "marker_line": 9707,
+   "content_start_line": 9708,
+   "content_end_line": 9734,
+   "chars": 1555,
+   "headings": [
+    "三、 机械性窒息死亡尸体的一般征象",
+    "（一） 尸体体表征象",
+    "（二） 尸体内部征象"
+   ],
+   "first_text": "上述窒息表现，从开始至死亡所经历的时间，一般为5～6分钟，称为急性窒息死亡。但有时机械性外力使气"
+  },
+  {
+   "page": 298,
+   "marker_line": 9736,
+   "content_start_line": 9737,
+   "content_end_line": 9761,
+   "chars": 1170,
+   "headings": [
+    "（三） 机械性窒息的显微病理学改变"
+   ],
+   "first_text": "种脏器的瘀点性出血并非窒息者所特有，在各种原因所致猝死、败血症、某些毒物中毒，如磷中毒、砷中毒及"
+  },
+  {
+   "page": 299,
+   "marker_line": 9763,
+   "content_start_line": 9764,
+   "content_end_line": 9794,
+   "chars": 1489,
+   "headings": [
+    "四、 机械性窒息的法医学鉴定原则",
+    "（一） 机械性窒息的鉴定原则",
+    "（二） 机械性窒息法医学鉴定中的注意事项"
+   ],
+   "first_text": "管内皮细胞肿胀。有些心肌细胞出现均匀一致的嗜酸性（或嗜碱性）改变，核周嗜碱性物质呈晕状排列。心肌"
+  },
+  {
+   "page": 300,
+   "marker_line": 9796,
+   "content_start_line": 9797,
+   "content_end_line": 9831,
+   "chars": 1264,
+   "headings": [
+    "第二节 缢 死",
+    "一、 缢索、缢套和结扣"
+   ],
+   "first_text": "表现。某些情况下，如高坠案件中头部着地瞬间，因头部过度屈曲可使颈椎骨折、脱位，甚至伤及颈髓；同时"
+  },
+  {
+   "page": 301,
+   "marker_line": 9833,
+   "content_start_line": 9834,
+   "content_end_line": 9856,
+   "chars": 726,
+   "headings": [
+    "二、 缢死的体位"
+   ],
+   "first_text": "1. 单绳套；2. 活套；3. 双活套；4. 死套；5. 牛桩结；6. 软缢索活套；"
+  },
+  {
+   "page": 302,
+   "marker_line": 9858,
+   "content_start_line": 9859,
+   "content_end_line": 9919,
+   "chars": 1558,
+   "headings": [
+    "三、 缢型",
+    "（一） 典型缢型",
+    "（二） 非典型缢型"
+   ],
+   "first_text": "按照颈部受缢索压迫的部位不同，将缢型分为典型和非典型两类。前者又称为前位缢型，后者又可分为侧位缢"
+  },
+  {
+   "page": 303,
+   "marker_line": 9921,
+   "content_start_line": 9922,
+   "content_end_line": 9964,
+   "chars": 1394,
+   "headings": [
+    "四、 缢死的机制",
+    "（一） 呼吸道受压、闭塞影响气体交换",
+    "（二） 颈部血管受压致脑缺血",
+    "（三） 颈部神经受压引起反射性心脏停搏"
+   ],
+   "first_text": "缢索：橡胶包被电线"
+  },
+  {
+   "page": 304,
+   "marker_line": 9966,
+   "content_start_line": 9967,
+   "content_end_line": 9991,
+   "chars": 1616,
+   "headings": [
+    "（四） 颈椎和颈髓损伤",
+    "五、 缢死的病理学变化",
+    "（一） 颈部改变"
+   ],
+   "first_text": "一般缢颈时个常见到此种损伤，多见于某些国家实施绞刑处死或身体突然坠落悬空缢吊时，因颈部突然受到缢"
+  },
+  {
+   "page": 305,
+   "marker_line": 9993,
+   "content_start_line": 9994,
+   "content_end_line": 10018,
+   "chars": 1323,
+   "headings": [],
+   "first_text": "缢沟处皮肤受缢索的压迫，局部组织液和血液被挤压向缢沟上、下缘两侧，血浆可渗出毛细血管聚集在表皮下"
+  },
+  {
+   "page": 306,
+   "marker_line": 10020,
+   "content_start_line": 10021,
+   "content_end_line": 10055,
+   "chars": 1626,
+   "headings": [
+    "3. 颈深部组织和器官的改变"
+   ],
+   "first_text": "位变形；②表皮局灶性剥脱，在压平（或压陷）的细胞间嵌有成群或单个剥脱的表皮细胞；③表皮损伤处或裸"
+  },
+  {
+   "page": 307,
+   "marker_line": 10057,
+   "content_start_line": 10058,
+   "content_end_line": 10088,
+   "chars": 1444,
+   "headings": [
+    "知识拓展",
+    "（二） 缢死的其他改变",
+    "1. 颜面部",
+    "六、 缢索的物证意义"
+   ],
+   "first_text": "舌骨大角、甲状软骨骨折与缢型无相关性，而主要与年龄因素有关，多见于40岁以上的缢颈者，这是由于舌"
+  },
+  {
+   "page": 308,
+   "marker_line": 10090,
+   "content_start_line": 10091,
+   "content_end_line": 10141,
+   "chars": 1831,
+   "headings": [
+    "七、 缢死的法医学鉴定",
+    "（一） 缢死与死后缢尸的鉴别",
+    "（二） 自缢",
+    "（三） 他缢"
+   ],
+   "first_text": "应另行追查。用放大镜检查缢索上的附着物，如粉尘、油污、金属屑等，是否与缢沟上的相符。"
+  },
+  {
+   "page": 309,
+   "marker_line": 10143,
+   "content_start_line": 10144,
+   "content_end_line": 10172,
+   "chars": 1388,
+   "headings": [
+    "（四） 意外性缢死",
+    "八、 缢颈后非即时死亡",
+    "第三节 勒死",
+    "一、 勒索和勒死的方式"
+   ],
+   "first_text": "下，才有可能被缢颈致死。另有俗称“背娘舅”、“套白狼”的抢劫行为，也是一种他杀缢死。通常凶手身高"
+  },
+  {
+   "page": 310,
+   "marker_line": 10174,
+   "content_start_line": 10175,
+   "content_end_line": 10217,
+   "chars": 1073,
+   "headings": [
+    "（三） 勒颈的方式",
+    "二、 勒死的机制",
+    "（一） 呼吸道受压",
+    "（二） 颈部血管受压"
+   ],
+   "first_text": "死者面部沾满血迹；勒索：胶皮电线，结扣位于颈前部（沈阳市公安局提供）"
+  },
+  {
+   "page": 311,
+   "marker_line": 10219,
+   "content_start_line": 10220,
+   "content_end_line": 10260,
+   "chars": 1434,
+   "headings": [
+    "（二） 颜面部改变",
+    "（三） 体表及手足损伤",
+    "（四） 内部器官改变",
+    "四、 勒死的法医学鉴定"
+   ],
+   "first_text": "（1）勒沟的位置和方向：典型的勒沟多位于喉头的下方，呈水平环绕颈项部，呈闭锁状态，但也有位于颈部"
+  },
+  {
+   "page": 312,
+   "marker_line": 10262,
+   "content_start_line": 10263,
+   "content_end_line": 10299,
+   "chars": 1120,
+   "headings": [
+    "（二） 自勒",
+    "（三） 意外勒死"
+   ],
+   "first_text": "部勒索被拿走，勒沟可能不明显，但经详细检查，仍能发现颈深层组织的损伤，如肌肉出血及骨折较显著。"
+  },
+  {
+   "page": 313,
+   "marker_line": 10301,
+   "content_start_line": 10302,
+   "content_end_line": 10330,
+   "chars": 5121,
+   "headings": [
+    "（四） 缢死与勒死的鉴别（表13-1）",
+    "（五） 自勒与他勒的鉴别（表13-2）",
+    "第四节 扼 死",
+    "一、 扼颈的方式"
+   ],
+   "first_text": "项目缢死勒死索沟形成颈部压迫缢索形成的皮肤印痕勒索压迫颈部形成的皮肤印痕索沟位置多在舌骨与甲状软"
+  },
+  {
+   "page": 314,
+   "marker_line": 10332,
+   "content_start_line": 10333,
+   "content_end_line": 10373,
+   "chars": 1343,
+   "headings": [
+    "二、 扼死的机制",
+    "（一） 呼吸道受压",
+    "（二） 颈部血管受压",
+    "（三） 颈部神经受压"
+   ],
+   "first_text": "两手其余手指抓住受害者颈部的两侧和项部，将喉头压向后方。如果凶手位于被害人的背后，其两手的手指抓"
+  },
+  {
+   "page": 315,
+   "marker_line": 10375,
+   "content_start_line": 10376,
+   "content_end_line": 10406,
+   "chars": 1445,
+   "headings": [
+    "知识拓展",
+    "2. 颈部内部改变",
+    "（二） 颜面部改变"
+   ],
+   "first_text": "端扼压颈部可形成圆形或椭圆形的皮肤擦伤和挫伤（指压痕）；指甲可形成新月形或短线状的擦伤（指甲痕）"
+  },
+  {
+   "page": 316,
+   "marker_line": 10408,
+   "content_start_line": 10409,
+   "content_end_line": 10439,
+   "chars": 1424,
+   "headings": [
+    "（三） 手足及体表损伤",
+    "（四） 内脏器官改变",
+    "四、 扼死的法医学鉴定",
+    "（一） 现场勘查"
+   ],
+   "first_text": "因受害者常挣扎抵抗，在其胸部、背部和四肢等处常可见表皮剥脱或皮下出血。在某些案件中，如强奸案件，"
+  },
+  {
+   "page": 317,
+   "marker_line": 10441,
+   "content_start_line": 10442,
+   "content_end_line": 10470,
+   "chars": 1237,
+   "headings": [
+    "（四） 案情调查",
+    "（五） 嫌疑人的检查",
+    "知识链接",
+    "五、 扼颈后遗症"
+   ],
+   "first_text": "法医人员应详细了解整个案件的情况，包括尸体的发现、原始现场的情况及尸体被发现时的位置、状况等。应"
+  },
+  {
+   "page": 318,
+   "marker_line": 10472,
+   "content_start_line": 10473,
+   "content_end_line": 10509,
+   "chars": 1264,
+   "headings": [
+    "二、 压迫胸腹部死亡机制",
+    "三、 压迫胸腹部死亡尸体的病理学变化",
+    "（一） 尸体外表改变",
+    "（二） 内部改变"
+   ],
+   "first_text": "压迫胸腹部导致死亡的机制主要是胸腹部受压使肋骨不能上举，膈肌不能下降，严重地限制了呼吸运动，致人"
+  },
+  {
+   "page": 319,
+   "marker_line": 10511,
+   "content_start_line": 10512,
+   "content_end_line": 10552,
+   "chars": 1361,
+   "headings": [
+    "（二） 闷死的方式",
+    "二、 捂死和闷死的机制",
+    "三、 捂死和闷死的病理学变化",
+    "（一） 捂死的病理学改变"
+   ],
+   "first_text": "被害人不能呼吸，因窒息而死亡。偶见小儿在玩耍时将塑料袋套在头部，导致窒息性死亡。也有人利用这种方"
+  },
+  {
+   "page": 320,
+   "marker_line": 10554,
+   "content_start_line": 10555,
+   "content_end_line": 10593,
+   "chars": 1413,
+   "headings": [
+    "四、 捂死和闷死的法医学鉴定",
+    "（一） 捂死的鉴定",
+    "（二） 闷死的鉴定",
+    "第七节 哽 死"
+   ],
+   "first_text": "括死的案例多见于他杀，被害者多为婴幼儿、年迈的老人、体质虚弱者或处于昏迷状态者。要括死清醒状态下"
+  },
+  {
+   "page": 321,
+   "marker_line": 10595,
+   "content_start_line": 10596,
+   "content_end_line": 10622,
+   "chars": 1274,
+   "headings": [
+    "二、 哽死的机制",
+    "三、 哽死尸体的病理学变化",
+    "四、 哽死的法医学鉴定",
+    "第八节 性室息"
+   ],
+   "first_text": "主要是由于异物完全阻塞或部分阻塞呼吸道，使气体交换突然受阻，造成机体急剧缺氧，窒息而死亡。有时呼"
+  },
+  {
+   "page": 322,
+   "marker_line": 10624,
+   "content_start_line": 10625,
+   "content_end_line": 10663,
+   "chars": 1264,
+   "headings": [
+    "二、 性窒息者的性别、年龄、文化及生前表现",
+    "三、 性窒息的方式和死亡机制",
+    "四、 性窒息死亡的病理学变化",
+    "五、 性窒息死亡的法医学鉴定"
+   ],
+   "first_text": "所有现场均无搏斗痕迹，部分现场中可发现各种与性活动或刺激性欲有关的物品，如可用于观察自己性活动的"
+  },
+  {
+   "page": 323,
+   "marker_line": 10665,
+   "content_start_line": 10666,
+   "content_end_line": 10696,
+   "chars": 1426,
+   "headings": [
+    "第九节 体位性窒息",
+    "一、 体位性窒息的方式",
+    "二、 体位性窒息的死亡机制",
+    "（一） 呼吸功能障碍"
+   ],
+   "first_text": "杀。但如果仔细勘查现场并进行系统尸体检验，结合性窒息者的特点及毒物检测等，不难作出性窒息死亡的鉴"
+  },
+  {
+   "page": 324,
+   "marker_line": 10698,
+   "content_start_line": 10699,
+   "content_end_line": 10735,
+   "chars": 1260,
+   "headings": [
+    "三、 体位性窒息的症状和体征",
+    "四、 体位性窒息死亡的病理学变化",
+    "五、 体位性窒息死亡的法医学鉴定",
+    "第十节 溺 死"
+   ],
+   "first_text": "由于体位性窒息的死亡过程较长，死前可有头晕、烦躁、口渴、腹痛、四肢不能上举、被缚悬吊肢体疼痛等症"
+  },
+  {
+   "page": 325,
+   "marker_line": 10737,
+   "content_start_line": 10738,
+   "content_end_line": 10768,
+   "chars": 1536,
+   "headings": [
+    "二、 溺死的机制",
+    "三、 溺死尸体的病理学变化",
+    "（一） 水中早期尸体的检验"
+   ],
+   "first_text": "1. 缺氧 溺死的主要死亡机制是体内缺氧。这是由于大量溺液被吸入到呼吸道及肺泡，影响气体交换，导"
+  },
+  {
+   "page": 326,
+   "marker_line": 10770,
+   "content_start_line": 10771,
+   "content_end_line": 10807,
+   "chars": 1359,
+   "headings": [],
+   "first_text": "（6）手及指甲内异物：由于溺死者溺水时在水中挣扎，往往手中可抓有水中的水草、树枝、泥沙"
+  },
+  {
+   "page": 327,
+   "marker_line": 10809,
+   "content_start_line": 10810,
+   "content_end_line": 10828,
+   "chars": 1206,
+   "headings": [
+    "知识拓展"
+   ],
+   "first_text": "红色是出血区，此系肺内压亢进，肺泡壁破裂出血并溶血所形成的溺死斑（Paltauf spots）。"
+  },
+  {
+   "page": 328,
+   "marker_line": 10830,
+   "content_start_line": 10831,
+   "content_end_line": 10849,
+   "chars": 1648,
+   "headings": [
+    "知识链接"
+   ],
+   "first_text": "小肠内不可能有溺液或水中异物，以此可鉴别生前溺死与死后抛尸入水。需要注意的是若生前溺死非常迅速时"
+  },
+  {
+   "page": 329,
+   "marker_line": 10851,
+   "content_start_line": 10852,
+   "content_end_line": 10878,
+   "chars": 1583,
+   "headings": [
+    "（二） 水中晚期尸体的检验",
+    "1. 尸表征象",
+    "2. 内部器官征象",
+    "四、 溺死的实验室检验"
+   ],
+   "first_text": "（1）手足皮肤膨胀呈套样脱落：由于尸体长期浸泡在水中（夏季1周，冬季2～3周），加之自溶腐败作用"
+  },
+  {
+   "page": 330,
+   "marker_line": 10880,
+   "content_start_line": 10881,
+   "content_end_line": 10899,
+   "chars": 717,
+   "headings": [],
+   "first_text": "据壳面上花纹的排列可分为中心目和羽纹目，各目下又分为许多种。硅藻广泛分布在淡水、海水或陆地湿润的"
+  },
+  {
+   "page": 331,
+   "marker_line": 10901,
+   "content_start_line": 10902,
+   "content_end_line": 10920,
+   "chars": 1759,
+   "headings": [],
+   "first_text": "2. 检材的采取硅藻在自然界分布广泛，淡水、海水、空气及食物中普遍存在。因此，在硅藻检验过程中必"
+  },
+  {
+   "page": 332,
+   "marker_line": 10922,
+   "content_start_line": 10923,
+   "content_end_line": 10947,
+   "chars": 1669,
+   "headings": [
+    "（二） 叶绿素a的检验",
+    "（三） 花粉（pollen）的检验",
+    "（四） 血液化学的检验"
+   ],
+   "first_text": "此方法优点：①胰蛋白酶消化法的硅藻检出率均大于强酸消化法；②操作简单安全，所需设备少，对人体和环"
+  },
+  {
+   "page": 333,
+   "marker_line": 10949,
+   "content_start_line": 10950,
+   "content_end_line": 10972,
+   "chars": 3297,
+   "headings": [
+    "五、 水中尸体的法医学鉴定",
+    "（一） 水中尸体的死因鉴定"
+   ],
+   "first_text": "实验样本数量不大，且必须在死后短时间内检测才有意义。有些学者认为溺死多数不可能在死后迅速检测，故"
+  },
+  {
+   "page": 334,
+   "marker_line": 10974,
+   "content_start_line": 10975,
+   "content_end_line": 11007,
+   "chars": 1520,
+   "headings": [
+    "（二） 水中尸体的损伤鉴别",
+    "（三） 水中尸体的个人识别",
+    "（四） 水中尸体的沉浮及死亡时间推断"
+   ],
+   "first_text": "刺激、胸腹部受压或在游泳中剧烈运动而增加心脏负荷，急性心衰，突然死于水中，其溺死征象也不明显，称"
+  },
+  {
+   "page": 335,
+   "marker_line": 11009,
+   "content_start_line": 11010,
+   "content_end_line": 11032,
+   "chars": 5978,
+   "headings": [
+    "（五） 水中尸体的落水地点勘查与判断",
+    "（六） 溺死性质的鉴定"
+   ],
+   "first_text": "尸体腐败发生较快。④如果尸体被水中泥沙掩盖，或被水草缠住，尸体不易上浮。影响尸体上浮因素较多，情"
+  },
+  {
+   "page": 336,
+   "marker_line": 11034,
+   "content_start_line": 11035,
+   "content_end_line": 11095,
+   "chars": 1451,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "1. 自杀溺死 特点：①有自杀动机，多有家庭矛盾、精神失常、失恋或畏罪等案情；②女性多于男性；③"
+  },
+  {
+   "page": 337,
+   "marker_line": 11097,
+   "content_start_line": 11098,
+   "content_end_line": 11120,
+   "chars": 618,
+   "headings": [
+    "参考文献"
+   ],
+   "first_text": "1. 张益鹄. 法医病理学理论与实践. 武汉：湖北科学技术出版社，1996."
+  },
+  {
+   "page": 338,
+   "marker_line": 11122,
+   "content_start_line": 11123,
+   "content_end_line": 11147,
+   "chars": 895,
+   "headings": [
+    "第十四章 高温与低温损伤",
+    "学习目标",
+    "章前案例",
+    "第一节 烧伤与烧死"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 339,
+   "marker_line": 11149,
+   "content_start_line": 11150,
+   "content_end_line": 11174,
+   "chars": 1701,
+   "headings": [
+    "一、 烧伤的形态学改变及严重程度的估计",
+    "（一） 烧伤的深度估计及形态学改变"
+   ],
+   "first_text": "通常所说的烧伤、烧死都是指火焰与躯体直接接触后导致的损伤或死亡。因热液（沸水、沸汤、沸油）、蒸汽"
+  },
+  {
+   "page": 340,
+   "marker_line": 11176,
+   "content_start_line": 11177,
+   "content_end_line": 11201,
+   "chars": 3513,
+   "headings": [
+    "（二） 烧伤面积估算"
+   ],
+   "first_text": "纹理消失而互相融合，呈均质化或肌浆溶解，肌细胞核固缩或溶解消失。被烧伤的骨骼呈褐色，骨板结构模糊"
+  },
+  {
+   "page": 341,
+   "marker_line": 11203,
+   "content_start_line": 11204,
+   "content_end_line": 11238,
+   "chars": 2819,
+   "headings": [
+    "知识拓展",
+    "知识链接",
+    "二、 烧死尸体的形态学改变",
+    "（一） 体表改变"
+   ],
+   "first_text": "2. 手掌法 从前面的方法可以看出，无论成人或小孩，一手（手掌和手背）的面积占总体表面积的2.5"
+  },
+  {
+   "page": 342,
+   "marker_line": 11240,
+   "content_start_line": 11241,
+   "content_end_line": 11265,
+   "chars": 1735,
+   "headings": [
+    "（二） 内部器官改变"
+   ],
+   "first_text": "肉眼可见水疱周围有5～20mm的红色区域，但水疱周围的红色区域性改变并不能作为生前烧死的证据，因"
+  },
+  {
+   "page": 343,
+   "marker_line": 11267,
+   "content_start_line": 11268,
+   "content_end_line": 11290,
+   "chars": 1372,
+   "headings": [],
+   "first_text": "白和血小板构成）。有时肺小血管中可见脂肪，这是由于血液中脂质成分受热，物理化学性质改变，形成脂滴"
+  },
+  {
+   "page": 344,
+   "marker_line": 11292,
+   "content_start_line": 11293,
+   "content_end_line": 11323,
+   "chars": 3289,
+   "headings": [
+    "知识拓展",
+    "三、 火场中尸体的法医学鉴定",
+    "（一） 现场勘查",
+    "（二） 死亡原因"
+   ],
+   "first_text": "硬脑膜外热血肿外伤性硬脑膜外血肿形成原因高温作用，为死后形成外力作用，均为生前形成血肿部位多在颅"
+  },
+  {
+   "page": 345,
+   "marker_line": 11325,
+   "content_start_line": 11326,
+   "content_end_line": 11352,
+   "chars": 2909,
+   "headings": [
+    "（三） 生前烧死与死后焚尸的鉴别"
+   ],
+   "first_text": "1. 烧死 烧死的主要机制：①体表广泛烧伤，剧烈疼痛，反射性中枢神经系统功能障碍，导致原发性休克"
+  },
+  {
+   "page": 346,
+   "marker_line": 11354,
+   "content_start_line": 11355,
+   "content_end_line": 11385,
+   "chars": 1431,
+   "headings": [
+    "（四） 死亡方式",
+    "（五） 个人识别",
+    "知识拓展"
+   ],
+   "first_text": "可疑致伤物（木梁、砖石、棍棒等）及尸体所处位置进行仔细勘查，结合创的特征，分析损伤的来源。"
+  },
+  {
+   "page": 347,
+   "marker_line": 11387,
+   "content_start_line": 11388,
+   "content_end_line": 11416,
+   "chars": 1373,
+   "headings": [
+    "第二节 中暑死",
+    "一、 中暑发生的条件",
+    "（一） 环境因素",
+    "（二） 机体条件"
+   ],
+   "first_text": "3. 根据 DNA 检测如有条件，提取血液、组织块、牙髓等进行 DNA 检测，是目前个人识别准确"
+  },
+  {
+   "page": 348,
+   "marker_line": 11418,
+   "content_start_line": 11419,
+   "content_end_line": 11459,
+   "chars": 1323,
+   "headings": [
+    "（二） 临床表现",
+    "三、 中暑尸体的形态学改变",
+    "（一） 尸体现象",
+    "（二） 皮肤"
+   ],
+   "first_text": "衰竭，丢失盐过多可引起肌肉痉挛而发生热痉挛。当高温超过一定限度，产热量远远大于散热量时，体温调节"
+  },
+  {
+   "page": 349,
+   "marker_line": 11461,
+   "content_start_line": 11462,
+   "content_end_line": 11496,
+   "chars": 1253,
+   "headings": [
+    "知识拓展",
+    "第三节 冻伤与冻死",
+    "一、 冻伤的程度及形态学改变",
+    "（一） 冻伤的程度及形态学改变"
+   ],
+   "first_text": "境因素、临床表现及尸检所见来判定，同时应排除其他死亡原因，如机械性损伤、机械性窒息、中毒、猝死等"
+  },
+  {
+   "page": 350,
+   "marker_line": 11498,
+   "content_start_line": 11499,
+   "content_end_line": 11535,
+   "chars": 1458,
+   "headings": [
+    "二、 冻伤的发生条件",
+    "（一） 地理及环境因素",
+    "知识链接"
+   ],
+   "first_text": "炎症细胞，表皮层上皮细胞变性坏死、崩解，周围组织充血水肿。组织学上不能与高温损伤的水疱区别。经过"
+  },
+  {
+   "page": 351,
+   "marker_line": 11537,
+   "content_start_line": 11538,
+   "content_end_line": 11574,
+   "chars": 1484,
+   "headings": [
+    "（二） 机体因素",
+    "三、 冻死的过程及死亡机制",
+    "四、 冻死尸体的形态学改变",
+    "（一） 体表改变"
+   ],
+   "first_text": "1. 年龄 婴幼儿及老年人，体温调节功能低下，对寒冷十分敏感，尤其是早产儿更敏感，对外界环境的适"
+  },
+  {
+   "page": 352,
+   "marker_line": 11576,
+   "content_start_line": 11577,
+   "content_end_line": 11619,
+   "chars": 1350,
+   "headings": [
+    "（二） 内部器官改变"
+   ],
+   "first_text": "冻死者将衣物翻起，暴露胸腹部"
+  },
+  {
+   "page": 353,
+   "marker_line": 11621,
+   "content_start_line": 11622,
+   "content_end_line": 11670,
+   "chars": 1125,
+   "headings": [
+    "五、 冻死的法医学鉴定",
+    "（一） 环境条件",
+    "（二） 死亡方式",
+    "（三） 尸体征象"
+   ],
+   "first_text": "9. 膀胱 膀胱常高度充盈，尿潴留。"
+  },
+  {
+   "page": 354,
+   "marker_line": 11672,
+   "content_start_line": 11673,
+   "content_end_line": 11717,
+   "chars": 530,
+   "headings": [
+    "第十四章 高温与低温损伤",
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "烫伤（scalding）"
+  },
+  {
+   "page": 355,
+   "marker_line": 11719,
+   "content_start_line": 11720,
+   "content_end_line": 11744,
+   "chars": 994,
+   "headings": [
+    "第十五章 电流损伤及其他物理因素损伤",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 356,
+   "marker_line": 11746,
+   "content_start_line": 11747,
+   "content_end_line": 11775,
+   "chars": 1398,
+   "headings": [
+    "第一节 电流损伤",
+    "一、 电流损伤的基本知识",
+    "（一） 电流损伤的概念",
+    "知识链接"
+   ],
+   "first_text": "介绍电流损伤（包括雷击伤）与其他物理因素损伤。"
+  },
+  {
+   "page": 357,
+   "marker_line": 11777,
+   "content_start_line": 11778,
+   "content_end_line": 11810,
+   "chars": 1544,
+   "headings": [
+    "（二） 触电方式",
+    "触电方式通常有以下几种。",
+    "（三） 常见触电原因"
+   ],
+   "first_text": "及非电工专业人员占绝大多数。380V以上电压触电占63.56%，380V以下电压占36.41%，"
+  },
+  {
+   "page": 358,
+   "marker_line": 11812,
+   "content_start_line": 11813,
+   "content_end_line": 11839,
+   "chars": 2973,
+   "headings": [
+    "二、 电流对人体的作用",
+    "（一） 组织的电生理效应",
+    "（二） 电流对人体的损伤作用"
+   ],
+   "first_text": "电击伤（死）多属意外灾害事故，亦有触电自杀、他杀或用其他手段杀人后伪装电击现场者。偶见医疗诊治过"
+  },
+  {
+   "page": 359,
+   "marker_line": 11841,
+   "content_start_line": 11842,
+   "content_end_line": 11868,
+   "chars": 1605,
+   "headings": [
+    "三、 电流对人体损伤的影响因素",
+    "（一） 电流类型和强度",
+    "直流电的电压愈高，其电解作用愈强，对人体的危险性也愈大。",
+    "（二） 电压"
+   ],
+   "first_text": "损害血管壁全层，使受损血管痉挛、血液凝滞、血栓形成或完全栓塞，进而肌肉等组织发生变性和渐进性缺血"
+  },
+  {
+   "page": 360,
+   "marker_line": 11870,
+   "content_start_line": 11871,
+   "content_end_line": 11897,
+   "chars": 1638,
+   "headings": [
+    "（三） 皮肤电阻",
+    "（四） 电流作用于机体的时间",
+    "（五） 电流通过机体的途径",
+    "（六） 机体接触电源的状况"
+   ],
+   "first_text": "电阻降低至300～500Ω时，一个9V的电源便可使通过人体的电流达18～30mA，已能产生危险，"
+  },
+  {
+   "page": 361,
+   "marker_line": 11899,
+   "content_start_line": 11900,
+   "content_end_line": 11936,
+   "chars": 2080,
+   "headings": [
+    "（七） 机体状态",
+    "（八） 环境状况",
+    "四、 电击死的死亡机制",
+    "（一） 心室纤颤与心搏骤停"
+   ],
+   "first_text": "电源不与机体直接接触也可发生电击死。主要见于机体处于高压电场、电弧或电流火花所及的范围内，或在水"
+  },
+  {
+   "page": 362,
+   "marker_line": 11938,
+   "content_start_line": 11939,
+   "content_end_line": 11963,
+   "chars": 1572,
+   "headings": [
+    "（三） 其他",
+    "知识拓展",
+    "五、 电击伤病理学改变",
+    "（一） 体表变化"
+   ],
+   "first_text": "电击当时未死者，有的可因各种并发症而死亡。高压电可造成电烧伤，故有普通热烧伤的一些并发症如继发性"
+  },
+  {
+   "page": 363,
+   "marker_line": 11965,
+   "content_start_line": 11966,
+   "content_end_line": 12002,
+   "chars": 1607,
+   "headings": [],
+   "first_text": "若接触电压低、环境潮湿、高温出汗，或赤足、赤膊接触地面或带电物体，或浸泡在带电的水中，导致皮肤电"
+  },
+  {
+   "page": 364,
+   "marker_line": 12004,
+   "content_start_line": 12005,
+   "content_end_line": 12025,
+   "chars": 1319,
+   "headings": [
+    "知识拓展"
+   ],
+   "first_text": "成机制是由于细胞基质凝固和水分蒸发所致，即所谓的烹饪效应（cooking effect）。这些变"
+  },
+  {
+   "page": 365,
+   "marker_line": 12027,
+   "content_start_line": 12028,
+   "content_end_line": 12058,
+   "chars": 1395,
+   "headings": [
+    "（1） 微量化学分析法"
+   ],
+   "first_text": "为明显，是证明电击伤和电流入口较特殊的征象。接触220V或低压交流电时，金属化现象往往需要放大镜"
+  },
+  {
+   "page": 366,
+   "marker_line": 12060,
+   "content_start_line": 12061,
+   "content_end_line": 12092,
+   "chars": 1353,
+   "headings": [
+    "（二） 内部器官变化"
+   ],
+   "first_text": "一种先进的检测手段，但实验要求和条件复杂。"
+  },
+  {
+   "page": 367,
+   "marker_line": 12094,
+   "content_start_line": 12095,
+   "content_end_line": 12119,
+   "chars": 1612,
+   "headings": [],
+   "first_text": "下水肿，内弹力膜失去弹性，呈松弛状态。血管腔扩张明显，管腔内有形成分聚集，甚至血栓形成，堵塞管腔"
+  },
+  {
+   "page": 368,
+   "marker_line": 12121,
+   "content_start_line": 12122,
+   "content_end_line": 12150,
+   "chars": 1220,
+   "headings": [
+    "六、 电击死的法医学鉴定",
+    "（一） 电击死的确认"
+   ],
+   "first_text": "9. 骨及关节 电击（尤其高压电击）引起的肌肉剧烈收缩可导致骨折、脱臼，特别易发生于老年人。骨折"
+  },
+  {
+   "page": 369,
+   "marker_line": 12152,
+   "content_start_line": 12153,
+   "content_end_line": 12175,
+   "chars": 1632,
+   "headings": [
+    "（二） 死亡方式的确定"
+   ],
+   "first_text": "斑的形态多样，与带电导体接触面的形状、接触机体的部位以及方式有关。有时，不典型电流斑易与皮肤的擦"
+  },
+  {
+   "page": 370,
+   "marker_line": 12177,
+   "content_start_line": 12178,
+   "content_end_line": 12196,
+   "chars": 1615,
+   "headings": [
+    "案例15-1"
+   ],
+   "first_text": "电器外壳与带电的底盘连接，或接错线所致短路等。由于是瞬间的意外接触，没有人为操纵，意外电击死者较"
+  },
+  {
+   "page": 371,
+   "marker_line": 12198,
+   "content_start_line": 12199,
+   "content_end_line": 12237,
+   "chars": 1474,
+   "headings": [
+    "（三） 电击死鉴定的注意事项",
+    "第二节 雷 击 死",
+    "一、 雷电对人体的作用"
+   ],
+   "first_text": "缢死、服毒、溺死等）现场，或伪装成意外电击死现场。因此，对疑为电击他杀死者，要注意检查身体隐蔽部"
+  },
+  {
+   "page": 372,
+   "marker_line": 12239,
+   "content_start_line": 12240,
+   "content_end_line": 12262,
+   "chars": 1652,
+   "headings": [
+    "二、 雷击死者的病理学改变",
+    "（一） 体表变化"
+   ],
+   "first_text": "达30kA，作用时间可长达1秒，必然造成死亡。②闪电在一定范围内分散落地，电流强度减至100A，"
+  },
+  {
+   "page": 373,
+   "marker_line": 12264,
+   "content_start_line": 12265,
+   "content_end_line": 12289,
+   "chars": 1141,
+   "headings": [
+    "案例15-2",
+    "（二） 内部器官变化"
+   ],
+   "first_text": "2011年7月20日15时30分，室外气温25℃，天下暴雨，伴有闪电雷鸣。某男，50岁，推着自行"
+  },
+  {
+   "page": 374,
+   "marker_line": 12291,
+   "content_start_line": 12292,
+   "content_end_line": 12320,
+   "chars": 1387,
+   "headings": [
+    "三、 雷击死的法医学鉴定",
+    "第三节 其他物理因素损伤",
+    "一、 气压损伤",
+    "（一） 气压过高或过低对人体的损伤"
+   ],
+   "first_text": "通过案情调查和现场勘验，明确在案发当时、出事地点是否有雷击及遭雷击后出现的物体损坏证据，死者体表"
+  },
+  {
+   "page": 375,
+   "marker_line": 12322,
+   "content_start_line": 12323,
+   "content_end_line": 12347,
+   "chars": 1669,
+   "headings": [
+    "（二） 气压损伤的法医学鉴定",
+    "二、 放射性损伤",
+    "（一） 放射线的生物学效应"
+   ],
+   "first_text": "当人体上浮到水面过快时，人体周围气压从高气压迅速转向正常，气体则从溶解状态游离为气泡，聚于组织和"
+  },
+  {
+   "page": 376,
+   "marker_line": 12349,
+   "content_start_line": 12350,
+   "content_end_line": 12384,
+   "chars": 1624,
+   "headings": [
+    "RH 代表一个生物分子，R 代表一个生物分子自由基，H 为氢自由基",
+    "（1） DNA 分子损伤",
+    "3. 细胞损伤"
+   ],
+   "first_text": "$$ \\mathrm{RH}\\frac{ 射线 }{ 頻詠 }\\mathrm{R}+\\mathr"
+  },
+  {
+   "page": 377,
+   "marker_line": 12386,
+   "content_start_line": 12387,
+   "content_end_line": 12417,
+   "chars": 1572,
+   "headings": [
+    "（二） 影响放射性损伤的因素",
+    "（三） 放射性损伤病理学改变"
+   ],
+   "first_text": "裂或分裂缓慢的细胞，如神经细胞、肌细胞，在大剂量照射下可很快死亡；小淋巴细胞和胸腺细胞等对电离辐"
+  },
+  {
+   "page": 378,
+   "marker_line": 12419,
+   "content_start_line": 12420,
+   "content_end_line": 12444,
+   "chars": 2579,
+   "headings": [
+    "（四） 放射性损伤法医学鉴定",
+    "三、 超声波损伤"
+   ],
+   "first_text": "7. 内分泌系统 垂体主要表现为垂体细胞萎缩，部分肥大、增生。肾上腺改变主要为皮质束状带，可见皮"
+  },
+  {
+   "page": 379,
+   "marker_line": 12446,
+   "content_start_line": 12447,
+   "content_end_line": 12479,
+   "chars": 1521,
+   "headings": [
+    "（一） 超声波的生物学效应",
+    "（二） 超声波损伤的临床表现",
+    "（三） 超声波损伤病理学改变",
+    "（四） 超声波损伤法医学鉴定"
+   ],
+   "first_text": "早在第一次世界大战末期，著名的法国物理学家 Langevin 在研究水下超声探测时，就发现强超声"
+  },
+  {
+   "page": 380,
+   "marker_line": 12481,
+   "content_start_line": 12482,
+   "content_end_line": 12516,
+   "chars": 1460,
+   "headings": [
+    "（二） 影响激光损伤的因素",
+    "（三） 激光损伤病理学改变",
+    "（四） 激光损伤法医学鉴定",
+    "五、 微波、高频电磁波损伤"
+   ],
+   "first_text": "者细胞组织坏死，甚至炭化。热效应是激光致伤的最重要因素。激光损伤区与正常组织的界线十分清楚，这是"
+  },
+  {
+   "page": 381,
+   "marker_line": 12518,
+   "content_start_line": 12519,
+   "content_end_line": 12557,
+   "chars": 1616,
+   "headings": [
+    "（二） 影响微波、高频电磁波损伤的因素",
+    "（三） 微波、高频电磁波损伤临床表现",
+    "（四） 微波、高频电磁波损伤病理学改变"
+   ],
+   "first_text": "水量低的组织（如骨骼、脂肪）吸收微波能量少，产热少。"
+  },
+  {
+   "page": 382,
+   "marker_line": 12559,
+   "content_start_line": 12560,
+   "content_end_line": 12612,
+   "chars": 1267,
+   "headings": [
+    "（五） 微波、高频电磁波损伤法医学鉴定",
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "微波、高频电磁波损伤主要发生于职业性损伤与灾害事故。法医学鉴定时必须了解：①患者有无射频电磁场接"
+  },
+  {
+   "page": 383,
+   "marker_line": 12614,
+   "content_start_line": 12615,
+   "content_end_line": 12635,
+   "chars": 1054,
+   "headings": [
+    "第十六章 家庭暴力与杀婴",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 384,
+   "marker_line": 12637,
+   "content_start_line": 12638,
+   "content_end_line": 12662,
+   "chars": 1370,
+   "headings": [
+    "第一节 家庭暴力",
+    "一、 家庭暴力的概念",
+    "二、 家庭暴力的特点"
+   ],
+   "first_text": "家庭暴力是一种社会和生物因素共同作用的现象，而暴力本身更趋向生物性。自人类组成家庭以来，就伴随家"
+  },
+  {
+   "page": 385,
+   "marker_line": 12664,
+   "content_start_line": 12665,
+   "content_end_line": 12693,
+   "chars": 1432,
+   "headings": [
+    "第二节 虐待死亡",
+    "一、 虐待儿童死亡",
+    "（一） 案件特点",
+    "知识拓展"
+   ],
+   "first_text": "根据我国《刑法》第260条规定，虐待（abuse）是指对共同生活的家庭成员经常以打骂、捆绑、冻饿"
+  },
+  {
+   "page": 386,
+   "marker_line": 12695,
+   "content_start_line": 12696,
+   "content_end_line": 12730,
+   "chars": 1526,
+   "headings": [
+    "（二） 法医病理学检验",
+    "（三） 虐待儿童的法医学鉴定"
+   ],
+   "first_text": "2. 虐待儿童案件的一般特征 由于受虐的儿童常不会诉说，加上大多数的虐待者精神正常，具有责任能力"
+  },
+  {
+   "page": 387,
+   "marker_line": 12732,
+   "content_start_line": 12733,
+   "content_end_line": 12761,
+   "chars": 1495,
+   "headings": [
+    "知识链接",
+    "二、 虐待老人死亡",
+    "（一） 案件特点",
+    "（二） 法医病理学检验"
+   ],
+   "first_text": "虐待儿损伤，还可与先天发育异常，自然性疾病或意外事故性伤害并存，也可能包含性虐待，在鉴定时应予以"
+  },
+  {
+   "page": 388,
+   "marker_line": 12763,
+   "content_start_line": 12764,
+   "content_end_line": 12792,
+   "chars": 1418,
+   "headings": [
+    "三、 虐待女性死亡",
+    "第三节 杀婴"
+   ],
+   "first_text": "知情者进行调查，并收集受虐老人的病例资料，明确被鉴定人有无器质性或精神性疾病，以及被鉴定人的个人"
+  },
+  {
+   "page": 389,
+   "marker_line": 12794,
+   "content_start_line": 12795,
+   "content_end_line": 12827,
+   "chars": 1527,
+   "headings": [
+    "一、 活产与死产的鉴别",
+    "（一） 肺浮扬试验"
+   ],
+   "first_text": "外或路边致其死亡。"
+  },
+  {
+   "page": 390,
+   "marker_line": 12829,
+   "content_start_line": 12830,
+   "content_end_line": 12864,
+   "chars": 1383,
+   "headings": [
+    "2. 结果的判定",
+    "（二） 胃肠浮扬试验"
+   ],
+   "first_text": "喉头下方和膈肌上方分别结扎气管和食管，并在食管结扎上方切断。然后将舌、颈部器官连同心、肺等一同取"
+  },
+  {
+   "page": 391,
+   "marker_line": 12866,
+   "content_start_line": 12867,
+   "content_end_line": 12889,
+   "chars": 1570,
+   "headings": [
+    "二、 新生儿存活时间的确定"
+   ],
+   "first_text": "后分离肠系膜，将胃肠全部取出，投入水中，观察浮扬情况（图16-4）。如胃及部分肠管上浮，可将下沉"
+  },
+  {
+   "page": 392,
+   "marker_line": 12891,
+   "content_start_line": 12892,
+   "content_end_line": 12930,
+   "chars": 2748,
+   "headings": [
+    "三、 新生儿存活能力的确定",
+    "（一） 新生儿发育程度判断"
+   ],
+   "first_text": "血肿在刚分娩后不明显，产后数小时到二三天内逐渐增大，数周后消失。血肿的中心部有波动感，周围有堤状"
+  },
+  {
+   "page": 393,
+   "marker_line": 12932,
+   "content_start_line": 12933,
+   "content_end_line": 12975,
+   "chars": 1709,
+   "headings": [
+    "（二） 影响成熟儿生存的因素"
+   ],
+   "first_text": "儿、消化道闭锁以及其他生命重要器官的重度畸形等。"
+  },
+  {
+   "page": 394,
+   "marker_line": 12977,
+   "content_start_line": 12978,
+   "content_end_line": 13004,
+   "chars": 2327,
+   "headings": [
+    "四、 新生儿死亡原因鉴定"
+   ],
+   "first_text": "的高度畸形，严重的疾病或重度分娩障碍，亦可影响其生存能力。有时在妊娠晚期或分娩前应用某些药物亦可"
+  },
+  {
+   "page": 395,
+   "marker_line": 13006,
+   "content_start_line": 13007,
+   "content_end_line": 13053,
+   "chars": 930,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "本章主要介绍了家庭暴力，虐待和杀婴的定义、特点以及法医学鉴定要点。"
+  },
+  {
+   "page": 396,
+   "marker_line": 13055,
+   "content_start_line": 13056,
+   "content_end_line": 13078,
+   "chars": 1079,
+   "headings": [
+    "第十七章 猝 死",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 397,
+   "marker_line": 13080,
+   "content_start_line": 13081,
+   "content_end_line": 13115,
+   "chars": 1297,
+   "headings": [
+    "第一节 猝死总论",
+    "一、 猝死的特征",
+    "（一） 死亡的急骤性",
+    "（二） 死亡的意外性"
+   ],
+   "first_text": "更多。我国于2014年发布的《中国心血管病报告2013》指出，我国现患脑卒中至少有700万人；心"
+  },
+  {
+   "page": 398,
+   "marker_line": 13117,
+   "content_start_line": 13118,
+   "content_end_line": 13146,
+   "chars": 6866,
+   "headings": [
+    "3. 年龄猝死虽可发生于任何年龄段，但30～50岁为高峰期。"
+   ],
+   "first_text": "等，均可构成猝死的内在因素。"
+  },
+  {
+   "page": 399,
+   "marker_line": 13148,
+   "content_start_line": 13149,
+   "content_end_line": 13181,
+   "chars": 1241,
+   "headings": [
+    "（二） 猝死的诱发因素",
+    "案例17-1",
+    "案例17-2",
+    "三、 猝死法医学鉴定的意义"
+   ],
+   "first_text": "5. 职业 猝死可见于各种不同职业，以工人和农民居多，尤其是生活在异地的民工猝死的发生率较高；其"
+  },
+  {
+   "page": 400,
+   "marker_line": 13183,
+   "content_start_line": 13184,
+   "content_end_line": 13216,
+   "chars": 1268,
+   "headings": [
+    "（二） 明确猝死与损伤的关系",
+    "（三） 揭露可能存在的犯罪行为",
+    "案例17-3",
+    "（四） 积累研究素材，服务于教学、科研和临床防治"
+   ],
+   "first_text": "法医作尸体剖验鉴定，以解除怀疑，化解矛盾。例：某中学体育教师，平素夫妻感情欠佳。早上离家，上午1"
+  },
+  {
+   "page": 401,
+   "marker_line": 13218,
+   "content_start_line": 13219,
+   "content_end_line": 13243,
+   "chars": 1392,
+   "headings": [
+    "（四） 死因分析与鉴定结论",
+    "案例17-4",
+    "第二节 心血管疾病猝死",
+    "一、 冠状动脉粥样硬化性心脏病"
+   ],
+   "first_text": "生物化学、药物或毒物检验，以排除中毒或其他暴力性死亡。切忌不完整的局部解剖，或因粗心大意遗漏必要"
+  },
+  {
+   "page": 402,
+   "marker_line": 13245,
+   "content_start_line": 13246,
+   "content_end_line": 13280,
+   "chars": 1324,
+   "headings": [
+    "（一） 病理学改变",
+    "知识拓展"
+   ],
+   "first_text": "发生猝死最常见的疾病。大约20%的冠心病猝死患者，平时可无任何征兆或无明显异常感觉而突发死亡；此"
+  },
+  {
+   "page": 403,
+   "marker_line": 13282,
+   "content_start_line": 13283,
+   "content_end_line": 13301,
+   "chars": 1621,
+   "headings": [],
+   "first_text": "V型病变：纤维粥样斑块。为动脉粥样硬化最具特征的病变，呈白色斑块突入动脉腔内引起管腔狭窄。斑块表"
+  },
+  {
+   "page": 404,
+   "marker_line": 13303,
+   "content_start_line": 13304,
+   "content_end_line": 13340,
+   "chars": 1360,
+   "headings": [
+    "（二） 猝死机制",
+    "（三） 法医学鉴定要点"
+   ],
+   "first_text": "冠状动脉粥样硬化使受累的冠脉血流量减少或中断，其影响除与受累冠脉的位置、血流量减少程度相关外，还"
+  },
+  {
+   "page": 405,
+   "marker_line": 13342,
+   "content_start_line": 13343,
+   "content_end_line": 13375,
+   "chars": 1307,
+   "headings": [
+    "二、 先天性冠状动脉畸形",
+    "（一） 病因及发病机制",
+    "（二） 病理学改变"
+   ],
+   "first_text": "5. 排除其他疾病致死 尸检时注意排除可能存在的心、脑、肺等重要器官的其他疾病（如心肌炎等）。"
+  },
+  {
+   "page": 406,
+   "marker_line": 13377,
+   "content_start_line": 13378,
+   "content_end_line": 13410,
+   "chars": 1420,
+   "headings": [
+    "（三） 猝死机制",
+    "（四） 法医学鉴定要点",
+    "知识链接",
+    "冠脉起源于肺动脉的患者临床特点"
+   ],
+   "first_text": "先天性冠状动脉畸形、冠脉开口的内径过于狭窄，冠脉灌注量明显减少，多在情绪激动，劳累、运动或轻微外"
+  },
+  {
+   "page": 407,
+   "marker_line": 13412,
+   "content_start_line": 13413,
+   "content_end_line": 13443,
+   "chars": 1193,
+   "headings": [
+    "（二） 主动脉瘤"
+   ],
+   "first_text": "3. 猝死机制 主动脉窦瘤形成后，瘤体常向右侧心内突出并逐渐增大，压迫周围组织，造成右心室流出道"
+  },
+  {
+   "page": 408,
+   "marker_line": 13445,
+   "content_start_line": 13446,
+   "content_end_line": 13497,
+   "chars": 2002,
+   "headings": [
+    "（三） 主动脉夹层",
+    "（四） 法医学鉴定要点"
+   ],
+   "first_text": "经特殊染色后定量分析，证实动脉瘤患者主动脉瘤壁弹性蛋白含量从正常的12%下降至1%，显示主动脉瘤"
+  },
+  {
+   "page": 409,
+   "marker_line": 13499,
+   "content_start_line": 13500,
+   "content_end_line": 13540,
+   "chars": 1332,
+   "headings": [
+    "四、 病毒性心肌炎",
+    "（一） 病原学与发病机制",
+    "（二） 病理学改变",
+    "（三） 法医学鉴定要点"
+   ],
+   "first_text": "病毒性心肌炎（viral myocarditis，VMC）是由病毒感染累及心肌所致的心脏疾病。据"
+  },
+  {
+   "page": 410,
+   "marker_line": 13542,
+   "content_start_line": 13543,
+   "content_end_line": 13569,
+   "chars": 1429,
+   "headings": [
+    "（一） 病理学分类"
+   ],
+   "first_text": "义为非冠心病、高血压、心瓣膜病和先天性心脏病等原因所引起的心肌结构及功能异常。据不完全统计，我国"
+  },
+  {
+   "page": 411,
+   "marker_line": 13571,
+   "content_start_line": 13572,
+   "content_end_line": 13596,
+   "chars": 1701,
+   "headings": [
+    "（二） 发病机制",
+    "（三） 法医学鉴定要点"
+   ],
+   "first_text": "4. 致心律失常型右室心肌病（arrhythmogenic right ventricular "
+  },
+  {
+   "page": 412,
+   "marker_line": 13598,
+   "content_start_line": 13599,
+   "content_end_line": 13639,
+   "chars": 1358,
+   "headings": [
+    "六、 克山病",
+    "（一） 病理学改变",
+    "（二） 猝死机制",
+    "（三） 法医学鉴定要点"
+   ],
+   "first_text": "4. 致心律失常型右室心肌病病理学改变 右心室心肌细胞数量减少，脂肪组织与纤维组织增多。"
+  },
+  {
+   "page": 413,
+   "marker_line": 13641,
+   "content_start_line": 13642,
+   "content_end_line": 13680,
+   "chars": 1409,
+   "headings": [
+    "（三） 法医学鉴定要点",
+    "八、 马方综合征",
+    "（一） 病理学改变",
+    "（二） 法医学鉴定要点"
+   ],
+   "first_text": "1. 心肌组织内检见结核结节的特征性病理学改变。"
+  },
+  {
+   "page": 414,
+   "marker_line": 13682,
+   "content_start_line": 13683,
+   "content_end_line": 13719,
+   "chars": 1066,
+   "headings": [
+    "（二） 猝死机制",
+    "（三） 法医学鉴定要点",
+    "案例17-5",
+    "十、 心脏传导系统疾病"
+   ],
+   "first_text": "及纤维素网将白细胞、红细胞集结构成混合血栓。"
+  },
+  {
+   "page": 415,
+   "marker_line": 13721,
+   "content_start_line": 13722,
+   "content_end_line": 13760,
+   "chars": 1386,
+   "headings": [
+    "（一） 病理学改变"
+   ],
+   "first_text": "脏传导系统受副交感和交感神经支配，当心脏传导系统发生病变时（如炎症、纤维化、脂肪浸润、供血障碍、"
+  },
+  {
+   "page": 416,
+   "marker_line": 13762,
+   "content_start_line": 13763,
+   "content_end_line": 13797,
+   "chars": 1467,
+   "headings": [
+    "（二） 猝死机制",
+    "（三） 法医学鉴定要点",
+    "十一、 高血压",
+    "（一） 病理学改变及猝死机制"
+   ],
+   "first_text": "6. 心脏传导系统的肿瘤 心脏传导系统肿瘤中良性肿瘤居多，主要有纤维瘤、血管瘤、心房间隔脂肪瘤样"
+  },
+  {
+   "page": 417,
+   "marker_line": 13799,
+   "content_start_line": 13800,
+   "content_end_line": 13832,
+   "chars": 1565,
+   "headings": [
+    "（二） 法医学鉴定要点",
+    "第三节 中枢神经系统疾病猝死",
+    "一、 脑血管疾病",
+    "（一） 病理改变"
+   ],
+   "first_text": "维组织增生和淋巴细胞浸润。病变相对较轻的肾小球代偿性肥大，相应的肾小管代偿性扩张。肉眼观，双侧肾"
+  },
+  {
+   "page": 418,
+   "marker_line": 13834,
+   "content_start_line": 13835,
+   "content_end_line": 13851,
+   "chars": 1586,
+   "headings": [
+    "知识拓展",
+    "脑血管造影在法医学尸体检验中的应用"
+   ],
+   "first_text": "四种类型。其中以动静脉畸形导致脑出血为多见，占脑血管畸形的90%以上。动静脉畸形系胚胎发育过程中"
+  },
+  {
+   "page": 419,
+   "marker_line": 13853,
+   "content_start_line": 13854,
+   "content_end_line": 13884,
+   "chars": 1617,
+   "headings": [
+    "（二） 法医学鉴定要点",
+    "二、 常见颅内肿瘤",
+    "（一） 病理学改变"
+   ],
+   "first_text": "2. 脑梗死（cerebral infarction）脑梗死是脑组织的血液供应发生障碍后由于缺血"
+  },
+  {
+   "page": 420,
+   "marker_line": 13886,
+   "content_start_line": 13887,
+   "content_end_line": 13919,
+   "chars": 1585,
+   "headings": [
+    "（二） 猝死机制",
+    "（三） 法医学鉴定要点"
+   ],
+   "first_text": "出血并存现象。组织学见肿瘤细胞大小不一，细胞形态不规则，核分裂象多，核染色质深染，坏死区周围的瘤"
+  },
+  {
+   "page": 421,
+   "marker_line": 13921,
+   "content_start_line": 13922,
+   "content_end_line": 13950,
+   "chars": 1391,
+   "headings": [
+    "三、 癫痫",
+    "（一） 病理学改变",
+    "（二） 猝死机制",
+    "（三） 法医学鉴定要点"
+   ],
+   "first_text": "癫痫（epilepsy）是中枢神经细胞异常兴奋引起细胞放电产生的阵发性大脑功能紊乱综合征。癫痫分"
+  },
+  {
+   "page": 422,
+   "marker_line": 13952,
+   "content_start_line": 13953,
+   "content_end_line": 13985,
+   "chars": 1126,
+   "headings": [
+    "（一） 病理学改变",
+    "（二） 猝死机制",
+    "（三） 法医学鉴定要点",
+    "五、 流行性脑（脊髓）膜炎"
+   ],
+   "first_text": "病毒性脑炎的病变范围很广，可同时累及大脑、小脑、脑干及脑膜。病变程度以脑白质为重，可见脑软化灶形"
+  },
+  {
+   "page": 423,
+   "marker_line": 13987,
+   "content_start_line": 13988,
+   "content_end_line": 14024,
+   "chars": 1065,
+   "headings": [
+    "（二） 猝死机制",
+    "（三） 法医学鉴定要点",
+    "第四节 呼吸系统疾病猝死",
+    "一、 急性喉阻塞"
+   ],
+   "first_text": "流行性脑（脊髓）膜炎不仅可致小儿猝死，也可引起成人猝死。其猝死机制如下。"
+  },
+  {
+   "page": 424,
+   "marker_line": 14026,
+   "content_start_line": 14027,
+   "content_end_line": 14063,
+   "chars": 1460,
+   "headings": [
+    "（二） 病理学改变",
+    "（三） 猝死机制",
+    "（四） 法医学鉴定要点",
+    "（五） 法医学鉴定注意事项"
+   ],
+   "first_text": "喉阻塞猝死者尸检时最常见的是喉头水肿、喉头痉挛和喉腔狭窄。喉头水肿表现为喉头黏膜苍白、肿胀，声门"
+  },
+  {
+   "page": 425,
+   "marker_line": 14065,
+   "content_start_line": 14066,
+   "content_end_line": 14086,
+   "chars": 1506,
+   "headings": [
+    "案例17-6",
+    "（二） 小叶性肺炎",
+    "（三） 间质性肺炎"
+   ],
+   "first_text": "中毒性肺炎，死亡率较高。部分病例可因呼吸衰竭而死亡。大叶性肺炎猝死多发生在红色肝样变期和灰色肝样"
+  },
+  {
+   "page": 426,
+   "marker_line": 14088,
+   "content_start_line": 14089,
+   "content_end_line": 14113,
+   "chars": 1561,
+   "headings": [
+    "（四） 军团菌肺炎",
+    "（五） 高致病性人禽流感病毒肺炎",
+    "知识拓展"
+   ],
+   "first_text": "2. 猝死机制和法医学鉴定 本病易导致婴幼儿在毫无临床症状或仅有轻微不适时突然猝死。猝死机制主要"
+  },
+  {
+   "page": 427,
+   "marker_line": 14115,
+   "content_start_line": 14116,
+   "content_end_line": 14152,
+   "chars": 1235,
+   "headings": [
+    "三、 支气管哮喘",
+    "（一） 病理学改变",
+    "（二） 猝死机制",
+    "案例17-7"
+   ],
+   "first_text": "途径，可能存在环境-人传播途径，但尚无人-人传播的确切证据。主要是通过空气传播，亦可经过消化道和"
+  },
+  {
+   "page": 428,
+   "marker_line": 14154,
+   "content_start_line": 14155,
+   "content_end_line": 14187,
+   "chars": 1329,
+   "headings": [
+    "（一） 病理学改变",
+    "（二） 猝死机制",
+    "（三） 法医学鉴定",
+    "第五节 消化系统疾病猝死"
+   ],
+   "first_text": "性扩张，并伴有肺泡间隔破坏、肺组织弹性降低且容积增大的一种病理状态。有资料显示，成人尸检中约50"
+  },
+  {
+   "page": 429,
+   "marker_line": 14189,
+   "content_start_line": 14190,
+   "content_end_line": 14218,
+   "chars": 1584,
+   "headings": [
+    "（二） 猝死机制及法医学鉴定",
+    "二、 急性出血性坏死性胰腺炎",
+    "（一） 病因及发病机制",
+    "（二） 病理学改变"
+   ],
+   "first_text": "2. 肝硬化并发食管下端静脉曲张破裂 常有肝硬化病史及肝硬化的病变。肝硬化可致门静脉高压，门静脉"
+  },
+  {
+   "page": 430,
+   "marker_line": 14220,
+   "content_start_line": 14221,
+   "content_end_line": 14257,
+   "chars": 1253,
+   "headings": [
+    "（四） 法医学鉴定要点及注意事项",
+    "案例17-8",
+    "三、 急性腹膜炎",
+    "（一） 病因"
+   ],
+   "first_text": "激腹腔神经丛也可致神经反射性心搏骤停或引起冠状动脉痉挛、急性心肌缺血、严重心律失常而猝死。"
+  },
+  {
+   "page": 431,
+   "marker_line": 14259,
+   "content_start_line": 14260,
+   "content_end_line": 14292,
+   "chars": 1261,
+   "headings": [
+    "四、 急性胃扩张及胃破裂",
+    "（一） 病因及发病机制",
+    "（二） 病理学改变",
+    "（三） 猝死机制"
+   ],
+   "first_text": "急性胃扩张（acute dilatation of stomach）虽然较少见，但临床起病急骤，"
+  },
+  {
+   "page": 432,
+   "marker_line": 14294,
+   "content_start_line": 14295,
+   "content_end_line": 14329,
+   "chars": 1378,
+   "headings": [
+    "（二） 猝死机制",
+    "（三） 法医学鉴定要点",
+    "案例17-9",
+    "二、 羊水栓塞"
+   ],
+   "first_text": "腹腔妊娠，则胚胎和胎盘常位于肠管或肠系膜等处。子宫增大，子宫内膜呈典型的蜕膜反应，但子宫腔内找不"
+  },
+  {
+   "page": 433,
+   "marker_line": 14331,
+   "content_start_line": 14332,
+   "content_end_line": 14364,
+   "chars": 1395,
+   "headings": [
+    "（四） 法医学鉴定",
+    "第七节 内分泌系统疾病猝死",
+    "一、 低血糖症",
+    "（一） 病因及病理学改变"
+   ],
+   "first_text": "压下降或消失，并于数分钟内死亡。Steven 等认为其类似于过敏性休克，建议称为妊娠类过敏综合征"
+  },
+  {
+   "page": 434,
+   "marker_line": 14366,
+   "content_start_line": 14367,
+   "content_end_line": 14401,
+   "chars": 1406,
+   "headings": [
+    "（二） 猝死机制",
+    "（三） 法医学鉴定",
+    "二、 嗜铬细胞瘤",
+    "（一） 病理学改变"
+   ],
+   "first_text": "低血糖症导致猝死主要是由于低血糖性昏迷。葡萄糖为脑组织的主要能源，但脑细胞储量较少，仅能维持脑细"
+  },
+  {
+   "page": 435,
+   "marker_line": 14403,
+   "content_start_line": 14404,
+   "content_end_line": 14438,
+   "chars": 1455,
+   "headings": [
+    "（二） 猝死机制",
+    "（三） 法医学鉴定",
+    "第八节 免疫系统异常所致猝死",
+    "（一） 病因及发病机制"
+   ],
+   "first_text": "3. 其他 恶性肿瘤、真菌感染、血管栓塞、双侧肾上腺切除及长期应用肾上腺酶系抑制药等，亦可导致肾"
+  },
+  {
+   "page": 436,
+   "marker_line": 14440,
+   "content_start_line": 14441,
+   "content_end_line": 14467,
+   "chars": 1608,
+   "headings": [
+    "（五） 法医学鉴定要点",
+    "第九节 其他猝死",
+    "一、 青壮年猝死综合征",
+    "（一） 青壮年猝死综合征的特点"
+   ],
+   "first_text": "反应时均升高。Schwartz等（1987，1994）报道非过敏性休克死亡者血清中 trypta"
+  },
+  {
+   "page": 437,
+   "marker_line": 14469,
+   "content_start_line": 14470,
+   "content_end_line": 14494,
+   "chars": 1664,
+   "headings": [
+    "（四） 法医学鉴定要点",
+    "二、 婴儿猝死综合征",
+    "（一） SIDS的特点",
+    "（二） 病理学改变"
+   ],
+   "first_text": "密切相关，SCN5A突变会导致其相应的钠离子通道蛋白结构和功能异常，可引起无心脏结构异常、伴遗传"
+  },
+  {
+   "page": 438,
+   "marker_line": 14496,
+   "content_start_line": 14497,
+   "content_end_line": 14523,
+   "chars": 1613,
+   "headings": [
+    "（三） 猝死机制",
+    "（四） 法医学鉴定要点",
+    "三、 抑制死",
+    "（一） 常见原因"
+   ],
+   "first_text": "SIDS 的病因和死亡机制迄今尚未阐明，虽然国内外研究报道及学说很多，但都还不能被广泛接受。现简"
+  },
+  {
+   "page": 439,
+   "marker_line": 14525,
+   "content_start_line": 14526,
+   "content_end_line": 14560,
+   "chars": 1438,
+   "headings": [
+    "（二） 病理学改变",
+    "（三） 猝死机制",
+    "（四） 法医学鉴定",
+    "本章小结"
+   ],
+   "first_text": "常见的刺激原因有：①轻微击打胸部、上腹部、会阴部、喉头；②颈动脉窦或眼球突然受到压迫或颈部过度伸"
+  },
+  {
+   "page": 440,
+   "marker_line": 14562,
+   "content_start_line": 14563,
+   "content_end_line": 14611,
+   "chars": 1162,
+   "headings": [
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "急性喉阻塞（acute laryngemphraxia）"
+  },
+  {
+   "page": 441,
+   "marker_line": 14613,
+   "content_start_line": 14614,
+   "content_end_line": 14638,
+   "chars": 1007,
+   "headings": [
+    "第十八章 医疗纠纷",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 442,
+   "marker_line": 14640,
+   "content_start_line": 14641,
+   "content_end_line": 14679,
+   "chars": 1382,
+   "headings": [
+    "第一节 医疗纠纷、医疗事故及医疗损害责任的概念",
+    "一、 医疗纠纷的概念与特点",
+    "（一） 医疗纠纷的概念",
+    "（二） 医疗纠纷产生的原因"
+   ],
+   "first_text": "医疗纠纷死者的尸体解剖检验已成为法医病理学的重要内容，除要求法医必须具备法医病理学及临床医学知识"
+  },
+  {
+   "page": 443,
+   "marker_line": 14681,
+   "content_start_line": 14682,
+   "content_end_line": 14716,
+   "chars": 1368,
+   "headings": [
+    "第二节 医疗纠纷的类型和发生原因",
+    "一、 医源性医疗纠纷",
+    "二、 非医源性医疗纠纷"
+   ],
+   "first_text": "3. 患者出现损害后果 患者机体出现功能或器质性损害，如患者死亡、残疾、组织器官损伤或功能障碍等"
+  },
+  {
+   "page": 444,
+   "marker_line": 14718,
+   "content_start_line": 14719,
+   "content_end_line": 14759,
+   "chars": 1361,
+   "headings": [
+    "知识拓展"
+   ],
+   "first_text": "原因引起，而是因为疾病发展或因医疗以外的原因引起的纠纷。大多数是由于患方不了解医学知识，不理解医"
+  },
+  {
+   "page": 445,
+   "marker_line": 14761,
+   "content_start_line": 14762,
+   "content_end_line": 14788,
+   "chars": 1256,
+   "headings": [
+    "案例18-1",
+    "第三节 医疗损害的类型和发生原因",
+    "一、 手术失误导致的医疗损害",
+    "案例18-2"
+   ],
+   "first_text": "书及其他文件上签字、不遵守医嘱和不配合治疗、私自请其他人诊治等过错，导致诊疗延误或不良医疗后果而"
+  },
+  {
+   "page": 446,
+   "marker_line": 14790,
+   "content_start_line": 14791,
+   "content_end_line": 14813,
+   "chars": 950,
+   "headings": [],
+   "first_text": "白血病继发颅内出血，致急性中枢神经功能衰竭而死亡。术前误诊、漏诊是导致医疗损害发生的主要原因（图"
+  },
+  {
+   "page": 447,
+   "marker_line": 14815,
+   "content_start_line": 14816,
+   "content_end_line": 14844,
+   "chars": 1038,
+   "headings": [
+    "二、 麻醉失误导致的医疗损害"
+   ],
+   "first_text": "图示遗留大小 $ 24cm \\times 20cm $ 的纱布垫和直径 2cm 的铁环（箭头），"
+  },
+  {
+   "page": 448,
+   "marker_line": 14846,
+   "content_start_line": 14847,
+   "content_end_line": 14871,
+   "chars": 1280,
+   "headings": [
+    "案例18-3",
+    "三、 输血、输液导致的医疗损害",
+    "案例18-4"
+   ],
+   "first_text": "某女，23岁，因喉部异物到医院就诊，耳鼻咽喉科医生用2%丁卡因先对咽喉部喷药4次，间接喉镜检查未"
+  },
+  {
+   "page": 449,
+   "marker_line": 14873,
+   "content_start_line": 14874,
+   "content_end_line": 14904,
+   "chars": 1299,
+   "headings": [
+    "案例18-5",
+    "四、 药物过敏性休克导致的医疗损害",
+    "案例18-6",
+    "五、 用药不当导致的医疗损害"
+   ],
+   "first_text": "某女，32岁，因发热3天就诊，查体温 $ 38.4^{\\circ}C $，以发热待查入院。次日静"
+  },
+  {
+   "page": 450,
+   "marker_line": 14906,
+   "content_start_line": 14907,
+   "content_end_line": 14935,
+   "chars": 1448,
+   "headings": [
+    "案例18-7",
+    "六、 误诊、误治导致的医疗损害",
+    "案例18-8"
+   ],
+   "first_text": "条形码扫描系统、自动配药柜、输液泵等输入/输出错误而导致用药不当的医疗损害。"
+  },
+  {
+   "page": 451,
+   "marker_line": 14937,
+   "content_start_line": 14938,
+   "content_end_line": 14966,
+   "chars": 1175,
+   "headings": [
+    "七、 护理失误导致的医疗损害",
+    "八、 诊疗技术失误导致的医疗损害",
+    "案例18-9"
+   ],
+   "first_text": "护理过失引起的医疗纠纷也较常见。刘振声等对100例护理失误进行分析，其中用错药占50%，违反操作"
+  },
+  {
+   "page": 452,
+   "marker_line": 14968,
+   "content_start_line": 14969,
+   "content_end_line": 14993,
+   "chars": 1235,
+   "headings": [
+    "案例18-10"
+   ],
+   "first_text": "2. 空气栓塞在某些诊疗过程中，操作不慎可引起静脉性或动脉性空气栓塞而危及生命。静脉性空气栓塞发"
+  },
+  {
+   "page": 453,
+   "marker_line": 14995,
+   "content_start_line": 14996,
+   "content_end_line": 15020,
+   "chars": 1000,
+   "headings": [
+    "九、 医疗整形导致的医疗损害",
+    "案例18-11",
+    "十、 预防接种导致的医疗损害"
+   ],
+   "first_text": "分娩及刮宫术相关。如刮宫误伤子宫壁或其他盆腔器官，造成子宫穿孔、肠穿孔、大出血及刮宫后破伤风感染"
+  },
+  {
+   "page": 454,
+   "marker_line": 15022,
+   "content_start_line": 15023,
+   "content_end_line": 15047,
+   "chars": 1660,
+   "headings": [],
+   "first_text": "接种疫苗的信心、降低接种率，并成为社会关注的热点。《疫苗流通和预防接种管理条例》对疫苗质量、储存"
+  },
+  {
+   "page": 455,
+   "marker_line": 15049,
+   "content_start_line": 15050,
+   "content_end_line": 15074,
+   "chars": 1442,
+   "headings": [
+    "十一、 医疗器械故障导致的医疗损害",
+    "案例18-12",
+    "十二、 医疗机构管理混乱导致的医疗损害"
+   ],
+   "first_text": "人的精神或心理因素有关，不是疫苗引起的，其中流行性癔症，也称为群发性癔症，常引起社会的关注及恐慌"
+  },
+  {
+   "page": 456,
+   "marker_line": 15076,
+   "content_start_line": 15077,
+   "content_end_line": 15107,
+   "chars": 1309,
+   "headings": [
+    "第四节 医疗纠纷的法医病理学鉴定",
+    "一、 医疗纠纷的法医病理学鉴定程序",
+    "（一） 调查材料及病历资料",
+    "知识链接"
+   ],
+   "first_text": "备或超过其资质的医疗服务；病员管理失误、乱涂乱改病历资料、知情书及手术同意书等告知手续不全，均可"
+  },
+  {
+   "page": 457,
+   "marker_line": 15109,
+   "content_start_line": 15110,
+   "content_end_line": 15140,
+   "chars": 1456,
+   "headings": [
+    "（二） 尸体解剖及组织病理学检验",
+    "（三） 药（毒）物化验",
+    "（四） 分析说明及鉴定意见",
+    "二、 医疗纠纷的法医病理学检验注意事项"
+   ],
+   "first_text": "需要强调该条款规定的重点是“影响死因判定的，由拒绝或拖延的一方承担责任”，尸体保存超过上述规定时"
+  },
+  {
+   "page": 458,
+   "marker_line": 15142,
+   "content_start_line": 15143,
+   "content_end_line": 15173,
+   "chars": 1485,
+   "headings": [
+    "三、 法医病理学鉴定的作用和价值",
+    "本章小结"
+   ],
+   "first_text": "血型；同时注意对留存的血样进行细菌培养，检验血液是否被污染。怀疑输液发热反应死亡，应保存疑有致热"
+  },
+  {
+   "page": 459,
+   "marker_line": 15175,
+   "content_start_line": 15176,
+   "content_end_line": 15238,
+   "chars": 1927,
+   "headings": [
+    "关键术语",
+    "思考题",
+    "参考文献"
+   ],
+   "first_text": "鉴定委员会进行鉴定的例外情形；而医疗事故鉴定的主体为中华医学会所属或其下所设的各级医疗事故鉴定委"
+  },
+  {
+   "page": 460,
+   "marker_line": 15240,
+   "content_start_line": 15241,
+   "content_end_line": 15261,
+   "chars": 1075,
+   "headings": [
+    "第十九章 法医尸体检验",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "通过本章的学习，你应该能够："
+  },
+  {
+   "page": 461,
+   "marker_line": 15263,
+   "content_start_line": 15264,
+   "content_end_line": 15288,
+   "chars": 1427,
+   "headings": [
+    "第一节 法医尸体检验规程",
+    "一、 法医尸体检验前的准备工作",
+    "（一） 案情调查或临床病史调查",
+    "（二） 法医学现场勘查"
+   ],
+   "first_text": "期法医学尸体检验不规范，尸体检验中提取检材不足，最终导致死亡原因及死亡性质无法明确，因此本例死亡"
+  },
+  {
+   "page": 462,
+   "marker_line": 15290,
+   "content_start_line": 15291,
+   "content_end_line": 15315,
+   "chars": 1471,
+   "headings": [
+    "知识拓展",
+    "现场尸体检验",
+    "（三） 尸体解冻准备",
+    "二、 法医尸体检验设备条件"
+   ],
+   "first_text": "发现毛发、精斑、血迹、纤维、涂片、划痕等微量物证，特别关注现场的隐蔽部位如顶棚上、地板下、垃圾道"
+  },
+  {
+   "page": 463,
+   "marker_line": 15317,
+   "content_start_line": 15318,
+   "content_end_line": 15360,
+   "chars": 1123,
+   "headings": [
+    "（二） 常用解剖器具及用品"
+   ],
+   "first_text": "通道和尸体冷藏设备。尸体解剖室还应配有运送尸体的滚轮推床，其床面一般应与解剖台同高，便于抬放尸体"
+  },
+  {
+   "page": 464,
+   "marker_line": 15362,
+   "content_start_line": 15363,
+   "content_end_line": 15397,
+   "chars": 1307,
+   "headings": [
+    "知识拓展",
+    "尸体解剖记录所需用品",
+    "三、 法医尸体检验的注意事项"
+   ],
+   "first_text": "16. 防护类 手套类（乳胶手套、纱线手套、胶皮手套）、解剖衣帽、解剖防护眼镜、防毒面具、塑料围"
+  },
+  {
+   "page": 465,
+   "marker_line": 15399,
+   "content_start_line": 15400,
+   "content_end_line": 15420,
+   "chars": 1769,
+   "headings": [
+    "四、 尸体衣着检查",
+    "（一） 尸体衣着检查的法医学意义"
+   ],
+   "first_text": "道方向进行尸体逐一层次的解剖检查，应注意创造途经部位的组织损伤及其程度，注意创造的深度和方向的检"
+  },
+  {
+   "page": 466,
+   "marker_line": 15422,
+   "content_start_line": 15423,
+   "content_end_line": 15455,
+   "chars": 1588,
+   "headings": [
+    "（二） 尸体衣着检查方法",
+    "五、 法医尸体解剖的基本术式和程序",
+    "（一） 法医尸体解剖基本术式"
+   ],
+   "first_text": "常可见女性死者胸罩脱落、内裤撕脱、腰带折断等，对判断死亡性质都十分有利。"
+  },
+  {
+   "page": 467,
+   "marker_line": 15457,
+   "content_start_line": 15458,
+   "content_end_line": 15486,
+   "chars": 1570,
+   "headings": [
+    "（二） 法医尸体解剖基本程序",
+    "六、 法医尸体解剖的基本方法和重要器官检查",
+    "（一） 胸腹腔解剖与检查"
+   ],
+   "first_text": "骨上缘，再向前内方沿锁骨上缘切开至胸骨切迹处使两切口会合，会合处下方的胸腹部切口同直线切开术式。"
+  },
+  {
+   "page": 468,
+   "marker_line": 15488,
+   "content_start_line": 15489,
+   "content_end_line": 15513,
+   "chars": 1700,
+   "headings": [
+    "（二） 颈部解剖与检查",
+    "（三） 颅腔及脑组织检查",
+    "1. 打开颅腔、取出全脑"
+   ],
+   "first_text": "4. 腹腔器官检查 先观察腹腔器官位置关系及表面状况，检查腹腔内有无积液或积血，并对腹腔各内脏器"
+  },
+  {
+   "page": 469,
+   "marker_line": 15515,
+   "content_start_line": 15516,
+   "content_end_line": 15532,
+   "chars": 1671,
+   "headings": [
+    "2. 脑表面检查与固定"
+   ],
+   "first_text": "检）。再沿正中线剪开上矢状窦，观察有无血栓形成。沿锯缘剪开硬脑膜及大脑镰前端并向后牵拉使其与蛛网"
+  },
+  {
+   "page": 470,
+   "marker_line": 15534,
+   "content_start_line": 15535,
+   "content_end_line": 15555,
+   "chars": 3895,
+   "headings": [],
+   "first_text": "开。国内外现行切开大脑的方法有矢状切、冠状切和水平切3种，术者可根据不同的要求灵活选取。无论采取"
+  },
+  {
+   "page": 471,
+   "marker_line": 15557,
+   "content_start_line": 15558,
+   "content_end_line": 15582,
+   "chars": 1659,
+   "headings": [
+    "5. 脑干的切开与检查",
+    "（四） 脊椎骨检查和脊髓检验",
+    "（五） 心脏的取出与检查"
+   ],
+   "first_text": "（2）小脑的检查：将小脑切开后，注意观察各切面有无损伤、出血、肿瘤和软化灶；检查第四脑室有无病变"
+  },
+  {
+   "page": 472,
+   "marker_line": 15584,
+   "content_start_line": 15585,
+   "content_end_line": 15605,
+   "chars": 1692,
+   "headings": [],
+   "first_text": "脏纵长、横宽）。注意心脏外形（心脏有无扩大，左右心径有无扩张或延长），以及心外膜情况（颜色、光亮"
+  },
+  {
+   "page": 473,
+   "marker_line": 15607,
+   "content_start_line": 15608,
+   "content_end_line": 15636,
+   "chars": 1527,
+   "headings": [
+    "七、 法医病理学选择性检查",
+    "（一） 气胸检验",
+    "（二） 空气栓塞检验",
+    "（三） 脂肪栓塞检验"
+   ],
+   "first_text": "况；观察主动脉内膜有无粥样硬化斑块，注意钙化、溃疡和附壁血栓形成等继发病变；观察主动脉壁有无夹层"
+  },
+  {
+   "page": 474,
+   "marker_line": 15638,
+   "content_start_line": 15639,
+   "content_end_line": 15663,
+   "chars": 1150,
+   "headings": [
+    "（四） 心脏传导系统检验"
+   ],
+   "first_text": "有皮肤软组织大面积挫伤、做过骨科手术或有长骨骨折，或是油剂治疗注射者、烧伤、乳腺切除及部分交通意"
+  },
+  {
+   "page": 475,
+   "marker_line": 15665,
+   "content_start_line": 15666,
+   "content_end_line": 15692,
+   "chars": 1280,
+   "headings": [
+    "（五） 肺动脉血栓栓塞及栓塞来源检查",
+    "2. 检查方法",
+    "八、 法医特殊类型的尸体检查"
+   ],
+   "first_text": "1. 下腔静脉瓣；2. 心最小静脉；3. 冠状窦口；4. 房室结；5. “U”形曲；6. 房室结"
+  },
+  {
+   "page": 476,
+   "marker_line": 15694,
+   "content_start_line": 15695,
+   "content_end_line": 15721,
+   "chars": 1429,
+   "headings": [
+    "（一） 新生儿尸体检查",
+    "2. 尸体内部检查",
+    "（1） 头部剖验",
+    "（2） 胸腹部剖验"
+   ],
+   "first_text": "1. 尸体表面检查 包括性别、体重、身长及各径线长度的测量及发育程度的检查，判断是否为新生儿以及"
+  },
+  {
+   "page": 477,
+   "marker_line": 15723,
+   "content_start_line": 15724,
+   "content_end_line": 15756,
+   "chars": 1574,
+   "headings": [
+    "（4） 肺及胃肠浮扬试验",
+    "（二） 传染病尸体检查",
+    "（三） 无名尸体检查",
+    "2. 检验方法步骤"
+   ],
+   "first_text": "（3）动脉导管检查及先天性心脏病检查：在心脏和肺脏分离之前检查动脉导管及心脏。先于心尖部剪开右心"
+  },
+  {
+   "page": 478,
+   "marker_line": 15758,
+   "content_start_line": 15759,
+   "content_end_line": 15809,
+   "chars": 1330,
+   "headings": [
+    "（四） 碎尸检查",
+    "1. 检验目的",
+    "2. 检验方法及步骤",
+    "（五） 尸体发掘"
+   ],
+   "first_text": "特点，指甲长短、形状及有无染甲或绘甲，眉、唇有无染色，皮肤有无文身，有无皮肤特异瘢痕和其他病理改"
+  },
+  {
+   "page": 479,
+   "marker_line": 15811,
+   "content_start_line": 15812,
+   "content_end_line": 15846,
+   "chars": 1484,
+   "headings": [
+    "2. 检验方法及注意事项",
+    "九、 法医病理学的取材、固定及送检",
+    "（一） 尸体解剖提取组织标本及注意事项"
+   ],
+   "first_text": "亡方式等有关问题。因此，在下列情况下需进行尸体发掘：①对死因或死亡方式有争议而当时又未能进行法医"
+  },
+  {
+   "page": 480,
+   "marker_line": 15848,
+   "content_start_line": 15849,
+   "content_end_line": 15889,
+   "chars": 1640,
+   "headings": [
+    "（二） 制片组织块取材及注意事项",
+    "（三） 常规病理组织取材的数量",
+    "（四） 检材的固定及送检"
+   ],
+   "first_text": "其组织块中要有一块带有浆膜；损伤及病灶区取材时要带有周围的正常组织；如从创口取材，取材部位应与创"
+  },
+  {
+   "page": 481,
+   "marker_line": 15891,
+   "content_start_line": 15892,
+   "content_end_line": 15918,
+   "chars": 1633,
+   "headings": [
+    "（2） 常用固定液"
+   ],
+   "first_text": "中固定。检材固定的作用有以下方面：①阻止组织自溶和腐败；②使细胞内的蛋白质、脂肪、糖、酶等各种成"
+  },
+  {
+   "page": 482,
+   "marker_line": 15920,
+   "content_start_line": 15921,
+   "content_end_line": 15941,
+   "chars": 1634,
+   "headings": [
+    "第二节 德国、澳大利亚的法医尸体检验",
+    "一、 德国、澳大利亚的尸体检验制度",
+    "（一） 德国的法医检验制度"
+   ],
+   "first_text": "一个含有足够固定液的带盖容器内，将细线两端系于水桶提手的两侧，使脑呈悬浮固定状而避免变形。对含有"
+  },
+  {
+   "page": 483,
+   "marker_line": 15943,
+   "content_start_line": 15944,
+   "content_end_line": 15958,
+   "chars": 1722,
+   "headings": [],
+   "first_text": "3. 德国的医生尸检制度 在德国，任何一位医生都必须具备法医学尸表检验能力和识别暴力性死亡尸体征"
+  },
+  {
+   "page": 484,
+   "marker_line": 15960,
+   "content_start_line": 15961,
+   "content_end_line": 15975,
+   "chars": 1813,
+   "headings": [
+    "（二） 澳大利亚的法医尸检制度"
+   ],
+   "first_text": "在进行尸体检验时从死者身上取下并必须检验的生物材料。一般情况下，法医须在检查死者心脏的同时对心脏"
+  },
+  {
+   "page": 485,
+   "marker_line": 15977,
+   "content_start_line": 15978,
+   "content_end_line": 16000,
+   "chars": 1710,
+   "headings": [
+    "二、 德国、澳大利亚的法医尸体检验规程及方法",
+    "（一） 德国、澳大利亚法医尸体检验规程",
+    "（二） 德国、澳大利亚法医尸体检验中几种重要的检验方法介绍"
+   ],
+   "first_text": "5. 澳大利亚的尸检社会属性 澳大利亚尸体检验受其刑法、证据法、验尸官条例和司法鉴定程序法等法律"
+  },
+  {
+   "page": 486,
+   "marker_line": 16002,
+   "content_start_line": 16003,
+   "content_end_line": 16029,
+   "chars": 1650,
+   "headings": [
+    "（三） 德国、澳大利亚法医尸体检验的其他重要方法",
+    "1. 个体识别检验方法"
+   ],
+   "first_text": "心脏横切法的优点是，它便于在横切面上准确观察和定位心肌梗死的部位和面积。一般情况下，心肌梗死灶的"
+  },
+  {
+   "page": 487,
+   "marker_line": 16031,
+   "content_start_line": 16032,
+   "content_end_line": 16054,
+   "chars": 1643,
+   "headings": [
+    "2. 肌肉与骨骼检查",
+    "3. 解剖术式及其他检查方法"
+   ],
+   "first_text": "（1）面部检查：当疑有面部软组织损伤或疑有面颅骨骨折时，澳大利亚法医人员往往进行面部软组织的大面"
+  },
+  {
+   "page": 488,
+   "marker_line": 16056,
+   "content_start_line": 16057,
+   "content_end_line": 16077,
+   "chars": 1672,
+   "headings": [],
+   "first_text": "断颈髓及两侧神经，待开颅后将上段颈髓连同脑组织一并取出。虽然仰卧开颅取脑后也可进行小脑扁桃体疝的"
+  },
+  {
+   "page": 489,
+   "marker_line": 16079,
+   "content_start_line": 16080,
+   "content_end_line": 16100,
+   "chars": 1604,
+   "headings": [
+    "第三节 虚拟解剖",
+    "一、 虚拟解剖的主要技术"
+   ],
+   "first_text": "射器穿刺抽吸，但穿刺进针前必须对心脏和膀胱进行喷雾剂消毒。感染部位组织浸液的提取方法，是用棉签拭"
+  },
+  {
+   "page": 490,
+   "marker_line": 16102,
+   "content_start_line": 16103,
+   "content_end_line": 16125,
+   "chars": 1569,
+   "headings": [
+    "二、 虚拟解剖的步骤及注意事项",
+    "三、 虚拟解剖的具体运用",
+    "（一） 死后变化的虚拟解剖"
+   ],
+   "first_text": "原理相同，通过白影和黑影表现密度的高低。除此之外，CT还利用组织对X线吸收的系数来表示密度，将这"
+  },
+  {
+   "page": 491,
+   "marker_line": 16127,
+   "content_start_line": 16128,
+   "content_end_line": 16157,
+   "chars": 1329,
+   "headings": [
+    "（二） 虚拟解剖在机械性损伤鉴定中的运用"
+   ],
+   "first_text": "及手术视野污浊模糊，有助于对一些损伤疾病的排查。运用 MSCT 会发现皮下组织因腐败气体的聚集而"
+  },
+  {
+   "page": 492,
+   "marker_line": 16159,
+   "content_start_line": 16160,
+   "content_end_line": 16176,
+   "chars": 1652,
+   "headings": [
+    "（三） 虚拟解剖在机械性窒息中的运用",
+    "知识链接"
+   ],
+   "first_text": "检查中血肿信号强度取决于出血的时间，但变化特征与颅内血肿不一致。具体来说，在 $ T_{1}WI"
+  },
+  {
+   "page": 493,
+   "marker_line": 16178,
+   "content_start_line": 16179,
+   "content_end_line": 16202,
+   "chars": 1307,
+   "headings": [
+    "（四） 虚拟解剖在交通事故中的运用"
+   ],
+   "first_text": "1. 可见水性肺气肿的影像学改变；2. 可见咽喉部的溺液在影像学下的表现；3. 可见上颌窦及蝶窦"
+  },
+  {
+   "page": 494,
+   "marker_line": 16204,
+   "content_start_line": 16205,
+   "content_end_line": 16225,
+   "chars": 1622,
+   "headings": [
+    "（五） 虚拟解剖在其他方面的运用",
+    "四、 虚拟解剖的局限性"
+   ],
+   "first_text": "单、编程方便以及运算速度快，通过预测系统内模型的动力学响应、力和加速度等，完整再现事故过程中行人"
+  },
+  {
+   "page": 495,
+   "marker_line": 16227,
+   "content_start_line": 16228,
+   "content_end_line": 16278,
+   "chars": 1196,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "以引起相似的影像学改变；再如肺部血液坠积的影像学改变会给肺栓塞或肺挫伤的区别带来难度。最后，我们"
+  },
+  {
+   "page": 496,
+   "marker_line": 16280,
+   "content_start_line": 16281,
+   "content_end_line": 16307,
+   "chars": 563,
+   "headings": [
+    "参考文献"
+   ],
+   "first_text": "1. 黄瑞亭，陈新山. 中国法医学史. 武汉：华中科技大学出版社，2015."
+  },
+  {
+   "page": 497,
+   "marker_line": 16309,
+   "content_start_line": 16310,
+   "content_end_line": 16347,
+   "chars": 566,
+   "headings": [
+    "附錄",
+    "附录一 正常器官的重量及大小"
+   ],
+   "first_text": "[器官的重量以克(g)计算，大小以厘米(cm)计算]"
+  },
+  {
+   "page": 498,
+   "marker_line": 16349,
+   "content_start_line": 16350,
+   "content_end_line": 16395,
+   "chars": 777,
+   "headings": [],
+   "first_text": "二尖瓣.....10cm"
+  },
+  {
+   "page": 499,
+   "marker_line": 16397,
+   "content_start_line": 16398,
+   "content_end_line": 16447,
+   "chars": 7470,
+   "headings": [
+    "附录二 胎儿周龄估算（按照身长及体重）"
+   ],
+   "first_text": "胃黏膜.....0.1cm"
+  },
+  {
+   "page": 500,
+   "marker_line": 16449,
+   "content_start_line": 16450,
+   "content_end_line": 16567,
+   "chars": 888,
+   "headings": [
+    "中英文名对照索引",
+    "A",
+    "B",
+    "C"
+   ],
+   "first_text": "Q-T 间期综合征"
+  },
+  {
+   "page": 501,
+   "marker_line": 16569,
+   "content_start_line": 16570,
+   "content_end_line": 16710,
+   "chars": 1350,
+   "headings": [],
+   "first_text": "冲击波"
+  },
+  {
+   "page": 502,
+   "marker_line": 16712,
+   "content_start_line": 16713,
+   "content_end_line": 16816,
+   "chars": 1259,
+   "headings": [
+    "E"
+   ],
+   "first_text": "鹅皮样改变"
+  },
+  {
+   "page": 503,
+   "marker_line": 16818,
+   "content_start_line": 16819,
+   "content_end_line": 16950,
+   "chars": 1626,
+   "headings": [],
+   "first_text": "高血压危象"
+  },
+  {
+   "page": 504,
+   "marker_line": 16952,
+   "content_start_line": 16953,
+   "content_end_line": 17001,
+   "chars": 1691,
+   "headings": [],
+   "first_text": "机械性损伤并发症 traumatic complication 252"
+  },
+  {
+   "page": 505,
+   "marker_line": 17003,
+   "content_start_line": 17004,
+   "content_end_line": 17131,
+   "chars": 1271,
+   "headings": [],
+   "first_text": "局部干燥"
+  },
+  {
+   "page": 506,
+   "marker_line": 17133,
+   "content_start_line": 17134,
+   "content_end_line": 17177,
+   "chars": 1094,
+   "headings": [
+    "N"
+   ],
+   "first_text": "内部器官血液坠积 visceral hypostasis 45"
+  },
+  {
+   "page": 507,
+   "marker_line": 17179,
+   "content_start_line": 17180,
+   "content_end_line": 17241,
+   "chars": 1328,
+   "headings": [],
+   "first_text": "躯体死亡"
+  },
+  {
+   "page": 508,
+   "marker_line": 17243,
+   "content_start_line": 17244,
+   "content_end_line": 17334,
+   "chars": 1214,
+   "headings": [],
+   "first_text": "尸体发掘"
+  },
+  {
+   "page": 509,
+   "marker_line": 17336,
+   "content_start_line": 17337,
+   "content_end_line": 17471,
+   "chars": 1541,
+   "headings": [],
+   "first_text": "炭化"
+  },
+  {
+   "page": 510,
+   "marker_line": 17473,
+   "content_start_line": 17474,
+   "content_end_line": 17521,
+   "chars": 1448,
+   "headings": [],
+   "first_text": "心肌病 cardiomyopathy 387"
+  },
+  {
+   "page": 511,
+   "marker_line": 17523,
+   "content_start_line": 17524,
+   "content_end_line": 17663,
+   "chars": 1725,
+   "headings": [],
+   "first_text": "硬膜下水囊肿"
+  },
+  {
+   "page": 512,
+   "marker_line": 17665,
+   "content_start_line": 17666,
+   "content_end_line": 17682,
+   "chars": 410,
+   "headings": [
+    "中英文名词对照索引"
+   ],
+   "first_text": "自动枪 automatic pistol 127"
+  },
+  {
+   "page": 513,
+   "marker_line": 17684,
+   "content_start_line": 17685,
+   "content_end_line": 17731,
+   "chars": 1232,
+   "headings": [],
+   "first_text": "呈紫红色，位于背腰部未受压处"
+  },
+  {
+   "page": 514,
+   "marker_line": 17733,
+   "content_start_line": 17734,
+   "content_end_line": 17780,
+   "chars": 1197,
+   "headings": [],
+   "first_text": "右下胸部和腹部尸绿"
+  },
+  {
+   "page": 515,
+   "marker_line": 17782,
+   "content_start_line": 17783,
+   "content_end_line": 17823,
+   "chars": 979,
+   "headings": [],
+   "first_text": "背部可见两处中空性挫伤，由木棍打击形成"
+  },
+  {
+   "page": 516,
+   "marker_line": 17825,
+   "content_start_line": 17826,
+   "content_end_line": 17850,
+   "chars": 580,
+   "headings": [],
+   "first_text": "创口裂开明显，创壁光滑，创角锐，创底可见砍断的肌肉"
+  },
+  {
+   "page": 517,
+   "marker_line": 17852,
+   "content_start_line": 17853,
+   "content_end_line": 17885,
+   "chars": 739,
+   "headings": [],
+   "first_text": "1. 枕骨部射入口：2. 额骨部射出口"
+  },
+  {
+   "page": 518,
+   "marker_line": 17887,
+   "content_start_line": 17888,
+   "content_end_line": 17934,
+   "chars": 1122,
+   "headings": [],
+   "first_text": "左右题极重度对冲性脑挫伤"
+  },
+  {
+   "page": 519,
+   "marker_line": 17936,
+   "content_start_line": 17937,
+   "content_end_line": 17971,
+   "chars": 922,
+   "headings": [],
+   "first_text": "腹部破裂，腹腔内器官脱出体外"
+  },
+  {
+   "page": 520,
+   "marker_line": 17973,
+   "content_start_line": 17974,
+   "content_end_line": 17998,
+   "chars": 597,
+   "headings": [],
+   "first_text": "前胸部细条状擦伤，由不平地面擦蹭所形成"
+  },
+  {
+   "page": 521,
+   "marker_line": 18000,
+   "content_start_line": 18001,
+   "content_end_line": 18029,
+   "chars": 863,
+   "headings": [],
+   "first_text": "短条状裂创，由斧刃砍击所致"
+  },
+  {
+   "page": 522,
+   "marker_line": 18031,
+   "content_start_line": 18032,
+   "content_end_line": 18055,
+   "chars": 730,
+   "headings": [],
+   "first_text": "C. 有限元模拟碾压结果；D. 有限元模拟撞击大腿下段结果；E. 有限元模拟撞击小腿上段结果"
+  },
+  {
+   "page": 523,
+   "marker_line": 18057,
+   "content_start_line": 18058,
+   "content_end_line": 18089,
+   "chars": 876,
+   "headings": [],
+   "first_text": "A. 远曲小管内多量蛋白管型（HE染色），B. 远曲小管内肌红蛋白管型（免疫组织化学染色）"
+  },
+  {
+   "page": 524,
+   "marker_line": 18091,
+   "content_start_line": 18092,
+   "content_end_line": 18122,
+   "chars": 741,
+   "headings": [],
+   "first_text": "颈部扼痕呈条片状表皮剥脱；死者面部青紫肿胀，片状表皮剥脱"
+  },
+  {
+   "page": 525,
+   "marker_line": 18124,
+   "content_start_line": 18125,
+   "content_end_line": 18171,
+   "chars": 1167,
+   "headings": [],
+   "first_text": "电流斑处表皮松解、起皱，水疱形成，易破裂或呈小片状剥离"
+  },
+  {
+   "page": 526,
+   "marker_line": 18173,
+   "content_start_line": 18174,
+   "content_end_line": 18214,
+   "chars": 1139,
+   "headings": [],
+   "first_text": "肺组织间质小静脉内多量角化上皮"
+  },
+  {
+   "page": 527,
+   "marker_line": 18216,
+   "content_start_line": 18217,
+   "content_end_line": 18248,
+   "chars": 902,
+   "headings": [],
+   "first_text": "喉头黏膜下散在嗜酸性粒细胞浸润（箭头示嗜酸性粒细胞）"
+  },
+  {
+   "page": 528,
+   "marker_line": 18250,
+   "content_start_line": 18251,
+   "content_end_line": 18281,
+   "chars": 887,
+   "headings": [],
+   "first_text": ""
+  },
+  {
+   "page": 529,
+   "marker_line": 18283,
+   "content_start_line": 18284,
+   "content_end_line": 18331,
+   "chars": 573,
+   "headings": [
+    "供法医学类专业用"
+   ],
+   "first_text": "1. 法医学概论"
+  },
+  {
+   "page": 530,
+   "marker_line": 18333,
+   "content_start_line": 18334,
+   "content_end_line": 18339,
+   "chars": 37,
+   "headings": [],
+   "first_text": "[General Information]"
+  }
+ ]
+}

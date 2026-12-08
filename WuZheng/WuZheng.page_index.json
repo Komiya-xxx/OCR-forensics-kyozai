@@ -1,0 +1,3619 @@
+{
+ "source": "G:\\github_storages\\github_OCRkyozai\\WuZheng\\WuZheng.md",
+ "output": "G:\\github_storages\\github_OCRkyozai\\WuZheng\\WuZheng.paged.md",
+ "index": "G:\\github_storages\\github_OCRkyozai\\WuZheng\\WuZheng.page_index.json",
+ "separator_count": 294,
+ "page_count": 295,
+ "expected_page_count": 295,
+ "marker_template": "<!-- PDF p{page}/{total} -->",
+ "chars": {
+  "total": 695615,
+  "min": 48,
+  "max": 17202,
+  "avg": 2358.0
+ },
+ "marker_count_written": 295,
+ "source_bytes": 1192481,
+ "output_bytes": 1198863,
+ "warnings": [
+  "PDF 实际页数: 295"
+ ],
+ "errors": [],
+ "ok": true,
+ "pages": [
+  {
+   "page": 1,
+   "marker_line": 1,
+   "content_start_line": 2,
+   "content_end_line": 11,
+   "chars": 48,
+   "headings": [
+    "法医物证学"
+   ],
+   "first_text": "供法医学类专业用"
+  },
+  {
+   "page": 2,
+   "marker_line": 13,
+   "content_start_line": 14,
+   "content_end_line": 66,
+   "chars": 246,
+   "headings": [
+    "法医物证学",
+    "第4版"
+   ],
+   "first_text": "主 编 侯一平"
+  },
+  {
+   "page": 3,
+   "marker_line": 68,
+   "content_start_line": 69,
+   "content_end_line": 119,
+   "chars": 603,
+   "headings": [
+    "图书在版编目(CIP)数据",
+    "法医物证学"
+   ],
+   "first_text": "法医物证学 / 侯一平主编. —4 版. —北京：人民卫生出版社，2016"
+  },
+  {
+   "page": 4,
+   "marker_line": 121,
+   "content_start_line": 122,
+   "content_end_line": 130,
+   "chars": 551,
+   "headings": [
+    "全国高等医学院校法医学专业第五轮规划教材修订说明"
+   ],
+   "first_text": "20世纪80年代，我国在医学院校中设置了法医学专业，并于1988年首次编写了成套的法医学专业卫生"
+  },
+  {
+   "page": 5,
+   "marker_line": 132,
+   "content_start_line": 133,
+   "content_end_line": 138,
+   "chars": 9297,
+   "headings": [
+    "第5轮法医学专业教材目录"
+   ],
+   "first_text": "1. 法医学概论第5版主编丁梅2. 法医病理学第5版主编丛斌副主编官大威王振原高彩荣刘敏3. 法"
+  },
+  {
+   "page": 6,
+   "marker_line": 140,
+   "content_start_line": 141,
+   "content_end_line": 169,
+   "chars": 132,
+   "headings": [
+    "全国高等学校法医学专业第五轮",
+    "规划教材编审委员会",
+    "顾问",
+    "副主任委员"
+   ],
+   "first_text": "石鹏建 陈贤义"
+  },
+  {
+   "page": 7,
+   "marker_line": 171,
+   "content_start_line": 172,
+   "content_end_line": 181,
+   "chars": 760,
+   "headings": [
+    "主编简介"
+   ],
+   "first_text": "侯一平，教授，博士研究生导师。教育部国家级教学名师，首批国家“万人计划”教学名师。四川大学华西基"
+  },
+  {
+   "page": 8,
+   "marker_line": 183,
+   "content_start_line": 184,
+   "content_end_line": 205,
+   "chars": 1211,
+   "headings": [
+    "副主编简介"
+   ],
+   "first_text": "丛斌，中国工程院院士，博士，教授，主任法医师，博士研究生导师。全国人大常委、法律委员会副主任委员"
+  },
+  {
+   "page": 9,
+   "marker_line": 207,
+   "content_start_line": 208,
+   "content_end_line": 226,
+   "chars": 926,
+   "headings": [
+    "前言"
+   ],
+   "first_text": "法医物证学是高等医学院校法医学专业课程之一，《法医物证学》规划教材的前三版为在大学本科讲授法医物"
+  },
+  {
+   "page": 10,
+   "marker_line": 228,
+   "content_start_line": 229,
+   "content_end_line": 263,
+   "chars": 348,
+   "headings": [
+    "目录"
+   ],
+   "first_text": "第一章 绪论"
+  },
+  {
+   "page": 11,
+   "marker_line": 265,
+   "content_start_line": 266,
+   "content_end_line": 308,
+   "chars": 766,
+   "headings": [
+    "第三章 DNA多态性的分子基础 ……21"
+   ],
+   "first_text": "第三章 DNA多态性的分子基础 ……21"
+  },
+  {
+   "page": 12,
+   "marker_line": 310,
+   "content_start_line": 311,
+   "content_end_line": 353,
+   "chars": 880,
+   "headings": [
+    "第六章 STR 自动分型 ..... 71"
+   ],
+   "first_text": "第二节 STR 命名 ..... 54"
+  },
+  {
+   "page": 13,
+   "marker_line": 355,
+   "content_start_line": 356,
+   "content_end_line": 399,
+   "chars": 1028,
+   "headings": [
+    "第八章 法医 DNA 测序 ..... 102"
+   ],
+   "first_text": "第八章 法医 DNA 测序 ..... 102"
+  },
+  {
+   "page": 14,
+   "marker_line": 401,
+   "content_start_line": 402,
+   "content_end_line": 442,
+   "chars": 803,
+   "headings": [
+    "第十一章 表达产物水平遗传标记 ..... 144"
+   ],
+   "first_text": "第十一章 表达产物水平遗传标记 ..... 144"
+  },
+  {
+   "page": 15,
+   "marker_line": 444,
+   "content_start_line": 445,
+   "content_end_line": 489,
+   "chars": 904,
+   "headings": [
+    "目录"
+   ],
+   "first_text": "二、检材送检 ..... 197"
+  },
+  {
+   "page": 16,
+   "marker_line": 491,
+   "content_start_line": 492,
+   "content_end_line": 535,
+   "chars": 982,
+   "headings": [
+    "第十六章 唾液及唾液斑检验 ..... 224"
+   ],
+   "first_text": "一、精液斑的 ABO 血型测定 ..... 221"
+  },
+  {
+   "page": 17,
+   "marker_line": 537,
+   "content_start_line": 538,
+   "content_end_line": 578,
+   "chars": 828,
+   "headings": [
+    "目录"
+   ],
+   "first_text": "二、软组织检验的目的与要求 ..... 243"
+  },
+  {
+   "page": 18,
+   "marker_line": 580,
+   "content_start_line": 581,
+   "content_end_line": 603,
+   "chars": 954,
+   "headings": [
+    "第一章 绪论",
+    "学习目标",
+    "第一节 法医物证的概念",
+    "知识链接1-1"
+   ],
+   "first_text": "通过本章学习，应该掌握法医物证学的基本概念和基本任务。熟悉法医物证学的基本理论、基本技术、法医物"
+  },
+  {
+   "page": 19,
+   "marker_line": 605,
+   "content_start_line": 606,
+   "content_end_line": 630,
+   "chars": 1385,
+   "headings": [
+    "（二） 物证对案件事实的证明具有间接性",
+    "（三） 物证不易受人们主观因素影响",
+    "一、 法医物证的特点",
+    "二、 法医物证的意义"
+   ],
+   "first_text": "物证是那些能够证明案件事实的物品和物质痕迹。由于它们以物质特征证明案件事实，与案件事实的联系性并"
+  },
+  {
+   "page": 20,
+   "marker_line": 632,
+   "content_start_line": 633,
+   "content_end_line": 663,
+   "chars": 1400,
+   "headings": [
+    "第二节 法医物证学的基本任务、理论与技术",
+    "一、 基本任务",
+    "二、 基本理论",
+    "（一） 个人识别的理论"
+   ],
+   "first_text": "件中涉及的人和物。以事实为依据的法律原则，包含了与案件有关的物证及其鉴定意见对重建案件事实的重要"
+  },
+  {
+   "page": 21,
+   "marker_line": 665,
+   "content_start_line": 666,
+   "content_end_line": 684,
+   "chars": 1758,
+   "headings": [],
+   "first_text": "专业人员对案件中多次出现的物证检材分别进行检验，通过比较分析其异同，从而得出结论。"
+  },
+  {
+   "page": 22,
+   "marker_line": 686,
+   "content_start_line": 687,
+   "content_end_line": 713,
+   "chars": 1611,
+   "headings": [
+    "（二） 亲子鉴定理论",
+    "三、 基本技术"
+   ],
+   "first_text": "平。随着科学技术的发展，对遗传标记的认识能力不断提高，法医物证鉴定的遗传标记从血型发展到DNA遗"
+  },
+  {
+   "page": 23,
+   "marker_line": 715,
+   "content_start_line": 716,
+   "content_end_line": 746,
+   "chars": 1328,
+   "headings": [
+    "第三节 法医物证的鉴定",
+    "一、 鉴定人",
+    "二、 法医物证鉴定书与鉴定意见"
+   ],
+   "first_text": "同，遗传规律亦不完全相同，因此亲子鉴定必须具备基本的遗传学知识。计算各种遗传标记否定父权的概率，"
+  },
+  {
+   "page": 24,
+   "marker_line": 748,
+   "content_start_line": 749,
+   "content_end_line": 761,
+   "chars": 1756,
+   "headings": [
+    "第四节 法医物证学发展概况",
+    "知识拓展1-1",
+    "国际法医遗传学会"
+   ],
+   "first_text": "法医物证学的历史源远流长。三国时代，谢承著的《会稽先贤传》有“以弟血滴兄骨验亲”的记载。南宋宋慈"
+  },
+  {
+   "page": 25,
+   "marker_line": 763,
+   "content_start_line": 764,
+   "content_end_line": 796,
+   "chars": 802,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "至今，法医物证检测由常量检测发展到了微量检测，从蛋白质水平进入了DNA水平，国内外法医物证实验室"
+  },
+  {
+   "page": 26,
+   "marker_line": 798,
+   "content_start_line": 799,
+   "content_end_line": 815,
+   "chars": 1179,
+   "headings": [
+    "第二章 法医物证分析的遗传学基础",
+    "学习目标",
+    "第一节 遗传标记概述与分类",
+    "一、 概述"
+   ],
+   "first_text": "通过本章学习，应该掌握作为法医物证学重要基础的人类遗传标记的概念。熟悉遗传标记的法医学应用参数。"
+  },
+  {
+   "page": 27,
+   "marker_line": 817,
+   "content_start_line": 818,
+   "content_end_line": 842,
+   "chars": 1392,
+   "headings": [
+    "二、 遗传标记的分类",
+    "第二节 遗传规律",
+    "一、 孟德尔分离律"
+   ],
+   "first_text": "这种有差异的基因互称为等位基因（allele）。对群体而言，一个基因座上具有3种或3种以上的等位"
+  },
+  {
+   "page": 28,
+   "marker_line": 844,
+   "content_start_line": 845,
+   "content_end_line": 869,
+   "chars": 2803,
+   "headings": [
+    "二、 孟德尔自由组合律",
+    "知识链接2-1",
+    "孟德尔"
+   ],
+   "first_text": "自由组合律（law of independent assortment）是指基因的传递过程中，不"
+  },
+  {
+   "page": 29,
+   "marker_line": 871,
+   "content_start_line": 872,
+   "content_end_line": 904,
+   "chars": 1372,
+   "headings": [
+    "三、 其他遗传规律",
+    "（一） 母系遗传",
+    "（二） 男性伴性遗传",
+    "第三节 群体遗传"
+   ],
+   "first_text": "在生物体内还有一些基因并不按照孟德尔规律，而是按照其他特有的规律遗传，这些其他方式的遗传称为非孟"
+  },
+  {
+   "page": 30,
+   "marker_line": 906,
+   "content_start_line": 907,
+   "content_end_line": 951,
+   "chars": 2173,
+   "headings": [
+    "二、 基因频率计算"
+   ],
+   "first_text": "因座上所有等位基因总数目的百分比。在一个基因座中，无论有多少等位基因，所有等位基因频率之和应为1"
+  },
+  {
+   "page": 31,
+   "marker_line": 953,
+   "content_start_line": 954,
+   "content_end_line": 988,
+   "chars": 5491,
+   "headings": [
+    "三、 Hardy-Weinberg 平衡定律",
+    "（一） Hardy-Weinberg 平衡定律的概念",
+    "（二） Hardy-Weinberg 平衡定律的意义"
+   ],
+   "first_text": "Hardy-Weinberg 平衡定律又称遗传平衡定律，是群体遗传学中最重要的基本定律，它阐述了"
+  },
+  {
+   "page": 32,
+   "marker_line": 990,
+   "content_start_line": 991,
+   "content_end_line": 1033,
+   "chars": 1798,
+   "headings": [],
+   "first_text": "上述等式的左侧称配子组数；等式的右侧称合子组数。从二项式展开的公式，归纳出基因频率与基因型频率的"
+  },
+  {
+   "page": 33,
+   "marker_line": 1035,
+   "content_start_line": 1036,
+   "content_end_line": 1070,
+   "chars": 13204,
+   "headings": [
+    "四、 基因座独立性分析"
+   ],
+   "first_text": "等位基因121314151617181920基因频率120.04313210.140142111"
+  },
+  {
+   "page": 34,
+   "marker_line": 1072,
+   "content_start_line": 1073,
+   "content_end_line": 1097,
+   "chars": 2586,
+   "headings": [
+    "知识拓展2-1",
+    "连锁互换定律"
+   ],
+   "first_text": "将各个单独的遗传标记组合成为了一种具有极小概率的表型组合。运用统计学中的乘积定律的先决条件是所检"
+  },
+  {
+   "page": 35,
+   "marker_line": 1099,
+   "content_start_line": 1100,
+   "content_end_line": 1132,
+   "chars": 1340,
+   "headings": [
+    "第四节 遗传标记的法医学应用参数",
+    "一、 杂合度",
+    "二、 个人识别概率"
+   ],
+   "first_text": "为了评估遗传标记在法医物证学中的使用价值，根据不同的使用目的常采用下列不同的参数。"
+  },
+  {
+   "page": 36,
+   "marker_line": 1134,
+   "content_start_line": 1135,
+   "content_end_line": 1161,
+   "chars": 4018,
+   "headings": [
+    "三、 非父排除概率",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "基因座个人识别概率累积个人识别概率TPOX0.7890.789D3S13580.8560.969"
+  },
+  {
+   "page": 37,
+   "marker_line": 1163,
+   "content_start_line": 1164,
+   "content_end_line": 1208,
+   "chars": 441,
+   "headings": [
+    "第二章 法医物证分析的遗传学基础",
+    "思考题"
+   ],
+   "first_text": "等位基因（allele）"
+  },
+  {
+   "page": 38,
+   "marker_line": 1210,
+   "content_start_line": 1211,
+   "content_end_line": 1233,
+   "chars": 1139,
+   "headings": [
+    "第三章 DNA 多态性的分子基础",
+    "学习目标",
+    "第一节 DNA 分子结构与功能",
+    "一、 DNA的分子结构"
+   ],
+   "first_text": "通过本章学习，应该掌握 DNA 的基本结构与性质及 DNA 多态性的分类；短串联重复序列的结构类"
+  },
+  {
+   "page": 39,
+   "marker_line": 1235,
+   "content_start_line": 1236,
+   "content_end_line": 1256,
+   "chars": 1060,
+   "headings": [
+    "（二） DNA的分子结构"
+   ],
+   "first_text": "对各种生物 DNA 的碱基组成定量分析证明，分子中 A 和 T 的克分子含量相等；G 和 C 的"
+  },
+  {
+   "page": 40,
+   "marker_line": 1258,
+   "content_start_line": 1259,
+   "content_end_line": 1273,
+   "chars": 1249,
+   "headings": [],
+   "first_text": "糖和磷酸是相同的，可直接用单核苷酸中的碱基顺序表示 DNA 的核苷酸序列（nucleotide "
+  },
+  {
+   "page": 41,
+   "marker_line": 1275,
+   "content_start_line": 1276,
+   "content_end_line": 1304,
+   "chars": 1850,
+   "headings": [
+    "二、 DNA的理化性质",
+    "（一） DNA的高分子性质",
+    "（二） DNA的变性和复性"
+   ],
+   "first_text": "体间有 60bp 的连接链，连接链结合有组蛋白 H₁。所以，核小体结构总共由 5 种组蛋白及 2"
+  },
+  {
+   "page": 42,
+   "marker_line": 1306,
+   "content_start_line": 1307,
+   "content_end_line": 1329,
+   "chars": 1742,
+   "headings": [
+    "第二节 人类基因组"
+   ],
+   "first_text": "DNA 的 Tm 值可以估计分子中 G/C 的含量，二者之间的关系可用下式表示："
+  },
+  {
+   "page": 43,
+   "marker_line": 1331,
+   "content_start_line": 1332,
+   "content_end_line": 1348,
+   "chars": 1461,
+   "headings": [
+    "一、 基因与基因有关序列"
+   ],
+   "first_text": "DNA 是遗传信息的载体，人类基因组能够携带多少信息？假定每编码一种蛋白质需要 1kb 的 DN"
+  },
+  {
+   "page": 44,
+   "marker_line": 1350,
+   "content_start_line": 1351,
+   "content_end_line": 1375,
+   "chars": 1768,
+   "headings": [
+    "二、 基因外 DNA 与重复序列",
+    "（一） 反向重复序列",
+    "（二） 串联重复序列"
+   ],
+   "first_text": "约1kb处，是DNA链上能够与RNA聚合酶结合并能起始mRNA转录的特殊序列，在调控基因表达上起"
+  },
+  {
+   "page": 45,
+   "marker_line": 1377,
+   "content_start_line": 1378,
+   "content_end_line": 1402,
+   "chars": 1905,
+   "headings": [
+    "（三） 散布重复序列",
+    "三、 DNA的甲基化修饰"
+   ],
+   "first_text": "序列形式出现。例如编码 18S、5.8S、28S rRNA 前体的基因就约有 10～10 000"
+  },
+  {
+   "page": 46,
+   "marker_line": 1404,
+   "content_start_line": 1405,
+   "content_end_line": 1431,
+   "chars": 1109,
+   "headings": [
+    "表观遗传学与法医学鉴定",
+    "第三节 基因突变",
+    "一、 编码区突变"
+   ],
+   "first_text": "知识拓展3-1"
+  },
+  {
+   "page": 47,
+   "marker_line": 1433,
+   "content_start_line": 1434,
+   "content_end_line": 1454,
+   "chars": 1634,
+   "headings": [
+    "二、 非编码区突变",
+    "第四节 DNA 多态性"
+   ],
+   "first_text": "的发生率要比颠换高一倍。对编码区序列的研究发现，转换与颠换的频率略高于2:1。在编码区，碱基替换"
+  },
+  {
+   "page": 48,
+   "marker_line": 1456,
+   "content_start_line": 1457,
+   "content_end_line": 1484,
+   "chars": 2285,
+   "headings": [
+    "一、 DNA长度多态性",
+    "（一） VNTR序列"
+   ],
+   "first_text": "特征。除了没有编码产物外，其他所有的遗传学特征与编码基因没有区别。多年来，在描述 DNA 多态性"
+  },
+  {
+   "page": 49,
+   "marker_line": 1486,
+   "content_start_line": 1487,
+   "content_end_line": 1509,
+   "chars": 2005,
+   "headings": [
+    "知识链接3-1",
+    "VNTR与DNA指纹",
+    "5 '-GACCGAGGTCTAAAGCTGGAGGTGGGCAGGAAC-3'",
+    "（二） STR序列"
+   ],
+   "first_text": "因此，不同座位的小卫星 VNTR 序列间具有同源性，可发生相互杂交。如果以小卫星的核心序列作为探"
+  },
+  {
+   "page": 50,
+   "marker_line": 1511,
+   "content_start_line": 1512,
+   "content_end_line": 1536,
+   "chars": 1543,
+   "headings": [
+    "（三） 短串联重复序列（STR）的形成机制"
+   ],
+   "first_text": "核心序列均为3～4bp的STR基因座，确定了各基因座的等位基因数和杂合度。证实STR基因座长度多"
+  },
+  {
+   "page": 51,
+   "marker_line": 1538,
+   "content_start_line": 1539,
+   "content_end_line": 1559,
+   "chars": 1905,
+   "headings": [
+    "知识链接3-2",
+    "人类基因组 DNA 多态性系统的揭示及其互联网查询",
+    "二、 DNA序列多态性"
+   ],
+   "first_text": "链错配事件中，形成重复单位插入比缺失多见，卫星序列链有自我加速复制、延长的倾向，这类序列可以减轻"
+  },
+  {
+   "page": 52,
+   "marker_line": 1561,
+   "content_start_line": 1562,
+   "content_end_line": 1584,
+   "chars": 1803,
+   "headings": [
+    "三、 其他类型多态性",
+    "知识拓展3-2",
+    "利用 SNPs 进行生物地理祖先推测"
+   ],
+   "first_text": "序列基因座组合。少部分 SNPs 基因座含两个以上等位基因，在混合斑个体识别中的效能比二等位基因"
+  },
+  {
+   "page": 53,
+   "marker_line": 1586,
+   "content_start_line": 1587,
+   "content_end_line": 1635,
+   "chars": 1301,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "在基因组 DNA 中分布较广等特点促使人们尝试用多个群体特异性 SNPs 推测个体的不同地理群体"
+  },
+  {
+   "page": 54,
+   "marker_line": 1637,
+   "content_start_line": 1638,
+   "content_end_line": 1660,
+   "chars": 1079,
+   "headings": [
+    "第四章 法医 DNA 分析技术基础",
+    "学习目标",
+    "第一节 DNA 提取",
+    "一、 DNA 提取原则"
+   ],
+   "first_text": "通过本章学习，应该掌握 DNA 提取的方法；PCR 技术原理与方法；DNA 电泳的原理与方法。熟"
+  },
+  {
+   "page": 55,
+   "marker_line": 1662,
+   "content_start_line": 1663,
+   "content_end_line": 1691,
+   "chars": 2390,
+   "headings": [
+    "（一） 有机溶剂提取法",
+    "（二） 盐析法",
+    "（三） Chelex-100提取法",
+    "（四） 固相提取方法"
+   ],
+   "first_text": "相紧密缠绕构成染色质，染色质高度螺旋卷曲形成染色体。只要将染色质中的其他成分去掉，即可提取到 D"
+  },
+  {
+   "page": 56,
+   "marker_line": 1693,
+   "content_start_line": 1694,
+   "content_end_line": 1714,
+   "chars": 1714,
+   "headings": [
+    "一、 法医 DNA 定量的特点",
+    "二、 法医 DNA 定量方法",
+    "（一） 紫外吸收法",
+    "（二） 琼脂糖凝胶电泳结合溴乙锭荧光测定法"
+   ],
+   "first_text": "确定样本中 DNA 的量是以 PCR 为基础的法医 DNA 分析的基本步骤。由于 PCR 非常灵"
+  },
+  {
+   "page": 57,
+   "marker_line": 1716,
+   "content_start_line": 1717,
+   "content_end_line": 1731,
+   "chars": 1333,
+   "headings": [
+    "知识拓展4-1",
+    "实时定量PCR"
+   ],
+   "first_text": "实时定量 PCR (real-time Q-PCR) 是指在 PCR 反应体系中加入荧光基团，利"
+  },
+  {
+   "page": 58,
+   "marker_line": 1733,
+   "content_start_line": 1734,
+   "content_end_line": 1750,
+   "chars": 1016,
+   "headings": [
+    "第三节 聚合酶链式反应",
+    "一、 PCR的基本原理"
+   ],
+   "first_text": "伴随一个荧光信号的释放，故荧光信号的强弱与初始模板数和扩增循环次数紧密相关。由于被释放的荧光基团"
+  },
+  {
+   "page": 59,
+   "marker_line": 1752,
+   "content_start_line": 1753,
+   "content_end_line": 1770,
+   "chars": 459,
+   "headings": [
+    "二、 PCR的反应体系",
+    "（一） 引物"
+   ],
+   "first_text": "PCR 反应体系中主要包含特异性寡核苷酸引物、DNA 模板、DNA 聚合酶、三磷酸脱氧核苷酸（d"
+  },
+  {
+   "page": 60,
+   "marker_line": 1772,
+   "content_start_line": 1773,
+   "content_end_line": 1803,
+   "chars": 1797,
+   "headings": [
+    "（二） 模板 DNA",
+    "（三） DNA聚合酶",
+    "（四） dNTP",
+    "（五） PCR反应缓冲液"
+   ],
+   "first_text": "补序列存在，避免形成引物二聚体；④引物的3'端与模板DNA一定要配对，否则影响延伸效率，以AT含"
+  },
+  {
+   "page": 61,
+   "marker_line": 1805,
+   "content_start_line": 1806,
+   "content_end_line": 1828,
+   "chars": 1919,
+   "headings": [
+    "（三） 引物的延伸（extension）",
+    "四、 PCR 反应产物的积累规律",
+    "五、 PCR 反应的影响因素"
+   ],
+   "first_text": "决定 PCR 的扩增特异性。退火温度的选择，可以根据引物的长度和其 G+C 含量确定。引物长度介"
+  },
+  {
+   "page": 62,
+   "marker_line": 1830,
+   "content_start_line": 1831,
+   "content_end_line": 1869,
+   "chars": 1644,
+   "headings": [
+    "六、 法医学应用 PCR 技术特点",
+    "（一） 灵敏度高",
+    "（二） 特异性高",
+    "（三） 适用于降解 DNA 检材"
+   ],
+   "first_text": "一般以比 dNTP 总浓度高出 0.5～1.0mmol/L 为宜，Mg²⁺ 过量能增加非特异扩增"
+  },
+  {
+   "page": 63,
+   "marker_line": 1871,
+   "content_start_line": 1872,
+   "content_end_line": 1896,
+   "chars": 1634,
+   "headings": [
+    "一、 电泳的基本概念和原理",
+    "二、 电泳技术的种类",
+    "三、 DNA 电泳技术",
+    "（一） 琼脂糖凝胶电泳"
+   ],
+   "first_text": "电泳是指带电颗粒在电场的作用下发生迁移的过程。许多重要的生物分子，如氨基酸、多肽、蛋白质、核苷酸"
+  },
+  {
+   "page": 64,
+   "marker_line": 1898,
+   "content_start_line": 1899,
+   "content_end_line": 1925,
+   "chars": 1924,
+   "headings": [
+    "（二） 聚丙烯酰胺凝胶电泳",
+    "（三） 毛细管电泳"
+   ],
+   "first_text": "和它本身构象有关。如相同分子量的线状、开环和超螺旋质粒 DNA 在琼脂糖凝胶中移动的速度是不一样"
+  },
+  {
+   "page": 65,
+   "marker_line": 1927,
+   "content_start_line": 1928,
+   "content_end_line": 1952,
+   "chars": 1539,
+   "headings": [
+    "四、 电泳的影响因素",
+    "（一） 待分离生物大分子的性质",
+    "（二） 缓冲液的性质",
+    "（三） 电场强度"
+   ],
+   "first_text": "长度的重叠，更有利于进行复合扩增产物的检测，极大地提高了效率。"
+  },
+  {
+   "page": 66,
+   "marker_line": 1954,
+   "content_start_line": 1955,
+   "content_end_line": 1995,
+   "chars": 910,
+   "headings": [
+    "知识链接4-1",
+    "其他影响电泳的因素—电渗",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "液体在电场中，对于固体支持介质的相对移动，称为电渗现象。由于支持介质表面可能会存在一些带电基团，"
+  },
+  {
+   "page": 67,
+   "marker_line": 1997,
+   "content_start_line": 1998,
+   "content_end_line": 2016,
+   "chars": 1154,
+   "headings": [
+    "第五章 STR 长度多态性",
+    "学习目标",
+    "第一节 概 述",
+    "知识链接5-1"
+   ],
+   "first_text": "通过本章学习，应该掌握 STR 长度多态性、复合扩增和 miniSTR 分型的基本概念，STR "
+  },
+  {
+   "page": 68,
+   "marker_line": 2018,
+   "content_start_line": 2019,
+   "content_end_line": 2037,
+   "chars": 2738,
+   "headings": [
+    "一、 STR序列结构类型"
+   ],
+   "first_text": "目和位置不同。DNA纹印技术检测单个VNTR基因座，得到的RFLP图谱简单明了，杂合子呈二条不等"
+  },
+  {
+   "page": 69,
+   "marker_line": 2039,
+   "content_start_line": 2040,
+   "content_end_line": 2048,
+   "chars": 14299,
+   "headings": [],
+   "first_text": "3. 复杂序列（complex repeats）同一基因座内等位基因之间的基序既有序列差异，也有"
+  },
+  {
+   "page": 70,
+   "marker_line": 2050,
+   "content_start_line": 2051,
+   "content_end_line": 2086,
+   "chars": 3763,
+   "headings": [
+    "二、 筛选 STR 基因座的条件",
+    "三、 STR分型的法医学特点",
+    "（一） 高灵敏度",
+    "（二） 高鉴别能力"
+   ],
+   "first_text": "续表"
+  },
+  {
+   "page": 71,
+   "marker_line": 2088,
+   "content_start_line": 2089,
+   "content_end_line": 2111,
+   "chars": 3979,
+   "headings": [
+    "第二节 STR命名",
+    "一、 基因座命名",
+    "二、 等位基因命名"
+   ],
+   "first_text": "STR 命名（nomenclature）主要涉及基因座命名、等位基因命名、链的选择及核心重复单位"
+  },
+  {
+   "page": 72,
+   "marker_line": 2113,
+   "content_start_line": 2114,
+   "content_end_line": 2136,
+   "chars": 1721,
+   "headings": [
+    "知识拓展5-1",
+    "ISFG 专家委员会 STR 分型指南",
+    "三、 链的选择及核心重复单位的确定",
+    "第三节 常染色体 STR 分型"
+   ],
+   "first_text": "国际法医血液遗传学会（现名国际法医遗传学会，International Society of F"
+  },
+  {
+   "page": 73,
+   "marker_line": 2138,
+   "content_start_line": 2139,
+   "content_end_line": 2169,
+   "chars": 1500,
+   "headings": [
+    "一、 基本分型技术",
+    "（一） 银染检测技术",
+    "（二） 荧光标记检测技术"
+   ],
+   "first_text": "单次检测的信息量，从而提高个人识别能力，也可降低成本和检材的消耗，对微量生物检材的鉴定特别有价值"
+  },
+  {
+   "page": 74,
+   "marker_line": 2171,
+   "content_start_line": 2172,
+   "content_end_line": 2201,
+   "chars": 1333,
+   "headings": [
+    "二、 多基因座复合扩增",
+    "（一） 复合扩增方法"
+   ],
+   "first_text": "1. 模板 DNA 提取与定量 与银染检测技术相同。"
+  },
+  {
+   "page": 75,
+   "marker_line": 2203,
+   "content_start_line": 2204,
+   "content_end_line": 2224,
+   "chars": 4877,
+   "headings": [],
+   "first_text": "计更多的基因座复合扩增，明显提高了检测信息量。例如，AmpFISTR Identifier复合扩"
+  },
+  {
+   "page": 76,
+   "marker_line": 2226,
+   "content_start_line": 2227,
+   "content_end_line": 2232,
+   "chars": 7591,
+   "headings": [],
+   "first_text": "续表"
+  },
+  {
+   "page": 77,
+   "marker_line": 2234,
+   "content_start_line": 2235,
+   "content_end_line": 2238,
+   "chars": 6100,
+   "headings": [],
+   "first_text": "名称基因座数包含的STR基因座平均匹配概率PowerPlex ESX/ESI 17、AmpFIS"
+  },
+  {
+   "page": 78,
+   "marker_line": 2240,
+   "content_start_line": 2241,
+   "content_end_line": 2261,
+   "chars": 1627,
+   "headings": [
+    "（二） 基因型结果分析",
+    "三、 常用常染色体 STR 基因座"
+   ],
+   "first_text": "无论是银染复合检测还是荧光标记复合检测系统得到的基因分型结果均非常直观，常染色体基因座杂合子图谱"
+  },
+  {
+   "page": 79,
+   "marker_line": 2263,
+   "content_start_line": 2264,
+   "content_end_line": 2277,
+   "chars": 4962,
+   "headings": [
+    "（一） CODIS 核心基因座",
+    "知识拓展5-2",
+    "CODIS 计划简介"
+   ],
+   "first_text": "染色体基因座4FGA (FIBRA), FABP, GABRB15, D4S2364, D4S2"
+  },
+  {
+   "page": 80,
+   "marker_line": 2279,
+   "content_start_line": 2280,
+   "content_end_line": 2302,
+   "chars": 2159,
+   "headings": [
+    "（二） 欧洲标准基因座",
+    "（三） 其他常用基因座",
+    "（四） 常用 STR 基因座的基本信息"
+   ],
+   "first_text": "准都作出了原则性规定，从立法上保证了 DNA 鉴定的质量，也确立了 FBI 在建设国家 DNA "
+  },
+  {
+   "page": 81,
+   "marker_line": 2304,
+   "content_start_line": 2305,
+   "content_end_line": 2319,
+   "chars": 2450,
+   "headings": [],
+   "first_text": "上游引物设计在该区域可影响引物退火过程，导致突变基因的丢失，形成无效等位基因（null alle"
+  },
+  {
+   "page": 82,
+   "marker_line": 2321,
+   "content_start_line": 2322,
+   "content_end_line": 2338,
+   "chars": 2479,
+   "headings": [],
+   "first_text": "DNA 的基因型分别为 28,31、29,31.2、30,30、29,30 和 29,30,31"
+  },
+  {
+   "page": 83,
+   "marker_line": 2340,
+   "content_start_line": 2341,
+   "content_end_line": 2361,
+   "chars": 2484,
+   "headings": [],
+   "first_text": "不同的现象在该基因座较为普遍。该基因座在汉族人群中的杂合度为 0.86，DP、PE 及 PIC "
+  },
+  {
+   "page": 84,
+   "marker_line": 2363,
+   "content_start_line": 2364,
+   "content_end_line": 2380,
+   "chars": 1970,
+   "headings": [
+    "知识拓展5-3",
+    "动物 STR 遗传标记",
+    "四、 miniSTR分型"
+   ],
+   "first_text": "重复区上游靠近重复区位置存在（AGAC）4bp 缺失，其发生率约为1%，设计引物时应避开，以免导"
+  },
+  {
+   "page": 85,
+   "marker_line": 2382,
+   "content_start_line": 2383,
+   "content_end_line": 2397,
+   "chars": 5644,
+   "headings": [],
+   "first_text": "A. 引物结合位置；B. 分型检测结果"
+  },
+  {
+   "page": 86,
+   "marker_line": 2399,
+   "content_start_line": 2400,
+   "content_end_line": 2424,
+   "chars": 4394,
+   "headings": [],
+   "first_text": "D6S1017、D9S2157、D9S1122、D10S1435、D12ATA63、D17S13"
+  },
+  {
+   "page": 87,
+   "marker_line": 2426,
+   "content_start_line": 2427,
+   "content_end_line": 2461,
+   "chars": 610,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "4. 当 PCR 扩增产物过小时，未消耗引物上的染料分子或称“染料污斑”（dye blobs）可"
+  },
+  {
+   "page": 88,
+   "marker_line": 2463,
+   "content_start_line": 2464,
+   "content_end_line": 2482,
+   "chars": 3863,
+   "headings": [
+    "第六章 STR 自动分型",
+    "学习目标",
+    "第一节 荧光标记 STR 复合扩增"
+   ],
+   "first_text": "通过本章学习，应该掌握STR自动化分型的原理。熟悉STR自动化分型的结果判读。了解自动化分型设备"
+  },
+  {
+   "page": 89,
+   "marker_line": 2484,
+   "content_start_line": 2485,
+   "content_end_line": 2501,
+   "chars": 1654,
+   "headings": [
+    "荧光检测基础",
+    "第二节 扩增产物的毛细管电泳分离"
+   ],
+   "first_text": "荧光标记复合扩增系统中，同一种荧光染料标记的不同 STR 基因座，等位基因片段大小不能重叠，考虑"
+  },
+  {
+   "page": 90,
+   "marker_line": 2503,
+   "content_start_line": 2504,
+   "content_end_line": 2518,
+   "chars": 1585,
+   "headings": [],
+   "first_text": "韧性。电泳所用分离介质为一种黏性多聚溶液，起到分子筛作用。毛细管电泳在每次进样前都要重新灌注新的"
+  },
+  {
+   "page": 91,
+   "marker_line": 2520,
+   "content_start_line": 2521,
+   "content_end_line": 2537,
+   "chars": 869,
+   "headings": [
+    "第三节 等位基因确定",
+    "一、 光谱分离"
+   ],
+   "first_text": "离速度，25～40分钟即可完成一次电泳分离。电泳得到的数据采用数字格式存储，便于后期分析处理和保"
+  },
+  {
+   "page": 92,
+   "marker_line": 2539,
+   "content_start_line": 2540,
+   "content_end_line": 2552,
+   "chars": 1540,
+   "headings": [],
+   "first_text": "由于荧光染料之间的检测光谱重叠，造成了荧光检测信号在不同颜色之间的相互交叉干扰，在分析电泳结果数"
+  },
+  {
+   "page": 93,
+   "marker_line": 2554,
+   "content_start_line": 2555,
+   "content_end_line": 2573,
+   "chars": 3845,
+   "headings": [
+    "二、 DNA片段分子量计算",
+    "三、 等位基因分型"
+   ],
+   "first_text": "调用 Matrix 文件对每个荧光标记片段峰进行干扰颜色信号扣减消除，可完成多色荧光分析体系的颜"
+  },
+  {
+   "page": 94,
+   "marker_line": 2575,
+   "content_start_line": 2576,
+   "content_end_line": 2596,
+   "chars": 727,
+   "headings": [],
+   "first_text": "上第1张图为分离前，其下4张图为分离后，由上至下分别为蓝、绿、黑、红色"
+  },
+  {
+   "page": 95,
+   "marker_line": 2598,
+   "content_start_line": 2599,
+   "content_end_line": 2631,
+   "chars": 1074,
+   "headings": [],
+   "first_text": "图中3组峰由上至下分别为蓝、绿、黄色"
+  },
+  {
+   "page": 96,
+   "marker_line": 2633,
+   "content_start_line": 2634,
+   "content_end_line": 2652,
+   "chars": 1469,
+   "headings": [
+    "知识链接6-1",
+    "STR 自动分型软件",
+    "第四节 图谱分析",
+    "一、 分型标准品等位基因命名错误"
+   ],
+   "first_text": "对于检测样本量大的实验室，STR 自动分型过程中数据评估和 STR 结果分析解释大概占 50% "
+  },
+  {
+   "page": 97,
+   "marker_line": 2654,
+   "content_start_line": 2655,
+   "content_end_line": 2679,
+   "chars": 1773,
+   "headings": [
+    "三、 基线跳跃或摆动",
+    "四、 stutter 峰",
+    "五、 非模板依赖加A"
+   ],
+   "first_text": "集到400bp片段后被终止。这种情况下，通过修改分子量内标参数可以正确识别内标，但只能对小于40"
+  },
+  {
+   "page": 98,
+   "marker_line": 2681,
+   "content_start_line": 2682,
+   "content_end_line": 2708,
+   "chars": 1554,
+   "headings": [
+    "六、 其他伪峰",
+    "七、 性别识别图谱异常",
+    "八、 峰的均衡性",
+    "九、 杂合性丢失或3等位基因"
+   ],
+   "first_text": "个扩增产物在电泳分析时被识别为2个峰，2个峰紧邻，2个峰在基部融为一个峰，尖部分叉形成两个峰尖，"
+  },
+  {
+   "page": 99,
+   "marker_line": 2710,
+   "content_start_line": 2711,
+   "content_end_line": 2740,
+   "chars": 1425,
+   "headings": [
+    "十、 off-ladder峰"
+   ],
+   "first_text": "面积值与信号强度接近和其他杂合样本的杂合子峰面积相当。分析单一样本数据较难判定杂合性丢失，采用不"
+  },
+  {
+   "page": 100,
+   "marker_line": 2742,
+   "content_start_line": 2743,
+   "content_end_line": 2757,
+   "chars": 1840,
+   "headings": [
+    "第五节 影响因素"
+   ],
+   "first_text": "座 ladder 之间。前一种情况是由于等位基因片段出现个别碱基的缺失或插入引起的基因微变异所致"
+  },
+  {
+   "page": 101,
+   "marker_line": 2759,
+   "content_start_line": 2760,
+   "content_end_line": 2790,
+   "chars": 1005,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "件中，仅能获得极微量的样本，DNA含量远低于1ng。这类样本又往往是案件中的关键唯一样本，若能成"
+  },
+  {
+   "page": 102,
+   "marker_line": 2792,
+   "content_start_line": 2793,
+   "content_end_line": 2809,
+   "chars": 1258,
+   "headings": [
+    "第七章 性染色体 STR 分型",
+    "学习目标",
+    "第一节 Y染色体 STR",
+    "一、 Y-STR 概述"
+   ],
+   "first_text": "通过本章学习，应该掌握性染色体STR的遗传特征及性染色体STR分型的法医学意义。熟悉性染色体ST"
+  },
+  {
+   "page": 103,
+   "marker_line": 2811,
+   "content_start_line": 2812,
+   "content_end_line": 2841,
+   "chars": 3915,
+   "headings": [
+    "（一） 多拷贝基因座采用单一基因座命名",
+    "（二） 特殊命名原则"
+   ],
+   "first_text": "因 Y 染色体存在较多的重复回文区域，使部分 Y-STR 基因座在染色体上存在多个拷贝，故应用基"
+  },
+  {
+   "page": 104,
+   "marker_line": 2843,
+   "content_start_line": 2844,
+   "content_end_line": 2847,
+   "chars": 13038,
+   "headings": [],
+   "first_text": "基因座GenBank序列号重复单位结构等位基因DYS389IIG09600$ (TCTG)_{n"
+  },
+  {
+   "page": 105,
+   "marker_line": 2849,
+   "content_start_line": 2850,
+   "content_end_line": 2861,
+   "chars": 8614,
+   "headings": [],
+   "first_text": "续表"
+  },
+  {
+   "page": 106,
+   "marker_line": 2863,
+   "content_start_line": 2864,
+   "content_end_line": 2880,
+   "chars": 7173,
+   "headings": [
+    "二、 Y-STR 单倍型",
+    "（一） 构成法医 Y-STR 单倍型的常用基因座"
+   ],
+   "first_text": "Y 特异性区不与 X 染色体同源重组，所有 Y-STR 基因座均连锁遗传，即所有 Y-STR 基"
+  },
+  {
+   "page": 107,
+   "marker_line": 2882,
+   "content_start_line": 2883,
+   "content_end_line": 2899,
+   "chars": 1522,
+   "headings": [],
+   "first_text": "2. DYS385 a/b 基因座 DYS385 a/b 基因座位于 Y 染色体 19.26Mb"
+  },
+  {
+   "page": 108,
+   "marker_line": 2901,
+   "content_start_line": 2902,
+   "content_end_line": 2924,
+   "chars": 1556,
+   "headings": [
+    "（二） Y-STR 分型需注意的事项"
+   ],
+   "first_text": "4. DYS390 基因座 DYS390 基因座位于 Y 染色体 15.78Mb 处，可变重复单"
+  },
+  {
+   "page": 109,
+   "marker_line": 2926,
+   "content_start_line": 2927,
+   "content_end_line": 2959,
+   "chars": 1629,
+   "headings": [
+    "三、 Y-STR 分型的法医学意义",
+    "四、 Y-STR 法医学应用参数",
+    "（一） Y-STR 分型系统效能"
+   ],
+   "first_text": "但多拷贝基因座可显示一个或多个产物峰。需要强调的是，在对 Y-STR 基因座分型时也存在以下问题"
+  },
+  {
+   "page": 110,
+   "marker_line": 2961,
+   "content_start_line": 2962,
+   "content_end_line": 2992,
+   "chars": 4739,
+   "headings": [
+    "（二） Y-STR 单倍型频率"
+   ],
+   "first_text": "群体中随机抽取两个个体，两者拥有相同的 Y-STR 单倍型的概率，称为单倍型匹配概率（haplo"
+  },
+  {
+   "page": 111,
+   "marker_line": 2994,
+   "content_start_line": 2995,
+   "content_end_line": 3029,
+   "chars": 2914,
+   "headings": [
+    "知识链接7-1",
+    "Y-STR 单倍型数据库"
+   ],
+   "first_text": "置信区间值下限值计算为："
+  },
+  {
+   "page": 112,
+   "marker_line": 3031,
+   "content_start_line": 3032,
+   "content_end_line": 3048,
+   "chars": 7914,
+   "headings": [
+    "第二节 X染色体 STR",
+    "一、 X-STR 概述"
+   ],
+   "first_text": "人类 X 染色体是一个中等大小的亚中着丝粒染色体，长约 153Mb，其中编码基因大约为 1100"
+  },
+  {
+   "page": 113,
+   "marker_line": 3050,
+   "content_start_line": 3051,
+   "content_end_line": 3064,
+   "chars": 5777,
+   "headings": [
+    "二、 X-STR分型"
+   ],
+   "first_text": "基因座染色体定位重复单位等位基因连锁群DXS101q22.1CTT/ATT14-32DXS713"
+  },
+  {
+   "page": 114,
+   "marker_line": 3066,
+   "content_start_line": 3067,
+   "content_end_line": 3097,
+   "chars": 2630,
+   "headings": [
+    "（一） 常用X-STR基因座",
+    "（二） X-STR分型需注意的事项"
+   ],
+   "first_text": "1. HumHPRTB 基因座 HumHPRTB 基因座位于人类次黄嘌呤磷酸核糖转移酶（huma"
+  },
+  {
+   "page": 115,
+   "marker_line": 3099,
+   "content_start_line": 3100,
+   "content_end_line": 3124,
+   "chars": 1223,
+   "headings": [
+    "三、 X-STR 分型的法医学意义"
+   ],
+   "first_text": "予以注意："
+  },
+  {
+   "page": 116,
+   "marker_line": 3126,
+   "content_start_line": 3127,
+   "content_end_line": 3167,
+   "chars": 2041,
+   "headings": [
+    "四、 X-STR 法医学应用参数",
+    "知识拓展7-1",
+    "X-STR 的 Hardy-Weinberg 平衡评估"
+   ],
+   "first_text": "根据孩子（女）与生母父亲间是否有相同的X-STR等位基因进行排除与否的分析。"
+  },
+  {
+   "page": 117,
+   "marker_line": 3169,
+   "content_start_line": 3170,
+   "content_end_line": 3206,
+   "chars": 1536,
+   "headings": [
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "$$ \\mathrm{PD}_{f}=1-2\\times\\left(\\sum_{i}p_{i}^"
+  },
+  {
+   "page": 118,
+   "marker_line": 3208,
+   "content_start_line": 3209,
+   "content_end_line": 3233,
+   "chars": 283,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "最小单倍型（minimal haplotype）"
+  },
+  {
+   "page": 119,
+   "marker_line": 3235,
+   "content_start_line": 3236,
+   "content_end_line": 3258,
+   "chars": 1175,
+   "headings": [
+    "第八章 法医 DNA 测序",
+    "学习目标",
+    "第一节 第一个代 DNA 测序技术",
+    "一、 双脱氧核苷酸链终止法"
+   ],
+   "first_text": "通过本章学习，应该掌握 DNA 测序原理及其在法医学的应用。熟悉新一代测序与第一代测序的不同点。"
+  },
+  {
+   "page": 120,
+   "marker_line": 3260,
+   "content_start_line": 3261,
+   "content_end_line": 3273,
+   "chars": 866,
+   "headings": [
+    "（二） 双脱氧核苷酸链终止法测序基本技术"
+   ],
+   "first_text": "2′,3′-ddNTP 与 dNTP 的区别在于脱氧核糖的 C₃ 位置缺少 -OH, ddNTP"
+  },
+  {
+   "page": 121,
+   "marker_line": 3275,
+   "content_start_line": 3276,
+   "content_end_line": 3306,
+   "chars": 1815,
+   "headings": [
+    "2. 双脱氧核苷酸链终止法测序反应基本过程",
+    "二、 循环测序",
+    "（一） 基本原理",
+    "（二） 基本技术"
+   ],
+   "first_text": "1. 模板与引物单链 DNA 和碱变性的双链 DNA 都可以作为测序模板。常用技术是将靶 DNA"
+  },
+  {
+   "page": 122,
+   "marker_line": 3308,
+   "content_start_line": 3309,
+   "content_end_line": 3327,
+   "chars": 1360,
+   "headings": [
+    "三、 DNA 自动测序技术"
+   ],
+   "first_text": "30μmol/L，4种ddNTP浓度不同，在0.6～1.2mmol/L范围调整。测序模板0.1～"
+  },
+  {
+   "page": 123,
+   "marker_line": 3329,
+   "content_start_line": 3330,
+   "content_end_line": 3358,
+   "chars": 1412,
+   "headings": [
+    "第二节 新一代 DNA 测序技术",
+    "一、 Illumina 测序技术",
+    "（一） Illumina 测序的基本原理",
+    "（二） Illumina 测序的方法"
+   ],
+   "first_text": "止片段电泳分离的模拟图像。不同颜色的峰标示各自标记的碱基及其排列顺序（图8-3/文末彩色插图8-"
+  },
+  {
+   "page": 124,
+   "marker_line": 3360,
+   "content_start_line": 3361,
+   "content_end_line": 3383,
+   "chars": 1200,
+   "headings": [
+    "二、 Ion Torrent 测序技术",
+    "（一） Ion Torrent 测序的基本原理"
+   ],
+   "first_text": "后与测序通道上的接头引物结合，形成桥状结构，以供后续的预扩增使用。"
+  },
+  {
+   "page": 125,
+   "marker_line": 3385,
+   "content_start_line": 3386,
+   "content_end_line": 3412,
+   "chars": 1520,
+   "headings": [
+    "（二） Ion Torrent 测序的方法",
+    "三、 新一代测序技术优势",
+    "四、 新一代测序技术的不足之处",
+    "第三节 测序技术在法医学中的应用"
+   ],
+   "first_text": "则该核苷酸被合成到 DNA 分子中，并且释放氢离子，该孔溶液的 pH 发生变化。离子传感器检测到"
+  },
+  {
+   "page": 126,
+   "marker_line": 3414,
+   "content_start_line": 3415,
+   "content_end_line": 3439,
+   "chars": 1814,
+   "headings": [
+    "一、 第一代测序技术在法医学中的应用",
+    "（一） STR基因座off-ladder或STR内序列变异多态性分析",
+    "（二） 线粒体 DNA 多态性分析",
+    "（三） SNP多态性分析"
+   ],
+   "first_text": "在法医 DNA 检验中，如果被检样本的 STR 基因座出现 off-ladder 峰，尤其是等位"
+  },
+  {
+   "page": 127,
+   "marker_line": 3441,
+   "content_start_line": 3442,
+   "content_end_line": 3474,
+   "chars": 1573,
+   "headings": [
+    "知识拓展8-1",
+    "新一代测序发现更多的STR基因",
+    "案例8-1",
+    "序列突变引起的 STR 分型失败"
+   ],
+   "first_text": "在一项对197个丹麦人的研究中，通过NGS分析得到D12S391具有53个不同的等位基因，而PC"
+  },
+  {
+   "page": 128,
+   "marker_line": 3476,
+   "content_start_line": 3477,
+   "content_end_line": 3491,
+   "chars": 1920,
+   "headings": [
+    "知识链接8-1",
+    "表观遗传分析在法医学的应用前景",
+    "（二） 新一代测序技术与混合斑检验"
+   ],
+   "first_text": "2. 法医新一代测序试剂盒 2014 年面世了两个用于 Ion PGM™ System 的 SN"
+  },
+  {
+   "page": 129,
+   "marker_line": 3493,
+   "content_start_line": 3494,
+   "content_end_line": 3520,
+   "chars": 1768,
+   "headings": [
+    "（三） 新一代测序技术在法医遗传学其他相关领域的应用前景",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "运用新一代测序技术对混合 DNA 进行 STR 基因座和 SNP 位点综合测序，揭示目的片段的长"
+  },
+  {
+   "page": 130,
+   "marker_line": 3522,
+   "content_start_line": 3523,
+   "content_end_line": 3539,
+   "chars": 172,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "法医新一代测序试剂盒（forensic next generation sequencing k"
+  },
+  {
+   "page": 131,
+   "marker_line": 3541,
+   "content_start_line": 3542,
+   "content_end_line": 3560,
+   "chars": 1246,
+   "headings": [
+    "第九章 线粒体 DNA 多态性",
+    "学习目标",
+    "第一节 概 述",
+    "一、 mtDNA 的结构与功能"
+   ],
+   "first_text": "通过本章学习，应该掌握人类线粒体全基因组 DNA 的特征、线粒体 DNA 单核苷酸多态性、串联重"
+  },
+  {
+   "page": 132,
+   "marker_line": 3562,
+   "content_start_line": 3563,
+   "content_end_line": 3587,
+   "chars": 1371,
+   "headings": [
+    "二、 线粒体基因组",
+    "知识链接 9-1",
+    "mtDNA 相关的重要网络资源"
+   ],
+   "first_text": "3'端与tRNApro相邻。在控制区H链、L链和新合成链形成一个三链结构区域，这段新合成链形如大"
+  },
+  {
+   "page": 133,
+   "marker_line": 3589,
+   "content_start_line": 3590,
+   "content_end_line": 3622,
+   "chars": 3617,
+   "headings": [
+    "（一） 母系遗传以及其他的遗传方式",
+    "（二） 高拷贝数和异质性",
+    "（三） 瓶颈效应和复制分离",
+    "（四） 阈值效应"
+   ],
+   "first_text": "特点核 DNA (nuclear DNA)线粒体 DNA (mtDNA)基因组大小$ 3.2 \\"
+  },
+  {
+   "page": 134,
+   "marker_line": 3624,
+   "content_start_line": 3625,
+   "content_end_line": 3653,
+   "chars": 5381,
+   "headings": [
+    "第二节 mtDNA 多态性",
+    "一、 mtDNA 单核苷酸多态性"
+   ],
+   "first_text": "症状。阈值取决于不同的突变，也取决于细胞的类型。神经元和肌细胞具有较高的能量需求，它们对高突变负"
+  },
+  {
+   "page": 135,
+   "marker_line": 3655,
+   "content_start_line": 3656,
+   "content_end_line": 3684,
+   "chars": 1395,
+   "headings": [
+    "二、 mtDNA 串联重复序列多态性"
+   ],
+   "first_text": "mtDNA 中的短串联重复序列（short tandem repeats, STR）主要集中在 "
+  },
+  {
+   "page": 136,
+   "marker_line": 3686,
+   "content_start_line": 3687,
+   "content_end_line": 3707,
+   "chars": 5359,
+   "headings": [
+    "三、 mtDNA 单倍型与单倍群",
+    "（一） 单倍群遗传学",
+    "（二） 人类 mtDNA 单倍型类群"
+   ],
+   "first_text": "mtDNA 的长度多态性，如 8272 位点处的 9bp CCCCCTCTA 重复在大部分个体中"
+  },
+  {
+   "page": 137,
+   "marker_line": 3709,
+   "content_start_line": 3710,
+   "content_end_line": 3731,
+   "chars": 3653,
+   "headings": [
+    "第三节 mtDNA 分型命名"
+   ],
+   "first_text": "单倍型类群(群体)编码区多态性控制区多态性(不包括263G, 315.1C)L2(非洲)3594"
+  },
+  {
+   "page": 138,
+   "marker_line": 3733,
+   "content_start_line": 3734,
+   "content_end_line": 3768,
+   "chars": 1278,
+   "headings": [
+    "知识拓展9-1",
+    "mtDNA 长度多态性命名问题"
+   ],
+   "first_text": "当 mtDNA 序列插入多个碱基时的命名。依据修订序列和样本比对进行分型命名，先确定插入位置，再"
+  },
+  {
+   "page": 139,
+   "marker_line": 3770,
+   "content_start_line": 3771,
+   "content_end_line": 3799,
+   "chars": 1326,
+   "headings": [
+    "第四节 mtDNA 分析技术",
+    "一、 法医 mtDNA 分型",
+    "（一） 人线粒体基因组 DNA 模板的制备"
+   ],
+   "first_text": "建议如下：①运用与参考序列最少数目的差异进行特征分型；②如果不同方法得到的差异数相同，应当优先考"
+  },
+  {
+   "page": 140,
+   "marker_line": 3801,
+   "content_start_line": 3802,
+   "content_end_line": 3817,
+   "chars": 864,
+   "headings": [
+    "（二） 人类线粒体基因组 DNA 高变区 I 和 II 的分析"
+   ],
+   "first_text": "针对 HVR I 和 HVR II 扩增的代表性引物设计见图 9-15。序列测定之前的 mtDN"
+  },
+  {
+   "page": 141,
+   "marker_line": 3819,
+   "content_start_line": 3820,
+   "content_end_line": 3835,
+   "chars": 2486,
+   "headings": [],
+   "first_text": "引物序列L-159265&#x27;-TCA AAG CTT ACA CCA GTC TTG T"
+  },
+  {
+   "page": 142,
+   "marker_line": 3837,
+   "content_start_line": 3838,
+   "content_end_line": 3852,
+   "chars": 656,
+   "headings": [],
+   "first_text": "2. PCR 扩增反应体系 常规的 PCR 扩增体系一般都可以获得扩增产物，例如全控制区片段扩增"
+  },
+  {
+   "page": 143,
+   "marker_line": 3854,
+   "content_start_line": 3855,
+   "content_end_line": 3879,
+   "chars": 2352,
+   "headings": [
+    "（三） 人类线粒体基因组STR位点分析",
+    "二、 人类线粒体控制区及全基因组 DNA 分析",
+    "案例9-1",
+    "俄国沙皇遗骨鉴定"
+   ],
+   "first_text": "3. mtDNA 的 PCR 循环测序 用制备好的测序模板，按上述 PCR 循环测序技术进行序列"
+  },
+  {
+   "page": 144,
+   "marker_line": 3881,
+   "content_start_line": 3882,
+   "content_end_line": 3894,
+   "chars": 3299,
+   "headings": [
+    "第五节 mtDNA 分型的特殊问题"
+   ],
+   "first_text": "mtDNA 序列多态性在个体识别鉴定的实用价值在于检测灵敏度高。因为检材的特殊性或微量材料无法完"
+  },
+  {
+   "page": 145,
+   "marker_line": 3896,
+   "content_start_line": 3897,
+   "content_end_line": 3939,
+   "chars": 1190,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "mtDNA 结果的解释一般可以分为三类：排除、不能定论、或不能排除（表 9-7）。如果未知样本序"
+  },
+  {
+   "page": 146,
+   "marker_line": 3941,
+   "content_start_line": 3942,
+   "content_end_line": 3968,
+   "chars": 1128,
+   "headings": [
+    "第十章 二等位基因 DNA 遗传标记",
+    "学习目标",
+    "第一节 单核苷酸多态性",
+    "一、 SNP 的分子遗传学基础"
+   ],
+   "first_text": "通过本章学习，应该掌握二等位基因 DNA 遗传标记的类型及法医学应用；SNP 的概念、特点，SN"
+  },
+  {
+   "page": 147,
+   "marker_line": 3970,
+   "content_start_line": 3971,
+   "content_end_line": 3995,
+   "chars": 1461,
+   "headings": [
+    "知识链接10-1",
+    "SNP 数据库",
+    "二、 SNP与STR的比较"
+   ],
+   "first_text": "SNP 位点如图中蓝色框所示，个体 1 为杂合子，个体 2 与个体 3 为纯合子"
+  },
+  {
+   "page": 148,
+   "marker_line": 3997,
+   "content_start_line": 3998,
+   "content_end_line": 4016,
+   "chars": 3540,
+   "headings": [
+    "三、 SNP 的法医学应用",
+    "（一） 个体识别 SNP 系统"
+   ],
+   "first_text": "此外，二等位基因 SNP 在分析混合样本中也存在很大困难，因为对于只有两个等位基因的图谱，很难判"
+  },
+  {
+   "page": 149,
+   "marker_line": 4018,
+   "content_start_line": 4019,
+   "content_end_line": 4041,
+   "chars": 1738,
+   "headings": [
+    "（二） 祖先信息 SNPs",
+    "案例10-1",
+    "二 等位基因 SNPs 用于族源分析",
+    "（三） 系谱信息 SNPs"
+   ],
+   "first_text": "姨亲关系。对于这样的案件，常规STR检验往往不能提供足够的证据以得到满意的结论。因此，对于复杂的"
+  },
+  {
+   "page": 150,
+   "marker_line": 4043,
+   "content_start_line": 4044,
+   "content_end_line": 4068,
+   "chars": 1755,
+   "headings": [
+    "（四） 表型信息 SNPs",
+    "第二节 插入/缺失多态性",
+    "一、 InDel 的分子遗传学基础"
+   ],
+   "first_text": "母子、父女)，X染色体也可以提供很有价值的补充信息，且在一定程度上更具优势。目前已有一些X-SN"
+  },
+  {
+   "page": 151,
+   "marker_line": 4070,
+   "content_start_line": 4071,
+   "content_end_line": 4091,
+   "chars": 1538,
+   "headings": [
+    "二、 InDel的法医学应用",
+    "知识拓展10-1",
+    "Alu 插入多态性遗传标记"
+   ],
+   "first_text": "stutter 峰等人工伪峰，等位基因分型更为简便。因此，InDel 兼具 SNP 与 STR "
+  },
+  {
+   "page": 152,
+   "marker_line": 4093,
+   "content_start_line": 4094,
+   "content_end_line": 4116,
+   "chars": 1779,
+   "headings": [
+    "第三节 分析技术",
+    "一、 DNA 芯片技术",
+    "（一） 基本原理",
+    "（二） DNA 芯片的 SNP 检测平台"
+   ],
+   "first_text": "SNP 的检测方法有很多种，主要分为两大类：传统的凝胶检测法和现代的高通量技术。传统技术如 PC"
+  },
+  {
+   "page": 153,
+   "marker_line": 4118,
+   "content_start_line": 4119,
+   "content_end_line": 4145,
+   "chars": 1349,
+   "headings": [
+    "（四） DNA 芯片技术的优缺点",
+    "（五） 法医学应用",
+    "二、 基质辅助激光解吸电离/飞行时间质谱技术",
+    "（一） 基本原理"
+   ],
+   "first_text": "3. 杂交反应 杂交反应是荧光标记的样品与芯片上的探针进行的反应并产生一系列信息的过程。选择合适"
+  },
+  {
+   "page": 154,
+   "marker_line": 4147,
+   "content_start_line": 4148,
+   "content_end_line": 4168,
+   "chars": 1039,
+   "headings": [
+    "（二） 基本方法"
+   ],
+   "first_text": "飞行时间不同而被检测，即测定离子的质量电荷之比(M/Z)与离子的飞行时间成正比来检测离子，并测得"
+  },
+  {
+   "page": 155,
+   "marker_line": 4170,
+   "content_start_line": 4171,
+   "content_end_line": 4201,
+   "chars": 1917,
+   "headings": [
+    "（三） MALDI-TOF-MS 技术优缺点",
+    "（四） 法医学应用",
+    "三、 焦磷酸测序技术",
+    "（一） 基本原理"
+   ],
+   "first_text": "5. PEX 产物纯化 用磁珠纯化试剂盒纯化。最后将纯化产物溶解于 5.0μl 溶解缓冲液中待测"
+  },
+  {
+   "page": 156,
+   "marker_line": 4203,
+   "content_start_line": 4204,
+   "content_end_line": 4234,
+   "chars": 1248,
+   "headings": [
+    "（二） 基本技术",
+    "（三） 焦磷酸测序的优缺点及法医学应用"
+   ],
+   "first_text": "1. PCR 制备待测序的 DNA 模板，并且选择一条 PCR 引物标记生物素，进行 PCR。"
+  },
+  {
+   "page": 157,
+   "marker_line": 4236,
+   "content_start_line": 4237,
+   "content_end_line": 4263,
+   "chars": 934,
+   "headings": [
+    "四、 微测序技术",
+    "（一） 基本原理",
+    "（二） 基本技术"
+   ],
+   "first_text": "Pooling）方法应用于等位基因频率的分析及相关性研究，具有准确灵敏、简便、快速、低耗的特点。"
+  },
+  {
+   "page": 158,
+   "marker_line": 4265,
+   "content_start_line": 4266,
+   "content_end_line": 4298,
+   "chars": 1197,
+   "headings": [
+    "（三） SNaPshot技术的优缺点及法医学应用",
+    "五、 TaqMan技术",
+    "（一） 基本原理"
+   ],
+   "first_text": "1. PCR 扩增包括 SNP 位点的区域，根据实验目的可选用单一 PCR 或复合 PCR 进行"
+  },
+  {
+   "page": 159,
+   "marker_line": 4300,
+   "content_start_line": 4301,
+   "content_end_line": 4333,
+   "chars": 1442,
+   "headings": [
+    "（二） 基本技术",
+    "2. 提取基因组 DNA。",
+    "（三） TaqMan 荧光法分析 SNP 的优缺点",
+    "本章小结"
+   ],
+   "first_text": "探针的 5' 端荧光报告基团切除，使其与荧光淬灭基团分离，从而发出特定波长的荧光信号。同时未杂交"
+  },
+  {
+   "page": 160,
+   "marker_line": 4335,
+   "content_start_line": 4336,
+   "content_end_line": 4376,
+   "chars": 920,
+   "headings": [
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "后的第三代遗传标记，具有突变率低、更能分析高度降解 DNA 样本、自动化程度高、能够提供 STR"
+  },
+  {
+   "page": 161,
+   "marker_line": 4378,
+   "content_start_line": 4379,
+   "content_end_line": 4405,
+   "chars": 699,
+   "headings": [
+    "第十一章 表达产物水平遗传标记",
+    "学习目标",
+    "第一节 红细胞血型",
+    "一、 概述"
+   ],
+   "first_text": "通过本章学习，应该掌握红细胞血型、HLA、血清型和红细胞酶型的基本概念、命名原则和主要分型原理。"
+  },
+  {
+   "page": 162,
+   "marker_line": 4407,
+   "content_start_line": 4408,
+   "content_end_line": 4427,
+   "chars": 7771,
+   "headings": [
+    "（二） 红细胞血型抗原",
+    "（三） 红细胞血型抗体",
+    "（四） 红细胞血型的检测"
+   ],
+   "first_text": "编号系统名ISTB\\n标记名基因名染色体定位001ABOABOABO9q34.1-q34.200"
+  },
+  {
+   "page": 163,
+   "marker_line": 4429,
+   "content_start_line": 4430,
+   "content_end_line": 4460,
+   "chars": 1475,
+   "headings": [
+    "知识链接11-1",
+    "抗人球蛋白试验"
+   ],
+   "first_text": "1. 红细胞的凝集反应 红细胞的凝集反应过程可以分为两个步骤，即红细胞抗原与抗体的特异性结合（致"
+  },
+  {
+   "page": 164,
+   "marker_line": 4462,
+   "content_start_line": 4463,
+   "content_end_line": 4491,
+   "chars": 1866,
+   "headings": [
+    "二、 ABO 血型",
+    "（一） ABO 抗原的结构",
+    "（二） ABO等位基因结构与命名"
+   ],
+   "first_text": "ABO 血型（ABO blood group）是第一个被发现的人类血型系统，在输血、器官移植及人"
+  },
+  {
+   "page": 165,
+   "marker_line": 4493,
+   "content_start_line": 4494,
+   "content_end_line": 4518,
+   "chars": 798,
+   "headings": [],
+   "first_text": "A 与 B 抗原特异性取决于半乳糖、氨基半乳糖和岩藻糖组成的三糖结构（圆圈内）；血型前体物质的末"
+  },
+  {
+   "page": 166,
+   "marker_line": 4520,
+   "content_start_line": 4521,
+   "content_end_line": 4541,
+   "chars": 16842,
+   "headings": [],
+   "first_text": "0-239261 Deletion 261467 C to T: Pro to Leu526 C"
+  },
+  {
+   "page": 167,
+   "marker_line": 4543,
+   "content_start_line": 4544,
+   "content_end_line": 4564,
+   "chars": 6037,
+   "headings": [
+    "（三） 分型方法"
+   ],
+   "first_text": "产生 Cis-AB 型的原因有多种，在分子遗传学上主要分为两类：①由不等交换导致 A、B 基因连"
+  },
+  {
+   "page": 168,
+   "marker_line": 4566,
+   "content_start_line": 4567,
+   "content_end_line": 4597,
+   "chars": 3404,
+   "headings": [
+    "三、 H抗原与分泌型",
+    "（一） H抗原与分泌型抗原的性质",
+    "（二） H基因结构与命名"
+   ],
+   "first_text": "正定型试验反定型试验型别判定抗 A抗 BA-RBCB-RBC--++O+--+A-++-B++-"
+  },
+  {
+   "page": 169,
+   "marker_line": 4599,
+   "content_start_line": 4600,
+   "content_end_line": 4622,
+   "chars": 4429,
+   "headings": [],
+   "first_text": "FUT1（H）基因编码的 α2-岩藻糖转移酶作用的底物是Ⅱ型糖链，FUT2（Se）基因编码的 α"
+  },
+  {
+   "page": 170,
+   "marker_line": 4624,
+   "content_start_line": 4625,
+   "content_end_line": 4655,
+   "chars": 1829,
+   "headings": [
+    "（三） 分型方法",
+    "四、 MNSs血型",
+    "（一） MNSs 血型抗原的结构"
+   ],
+   "first_text": "物质。其出现率约为4.0%～10.3%。称作矛盾分泌型（aberrant secretors）。"
+  },
+  {
+   "page": 171,
+   "marker_line": 4657,
+   "content_start_line": 4658,
+   "content_end_line": 4686,
+   "chars": 5097,
+   "headings": [
+    "（二） 等位基因结构与命名",
+    "（三） 分型方法",
+    "五、 Rh血型"
+   ],
+   "first_text": "分。MNSs 物质没有水溶性形式。由于 M、N 决定簇都是唾液酸糖蛋白，因此经唾液酸酶或蛋白酶处"
+  },
+  {
+   "page": 172,
+   "marker_line": 4688,
+   "content_start_line": 4689,
+   "content_end_line": 4717,
+   "chars": 1762,
+   "headings": [
+    "（一） Rh血型抗原的结构",
+    "（二） 等位基因结构与命名"
+   ],
+   "first_text": "体实际上是人类发现的第一例 Rh 抗体。为了弄清引起新生儿溶血症的抗体，1940 年 Lands"
+  },
+  {
+   "page": 173,
+   "marker_line": 4719,
+   "content_start_line": 4720,
+   "content_end_line": 4736,
+   "chars": 11911,
+   "headings": [],
+   "first_text": "所有 RhD(+) 人具有 RHD 基因，而 RhD(-) 人却有不同的遗传背景。白种人的 Rh"
+  },
+  {
+   "page": 174,
+   "marker_line": 4738,
+   "content_start_line": 4739,
+   "content_end_line": 4760,
+   "chars": 3688,
+   "headings": [
+    "（三） 分型方法",
+    "第二节 白细胞型",
+    "一、 HLA抗原",
+    "HLA 抗原结构及其分布"
+   ],
+   "first_text": "续表"
+  },
+  {
+   "page": 175,
+   "marker_line": 4762,
+   "content_start_line": 4763,
+   "content_end_line": 4783,
+   "chars": 1345,
+   "headings": [
+    "二、 HLA命名"
+   ],
+   "first_text": "左为 HLA-Ⅰ类抗原；右为 HLA-Ⅱ类抗原"
+  },
+  {
+   "page": 176,
+   "marker_line": 4785,
+   "content_start_line": 4786,
+   "content_end_line": 4814,
+   "chars": 1894,
+   "headings": [
+    "三、 HLA遗传",
+    "（一） HLA基因结构"
+   ],
+   "first_text": "2. HLA 抗原特异性用数字表示。由于历史原因，HLA-A、B 基因座上的抗原以发现先后次序排"
+  },
+  {
+   "page": 177,
+   "marker_line": 4816,
+   "content_start_line": 4817,
+   "content_end_line": 4837,
+   "chars": 1097,
+   "headings": [
+    "（二） HLA 遗传特征"
+   ],
+   "first_text": "1. 共显性遗传 HLA 属常染色体共显性遗传，每个 HLA 基因座表达一对抗原，组成了个体该基"
+  },
+  {
+   "page": 178,
+   "marker_line": 4839,
+   "content_start_line": 4840,
+   "content_end_line": 4858,
+   "chars": 1748,
+   "headings": [
+    "四、 HLA分型",
+    "（一） 血清学分型",
+    "（二） DNA分型",
+    "第三节 血 清 型"
+   ],
+   "first_text": "观察频率高于期望频率或低于期望频率，这种现象称为连锁不平衡（linkage disequilib"
+  },
+  {
+   "page": 179,
+   "marker_line": 4860,
+   "content_start_line": 4861,
+   "content_end_line": 4881,
+   "chars": 1613,
+   "headings": [
+    "一、 概述",
+    "（一） 血清型的分类与命名",
+    "（二） 分型原理",
+    "二、 结合珠蛋白型"
+   ],
+   "first_text": "人类第一个血清型遗传标记结合珠蛋白（Haptoglobin，Hp）的遗传多态性发现可以追溯到19"
+  },
+  {
+   "page": 180,
+   "marker_line": 4883,
+   "content_start_line": 4884,
+   "content_end_line": 4910,
+   "chars": 3741,
+   "headings": [
+    "（一） Hp的生化性质及生物学功能",
+    "（二） 等位基因结构与命名"
+   ],
+   "first_text": "Hp 是一种糖蛋白，由肝脏合成，等电点为 4.1～4.2，含糖量约占 19.8%，其中唾液酸 5"
+  },
+  {
+   "page": 181,
+   "marker_line": 4912,
+   "content_start_line": 4913,
+   "content_end_line": 4946,
+   "chars": 1487,
+   "headings": [
+    "（三） Hp分型原理、方法及法医学应用评价"
+   ],
+   "first_text": "2. Hp 表型 Smithies（1955）采用淀粉凝胶电泳技术将不同个体的 Hp 分为 3 "
+  },
+  {
+   "page": 182,
+   "marker_line": 4948,
+   "content_start_line": 4949,
+   "content_end_line": 4973,
+   "chars": 3733,
+   "headings": [
+    "三、 维生素D结合蛋白",
+    "（一） Gc的生化性质与生物学功能"
+   ],
+   "first_text": "表型（3种）表型（15种）基因型Hp1-1Hp1SHp*1S / Hp*1SHp1FSHp*1F"
+  },
+  {
+   "page": 183,
+   "marker_line": 4975,
+   "content_start_line": 4976,
+   "content_end_line": 5004,
+   "chars": 2427,
+   "headings": [
+    "（二） 遗传及等位基因命名"
+   ],
+   "first_text": "对早产及新生儿的调查结果表明，33～36周的胎儿已能查出。Gc分子量为52 000～58 000"
+  },
+  {
+   "page": 184,
+   "marker_line": 5006,
+   "content_start_line": 5007,
+   "content_end_line": 5037,
+   "chars": 2220,
+   "headings": [
+    "（三） Gc分型原理、方法及法医学应用评价",
+    "第四节 酶 型",
+    "一、 概述"
+   ],
+   "first_text": "表型(3种)表型(6种)基因型Gc1-1Gc1SGc*1S / Gc*1SGc1F1SGc*1F"
+  },
+  {
+   "page": 185,
+   "marker_line": 5039,
+   "content_start_line": 5040,
+   "content_end_line": 5060,
+   "chars": 3576,
+   "headings": [
+    "（一） 同工酶分类及命名"
+   ],
+   "first_text": "遗传学角度的同工酶仅指那些由遗传基因决定的、结构不同但具有同一催化特性的酶。可分为三类同工酶。"
+  },
+  {
+   "page": 186,
+   "marker_line": 5062,
+   "content_start_line": 5063,
+   "content_end_line": 5088,
+   "chars": 3022,
+   "headings": [
+    "（二） 同工酶分型方法",
+    "二、 磷酸葡萄糖变位酶"
+   ],
+   "first_text": "续表"
+  },
+  {
+   "page": 187,
+   "marker_line": 5090,
+   "content_start_line": 5091,
+   "content_end_line": 5127,
+   "chars": 2637,
+   "headings": [
+    "（一） 生物化学性质与生物学功能",
+    "（二） 等位基因结构与命名"
+   ],
+   "first_text": "PGM 是糖代谢中的重要的酶类，可逆地催化葡萄糖 -1- 磷酸盐和葡萄糖 -6- 磷酸盐的转化，"
+  },
+  {
+   "page": 188,
+   "marker_line": 5129,
+   "content_start_line": 5130,
+   "content_end_line": 5160,
+   "chars": 1546,
+   "headings": [
+    "（三） PGM_{1}分型方法",
+    "2. 电泳分型"
+   ],
+   "first_text": "分别命名为：PGM₁1+、PGM₁1-、PGM₁2+、PGM₁2-、PGM₁1+2+、PGM₁1"
+  },
+  {
+   "page": 189,
+   "marker_line": 5162,
+   "content_start_line": 5163,
+   "content_end_line": 5197,
+   "chars": 1861,
+   "headings": [
+    "3. 检材处理及检出时限",
+    "三、 酯酶D",
+    "（一） 生物化学性质与生物学功能",
+    "（二） 等位基因结构与命名"
+   ],
+   "first_text": "2.0mg 噻唑蓝 (MTT), 2.0mg 酚嗪甲酯硫酸盐 (PMS), 20μl 葡萄糖 -"
+  },
+  {
+   "page": 190,
+   "marker_line": 5199,
+   "content_start_line": 5200,
+   "content_end_line": 5234,
+   "chars": 1268,
+   "headings": [
+    "（三） 分型方法",
+    "2. 电泳分型"
+   ],
+   "first_text": "EsD同工酶的分型方法有淀粉凝胶电泳法、琼脂糖凝胶电泳法、醋酸纤维素膜电泳法及聚丙烯酰"
+  },
+  {
+   "page": 191,
+   "marker_line": 5236,
+   "content_start_line": 5237,
+   "content_end_line": 5289,
+   "chars": 1227,
+   "headings": [
+    "3. 检材处理及检出时间",
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "5%（V/V）。聚焦条件为预聚焦电压500～1000V，最大电流10mA，最大功率10W，预聚3"
+  },
+  {
+   "page": 192,
+   "marker_line": 5291,
+   "content_start_line": 5292,
+   "content_end_line": 5308,
+   "chars": 1143,
+   "headings": [
+    "第十二章 亲子鉴定",
+    "学习目标",
+    "第一节 亲子鉴定基本原理"
+   ],
+   "first_text": "通过本章的学习，应该掌握亲子鉴定的概念和原理；亲子鉴定的重要参数，包括非父排除概率、父权指数、父"
+  },
+  {
+   "page": 193,
+   "marker_line": 5310,
+   "content_start_line": 5311,
+   "content_end_line": 5335,
+   "chars": 3023,
+   "headings": [],
+   "first_text": "越大；②如果明确孩子的某些等位基因应来自生父，而 AF 也带有这些基因的情况下，不能排除他是孩子"
+  },
+  {
+   "page": 194,
+   "marker_line": 5337,
+   "content_start_line": 5338,
+   "content_end_line": 5360,
+   "chars": 2809,
+   "headings": [
+    "第二节 否定父权",
+    "一、 排除亲子关系",
+    "二、 非父排除概率",
+    "（一） 排除概率计算原理"
+   ],
+   "first_text": "否定父权不仅需要考虑遗传标记在两代人之间是否符合遗传规律，也要考虑遗传标记在亲子鉴定中的系统效能"
+  },
+  {
+   "page": 195,
+   "marker_line": 5362,
+   "content_start_line": 5363,
+   "content_end_line": 5405,
+   "chars": 5207,
+   "headings": [
+    "（二） 各种遗传标记的排除概率"
+   ],
+   "first_text": "$$ (p+q)^{2}=p^{2}+2pq+q^{2} $$"
+  },
+  {
+   "page": 196,
+   "marker_line": 5407,
+   "content_start_line": 5408,
+   "content_end_line": 5438,
+   "chars": 4596,
+   "headings": [
+    "（三） 累积非父排除概率"
+   ],
+   "first_text": "以上两个血型系统 PE 值如此不一样，主要是它们的等位基因频率不同之故。Fy $ ^{a} $ "
+  },
+  {
+   "page": 197,
+   "marker_line": 5440,
+   "content_start_line": 5441,
+   "content_end_line": 5461,
+   "chars": 7139,
+   "headings": [
+    "三、 错误否定父权的风险"
+   ],
+   "first_text": "程度越高，非父排除概率越高，排除非生物学父亲的能力就越强。"
+  },
+  {
+   "page": 198,
+   "marker_line": 5463,
+   "content_start_line": 5464,
+   "content_end_line": 5484,
+   "chars": 8102,
+   "headings": [
+    "（一） 突变率"
+   ],
+   "first_text": "因、替代等位基因、基因缺失、血型变异、基因互换、弱抗原、嵌合体、镶嵌抗原、生理与病理性变异等。尽"
+  },
+  {
+   "page": 199,
+   "marker_line": 5486,
+   "content_start_line": 5487,
+   "content_end_line": 5507,
+   "chars": 4025,
+   "headings": [
+    "（二） 遗传变异"
+   ],
+   "first_text": "基因座中基因30容易突变，而基因30.2含有TA碱基插入，却不易发生突变。等位基因中简单序列基序"
+  },
+  {
+   "page": 200,
+   "marker_line": 5509,
+   "content_start_line": 5510,
+   "content_end_line": 5536,
+   "chars": 2106,
+   "headings": [],
+   "first_text": "Null 表型的产生有下列两种假设："
+  },
+  {
+   "page": 201,
+   "marker_line": 5538,
+   "content_start_line": 5539,
+   "content_end_line": 5577,
+   "chars": 1231,
+   "headings": [
+    "（三） 防止错误否定父权的方法",
+    "第三节 确信父权",
+    "一、 父权指数",
+    "知识拓展12-1"
+   ],
+   "first_text": "群体或不同民族血型的基因与单倍型频率，能解决操作方法所引起的一系列问题，这个工作应由有经验的医师"
+  },
+  {
+   "page": 202,
+   "marker_line": 5579,
+   "content_start_line": 5580,
+   "content_end_line": 5615,
+   "chars": 1462,
+   "headings": [],
+   "first_text": "$$ \\mathrm{X=2\\cdot p_{a}\\cdot p_{b}\\times2\\cdot"
+  },
+  {
+   "page": 203,
+   "marker_line": 5617,
+   "content_start_line": 5618,
+   "content_end_line": 5644,
+   "chars": 8370,
+   "headings": [],
+   "first_text": "孩子母亲AFPIqpqq1/qpqp or prq1/qqqq1/qpqp or pr or p"
+  },
+  {
+   "page": 204,
+   "marker_line": 5646,
+   "content_start_line": 5647,
+   "content_end_line": 5672,
+   "chars": 5152,
+   "headings": [
+    "STR 逐步突变模型在 PI 计算中的应用"
+   ],
+   "first_text": "$$ \\mathrm{PI}=\\frac{(mut_{f8->9})+(mut_{m8->9})"
+  },
+  {
+   "page": 205,
+   "marker_line": 5674,
+   "content_start_line": 5675,
+   "content_end_line": 5692,
+   "chars": 7615,
+   "headings": [
+    "二、 父权指数的统计学意义"
+   ],
+   "first_text": "孩子母亲AFPIBBB$ (r+q)(3r+q)/(2r+q)[(q+r)^2+qr] $BBA"
+  },
+  {
+   "page": 206,
+   "marker_line": 5694,
+   "content_start_line": 5695,
+   "content_end_line": 5729,
+   "chars": 2886,
+   "headings": [
+    "三、 父权的相对机会"
+   ],
+   "first_text": "$$ \\begin{aligned}LR=&Pr\\left(E\\mid Hp\\right)/Pr"
+  },
+  {
+   "page": 207,
+   "marker_line": 5731,
+   "content_start_line": 5732,
+   "content_end_line": 5756,
+   "chars": 6947,
+   "headings": [
+    "第四节 法医亲子鉴定标准"
+   ],
+   "first_text": "遗传标记AF母亲孩子PITH019-109-109-100.8904VWA17-1716-181"
+  },
+  {
+   "page": 208,
+   "marker_line": 5758,
+   "content_start_line": 5759,
+   "content_end_line": 5793,
+   "chars": 1299,
+   "headings": [
+    "第五节 其他亲缘关系鉴定",
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "随 DNA 遗传标记的广泛使用，亲子关系鉴定已经扩展到更大范围的血缘关系鉴定，包括兄弟、姐妹、叔"
+  },
+  {
+   "page": 209,
+   "marker_line": 5795,
+   "content_start_line": 5796,
+   "content_end_line": 5814,
+   "chars": 1010,
+   "headings": [
+    "第十三章 法医物证检材的提取、包装和送检",
+    "学习目标",
+    "第一节 检材特点",
+    "第二节 检材发现和提取"
+   ],
+   "first_text": "通过本章学习，应该掌握法医物证检材的发现、提取、包装、保存和送检的原则与方法。熟悉法医物证检验的"
+  },
+  {
+   "page": 210,
+   "marker_line": 5816,
+   "content_start_line": 5817,
+   "content_end_line": 5849,
+   "chars": 1473,
+   "headings": [
+    "（一） 血痕",
+    "（二） 精斑",
+    "（三） 唾液斑",
+    "（四） 皮肤及其他脏器组织碎块"
+   ],
+   "first_text": "薄层血痕，为褐色斑痕，局部量大的血痕形成暗褐色血痂。血痕常可见于现场地面、墙面、墙角、家具、衣服"
+  },
+  {
+   "page": 211,
+   "marker_line": 5851,
+   "content_start_line": 5852,
+   "content_end_line": 5868,
+   "chars": 1676,
+   "headings": [
+    "（一） 新鲜血液",
+    "（二） 血痕",
+    "（三） 精斑"
+   ],
+   "first_text": "秆、衣裤、鞋帽、刀、斧、卫生巾、烟蒂等），应整件提取，附着于大件不易携带物品，提取附着检材的部位"
+  },
+  {
+   "page": 212,
+   "marker_line": 5870,
+   "content_start_line": 5871,
+   "content_end_line": 5893,
+   "chars": 1682,
+   "headings": [
+    "（四） 唾液及唾液斑",
+    "（五） 其他体液",
+    "（六） 毛发、组织器官、脱落细胞"
+   ],
+   "first_text": "对于轮奸案件，检材往往只能检出混合精斑的基因型，不利于案件的侦破、诉讼。取材前先用紫外灯检查提取"
+  },
+  {
+   "page": 213,
+   "marker_line": 5895,
+   "content_start_line": 5896,
+   "content_end_line": 5920,
+   "chars": 1491,
+   "headings": [
+    "（七） 植物",
+    "用鲁米诺（Luminol）发现血痕",
+    "第三节 检材包装、保存与送检",
+    "一、 检材包装和保存"
+   ],
+   "first_text": "指纹、掌纹或案（事）件相关人员可能接触并留有脱落细胞的部位，在提取指纹、掌纹后，可用适当的载体转"
+  },
+  {
+   "page": 214,
+   "marker_line": 5922,
+   "content_start_line": 5923,
+   "content_end_line": 5937,
+   "chars": 1656,
+   "headings": [
+    "二、 检材送检",
+    "三、 检验程序和要求"
+   ],
+   "first_text": "对提取的涉案法医物证检材，应当根据案件调查或举证需要及时送相应实验室检验鉴定。液体类检材、软组织"
+  },
+  {
+   "page": 215,
+   "marker_line": 5939,
+   "content_start_line": 5940,
+   "content_end_line": 5980,
+   "chars": 1094,
+   "headings": [
+    "知识链接13-1",
+    "“海尔布隆幽灵”正确提取和包装法医物证检材的重要性",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "上鉴定人及其亲笔签名。送检检材应及时退还送检单位，由送检单位妥善保存。"
+  },
+  {
+   "page": 216,
+   "marker_line": 5982,
+   "content_start_line": 5983,
+   "content_end_line": 6005,
+   "chars": 950,
+   "headings": [
+    "第十四章 血痕检验",
+    "学习目标",
+    "第一节 概 述",
+    "一、 血痕的特点"
+   ],
+   "first_text": "通过本章学习，应该掌握血痕的检验程序、常用检验方法的适用范围及检验意义，特别是预试验、确证试验、"
+  },
+  {
+   "page": 217,
+   "marker_line": 6007,
+   "content_start_line": 6008,
+   "content_end_line": 6022,
+   "chars": 674,
+   "headings": [
+    "第二节 肉眼检查",
+    "一、 血痕的部位"
+   ],
+   "first_text": "主要观察血痕的分布范围、数量、形态、位置、色泽以及血痕同周围其他物品的关系等。现场的血痕可因雨淋"
+  },
+  {
+   "page": 218,
+   "marker_line": 6024,
+   "content_start_line": 6025,
+   "content_end_line": 6043,
+   "chars": 1416,
+   "headings": [
+    "二、 血痕的颜色",
+    "三、 血痕的形状",
+    "知识链接14-1",
+    "血痕的形态学分析"
+   ],
+   "first_text": "正常人血液在体外3～15分钟内完成血痕的凝结过程。新鲜血痕的颜色呈暗红色，有光泽。随着时间的推移"
+  },
+  {
+   "page": 219,
+   "marker_line": 6045,
+   "content_start_line": 6046,
+   "content_end_line": 6070,
+   "chars": 1294,
+   "headings": [
+    "第三节 血痕预试验",
+    "一、 联苯胺试验"
+   ],
+   "first_text": "查，因为有良好的光线和附加设备，可能找到在现场未发现的新斑痕，获得新线索。"
+  },
+  {
+   "page": 220,
+   "marker_line": 6072,
+   "content_start_line": 6073,
+   "content_end_line": 6109,
+   "chars": 1370,
+   "headings": [
+    "二、 其他预试验",
+    "（一） 酚酞试验",
+    "（二） 鲁米诺试验（luminol test）",
+    "第四节 血痕确证试验"
+   ],
+   "first_text": "联苯胺能够破坏血痕，不能再进行后面的检测，因此试验时不要将试剂直接滴在衣服或其他检材的斑痕上。联"
+  },
+  {
+   "page": 221,
+   "marker_line": 6111,
+   "content_start_line": 6112,
+   "content_end_line": 6144,
+   "chars": 3435,
+   "headings": [
+    "二、 氯化血红素结晶试验",
+    "三、 吸收光谱检查",
+    "第五节 种属鉴定"
+   ],
+   "first_text": "或变性、腐败、陈旧的血痕阳性率低。"
+  },
+  {
+   "page": 222,
+   "marker_line": 6146,
+   "content_start_line": 6147,
+   "content_end_line": 6175,
+   "chars": 1603,
+   "headings": [
+    "一、 沉淀反应",
+    "（一） 抗血清制备",
+    "（二） 血痕浸出液的制备"
+   ],
+   "first_text": "似的物质，如 A 及 B 抗原，若不进行种属鉴定，直接测定血痕的 ABO 血型，可误将动物血判断"
+  },
+  {
+   "page": 223,
+   "marker_line": 6177,
+   "content_start_line": 6178,
+   "content_end_line": 6229,
+   "chars": 1517,
+   "headings": [
+    "（三） 影响沉淀反应的因素",
+    "（四） 环状沉淀反应",
+    "二、 抗人血红蛋白胶体金试验"
+   ],
+   "first_text": "白含量可粗略测定：①观察浸出液的颜色，如呈淡稻草黄色相当于1/1000；②猛烈震荡试管内的浸出液"
+  },
+  {
+   "page": 224,
+   "marker_line": 6231,
+   "content_start_line": 6232,
+   "content_end_line": 6272,
+   "chars": 1679,
+   "headings": [
+    "三、 DNA检验",
+    "（一） 根据 Alu 序列作种属鉴定",
+    "（二） 根据28S rRNA序列鉴定种属",
+    "（三） 细胞色素b基因序列进行种属鉴别"
+   ],
+   "first_text": "区中的检测线和质控线出现两条红色区带为阳性结果。只有质控线显现红色区带为阴性结果，无带出现表明可"
+  },
+  {
+   "page": 225,
+   "marker_line": 6274,
+   "content_start_line": 6275,
+   "content_end_line": 6305,
+   "chars": 1253,
+   "headings": [
+    "第六节 血痕的个人识别",
+    "一、 血痕的血型测定",
+    "（一） 吸收试验"
+   ],
+   "first_text": "检材确证为人血后，应测定血痕中的遗传标记进行个人识别。"
+  },
+  {
+   "page": 226,
+   "marker_line": 6307,
+   "content_start_line": 6308,
+   "content_end_line": 6330,
+   "chars": 17202,
+   "headings": [
+    "（二） 解离试验"
+   ],
+   "first_text": "检材与对照抗血清稀释倍数血型判定抗-A+A 红细胞抗-B+B 红细胞抗-H+O 红细胞24816"
+  },
+  {
+   "page": 227,
+   "marker_line": 6332,
+   "content_start_line": 6333,
+   "content_end_line": 6359,
+   "chars": 5797,
+   "headings": [
+    "（三） 血痕凝集素测定",
+    "二、 血痕的 DNA 分析"
+   ],
+   "first_text": "性；洗少容易出假阳性结果；④抗体效价应高于64；⑤必须设置已知A和B型血痕对照。选择对照血痕时应"
+  },
+  {
+   "page": 228,
+   "marker_line": 6361,
+   "content_start_line": 6362,
+   "content_end_line": 6410,
+   "chars": 1888,
+   "headings": [
+    "三、 血痕的性别鉴定",
+    "（一） 牙釉基因（amelogenin，AMG）",
+    "（二） ZFY/ZFX 基因",
+    "（三） 扩增Y染色体特异DNA片段"
+   ],
+   "first_text": "血痕个人识别主要用 STR 基因座分型，其次为序列多态性如 mtDNA 的检测。"
+  },
+  {
+   "page": 229,
+   "marker_line": 6412,
+   "content_start_line": 6413,
+   "content_end_line": 6433,
+   "chars": 1850,
+   "headings": [
+    "知识拓展14-1",
+    "月经血和静脉血的 RNA 分析",
+    "（二） 出血量的测定"
+   ],
+   "first_text": "细胞时，根据细胞形态特征判断是何种组织细胞，借以推测出血部位。检验时，可利用种属试验中盐水浸液的"
+  },
+  {
+   "page": 230,
+   "marker_line": 6435,
+   "content_start_line": 6436,
+   "content_end_line": 6466,
+   "chars": 1471,
+   "headings": [
+    "（三） 出血时间的测定",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "100ml 血中含 14g 血红蛋白，则血液量 = 斑痕浸液血红蛋白量 × 100/14。而全部"
+  },
+  {
+   "page": 231,
+   "marker_line": 6468,
+   "content_start_line": 6469,
+   "content_end_line": 6495,
+   "chars": 245,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "鲁米诺试验（luminol test）"
+  },
+  {
+   "page": 232,
+   "marker_line": 6497,
+   "content_start_line": 6498,
+   "content_end_line": 6524,
+   "chars": 1049,
+   "headings": [
+    "第十五章 精液斑检验",
+    "学习目标",
+    "第一节 精液斑的特点和检验目的",
+    "一、 精液斑的特点"
+   ],
+   "first_text": "通过本章学习，应该掌握精斑检验的意义及程序；还应掌握精斑预试验、确证试验的原理、方法和意义。熟悉"
+  },
+  {
+   "page": 233,
+   "marker_line": 6526,
+   "content_start_line": 6527,
+   "content_end_line": 6555,
+   "chars": 1171,
+   "headings": [
+    "（三） 精液斑的特点",
+    "二、 检验的目的与要求",
+    "第二节 精液斑的肉眼检查",
+    "第三节 精液斑的预试验"
+   ],
+   "first_text": "与受精相关的重要酶，如顶体蛋白酶、透明质酸酶、酸性磷酸酶等。精子尾部又称鞭毛（flagellum"
+  },
+  {
+   "page": 234,
+   "marker_line": 6557,
+   "content_start_line": 6558,
+   "content_end_line": 6592,
+   "chars": 1580,
+   "headings": [
+    "一、 酸性磷酸酶检验",
+    "（一） 磷酸苯二钠试验（Kind-King test）",
+    "（二） $ \\alpha $-磷酸萘酚-固蓝B试验（Brentamine Fast Blue Test）"
+   ],
+   "first_text": "精液的主要成分前列腺分泌液中含有大量酸性磷酸酶，浓度为540～4000U/ml，较其他体液、分泌"
+  },
+  {
+   "page": 235,
+   "marker_line": 6594,
+   "content_start_line": 6595,
+   "content_end_line": 6635,
+   "chars": 1398,
+   "headings": [
+    "二、 其他预试验",
+    "（一） 碘化碘钾结晶试验（Florence crystal test）",
+    "（二） 苦味酸结晶试验（Barberio crystal test）",
+    "第四节 精液斑的确证试验"
+   ],
+   "first_text": "精液中的某些特定成分，如卵磷脂、精素等可与不同试剂结合，形成具有一定形态的结晶，据此可推测精液斑"
+  },
+  {
+   "page": 236,
+   "marker_line": 6637,
+   "content_start_line": 6638,
+   "content_end_line": 6666,
+   "chars": 1766,
+   "headings": [
+    "（二） 染色方法"
+   ],
+   "first_text": "离心5分钟，吸取沉淀物涂片，干燥后甲醇固定5分钟，染色，检验精子。"
+  },
+  {
+   "page": 237,
+   "marker_line": 6668,
+   "content_start_line": 6669,
+   "content_end_line": 6699,
+   "chars": 1467,
+   "headings": [
+    "DNA 甲基化与精斑确证",
+    "二、 免疫学试验",
+    "（一） 抗人精液血清沉淀反应",
+    "（二） 前列腺特异性抗原的检测"
+   ],
+   "first_text": "知识拓展15-1"
+  },
+  {
+   "page": 238,
+   "marker_line": 6701,
+   "content_start_line": 6702,
+   "content_end_line": 6730,
+   "chars": 1414,
+   "headings": [
+    "RNA 表达与精斑确证",
+    "第五节 精液斑的个人识别",
+    "一、 精液斑的 ABO 血型测定"
+   ],
+   "first_text": "和前列腺器官特异性，与其他人体液、分泌液、组织器官浸液及各种动物精液和血清不发生交叉反应。抗-P"
+  },
+  {
+   "page": 239,
+   "marker_line": 6732,
+   "content_start_line": 6733,
+   "content_end_line": 6757,
+   "chars": 8708,
+   "headings": [
+    "二、 精液斑的 DNA 分析"
+   ],
+   "first_text": "结果。因此传统的中和法是一种半定量检测，需要将精液斑浸液作一系列的稀释度，各稀释液含有不同量的 "
+  },
+  {
+   "page": 240,
+   "marker_line": 6759,
+   "content_start_line": 6760,
+   "content_end_line": 6800,
+   "chars": 1287,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "源性蛋白酶水解也有相当强的抵抗作用。为了裂解精子细胞，必须要切断二硫键以消化蛋白。二硫苏糖醇（d"
+  },
+  {
+   "page": 241,
+   "marker_line": 6802,
+   "content_start_line": 6803,
+   "content_end_line": 6829,
+   "chars": 928,
+   "headings": [
+    "第十六章 唾液及唾液斑检验",
+    "学习目标",
+    "第一节 唾液及唾液斑的特点和检验目的",
+    "一、 唾液及唾液斑的特点"
+   ],
+   "first_text": "通过本章学习，应该掌握确证唾液斑的原理及方法；唾液斑 ABO 血型测定的原理和方法；还应掌握唾液"
+  },
+  {
+   "page": 242,
+   "marker_line": 6831,
+   "content_start_line": 6832,
+   "content_end_line": 6866,
+   "chars": 1241,
+   "headings": [
+    "第二节 唾液斑的证明",
+    "一、 淀粉酶的检测",
+    "（一） 原理",
+    "（二） 方法"
+   ],
+   "first_text": "唾液中含有大量的淀粉酶（amylase），要分析检材是否唾液（斑）时，可检查淀粉酶。但人体粪便、"
+  },
+  {
+   "page": 243,
+   "marker_line": 6868,
+   "content_start_line": 6869,
+   "content_end_line": 6899,
+   "chars": 1424,
+   "headings": [
+    "第三节 唾液斑的个人识别",
+    "一、 唾液斑的 ABO 血型测定",
+    "（一） 中和试验测定 ABO 血型",
+    "（二） 酶标抗体免疫测定法检测 ABO 血型"
+   ],
+   "first_text": "（reverse transcription-PCR，RT-PCR）结合毛细管电泳技术，建立了多"
+  },
+  {
+   "page": 244,
+   "marker_line": 6901,
+   "content_start_line": 6902,
+   "content_end_line": 6944,
+   "chars": 1014,
+   "headings": [
+    "唾液斑 DNA 检验侦破性犯罪案件",
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "的 1/3～1/4；纱布检材 0.1～0.2cm²）剪碎后放入微量离心管中，加入适当的 DNA "
+  },
+  {
+   "page": 245,
+   "marker_line": 6946,
+   "content_start_line": 6947,
+   "content_end_line": 6967,
+   "chars": 951,
+   "headings": [
+    "第十七章 混合斑检验",
+    "学习目标",
+    "第一节 混合斑的特点和检验目的",
+    "第二节 精液阴道液混合斑检验"
+   ],
+   "first_text": "通过本章学习，应该掌握混合斑的定义、特点和检验目的；精液和阴道液混合斑的鉴定程序；混合斑中精液成"
+  },
+  {
+   "page": 246,
+   "marker_line": 6969,
+   "content_start_line": 6970,
+   "content_end_line": 7006,
+   "chars": 1525,
+   "headings": [
+    "一、 混合斑的确证",
+    "（一） 精斑的确证",
+    "（二） 阴道液的确证",
+    "二、 混合斑中精液成分的个人识别"
+   ],
+   "first_text": "精液阴道液混合斑可通过检测精液成分及阴道液成分进行确证。"
+  },
+  {
+   "page": 247,
+   "marker_line": 7008,
+   "content_start_line": 7009,
+   "content_end_line": 7031,
+   "chars": 4353,
+   "headings": [
+    "（二） 分离精液和阴道液组分进行检测"
+   ],
+   "first_text": "出混合斑各个体的血型物质，受混合比例等因素影响。在检测中要注意多处取材，分析所有的检测结果，结合"
+  },
+  {
+   "page": 248,
+   "marker_line": 7033,
+   "content_start_line": 7034,
+   "content_end_line": 7056,
+   "chars": 1628,
+   "headings": [
+    "知识拓展17-1",
+    "免疫磁珠法分离精子细胞"
+   ],
+   "first_text": "DNA 差异提取法的关键是消除阴道细胞的干扰，得到纯净的精子 DNA，但在实际操作中并非每次都能"
+  },
+  {
+   "page": 249,
+   "marker_line": 7058,
+   "content_start_line": 7059,
+   "content_end_line": 7085,
+   "chars": 1471,
+   "headings": [
+    "（三） 检测精液特有的遗传标记",
+    "三、 混合斑中阴道液成分的个人识别",
+    "未检见精子的强奸案 DNA 检验 1 例"
+   ],
+   "first_text": "1. Y 染色体 DNA 分析 精液阴道液混合斑个人识别的主要目的是鉴定斑痕中的男性成分，Y 染"
+  },
+  {
+   "page": 250,
+   "marker_line": 7087,
+   "content_start_line": 7088,
+   "content_end_line": 7120,
+   "chars": 1275,
+   "headings": [
+    "四、 轮奸案混合斑检验",
+    "第三节 多人血混合斑检验",
+    "第四节 混合STR分型图谱解释",
+    "一、 定性评价"
+   ],
+   "first_text": "轮奸案混合斑中留有两个或者两个以上犯罪嫌疑人的精液。目前采用的差异提取 DNA 技术，只能分离精"
+  },
+  {
+   "page": 251,
+   "marker_line": 7122,
+   "content_start_line": 7123,
+   "content_end_line": 7161,
+   "chars": 1697,
+   "headings": [
+    "三、 计算排除概率",
+    "四、 计算似然率",
+    "（一） 确定是否为混合斑",
+    "（二） 确定等位基因峰"
+   ],
+   "first_text": "由于同时进行了受害人和（或）嫌疑人的参考样本 DNA 分型，结合各等位基因峰高（peak hei"
+  },
+  {
+   "page": 252,
+   "marker_line": 7163,
+   "content_start_line": 7164,
+   "content_end_line": 7204,
+   "chars": 2839,
+   "headings": [],
+   "first_text": "例 1 对一个由两个个体组成的包含 4 个等位基因的混合 STR 分型图谱（图 17-3），其所"
+  },
+  {
+   "page": 253,
+   "marker_line": 7206,
+   "content_start_line": 7207,
+   "content_end_line": 7243,
+   "chars": 1705,
+   "headings": [],
+   "first_text": "例2 对一个由两个个体组成的包含3个等位基因的STR分型图谱（图17-4），已明确其中一组分为受"
+  },
+  {
+   "page": 254,
+   "marker_line": 7245,
+   "content_start_line": 7246,
+   "content_end_line": 7288,
+   "chars": 1188,
+   "headings": [
+    "知识链接17-1",
+    "ISFG 专家委员会混合斑分析指南",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "在混合斑检验中也有独特的作用。Amelogenin 基因座出现 Y 峰说明检材含有男性成分；X "
+  },
+  {
+   "page": 255,
+   "marker_line": 7290,
+   "content_start_line": 7291,
+   "content_end_line": 7311,
+   "chars": 886,
+   "headings": [
+    "第十八章 人体组织检验",
+    "学习目标",
+    "第一节 概 述",
+    "交通肇事案"
+   ],
+   "first_text": "通过本章学习，应该掌握毛发检验的目的和要求；毛发与纤维的鉴别；人毛与动物毛的鉴定。熟悉不同人体组"
+  },
+  {
+   "page": 256,
+   "marker_line": 7313,
+   "content_start_line": 7314,
+   "content_end_line": 7348,
+   "chars": 1463,
+   "headings": [
+    "第二节 毛发检验",
+    "一、 毛发的特点",
+    "（一） 毛发的结构"
+   ],
+   "first_text": "本案的启示是在交通事故中，由于车辆和人体的瞬间接触，在车辆接触人体的相应部位会留下人体的生物成分"
+  },
+  {
+   "page": 257,
+   "marker_line": 7350,
+   "content_start_line": 7351,
+   "content_end_line": 7391,
+   "chars": 1459,
+   "headings": [
+    "（二） 毛发的形态与颜色",
+    "（三） 毛发的分布及分类",
+    "（四） 毛发的生长周期",
+    "（五） 毛发的理化性质"
+   ],
+   "first_text": "毛母基内有散在的黑色素细胞，产生黑色素由细胞突起传递到毛发的角质细胞内。"
+  },
+  {
+   "page": 258,
+   "marker_line": 7393,
+   "content_start_line": 7394,
+   "content_end_line": 7438,
+   "chars": 1398,
+   "headings": [
+    "四、 人毛与动物毛的鉴别",
+    "（一） 毛小皮",
+    "（二） 毛皮质",
+    "（三） 毛髓质"
+   ],
+   "first_text": "一般可通过对毛发的显微结构特征的观察来区别人毛和动物毛。"
+  },
+  {
+   "page": 259,
+   "marker_line": 7440,
+   "content_start_line": 7441,
+   "content_end_line": 7475,
+   "chars": 1228,
+   "headings": [
+    "（五） 锐器损伤的毛发",
+    "七、 毛发的个人识别",
+    "（一） 形态学观察",
+    "（二） 毛发的DNA分析"
+   ],
+   "first_text": "长形或横形裂纹，皮质细胞断离，伴有毛小皮剥脱。"
+  },
+  {
+   "page": 260,
+   "marker_line": 7477,
+   "content_start_line": 7478,
+   "content_end_line": 7510,
+   "chars": 1396,
+   "headings": [
+    "八、 毛发中微量元素分析",
+    "第三节 软组织检验",
+    "一、 软组织的特性",
+    "（一） 软组织的形态结构"
+   ],
+   "first_text": "（2）STR 分型（STR typing）：提取毛囊的 DNA，经 PCR 扩增、毛细管电泳检测"
+  },
+  {
+   "page": 261,
+   "marker_line": 7512,
+   "content_start_line": 7513,
+   "content_end_line": 7543,
+   "chars": 1556,
+   "headings": [
+    "三、 确定是否为组织及组织来源",
+    "四、 种属鉴定",
+    "（一） 免疫学方法",
+    "（二） 分子生物学方法"
+   ],
+   "first_text": "以解决个体的身份认定。同其他法医生物检材的检验一样，组织检验要解决的问题是，被检物是否为组织？是"
+  },
+  {
+   "page": 262,
+   "marker_line": 7545,
+   "content_start_line": 7546,
+   "content_end_line": 7568,
+   "chars": 1441,
+   "headings": [
+    "六、 性别鉴定",
+    "七、 脱落细胞的检验",
+    "知识拓展18-1",
+    "从罗卡定律到微量 DNA 分析"
+   ],
+   "first_text": "DNA 聚合酶的活性，用有机法抽提 DNA 后，再用 chelex-100 法或磁珠法提取一次，"
+  },
+  {
+   "page": 263,
+   "marker_line": 7570,
+   "content_start_line": 7571,
+   "content_end_line": 7599,
+   "chars": 1341,
+   "headings": [
+    "第四节 骨检验",
+    "一、 骨的特性",
+    "二、 骨的种属鉴定",
+    "（一） 形态学方法"
+   ],
+   "first_text": "骨（bone）是个人识别的重要生物检材。骨由于其特殊结构具有很强的抵抗腐败的能力，可长期保存，即"
+  },
+  {
+   "page": 264,
+   "marker_line": 7601,
+   "content_start_line": 7602,
+   "content_end_line": 7626,
+   "chars": 1729,
+   "headings": [
+    "（一） 骨DNA提取",
+    "（二） 骨DNA分析",
+    "（三） 骨DNA分析的难点及注意事项"
+   ],
+   "first_text": "首先将被检骨的附着物刮去，清洗骨头后晾干，紫外线照射1小时，锯或钻取骨粉，取骨粉2～5g备用。"
+  },
+  {
+   "page": 265,
+   "marker_line": 7628,
+   "content_start_line": 7629,
+   "content_end_line": 7657,
+   "chars": 1360,
+   "headings": [
+    "知识链接18-1",
+    "古 DNA 分析",
+    "第五节 牙齿的检验",
+    "第六节 指甲与趾甲检验"
+   ],
+   "first_text": "古 DNA 的降解速率与其保存环境条件如温度、pH 值和水溶液的离子浓度等密切相关，低温、干燥、"
+  },
+  {
+   "page": 266,
+   "marker_line": 7659,
+   "content_start_line": 7660,
+   "content_end_line": 7702,
+   "chars": 1215,
+   "headings": [
+    "二、 指甲与趾甲的 DNA 检测",
+    "（一） 指甲与趾甲DNA提取",
+    "（二） 指甲与趾甲DNA分型",
+    "（三） 指甲垢 DNA 分型"
+   ],
+   "first_text": "和新生儿指甲与趾甲中的 ABH 物质含量无明显差异。"
+  },
+  {
+   "page": 267,
+   "marker_line": 7704,
+   "content_start_line": 7705,
+   "content_end_line": 7717,
+   "chars": 106,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "1. 毛发有何特点？"
+  },
+  {
+   "page": 268,
+   "marker_line": 7719,
+   "content_start_line": 7720,
+   "content_end_line": 7736,
+   "chars": 1153,
+   "headings": [
+    "第十九章 个人识别的证据意义评估",
+    "学习目标",
+    "第一节 遗传标记个人识别的系统效能"
+   ],
+   "first_text": "通过本章学习，应该掌握怎样评估遗传标记对于具体个案的鉴定能力。熟悉匹配概率和似然率的意义。了解遗"
+  },
+  {
+   "page": 269,
+   "marker_line": 7738,
+   "content_start_line": 7739,
+   "content_end_line": 7761,
+   "chars": 5888,
+   "headings": [
+    "第二节 DNA 遗传标记对于具体个案的鉴定能力"
+   ],
+   "first_text": "表型表型数表型频率(Pi)$ Pi^{{2}} $6-620.0170.0002896-790."
+  },
+  {
+   "page": 270,
+   "marker_line": 7763,
+   "content_start_line": 7764,
+   "content_end_line": 7786,
+   "chars": 6062,
+   "headings": [
+    "一、 匹配概率"
+   ],
+   "first_text": "对于具体个案鉴定，个人识别的实质是通过比较案发现场收集到的法医物证检材与嫌疑人检材的遗传标记，判"
+  },
+  {
+   "page": 271,
+   "marker_line": 7788,
+   "content_start_line": 7789,
+   "content_end_line": 7813,
+   "chars": 1684,
+   "headings": [
+    "知识链接19-1",
+    "个人识别的来源归属法",
+    "二、 似然率"
+   ],
+   "first_text": "在随机匹配概率基础上，美国 FBI 实验室采用了来源归属方法（Source Attributio"
+  },
+  {
+   "page": 272,
+   "marker_line": 7815,
+   "content_start_line": 7816,
+   "content_end_line": 7834,
+   "chars": 3201,
+   "headings": [
+    "知识链接19-2",
+    "法医 DNA 鉴定的质量控制体系",
+    "本章小结"
+   ],
+   "first_text": "术语个人识别能力匹配概率似然率表达的概念遗传标记区别群体中随机抽样的两名个体的能力一名随机个体碰"
+  },
+  {
+   "page": 273,
+   "marker_line": 7836,
+   "content_start_line": 7837,
+   "content_end_line": 7861,
+   "chars": 371,
+   "headings": [
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "何遗传标记分析都是基于这种统计学理论。个人识别能力是遗传标记区别群体中随机抽样的两名个体的能力，"
+  },
+  {
+   "page": 274,
+   "marker_line": 7863,
+   "content_start_line": 7864,
+   "content_end_line": 7886,
+   "chars": 1013,
+   "headings": [
+    "第二十章 DNA 数据库",
+    "学习目标",
+    "第一节 DNA 数据库概述",
+    "一、 DNA数据库的概念"
+   ],
+   "first_text": "通过本章学习，应该掌握法医 DNA 数据库的概念，特别是犯罪人员 DNA 数据库和现场物证 DN"
+  },
+  {
+   "page": 275,
+   "marker_line": 7888,
+   "content_start_line": 7889,
+   "content_end_line": 7915,
+   "chars": 1408,
+   "headings": [
+    "二、 DNA数据库的意义及理论依据",
+    "案例20-1",
+    "DNA数据库协助破获系列抢劫强奸杀人案"
+   ],
+   "first_text": "在人类个人识别及相关 DNA 诊断方面的应用等，是一个非常系统和全面介绍 STR 信息的数据库。"
+  },
+  {
+   "page": 276,
+   "marker_line": 7917,
+   "content_start_line": 7918,
+   "content_end_line": 7940,
+   "chars": 1531,
+   "headings": [
+    "三、 DNA 数据库的国内外发展现状",
+    "知识链接20-1",
+    "FBI 的 CODIS",
+    "第二节 DNA 数据库的组成和功能"
+   ],
+   "first_text": "DNA 数据库建立的理论依据包括：①现代刑事犯罪理论，即有接触就会遗留有痕迹。现场遗留痕迹包括血"
+  },
+  {
+   "page": 277,
+   "marker_line": 7942,
+   "content_start_line": 7943,
+   "content_end_line": 7971,
+   "chars": 1086,
+   "headings": [
+    "一、 DNA数据库的组成",
+    "（一） 犯罪人员 DNA 数据库",
+    "（二） 现场物证 DNA 数据库",
+    "（三） 失踪人员库"
+   ],
+   "first_text": "DNA 数据库包括两个基本的数据库，即犯罪人员 DNA 数据库和现场物证 DNA 数据库。伴随着"
+  },
+  {
+   "page": 278,
+   "marker_line": 7973,
+   "content_start_line": 7974,
+   "content_end_line": 8004,
+   "chars": 1508,
+   "headings": [
+    "二、 DNA数据库的功能",
+    "（一） DNA数据库的信息存储功能",
+    "（二） DNA数据库的自动比对功能",
+    "知识拓展20-2"
+   ],
+   "first_text": "1. 自然信息 其中在前科库中的基本信息包括样本编号、姓名、性别、民族、住址、身份证号码等个人信"
+  },
+  {
+   "page": 279,
+   "marker_line": 8006,
+   "content_start_line": 8007,
+   "content_end_line": 8031,
+   "chars": 1432,
+   "headings": [
+    "三、 我国法医 DNA 数据库的结构和职责"
+   ],
+   "first_text": "DNA 分型信息自动比对后通常显示几种可能的结果：①是现场物证检材或人员的 STR 基因分型或 "
+  },
+  {
+   "page": 280,
+   "marker_line": 8033,
+   "content_start_line": 8034,
+   "content_end_line": 8052,
+   "chars": 1599,
+   "headings": [
+    "第三节 DNA 数据库的质量控制",
+    "一、 法医 DNA 实验室的质量控制",
+    "二、 DNA数据库的分型数据",
+    "三、 DNA 技术标准化"
+   ],
+   "first_text": "②按公安部发布的法庭科学 DNA 技术领域的行业管理指导性文件中的技术方法收集本地违法犯罪人员的"
+  },
+  {
+   "page": 281,
+   "marker_line": 8054,
+   "content_start_line": 8055,
+   "content_end_line": 8099,
+   "chars": 1315,
+   "headings": [
+    "知识拓展20-3",
+    "法医 DNA 分型规范文件和技术标准",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "国陆续发布了法庭科学 DNA 技术领域的行业标准和管理指导性文件，如《DNA 数据库选用的基因座"
+  },
+  {
+   "page": 282,
+   "marker_line": 8101,
+   "content_start_line": 8102,
+   "content_end_line": 8122,
+   "chars": 589,
+   "headings": [
+    "主要参考文献"
+   ],
+   "first_text": "1. 侯一平. 法医学. 第3版. 北京：高等教育出版社，2015."
+  },
+  {
+   "page": 283,
+   "marker_line": 8124,
+   "content_start_line": 8125,
+   "content_end_line": 8233,
+   "chars": 1185,
+   "headings": [
+    "中英文名对照索引",
+    "安德森序列",
+    "A",
+    "Anderson sequence"
+   ],
+   "first_text": "3 等位基因"
+  },
+  {
+   "page": 284,
+   "marker_line": 8235,
+   "content_start_line": 8236,
+   "content_end_line": 8412,
+   "chars": 1143,
+   "headings": [
+    "C",
+    "D",
+    "E"
+   ],
+   "first_text": "保存"
+  },
+  {
+   "page": 285,
+   "marker_line": 8414,
+   "content_start_line": 8415,
+   "content_end_line": 9347,
+   "chars": 6760,
+   "headings": [
+    "F"
+   ],
+   "first_text": "法医生物学"
+  },
+  {
+   "page": 286,
+   "marker_line": 9349,
+   "content_start_line": 9350,
+   "content_end_line": 9438,
+   "chars": 1237,
+   "headings": [],
+   "first_text": "可变数目串联重复序列"
+  },
+  {
+   "page": 287,
+   "marker_line": 9440,
+   "content_start_line": 9441,
+   "content_end_line": 9555,
+   "chars": 1121,
+   "headings": [
+    "中英文名词对照索引"
+   ],
+   "first_text": "毛髓质"
+  },
+  {
+   "page": 288,
+   "marker_line": 9557,
+   "content_start_line": 9558,
+   "content_end_line": 9687,
+   "chars": 1191,
+   "headings": [
+    "T"
+   ],
+   "first_text": "探针"
+  },
+  {
+   "page": 289,
+   "marker_line": 9689,
+   "content_start_line": 9690,
+   "content_end_line": 9720,
+   "chars": 866,
+   "headings": [],
+   "first_text": "遗传多态性 polymorphism 12"
+  },
+  {
+   "page": 290,
+   "marker_line": 9722,
+   "content_start_line": 9723,
+   "content_end_line": 9735,
+   "chars": 366,
+   "headings": [],
+   "first_text": ""
+  },
+  {
+   "page": 291,
+   "marker_line": 9737,
+   "content_start_line": 9738,
+   "content_end_line": 9758,
+   "chars": 727,
+   "headings": [],
+   "first_text": "上第1张图为分离前，其下4张图为分离后，由上至下分别为蓝、绿、黑、红色"
+  },
+  {
+   "page": 292,
+   "marker_line": 9760,
+   "content_start_line": 9761,
+   "content_end_line": 9781,
+   "chars": 593,
+   "headings": [],
+   "first_text": "SNP位点如图中蓝色框所示，个体1为杂合子，个体2与个体3为纯合子"
+  },
+  {
+   "page": 293,
+   "marker_line": 9783,
+   "content_start_line": 9784,
+   "content_end_line": 9790,
+   "chars": 195,
+   "headings": [],
+   "first_text": ""
+  },
+  {
+   "page": 294,
+   "marker_line": 9792,
+   "content_start_line": 9793,
+   "content_end_line": 9851,
+   "chars": 667,
+   "headings": [
+    "供法医学类专业用"
+   ],
+   "first_text": "1. 法医学概论"
+  },
+  {
+   "page": 295,
+   "marker_line": 9853,
+   "content_start_line": 9854,
+   "content_end_line": 9869,
+   "chars": 86,
+   "headings": [],
+   "first_text": "[General Information]"
+  }
+ ]
+}

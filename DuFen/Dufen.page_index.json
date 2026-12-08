@@ -1,0 +1,4450 @@
+{
+ "source": "G:\\github_storages\\github_OCRkyozai\\Dufen\\Dufen.md",
+ "output": "G:\\github_storages\\github_OCRkyozai\\Dufen\\Dufen.paged.md",
+ "index": "G:\\github_storages\\github_OCRkyozai\\Dufen\\Dufen.page_index.json",
+ "separator_count": 364,
+ "page_count": 365,
+ "expected_page_count": null,
+ "marker_template": "<!-- PDF p{page}/{total} -->",
+ "chars": {
+  "total": 694062,
+  "min": 0,
+  "max": 13952,
+  "avg": 1901.5
+ },
+ "marker_count_written": 365,
+ "source_bytes": 1372117,
+ "output_bytes": 1380039,
+ "warnings": [],
+ "errors": [],
+ "ok": true,
+ "pages": [
+  {
+   "page": 1,
+   "marker_line": 1,
+   "content_start_line": 2,
+   "content_end_line": 50,
+   "chars": 1062,
+   "headings": [
+    "图书在版编目(CIP)数据",
+    "法医毒物分析"
+   ],
+   "first_text": "法医毒物分析 / 廖林川主编. —5 版. —北京：人民卫生出版社，2016"
+  },
+  {
+   "page": 2,
+   "marker_line": 52,
+   "content_start_line": 53,
+   "content_end_line": 61,
+   "chars": 560,
+   "headings": [
+    "全国高等医学院校法医学专业第五轮 规划教材修订说明"
+   ],
+   "first_text": "20世纪80年代，我国在医学院校中设置了法医学专业，并于1988年首次编写了成套的法医学专业卫生"
+  },
+  {
+   "page": 3,
+   "marker_line": 63,
+   "content_start_line": 64,
+   "content_end_line": 69,
+   "chars": 9297,
+   "headings": [
+    "第5轮法医学专业教材目录"
+   ],
+   "first_text": "1. 法医学概论第5版主编丁梅2. 法医病理学第5版主编丛斌副主编官大威王振原高彩荣刘敏3. 法"
+  },
+  {
+   "page": 4,
+   "marker_line": 71,
+   "content_start_line": 72,
+   "content_end_line": 88,
+   "chars": 141,
+   "headings": [
+    "全国高等学校法医学专业第五轮 规划教材编审委员会"
+   ],
+   "first_text": "顾问"
+  },
+  {
+   "page": 5,
+   "marker_line": 90,
+   "content_start_line": 91,
+   "content_end_line": 93,
+   "chars": 0,
+   "headings": [],
+   "first_text": ""
+  },
+  {
+   "page": 6,
+   "marker_line": 95,
+   "content_start_line": 96,
+   "content_end_line": 105,
+   "chars": 666,
+   "headings": [
+    "主编简介"
+   ],
+   "first_text": "廖林川，博士，教授，博士生导师，中国法医学会毒物分析专业委员会副主任委员，中国刑事科学技术学会毒"
+  },
+  {
+   "page": 7,
+   "marker_line": 107,
+   "content_start_line": 108,
+   "content_end_line": 124,
+   "chars": 827,
+   "headings": [
+    "副主编简介"
+   ],
+   "first_text": "王玉瑾，教授，博士生导师。任山西医科大学法医毒物分析教研室主任，中国法医学会毒物分析专业委员会委"
+  },
+  {
+   "page": 8,
+   "marker_line": 126,
+   "content_start_line": 127,
+   "content_end_line": 137,
+   "chars": 1181,
+   "headings": [],
+   "first_text": "法医毒物分析是法医学专业的必修课。在原国家教委和法医学专业教学指导委员会的规划下，江焘教授主持编"
+  },
+  {
+   "page": 9,
+   "marker_line": 139,
+   "content_start_line": 140,
+   "content_end_line": 146,
+   "chars": 135,
+   "headings": [],
+   "first_text": "在本版教材编写过程中，得到了法医学专业教材编审委员会、人民卫生出版社、四川大学华西基础医学与法医"
+  },
+  {
+   "page": 10,
+   "marker_line": 148,
+   "content_start_line": 149,
+   "content_end_line": 189,
+   "chars": 354,
+   "headings": [
+    "目录"
+   ],
+   "first_text": "第一章 绪论"
+  },
+  {
+   "page": 11,
+   "marker_line": 191,
+   "content_start_line": 192,
+   "content_end_line": 232,
+   "chars": 815,
+   "headings": [
+    "第三章 分析方法概述 ..... 45"
+   ],
+   "first_text": "第三章 分析方法概述 ..... 45"
+  },
+  {
+   "page": 12,
+   "marker_line": 234,
+   "content_start_line": 235,
+   "content_end_line": 277,
+   "chars": 772,
+   "headings": [
+    "第六章 挥发性毒物 …… 116"
+   ],
+   "first_text": "三、法医毒物分析相关数据库 …… 108"
+  },
+  {
+   "page": 13,
+   "marker_line": 279,
+   "content_start_line": 280,
+   "content_end_line": 322,
+   "chars": 664,
+   "headings": [
+    "第八章 合成药毒物 …… 142"
+   ],
+   "first_text": "第三节 液化石油气 …… 139"
+  },
+  {
+   "page": 14,
+   "marker_line": 324,
+   "content_start_line": 325,
+   "content_end_line": 367,
+   "chars": 743,
+   "headings": [
+    "第十章 动物毒物..... 196"
+   ],
+   "first_text": "四、检测方法 ..... 187"
+  },
+  {
+   "page": 15,
+   "marker_line": 369,
+   "content_start_line": 370,
+   "content_end_line": 412,
+   "chars": 851,
+   "headings": [
+    "第十二章 杀虫剂 ..... 232"
+   ],
+   "first_text": "二、氯胺酮 ..... 224"
+  },
+  {
+   "page": 16,
+   "marker_line": 414,
+   "content_start_line": 415,
+   "content_end_line": 457,
+   "chars": 680,
+   "headings": [
+    "第十四章 杀鼠剂 …… 273"
+   ],
+   "first_text": "一、一般介绍 …… 267"
+  },
+  {
+   "page": 17,
+   "marker_line": 459,
+   "content_start_line": 460,
+   "content_end_line": 501,
+   "chars": 667,
+   "headings": [
+    "第十六章 水溶性无机毒物 …… 316"
+   ],
+   "first_text": "二、原子发射光谱法 …… 299"
+  },
+  {
+   "page": 18,
+   "marker_line": 503,
+   "content_start_line": 504,
+   "content_end_line": 510,
+   "chars": 128,
+   "headings": [],
+   "first_text": "附录一 麻醉药品品种目录（2013年版） ..... 327"
+  },
+  {
+   "page": 19,
+   "marker_line": 512,
+   "content_start_line": 513,
+   "content_end_line": 515,
+   "chars": 0,
+   "headings": [],
+   "first_text": ""
+  },
+  {
+   "page": 20,
+   "marker_line": 517,
+   "content_start_line": 518,
+   "content_end_line": 540,
+   "chars": 1022,
+   "headings": [
+    "第一章 绪论",
+    "学习目标",
+    "第一节 毒物与中毒",
+    "一、 毒物"
+   ],
+   "first_text": "掌握毒物和毒物分析的概念和范畴；检材的合理采取及储存；毒物分析结果的含义、影响因素及结果控制。"
+  },
+  {
+   "page": 21,
+   "marker_line": 542,
+   "content_start_line": 543,
+   "content_end_line": 565,
+   "chars": 1656,
+   "headings": [
+    "二、 中毒及毒性",
+    "（一） 中毒及中毒可能",
+    "（二） 毒性作用的产生条件和影响因素"
+   ],
+   "first_text": "些能引起急性中毒甚至造成死亡的动植物和矿物。后来随着长期的生产和生活实践的积累，医学和化学的不断"
+  },
+  {
+   "page": 22,
+   "marker_line": 567,
+   "content_start_line": 568,
+   "content_end_line": 580,
+   "chars": 1852,
+   "headings": [],
+   "first_text": "是人体所必需的物质，如每日食用的食盐，亦可能造成中毒致死。毒物引起个体中毒出现了中毒症状的剂量称"
+  },
+  {
+   "page": 23,
+   "marker_line": 582,
+   "content_start_line": 583,
+   "content_end_line": 603,
+   "chars": 1769,
+   "headings": [
+    "三、 毒品"
+   ],
+   "first_text": "随着科学技术的进步和社会的发展，天然的、化学合成的和生物技术生产的化合物日益增多，可用于防治疾病"
+  },
+  {
+   "page": 24,
+   "marker_line": 605,
+   "content_start_line": 606,
+   "content_end_line": 632,
+   "chars": 1759,
+   "headings": [
+    "3. 新精神活性物质 新精神活性物质（new psychoactive substances, NPS）也称策划药物，合法兴奋剂（legal highs）或毒品类似物（drug analogue）。",
+    "四、 毒物分类"
+   ],
+   "first_text": "和能减轻消除稽延性症状的戒毒治疗辅助药品。”如麻醉性戒毒药品美沙酮等的研制、生产、使用均作了具体"
+  },
+  {
+   "page": 25,
+   "marker_line": 634,
+   "content_start_line": 635,
+   "content_end_line": 667,
+   "chars": 1528,
+   "headings": [
+    "五、 毒物的体内过程",
+    "（一） 毒物的吸收",
+    "（二） 毒物的分布",
+    "（三） 毒物的代谢"
+   ],
+   "first_text": "6. 除草剂如百草枯、五氯酚钠、草甘膦等。"
+  },
+  {
+   "page": 26,
+   "marker_line": 669,
+   "content_start_line": 670,
+   "content_end_line": 686,
+   "chars": 4455,
+   "headings": [
+    "（四） 毒物的排泄",
+    "六、 中毒症状"
+   ],
+   "first_text": "谢过程，也有的不经过生物转化而直接被排出体外。如果由于各种原因导致原药检测困难，也可检测其代谢物"
+  },
+  {
+   "page": 27,
+   "marker_line": 688,
+   "content_start_line": 689,
+   "content_end_line": 709,
+   "chars": 1444,
+   "headings": [
+    "第二节 毒物分析",
+    "一、 毒物分析的定义",
+    "二、 法医毒物分析的任务"
+   ],
+   "first_text": "这些症状能为中毒鉴定提供有用信息，同时也能给检验工作提供可能的毒物范围，使检验工作更有目的性和针"
+  },
+  {
+   "page": 28,
+   "marker_line": 711,
+   "content_start_line": 712,
+   "content_end_line": 728,
+   "chars": 1709,
+   "headings": [
+    "三、 法医毒物分析的特点"
+   ],
+   "first_text": "发生这类事件时，大多有侦查员和法医工作者参与处理。法医工作者应在了解事件发生的情节和对现场的勘查"
+  },
+  {
+   "page": 29,
+   "marker_line": 730,
+   "content_start_line": 731,
+   "content_end_line": 749,
+   "chars": 1554,
+   "headings": [
+    "第三节 法医毒物分析工作程序",
+    "一、 接收任务"
+   ],
+   "first_text": "分析要求，而在进行法医毒物分析时还应该具体了解事件全部情节，进行周密分析，摒除假象，发掘疑点，全"
+  },
+  {
+   "page": 30,
+   "marker_line": 751,
+   "content_start_line": 752,
+   "content_end_line": 776,
+   "chars": 3046,
+   "headings": [
+    "（一） 全面掌握实情"
+   ],
+   "first_text": "的物件和事实记录等证物，以防止犯罪嫌疑人逃避责任，也可避免以后侦查或审理时失掉线索或证据。如中毒"
+  },
+  {
+   "page": 31,
+   "marker_line": 778,
+   "content_start_line": 779,
+   "content_end_line": 806,
+   "chars": 2390,
+   "headings": [
+    "（二） 采集、包装、贮存和运送检材"
+   ],
+   "first_text": "器官系统改变要点需要查验的毒物心脏及血液心肌细胞浊肿及脂肪变性、心肌炎砷化物、磷化锌、有机汞、酒"
+  },
+  {
+   "page": 32,
+   "marker_line": 808,
+   "content_start_line": 809,
+   "content_end_line": 845,
+   "chars": 1495,
+   "headings": [
+    "（三） 审查核对检材",
+    "二、 检验工作过程",
+    "（一） 制订检验方案"
+   ],
+   "first_text": "液要考虑死后从胃渗透出的药物会对其造成污染。比如生前饮用的酒精在死后会弥散至心脏和大血管，所以该"
+  },
+  {
+   "page": 33,
+   "marker_line": 847,
+   "content_start_line": 848,
+   "content_end_line": 874,
+   "chars": 1676,
+   "headings": [
+    "（二） 检材处理",
+    "（三） 分析检材"
+   ],
+   "first_text": "能提出明确的检验方向，可要求补充搜集可能被遗漏的材料后再议。对所有疑及的毒物，应分别根据各种毒物"
+  },
+  {
+   "page": 34,
+   "marker_line": 876,
+   "content_start_line": 877,
+   "content_end_line": 906,
+   "chars": 2472,
+   "headings": [
+    "三、 检验记录与报告书",
+    "（一） 检验记录"
+   ],
+   "first_text": "方法的应变性等制订检验方案。检验方案包括取哪些检材、取多少检材、如何分离提取、如何预试和筛选、用"
+  },
+  {
+   "page": 35,
+   "marker_line": 908,
+   "content_start_line": 909,
+   "content_end_line": 920,
+   "chars": 3422,
+   "headings": [
+    "（二） 检验报告和鉴定书"
+   ],
+   "first_text": "3. 实验记录 记录与实验工作有关的全部过程。包括分析方案的拟订和实施、所用检验方法、仪器型号、"
+  },
+  {
+   "page": 36,
+   "marker_line": 922,
+   "content_start_line": 923,
+   "content_end_line": 949,
+   "chars": 1620,
+   "headings": [
+    "四、 质量控制及结果判断和合理使用",
+    "知识链接",
+    "司法鉴定 / 法庭科学机构认证认可"
+   ],
+   "first_text": "检验报告和鉴定书的内容基本相同，均以检验记录所记载的事实为根据，不能有偏离事实的疏漏或延伸。对检"
+  },
+  {
+   "page": 37,
+   "marker_line": 951,
+   "content_start_line": 952,
+   "content_end_line": 968,
+   "chars": 1580,
+   "headings": [
+    "第四节 毒物分析发展简史"
+   ],
+   "first_text": "我国司法鉴定/法庭科学领域实验室认可工作始于2003年。2005年2月28日，全国人民代表大会常"
+  },
+  {
+   "page": 38,
+   "marker_line": 970,
+   "content_start_line": 971,
+   "content_end_line": 995,
+   "chars": 1767,
+   "headings": [
+    "一、 国外简史"
+   ],
+   "first_text": "物，逐步发展到今天理论知识日趋丰富，定性鉴别和含量测定的技术手段也极大提高。"
+  },
+  {
+   "page": 39,
+   "marker_line": 997,
+   "content_start_line": 998,
+   "content_end_line": 1012,
+   "chars": 1751,
+   "headings": [
+    "二、 国内简史"
+   ],
+   "first_text": "检材特点和分析方法要求进行分离净化。比如对于组织及体液中挥发性毒物采用微量扩散法或顶空气相色谱法"
+  },
+  {
+   "page": 40,
+   "marker_line": 1014,
+   "content_start_line": 1015,
+   "content_end_line": 1033,
+   "chars": 1743,
+   "headings": [],
+   "first_text": "食品、药品检验所和卫生防疫站等也根据实际工作需要开展了此项工作。"
+  },
+  {
+   "page": 41,
+   "marker_line": 1035,
+   "content_start_line": 1036,
+   "content_end_line": 1056,
+   "chars": 1711,
+   "headings": [
+    "三、 新世纪法医毒物学的发展动态和面临的挑战"
+   ],
+   "first_text": "法医毒物学（forensics toxicology）是综合应用化学、药学和医学及其它自然科学的"
+  },
+  {
+   "page": 42,
+   "marker_line": 1058,
+   "content_start_line": 1059,
+   "content_end_line": 1075,
+   "chars": 1795,
+   "headings": [
+    "3. 分析技术迅猛发展",
+    "知识拓展"
+   ],
+   "first_text": "度，因此采集心血和外周血进行检测的结果，有利于解释中毒或死亡。国际法医毒物学家协会（The In"
+  },
+  {
+   "page": 43,
+   "marker_line": 1077,
+   "content_start_line": 1078,
+   "content_end_line": 1096,
+   "chars": 1637,
+   "headings": [],
+   "first_text": "电感耦合等离子体质谱（ICP-MS）具有灵敏度高、动态线性范围宽、所需样品量少、分析速度快、可进"
+  },
+  {
+   "page": 44,
+   "marker_line": 1098,
+   "content_start_line": 1099,
+   "content_end_line": 1143,
+   "chars": 1127,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "如降解、挥发等引起毒物浓度下降，死后生成或腐败等造成药毒物浓度升高等。③死后再分布。死后再分布是"
+  },
+  {
+   "page": 45,
+   "marker_line": 1145,
+   "content_start_line": 1146,
+   "content_end_line": 1160,
+   "chars": 252,
+   "headings": [],
+   "first_text": "3. 中毒症状在中毒法医学鉴定有何意义？"
+  },
+  {
+   "page": 46,
+   "marker_line": 1162,
+   "content_start_line": 1163,
+   "content_end_line": 1183,
+   "chars": 898,
+   "headings": [
+    "第二章 检材及检材处理",
+    "学习目标",
+    "章前案例",
+    "第一节 检材"
+   ],
+   "first_text": "掌握检材的种类；收集检材的方法和注意事项；体内检材和体外检材的特点。"
+  },
+  {
+   "page": 47,
+   "marker_line": 1185,
+   "content_start_line": 1186,
+   "content_end_line": 1208,
+   "chars": 1608,
+   "headings": [
+    "一、 体外检材",
+    "二、 体内检材"
+   ],
+   "first_text": "体外检材（specimen in vitro）是指那些未经过体内吸收、分布、代谢等过程的检材。其"
+  },
+  {
+   "page": 48,
+   "marker_line": 1210,
+   "content_start_line": 1211,
+   "content_end_line": 1233,
+   "chars": 1459,
+   "headings": [
+    "第二节 检材处理",
+    "一、 检材处理的必要性",
+    "二、 检材处理的基本原理"
+   ],
+   "first_text": "出某些毒物就排除有中毒的可能性，因为若待检毒物在体内极易变化分解或检验材料腐败变质或检测方法不够"
+  },
+  {
+   "page": 49,
+   "marker_line": 1235,
+   "content_start_line": 1236,
+   "content_end_line": 1272,
+   "chars": 1334,
+   "headings": [
+    "2. 根据理化性质差异进行检材处理",
+    "三、 选择检材处理方法的原则",
+    "（一） 检材类型"
+   ],
+   "first_text": "（1）根据比重不同：利用离心机或分液漏斗等装置进行分离。"
+  },
+  {
+   "page": 50,
+   "marker_line": 1274,
+   "content_start_line": 1275,
+   "content_end_line": 1303,
+   "chars": 1213,
+   "headings": [
+    "（二） 待测毒物性质",
+    "（三） 选择的分析方法",
+    "四、 检材处理方法"
+   ],
+   "first_text": "从蛋白结合物中释放出；如果是尿液检材，需要考虑采用酸或酶水解使待测药毒物从结合物中释出；对于食物"
+  },
+  {
+   "page": 51,
+   "marker_line": 1305,
+   "content_start_line": 1306,
+   "content_end_line": 1328,
+   "chars": 1693,
+   "headings": [
+    "（一） 预处理"
+   ],
+   "first_text": "液-液萃取、液-固萃取等方法、分离金属毒物的有机质破坏法、分离水溶性无机毒物的透析法等。此处主要"
+  },
+  {
+   "page": 52,
+   "marker_line": 1330,
+   "content_start_line": 1331,
+   "content_end_line": 1357,
+   "chars": 3708,
+   "headings": [
+    "（二） 非挥发性毒物的检材处理方法"
+   ],
+   "first_text": "的稳定，亦需要考虑如何选择用量，既要有较高的沉淀效率，又不因沉淀剂的用量太大，使毒物在检材中的浓"
+  },
+  {
+   "page": 53,
+   "marker_line": 1359,
+   "content_start_line": 1360,
+   "content_end_line": 1404,
+   "chars": 1818,
+   "headings": [],
+   "first_text": "中性毒物（neutral toxicant）：如苯乙哌啶酮和强心苷等。这类毒物因为呈中性，不与酸"
+  },
+  {
+   "page": 54,
+   "marker_line": 1406,
+   "content_start_line": 1407,
+   "content_end_line": 1444,
+   "chars": 1597,
+   "headings": [
+    "知识拓展"
+   ],
+   "first_text": "此时，有机溶剂的萃取率见式(2-5):"
+  },
+  {
+   "page": 55,
+   "marker_line": 1446,
+   "content_start_line": 1447,
+   "content_end_line": 1465,
+   "chars": 1077,
+   "headings": [],
+   "first_text": "采用液-液萃取法应注意的问题：①避免使用毒性大的溶剂；②减少乳化；③萃取完成后，有机提取液中多少"
+  },
+  {
+   "page": 56,
+   "marker_line": 1467,
+   "content_start_line": 1468,
+   "content_end_line": 1496,
+   "chars": 1214,
+   "headings": [],
+   "first_text": "比较大，利用反相萃取系统能够很好地将待检物与杂质分离开。反相固相柱内的填料也多为硅胶键合相，但其"
+  },
+  {
+   "page": 57,
+   "marker_line": 1498,
+   "content_start_line": 1499,
+   "content_end_line": 1520,
+   "chars": 1283,
+   "headings": [],
+   "first_text": "一般固相萃取所用检材量较液-液萃取少，相对于液-液萃取而言具有很多优势，可以避免液-液萃取所带来"
+  },
+  {
+   "page": 58,
+   "marker_line": 1522,
+   "content_start_line": 1523,
+   "content_end_line": 1553,
+   "chars": 1153,
+   "headings": [],
+   "first_text": "分析。供 GC 分析时，将 SPME 针管直接插入 GC 仪的进样口，推动手柄杆，伸出纤维头，待"
+  },
+  {
+   "page": 59,
+   "marker_line": 1555,
+   "content_start_line": 1556,
+   "content_end_line": 1584,
+   "chars": 1523,
+   "headings": [],
+   "first_text": "micro extraction, SME)，是近年来发展起来的一种新型的、有效的、省溶剂的小型"
+  },
+  {
+   "page": 60,
+   "marker_line": 1586,
+   "content_start_line": 1587,
+   "content_end_line": 1631,
+   "chars": 2823,
+   "headings": [],
+   "first_text": "LPME-BE）。整个过程中，待测物首先被萃取到有机溶剂中，接着又被后萃取到接收相里。如萃取酚类"
+  },
+  {
+   "page": 61,
+   "marker_line": 1633,
+   "content_start_line": 1634,
+   "content_end_line": 1659,
+   "chars": 2481,
+   "headings": [
+    "（三） 挥发性毒物的检材处理方法",
+    "（四） 金属毒物的检材处理方法",
+    "（五） 水溶性无机毒物的检材处理方法"
+   ],
+   "first_text": "影响因素原理处理原则萃取时间选择萃取时间一般在平衡之前，为保证较好的重复性，萃取时间必须严格控制"
+  },
+  {
+   "page": 62,
+   "marker_line": 1661,
+   "content_start_line": 1662,
+   "content_end_line": 1712,
+   "chars": 1166,
+   "headings": [
+    "五、 分离效率和验证",
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "透析法（dialysis）的原理是溶液的渗透现象。物质的渗透压只与溶液中溶质粒子多少有关，而与溶"
+  },
+  {
+   "page": 63,
+   "marker_line": 1714,
+   "content_start_line": 1715,
+   "content_end_line": 1727,
+   "chars": 219,
+   "headings": [],
+   "first_text": "3. 法官提出要对覆盖有树林的某山区久埋的尸体进行开棺检验，请思考需要了解哪些情况，携带哪些器材"
+  },
+  {
+   "page": 64,
+   "marker_line": 1729,
+   "content_start_line": 1730,
+   "content_end_line": 1754,
+   "chars": 879,
+   "headings": [
+    "第三章 分析方法概述",
+    "学习目标",
+    "章前案例",
+    "第一节 定性分析与定量分析"
+   ],
+   "first_text": "掌握定性分析和定量分析的目的及对方法的要求；预试验、类别试验、确证试验、回收试验、阴性对照试验、"
+  },
+  {
+   "page": 65,
+   "marker_line": 1756,
+   "content_start_line": 1757,
+   "content_end_line": 1777,
+   "chars": 1674,
+   "headings": [
+    "二、 定量分析"
+   ],
+   "first_text": "析，推测出可能的毒物种类，然后采用相应的分析方法进行定性鉴别和确证。"
+  },
+  {
+   "page": 66,
+   "marker_line": 1779,
+   "content_start_line": 1780,
+   "content_end_line": 1804,
+   "chars": 1480,
+   "headings": [
+    "第二节 分析方法类别",
+    "一、 形态学方法"
+   ],
+   "first_text": "比对照时，才需进行含量测定。亦有一些须用含量来区分违法犯罪行为的性质、当事人的法律责任或罪名归属"
+  },
+  {
+   "page": 67,
+   "marker_line": 1806,
+   "content_start_line": 1807,
+   "content_end_line": 1839,
+   "chars": 1673,
+   "headings": [
+    "二、 动物试验方法",
+    "三、 免疫分析法"
+   ],
+   "first_text": "动物试验方法（animal test）是以动物为试验对象，利用某些毒物具有较强生理作用，通过观察"
+  },
+  {
+   "page": 68,
+   "marker_line": 1841,
+   "content_start_line": 1842,
+   "content_end_line": 1872,
+   "chars": 1626,
+   "headings": [
+    "（一） 基本概念",
+    "（二） 基本原理",
+    "（三） 方法类别"
+   ],
+   "first_text": "1. 抗体（antibody）是一种特殊的蛋白质，其分子结构上的结合点能够专一识别药毒物的特征性"
+  },
+  {
+   "page": 69,
+   "marker_line": 1874,
+   "content_start_line": 1875,
+   "content_end_line": 1908,
+   "chars": 1320,
+   "headings": [
+    "（四） 交叉免疫反应",
+    "四、 理化分析法",
+    "（一） 物理常数测定",
+    "（二） 微量化学反应"
+   ],
+   "first_text": "T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆抗体）"
+  },
+  {
+   "page": 70,
+   "marker_line": 1910,
+   "content_start_line": 1911,
+   "content_end_line": 1929,
+   "chars": 1727,
+   "headings": [
+    "五、 仪器分析法"
+   ],
+   "first_text": "的深浅程度来确定被检物的量。所用试剂常称作显色剂。显色剂可以是一种试剂，也可以是几种试剂按一定方"
+  },
+  {
+   "page": 71,
+   "marker_line": 1931,
+   "content_start_line": 1932,
+   "content_end_line": 1956,
+   "chars": 2597,
+   "headings": [
+    "第三节 分析方法的可靠性验证",
+    "一、 分析方法验证的主要项目"
+   ],
+   "first_text": "方法类别方法描述方法特点形态学方法利用检材的外观形态或显微形态特征进行辨认、比较简便快速，能在一"
+  },
+  {
+   "page": 72,
+   "marker_line": 1958,
+   "content_start_line": 1959,
+   "content_end_line": 1987,
+   "chars": 1768,
+   "headings": [],
+   "first_text": "在分析过程中，试剂、器皿或仪器中的杂质可能会对分析结果产生一定干扰，这种干扰分为阳性干扰和阴性干"
+  },
+  {
+   "page": 73,
+   "marker_line": 1989,
+   "content_start_line": 1990,
+   "content_end_line": 2024,
+   "chars": 1478,
+   "headings": [
+    "二、 可靠性验证的实施方法",
+    "（一） 模拟试验",
+    "（二） 空白试验",
+    "（三） 已知对照试验"
+   ],
+   "first_text": "相关系数(r)来评价线性的好坏。用所选方法进行检测时，试样中待检物的浓度应该在线性范围内。"
+  },
+  {
+   "page": 74,
+   "marker_line": 2026,
+   "content_start_line": 2027,
+   "content_end_line": 2049,
+   "chars": 1649,
+   "headings": [
+    "（四） 随行标准参比法"
+   ],
+   "first_text": "实行验证的试验。目的是验证所用方法的可行性和可靠性，排除阴性干扰。与上述空白试验有同样重要的意义"
+  },
+  {
+   "page": 75,
+   "marker_line": 2051,
+   "content_start_line": 2052,
+   "content_end_line": 2100,
+   "chars": 1178,
+   "headings": [
+    "知识拓展",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "不确定度的评定：不确定度是表征合理地赋予被测量之值的分散性、与测量结果相联系的参数。由于真值不可"
+  },
+  {
+   "page": 76,
+   "marker_line": 2102,
+   "content_start_line": 2103,
+   "content_end_line": 2133,
+   "chars": 408,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "回收率（recovery）"
+  },
+  {
+   "page": 77,
+   "marker_line": 2135,
+   "content_start_line": 2136,
+   "content_end_line": 2160,
+   "chars": 915,
+   "headings": [
+    "第四章 仪器分析",
+    "学习目标",
+    "章前案例",
+    "第一节 光谱分析法"
+   ],
+   "first_text": "掌握光谱法、色谱法以及联用技术的基本概念和基本原理，掌握常用仪器分析技术对毒物的定性和定量分析方"
+  },
+  {
+   "page": 78,
+   "marker_line": 2162,
+   "content_start_line": 2163,
+   "content_end_line": 2185,
+   "chars": 4363,
+   "headings": [
+    "一、 光与光谱分析"
+   ],
+   "first_text": "物质的结构和化学成分的分析方法。"
+  },
+  {
+   "page": 79,
+   "marker_line": 2187,
+   "content_start_line": 2188,
+   "content_end_line": 2226,
+   "chars": 1715,
+   "headings": [
+    "二、 紫外-可见分光光度法",
+    "（一） 光吸收定律与吸收光谱"
+   ],
+   "first_text": "当物质分子吸收一定波长的光能，分子外层电子或分子轨道电子由基态跃迁到激发态，产生的吸收光谱一般在"
+  },
+  {
+   "page": 80,
+   "marker_line": 2228,
+   "content_start_line": 2229,
+   "content_end_line": 2253,
+   "chars": 1783,
+   "headings": [
+    "（二） 紫外-可见吸收光谱与分子结构的关系"
+   ],
+   "first_text": "端呈现的不成峰形的较强吸收，称为末端吸收（end absorption）。吸收光谱参数值以及整个"
+  },
+  {
+   "page": 81,
+   "marker_line": 2255,
+   "content_start_line": 2256,
+   "content_end_line": 2288,
+   "chars": 1540,
+   "headings": [
+    "（三） 紫外-可见分光光度计",
+    "（四） 方法与应用"
+   ],
+   "first_text": "紫外－可见分光光度计主要由：光源、单色器、吸收池、检测器、信号处理及显示器等部件组成，按绘制光谱"
+  },
+  {
+   "page": 82,
+   "marker_line": 2290,
+   "content_start_line": 2291,
+   "content_end_line": 2325,
+   "chars": 1509,
+   "headings": [
+    "三、 原子吸收分光光度法",
+    "（一） 基本原理",
+    "（二） 原子吸收光谱仪"
+   ],
+   "first_text": "的物质，用可见分光光度法进行间接测定。但必须控制好显色反应的条件，如显色剂用量、酸度、溶剂、温度"
+  },
+  {
+   "page": 83,
+   "marker_line": 2327,
+   "content_start_line": 2328,
+   "content_end_line": 2364,
+   "chars": 1321,
+   "headings": [
+    "（三） 方法与应用",
+    "四、 红外分光光度法",
+    "（一） 傅里叶变换红外光谱仪"
+   ],
+   "first_text": "总汞，并作为测汞的标准方法来使用。冷原子吸收法测汞要求试剂和器皿必须十分洁净，所用蒸馏水必须是无"
+  },
+  {
+   "page": 84,
+   "marker_line": 2366,
+   "content_start_line": 2367,
+   "content_end_line": 2405,
+   "chars": 1473,
+   "headings": [
+    "（二） 特征吸收区域",
+    "（三） 方法与应用"
+   ],
+   "first_text": "3. 样品池一般为氯化钠插入式盐窗。"
+  },
+  {
+   "page": 85,
+   "marker_line": 2407,
+   "content_start_line": 2408,
+   "content_end_line": 2438,
+   "chars": 1111,
+   "headings": [
+    "五、 荧光分光光度法",
+    "（一） 基本原理"
+   ],
+   "first_text": "当物质受到光照射时，除吸收某种波长的光之外还会发射出比原来所吸收的波长更长的光，这种现象称为光致"
+  },
+  {
+   "page": 86,
+   "marker_line": 2440,
+   "content_start_line": 2441,
+   "content_end_line": 2477,
+   "chars": 1405,
+   "headings": [
+    "（二） 荧光分光光度计",
+    "（三） 方法与应用"
+   ],
+   "first_text": "根据 Beer-Lambert 定律，荧光强度可以表示为（4-9）："
+  },
+  {
+   "page": 87,
+   "marker_line": 2479,
+   "content_start_line": 2480,
+   "content_end_line": 2506,
+   "chars": 1497,
+   "headings": [
+    "六、 电感耦合等离子体原子发射光谱法",
+    "（一） ICP-AES 仪器",
+    "（二） ICP-AES应用",
+    "第二节 色谱分析法"
+   ],
+   "first_text": "生物材料中含有很多有荧光的物质，人体分泌物如汗液、唾液等也有荧光，试剂的杂质也可有荧光，所以荧光"
+  },
+  {
+   "page": 88,
+   "marker_line": 2508,
+   "content_start_line": 2509,
+   "content_end_line": 2570,
+   "chars": 2149,
+   "headings": [
+    "一、 色谱与色谱分析",
+    "（一） 色谱过程",
+    "（二） 分配平衡",
+    "（三） 色谱图和有关概念"
+   ],
+   "first_text": "色谱法（chromatography）是建立在被分离组分在两相间具有不同分配或吸附等特性基础上的"
+  },
+  {
+   "page": 89,
+   "marker_line": 2572,
+   "content_start_line": 2573,
+   "content_end_line": 2621,
+   "chars": 1855,
+   "headings": [],
+   "first_text": "气、甲烷等），从进样开始到柱后出现峰值浓度时所需的时间。"
+  },
+  {
+   "page": 90,
+   "marker_line": 2623,
+   "content_start_line": 2624,
+   "content_end_line": 2658,
+   "chars": 1517,
+   "headings": [
+    "（四） 理论塔板概念",
+    "（五） 速率理论"
+   ],
+   "first_text": "式中： $ t_{R1} $， $ t_{R2} $， $ W_{b1} $ 和 $ W_{b2"
+  },
+  {
+   "page": 91,
+   "marker_line": 2660,
+   "content_start_line": 2661,
+   "content_end_line": 2691,
+   "chars": 1747,
+   "headings": [
+    "二、 薄层色谱法",
+    "（一） 基本原理",
+    "（二） 固定相与展开剂"
+   ],
+   "first_text": "1. 涡流扩散项 A (eddy diffusion) A 与固定相的粒度大小和均匀度有关，与流"
+  },
+  {
+   "page": 92,
+   "marker_line": 2693,
+   "content_start_line": 2694,
+   "content_end_line": 2722,
+   "chars": 1226,
+   "headings": [
+    "知识拓展",
+    "（三） 方法与应用"
+   ],
+   "first_text": "环己烷、甲苯、苯、氯仿、乙醚、醋酸乙酯、正丁醇、正丙醇、丙酮、异丙醇、乙醇、醋酸、甲醇、甲酸、水"
+  },
+  {
+   "page": 93,
+   "marker_line": 2724,
+   "content_start_line": 2725,
+   "content_end_line": 2753,
+   "chars": 1526,
+   "headings": [
+    "三、 气相色谱法",
+    "（一） 气相色谱法的分类和分离原理"
+   ],
+   "first_text": "（2）利用原位光密度扫描图鉴别：薄层上的有色斑点、或能吸收紫外线、或能产生荧光的组分，都可用 $"
+  },
+  {
+   "page": 94,
+   "marker_line": 2755,
+   "content_start_line": 2756,
+   "content_end_line": 2786,
+   "chars": 1495,
+   "headings": [
+    "（二） 气相色谱仪",
+    "（三） 气相色谱柱"
+   ],
+   "first_text": "全二维气相色谱（comprehensive two-dimensional gas chroma"
+  },
+  {
+   "page": 95,
+   "marker_line": 2788,
+   "content_start_line": 2789,
+   "content_end_line": 2813,
+   "chars": 5869,
+   "headings": [],
+   "first_text": "（1）载体：是具有较高的化学惰性和热稳定性、一定的机械强度和比表面积的固体颗粒。常用的是硅藻土载"
+  },
+  {
+   "page": 96,
+   "marker_line": 2815,
+   "content_start_line": 2816,
+   "content_end_line": 2840,
+   "chars": 1791,
+   "headings": [
+    "（四） 检测器",
+    "（五） 方法与应用"
+   ],
+   "first_text": "检测器（detector）的输出信号强度与进入检测器组分的量成比例关系。对检测器的基本要求是灵敏"
+  },
+  {
+   "page": 97,
+   "marker_line": 2842,
+   "content_start_line": 2843,
+   "content_end_line": 2864,
+   "chars": 1763,
+   "headings": [],
+   "first_text": "浓集被测组分，并制备成适当浓度的供试溶液，然后进行气相色谱分析。 $ \\uwave{\\text{"
+  },
+  {
+   "page": 98,
+   "marker_line": 2866,
+   "content_start_line": 2867,
+   "content_end_line": 2905,
+   "chars": 1960,
+   "headings": [
+    "四、 高效液相色谱法",
+    "（一） 基本原理"
+   ],
+   "first_text": "准确确定保留值有一定困难。这时最好将已知物加到未知试样中混合进样，若待定组分峰比不加已知物时的峰"
+  },
+  {
+   "page": 99,
+   "marker_line": 2907,
+   "content_start_line": 2908,
+   "content_end_line": 2934,
+   "chars": 1723,
+   "headings": [
+    "（二） 高效液相色谱仪"
+   ],
+   "first_text": "相同的分配作用大小是其分离的基础。目前，使用的固定相是通过化学键合反应合成的、表面键合有不同有机"
+  },
+  {
+   "page": 100,
+   "marker_line": 2936,
+   "content_start_line": 2937,
+   "content_end_line": 2977,
+   "chars": 1643,
+   "headings": [
+    "（三） 方法与应用",
+    "3. 衍生化方法"
+   ],
+   "first_text": "5. 色谱工作站 将放大处理后的电信号输入工作站，同步记录组分信号强度与保留时间的色谱流出曲线（"
+  },
+  {
+   "page": 101,
+   "marker_line": 2979,
+   "content_start_line": 2980,
+   "content_end_line": 3008,
+   "chars": 1333,
+   "headings": [
+    "五、 毛细管区带电泳法",
+    "（一） 基本原理和分离过程"
+   ],
+   "first_text": "技术，可以在一定程度上克服上述困难，提高色谱分析的分辨率和灵敏度，同时柱切换技术还能使在线衍生化"
+  },
+  {
+   "page": 102,
+   "marker_line": 3010,
+   "content_start_line": 3011,
+   "content_end_line": 3038,
+   "chars": 1344,
+   "headings": [
+    "（二） 应用",
+    "第三节 质谱法",
+    "知识链接",
+    "一、 有机质谱法"
+   ],
+   "first_text": "在毛细管区带电泳系统中，将一根长 40～1000cm，内径 10～100μm 的毛细管柱中充入适"
+  },
+  {
+   "page": 103,
+   "marker_line": 3040,
+   "content_start_line": 3041,
+   "content_end_line": 3063,
+   "chars": 1140,
+   "headings": [
+    "（一） 质谱仪"
+   ],
+   "first_text": "强度排列成谱，即为质谱图。以此质谱图确定有机化合物的分子量、分子式及结构的方法，称为有机质谱法。"
+  },
+  {
+   "page": 104,
+   "marker_line": 3065,
+   "content_start_line": 3066,
+   "content_end_line": 3094,
+   "chars": 4590,
+   "headings": [],
+   "first_text": "比的碎片离子和游离基。质谱仪标准谱库 EI 谱图是用 70eV 电子能量得到的。EI 不适合于高"
+  },
+  {
+   "page": 105,
+   "marker_line": 3096,
+   "content_start_line": 3097,
+   "content_end_line": 3118,
+   "chars": 1241,
+   "headings": [],
+   "first_text": "的不同，在空间的位置、时间的先后或轨道的稳定与否进行分离，以便得到按质荷比大小顺序排列而成的。常"
+  },
+  {
+   "page": 106,
+   "marker_line": 3120,
+   "content_start_line": 3121,
+   "content_end_line": 3149,
+   "chars": 1505,
+   "headings": [
+    "（二） 质谱图和离子峰"
+   ],
+   "first_text": "个作用，一是碰撞“冷却”降低初进入离子的动能，有效地捕获注入的离子；二是作为碰撞气体，从而产生多"
+  },
+  {
+   "page": 107,
+   "marker_line": 3151,
+   "content_start_line": 3152,
+   "content_end_line": 3182,
+   "chars": 1306,
+   "headings": [
+    "（三） 应用",
+    "二、 无机质谱法",
+    "（一） ICP-MS工作原理",
+    "（二） ICP-MS 仪基本结构"
+   ],
+   "first_text": "（2）碎片离子峰（fragment ions peak）：当离子源提供的能量超过分子的电离能时，"
+  },
+  {
+   "page": 108,
+   "marker_line": 3184,
+   "content_start_line": 3185,
+   "content_end_line": 3215,
+   "chars": 1516,
+   "headings": [
+    "（三） ICP-MS应用",
+    "第四节 联用技术",
+    "一、 质谱/质谱联用",
+    "（一） 基本原理"
+   ],
+   "first_text": "体，高温的等离子体使大多数样品中的元素都电离出一个电子而形成了一价正离子。"
+  },
+  {
+   "page": 109,
+   "marker_line": 3217,
+   "content_start_line": 3218,
+   "content_end_line": 3240,
+   "chars": 1390,
+   "headings": [
+    "（二） 质谱/质谱联用仪",
+    "二、 气相色谱-质谱联用",
+    "（一） 气相色谱-质谱联用仪"
+   ],
+   "first_text": "质谱/质谱联用仪由两台质谱仪经碰撞室串联而成。试样首先在第一级质谱仪的离子源中裂解成各种离子，由"
+  },
+  {
+   "page": 110,
+   "marker_line": 3242,
+   "content_start_line": 3243,
+   "content_end_line": 3269,
+   "chars": 1366,
+   "headings": [
+    "（二） GC-MS的检测方式和提供的信息"
+   ],
+   "first_text": "毛细管柱直接导入型接口是将内径为 0.25～0.32mm 的毛细管色谱柱的末端直接插入质谱仪的离"
+  },
+  {
+   "page": 111,
+   "marker_line": 3271,
+   "content_start_line": 3272,
+   "content_end_line": 3294,
+   "chars": 1498,
+   "headings": [
+    "（三） 方法与应用",
+    "1. 定性分析"
+   ],
+   "first_text": "3. 差项质谱图 对 TIC 色谱图中的某一色谱峰，用其峰顶的质谱图数据减去峰谷的数据，然后在显"
+  },
+  {
+   "page": 112,
+   "marker_line": 3296,
+   "content_start_line": 3297,
+   "content_end_line": 3321,
+   "chars": 3393,
+   "headings": [],
+   "first_text": "分析对象要求分析方法目标化合物确认与标准化合物保留时间对比与标准化合物谱图对比（几个离子匹配）可"
+  },
+  {
+   "page": 113,
+   "marker_line": 3323,
+   "content_start_line": 3324,
+   "content_end_line": 3341,
+   "chars": 1226,
+   "headings": [
+    "三、 液相色谱-质谱联用",
+    "（一） LC-MS联用仪器组成部分"
+   ],
+   "first_text": "液相色谱-质谱（liquid chromatography-mass spectrometry，"
+  },
+  {
+   "page": 114,
+   "marker_line": 3343,
+   "content_start_line": 3344,
+   "content_end_line": 3367,
+   "chars": 1853,
+   "headings": [
+    "（二） 接口及离子化技术",
+    "（三） 质谱仪",
+    "（四） 方法与应用"
+   ],
+   "first_text": "大气压离子化（atmospheric pressure ionization，API）技术是一种"
+  },
+  {
+   "page": 115,
+   "marker_line": 3369,
+   "content_start_line": 3370,
+   "content_end_line": 3392,
+   "chars": 1378,
+   "headings": [
+    "四、 毛细管电泳-质谱联用",
+    "（一） 仪器结构",
+    "（二） 方法应用"
+   ],
+   "first_text": "定量分析时，每个化合物选取两个离子对，采用第一个离子对扫描的质量色谱图定量分析，以第二个离子对峰"
+  },
+  {
+   "page": 116,
+   "marker_line": 3394,
+   "content_start_line": 3395,
+   "content_end_line": 3425,
+   "chars": 2031,
+   "headings": [
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "CE/ ESI-MS 方法测定血液中作用于精神的药物（镇静剂、兴奋剂、止痛剂和迷幻剂、抗抑郁药和"
+  },
+  {
+   "page": 117,
+   "marker_line": 3427,
+   "content_start_line": 3428,
+   "content_end_line": 3512,
+   "chars": 1207,
+   "headings": [],
+   "first_text": "发射光谱（emission spectrum）"
+  },
+  {
+   "page": 118,
+   "marker_line": 3514,
+   "content_start_line": 3515,
+   "content_end_line": 3595,
+   "chars": 1396,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "顶空气相色谱法（head space gas chromatography，HS/GC）"
+  },
+  {
+   "page": 119,
+   "marker_line": 3597,
+   "content_start_line": 3598,
+   "content_end_line": 3606,
+   "chars": 99,
+   "headings": [],
+   "first_text": "5. 从分离原理、仪器构造及应用范围上比较气相色谱和液相色谱的异同点。"
+  },
+  {
+   "page": 120,
+   "marker_line": 3608,
+   "content_start_line": 3609,
+   "content_end_line": 3631,
+   "chars": 993,
+   "headings": [
+    "第五章 法医毒物分析信息资源",
+    "学习目标",
+    "第一节 法医毒物分析常用信息资源"
+   ],
+   "first_text": "掌握获取法医毒物分析信息资源的途径。"
+  },
+  {
+   "page": 121,
+   "marker_line": 3633,
+   "content_start_line": 3634,
+   "content_end_line": 3658,
+   "chars": 1924,
+   "headings": [
+    "一、 法医毒物分析常用文献资源",
+    "（一） 专业书籍"
+   ],
+   "first_text": "书籍（book）是人们用于表达思想、积累知识和传递信息的工具，具有影响持久、流通广泛等多种特征，"
+  },
+  {
+   "page": 122,
+   "marker_line": 3660,
+   "content_start_line": 3661,
+   "content_end_line": 3695,
+   "chars": 3669,
+   "headings": [
+    "2. 专著"
+   ],
+   "first_text": "括凡例、正文和通则，记载了各类药品和制剂的性状、鉴别、检查及含量测定方法等内容。第一部收载药材和"
+  },
+  {
+   "page": 123,
+   "marker_line": 3697,
+   "content_start_line": 3698,
+   "content_end_line": 3736,
+   "chars": 2818,
+   "headings": [
+    "（二） 专业期刊",
+    "1. 毒理学领域的期刊",
+    "2. 药学领域的期刊",
+    "3. 法庭科学领域的期刊"
+   ],
+   "first_text": "期刊又称为杂志，是指具有固定的名称和版式，使用连续的卷、期号作为时序标识的一种连续出版物。期刊的"
+  },
+  {
+   "page": 124,
+   "marker_line": 3738,
+   "content_start_line": 3739,
+   "content_end_line": 3771,
+   "chars": 5282,
+   "headings": [
+    "4. 分析化学领域的期刊"
+   ],
+   "first_text": "期刊名发行周期ISSNJournal of Pharmacy and Pharmacology("
+  },
+  {
+   "page": 125,
+   "marker_line": 3773,
+   "content_start_line": 3774,
+   "content_end_line": 3802,
+   "chars": 1855,
+   "headings": [
+    "（三） 目录、索引和文摘",
+    "（四） 标准"
+   ],
+   "first_text": "期刊的种类繁多，不适于逐本地翻阅，因此我们可以借助于文摘等信息资源，既方便省时，又可以获取全面的"
+  },
+  {
+   "page": 126,
+   "marker_line": 3804,
+   "content_start_line": 3805,
+   "content_end_line": 3837,
+   "chars": 3928,
+   "headings": [
+    "二、 法医毒物分析常用网络资源",
+    "（一） 网络课程中心",
+    "（二） 搜索引擎",
+    "（三） 毒物相关网站"
+   ],
+   "first_text": "标准名称编号法医生物检材的提取、保存、送检规范GA/T 1162-2014常见毒品的气相色谱、气"
+  },
+  {
+   "page": 127,
+   "marker_line": 3839,
+   "content_start_line": 3840,
+   "content_end_line": 3866,
+   "chars": 4838,
+   "headings": [
+    "三、 法医毒物分析相关数据库",
+    "（一） 理化性质数据库",
+    "2. 应用举例 以氯胺酮（ketamine）为例，在化学物质毒性数据库查询其理化性质相关信息。"
+   ],
+   "first_text": "索窗口，如：Related Web Sites，Other Resources 等，或者通过下拉"
+  },
+  {
+   "page": 128,
+   "marker_line": 3868,
+   "content_start_line": 3869,
+   "content_end_line": 3887,
+   "chars": 602,
+   "headings": [],
+   "first_text": ""
+  },
+  {
+   "page": 129,
+   "marker_line": 3889,
+   "content_start_line": 3890,
+   "content_end_line": 3908,
+   "chars": 4346,
+   "headings": [
+    "（二） 分析谱图数据库",
+    "知识拓展",
+    "（三） 毒理数据库"
+   ],
+   "first_text": "谱图是仪器分析检测结果的反映，主要有紫外/可见吸收光谱图、红外吸收光谱图、原子吸收光谱图、色谱图"
+  },
+  {
+   "page": 130,
+   "marker_line": 3910,
+   "content_start_line": 3911,
+   "content_end_line": 3939,
+   "chars": 3085,
+   "headings": [
+    "（四） 体内过程数据库",
+    "（五） 网络文献数据库",
+    "四、 法医毒物分析相关机构"
+   ],
+   "first_text": "献数据库。其中 TOXLINE、DART 为文献型数据库，HSDB、IRIS、ITER、GENE"
+  },
+  {
+   "page": 131,
+   "marker_line": 3941,
+   "content_start_line": 3942,
+   "content_end_line": 3966,
+   "chars": 1586,
+   "headings": [
+    "第二节 法医毒物分析信息系统",
+    "一、 法医毒物分析信息系统的建立",
+    "（一） 中毒事件或涉毒案件信息库",
+    "（二） 毒物数据信息库"
+   ],
+   "first_text": "（四）军事医学科学院（The Academy of military Medical scien"
+  },
+  {
+   "page": 132,
+   "marker_line": 3968,
+   "content_start_line": 3969,
+   "content_end_line": 4003,
+   "chars": 1494,
+   "headings": [
+    "（四） 中毒症状信息库",
+    "（五） 法医毒物分析专家信息库",
+    "二、 法医毒物分析信息系统的管理",
+    "（一） 安全管理的必要性"
+   ],
+   "first_text": "建立毒物分析方法的专业数据库。毒物分析实验室内部也应该建立自己的毒物分析方法数据库，方便实验室工"
+  },
+  {
+   "page": 133,
+   "marker_line": 4005,
+   "content_start_line": 4006,
+   "content_end_line": 4054,
+   "chars": 1324,
+   "headings": [
+    "（三） 数据定期备份",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "绝访问，以此来限制非法操作者的登录。"
+  },
+  {
+   "page": 134,
+   "marker_line": 4056,
+   "content_start_line": 4057,
+   "content_end_line": 4067,
+   "chars": 127,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "1. 按照信息资源的加工程度划分，文献信息资源可以分为几类？它们之间有什么内在联系？"
+  },
+  {
+   "page": 135,
+   "marker_line": 4069,
+   "content_start_line": 4070,
+   "content_end_line": 4096,
+   "chars": 880,
+   "headings": [
+    "第六章 挥发性毒物",
+    "学习目标",
+    "章前案例",
+    "第一节 检材处理及分析方法"
+   ],
+   "first_text": "掌握挥发性毒物的概念；氰化物、乙醇、甲醇的中毒特征；检材提取方法、注意事项及检测方法。"
+  },
+  {
+   "page": 136,
+   "marker_line": 4098,
+   "content_start_line": 4099,
+   "content_end_line": 4121,
+   "chars": 1394,
+   "headings": [
+    "一、 蒸馏法",
+    "（一） 直接蒸馏法",
+    "（二） 水蒸气蒸馏法"
+   ],
+   "first_text": "机制主要是根据气-液平衡原理、Roult定律。一定温度下，不同的挥发性物质都有各自的饱和蒸气压；"
+  },
+  {
+   "page": 137,
+   "marker_line": 4123,
+   "content_start_line": 4124,
+   "content_end_line": 4158,
+   "chars": 1336,
+   "headings": [
+    "二、 微量扩散法",
+    "三、 驱气法与抽气法"
+   ],
+   "first_text": "水蒸气蒸馏的优点是蒸馏瓶中始终保持有饱和的水蒸气，勿需加大量的水稀释检材，蒸馏液中毒物浓度相对较"
+  },
+  {
+   "page": 138,
+   "marker_line": 4160,
+   "content_start_line": 4161,
+   "content_end_line": 4195,
+   "chars": 1572,
+   "headings": [
+    "四、 顶空气相色谱法",
+    "第二节 氢氰酸与含氰化合物",
+    "一、 氢氰酸与氰化物",
+    "（一） 理化性质"
+   ],
+   "first_text": "顶空气相色谱法（head space gas chromatography，HS-GC）是指将试"
+  },
+  {
+   "page": 139,
+   "marker_line": 4197,
+   "content_start_line": 4198,
+   "content_end_line": 4234,
+   "chars": 1913,
+   "headings": [
+    "（四） 检验方法",
+    "二、 含氟配合物（氟络盐）",
+    "（一） 理化性质"
+   ],
+   "first_text": "入性中毒者应取血液为主要检材。对于严重腐败或存放较长时间的检材，氰化物均有可能因生成氢氰酸逸失而"
+  },
+  {
+   "page": 140,
+   "marker_line": 4236,
+   "content_start_line": 4237,
+   "content_end_line": 4271,
+   "chars": 1604,
+   "headings": [
+    "（二） 毒性",
+    "（三） 检材提取",
+    "（四） 检验方法",
+    "三、 含氰基化合物"
+   ],
+   "first_text": "铁氰化钾在常态下毒性较低，但灼热分解或遇酸时产生剧毒的氰化物；最小致死量（大鼠，经口）1.6g/"
+  },
+  {
+   "page": 141,
+   "marker_line": 4273,
+   "content_start_line": 4274,
+   "content_end_line": 4296,
+   "chars": 3483,
+   "headings": [
+    "第三节 乙醇与甲醇",
+    "一、 乙醇",
+    "（一） 理化性质",
+    "（二） 毒性及体内代谢"
+   ],
+   "first_text": "乙醇（ethanol，CH₃CH₂OH）也称酒精（alcohol），系无色、透明的挥发性液体。沸"
+  },
+  {
+   "page": 142,
+   "marker_line": 4298,
+   "content_start_line": 4299,
+   "content_end_line": 4331,
+   "chars": 1371,
+   "headings": [
+    "知识链接",
+    "（三） 检验方法"
+   ],
+   "first_text": "《中华人民共和国道路交通安全法》第九十一条（摘要）饮酒后驾驶机动车的，处暂扣六个月机动车驾驶证，"
+  },
+  {
+   "page": 143,
+   "marker_line": 4333,
+   "content_start_line": 4334,
+   "content_end_line": 4360,
+   "chars": 2313,
+   "headings": [],
+   "first_text": "$$ \\mathrm{3C_{2}H_{5}OH +2Cr_{2}O_{7}^{2-}}+\\ma"
+  },
+  {
+   "page": 144,
+   "marker_line": 4362,
+   "content_start_line": 4363,
+   "content_end_line": 4390,
+   "chars": 2653,
+   "headings": [],
+   "first_text": "液相色谱-质谱联用检测血液及尿液中乙基葡萄糖醛酸苷条件示例："
+  },
+  {
+   "page": 145,
+   "marker_line": 4392,
+   "content_start_line": 4393,
+   "content_end_line": 4428,
+   "chars": 1431,
+   "headings": [
+    "二、 甲醇",
+    "（一） 理化性质",
+    "（二） 毒性",
+    "（三） 检验方法"
+   ],
+   "first_text": "质谱条件 离子源：电喷雾离子源（ESI）；扫描方式：负离子扫描（ESI）；检测方式：多反应监测（"
+  },
+  {
+   "page": 146,
+   "marker_line": 4430,
+   "content_start_line": 4431,
+   "content_end_line": 4457,
+   "chars": 1477,
+   "headings": [
+    "第四节 苯酚与苯甲酚",
+    "一、 理化性质和用途",
+    "二、 毒性及体内代谢",
+    "三、 检验方法"
+   ],
+   "first_text": "区别。为了区分试样中甲醛与甲醇是否同时存在，可在对甲醇氧化之前先行检验，确证甲醛。检验甲醛的常用"
+  },
+  {
+   "page": 147,
+   "marker_line": 4459,
+   "content_start_line": 4460,
+   "content_end_line": 4492,
+   "chars": 1557,
+   "headings": [
+    "1. 化学法",
+    "第五节 其他挥发性毒物",
+    "一、 苯、甲苯与二甲苯",
+    "（一） 理化性质"
+   ],
+   "first_text": "（1）Millon 试剂反应：Millon 试剂是由汞和发烟硝酸 1:1 混合，再加入 2 倍的"
+  },
+  {
+   "page": 148,
+   "marker_line": 4494,
+   "content_start_line": 4495,
+   "content_end_line": 4527,
+   "chars": 1518,
+   "headings": [
+    "（三） 检测方法",
+    "二、 甲醛",
+    "（一） 理化性质",
+    "（二） 毒性"
+   ],
+   "first_text": "毒中间体。接下来有三种代谢途径：与谷胱甘肽结合生成苯巯基尿酸；继续代谢为苯酚、邻苯二酚、对苯二酚"
+  },
+  {
+   "page": 149,
+   "marker_line": 4529,
+   "content_start_line": 4530,
+   "content_end_line": 4568,
+   "chars": 1388,
+   "headings": [
+    "三、 乙醚",
+    "（一） 理化性质",
+    "（二） 毒性",
+    "（三） 检测方法"
+   ],
+   "first_text": "6. 其它方法 如示波极谱法、电位法、荧光法、流动注射发光法等在甲醛检测中也有应用。"
+  },
+  {
+   "page": 150,
+   "marker_line": 4570,
+   "content_start_line": 4571,
+   "content_end_line": 4601,
+   "chars": 1508,
+   "headings": [
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "藤原试验（Fujiwara test）可快速检测尿中氯仿及其代谢物。取新鲜配制 20%（w/v）"
+  },
+  {
+   "page": 151,
+   "marker_line": 4603,
+   "content_start_line": 4604,
+   "content_end_line": 4620,
+   "chars": 276,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "1. 挥发性毒物在检材的采集、包装、保存、送检方面有哪些特殊要求？为什么？"
+  },
+  {
+   "page": 152,
+   "marker_line": 4622,
+   "content_start_line": 4623,
+   "content_end_line": 4639,
+   "chars": 974,
+   "headings": [
+    "第七章 气体毒物",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "掌握常见气体毒物的检测方法，检材采集注意事项。"
+  },
+  {
+   "page": 153,
+   "marker_line": 4641,
+   "content_start_line": 4642,
+   "content_end_line": 4668,
+   "chars": 1627,
+   "headings": [
+    "知识拓展",
+    "军事化学武器",
+    "第一节 一氧化碳",
+    "一、 一般介绍"
+   ],
+   "first_text": "一般认为，军事化学武器是指在战场上用化学毒剂的毒害作用杀伤对方有生力量的武器。人类很早就认识到这"
+  },
+  {
+   "page": 154,
+   "marker_line": 4670,
+   "content_start_line": 4671,
+   "content_end_line": 4689,
+   "chars": 3755,
+   "headings": [
+    "三、 检材采集和处理"
+   ],
+   "first_text": "是指血液中 HbCO 占血红蛋白总量的百分比（式 7-2）。它是判断一氧化碳中毒的法医学鉴定或临"
+  },
+  {
+   "page": 155,
+   "marker_line": 4691,
+   "content_start_line": 4692,
+   "content_end_line": 4722,
+   "chars": 1757,
+   "headings": [
+    "四、 检测方法",
+    "（一） 化学反应法",
+    "（二） 分光光度法"
+   ],
+   "first_text": "特殊情况下若无法抽取血液，可取胸部肌肉组织作为检材。遇失火现场中炭化尸体，则可取骨髓作为检材。腐"
+  },
+  {
+   "page": 156,
+   "marker_line": 4724,
+   "content_start_line": 4725,
+   "content_end_line": 4747,
+   "chars": 1890,
+   "headings": [
+    "第二节 硫化氢",
+    "一、 一般介绍",
+    "二、 中毒症状与体内代谢"
+   ],
+   "first_text": "单波长法参考条件：吸取检材血样 30μl，新沸放冷的蒸馏水稀释至 30ml，摇匀，等分为三。一份"
+  },
+  {
+   "page": 157,
+   "marker_line": 4749,
+   "content_start_line": 4750,
+   "content_end_line": 4779,
+   "chars": 1520,
+   "headings": [
+    "三、 检材采集和处理",
+    "四、 检测方法",
+    "（一） 化学反应法",
+    "（二） 气相色谱-质谱联用法"
+   ],
+   "first_text": "部刺激作用；浓度升高则全身性作用增强，主要表现为中枢神经系统症状和窒息症状。当浓度达1000～2"
+  },
+  {
+   "page": 158,
+   "marker_line": 4781,
+   "content_start_line": 4782,
+   "content_end_line": 4810,
+   "chars": 1549,
+   "headings": [
+    "GC-MS 法参考条件：",
+    "2. 血样制备",
+    "第三节 液化石油气",
+    "一、 一般介绍"
+   ],
+   "first_text": "$ C_{6}F_{5}CH_{2}SSCH_{2}C_{6}F_{5} $，以1,3,5-三溴"
+  },
+  {
+   "page": 159,
+   "marker_line": 4812,
+   "content_start_line": 4813,
+   "content_end_line": 4849,
+   "chars": 7191,
+   "headings": [
+    "三、 检材采集和处理",
+    "四、 检测方法",
+    "（一） 顶空气相色谱法",
+    "（二） 顶空气相色谱-质谱联用法"
+   ],
+   "first_text": "丙烷异丁烷丁烷平均值\\nmg/kgSD\\nmg/kg平均值\\nmg/kgSD\\nmg/kg平均值"
+  },
+  {
+   "page": 160,
+   "marker_line": 4851,
+   "content_start_line": 4852,
+   "content_end_line": 4884,
+   "chars": 890,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "顶空气相色谱-质谱联用法参考条件："
+  },
+  {
+   "page": 161,
+   "marker_line": 4886,
+   "content_start_line": 4887,
+   "content_end_line": 4907,
+   "chars": 945,
+   "headings": [
+    "第八章 合成药毒物",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "掌握安眠镇静药、麻醉相关用药、抗生素与甾体激素中代表性药物的理化性质、检材处理和化学检验方法。"
+  },
+  {
+   "page": 162,
+   "marker_line": 4909,
+   "content_start_line": 4910,
+   "content_end_line": 4947,
+   "chars": 3696,
+   "headings": [
+    "第一节 安眠镇静药",
+    "一、 巴比妥类药物",
+    "（一） 一般介绍",
+    "（二） 中毒症状和体内过程"
+   ],
+   "first_text": "巴比妥类（barbiturates）药物大都属于国家管制的精神药品，长期使用会产生依赖性。格鲁米"
+  },
+  {
+   "page": 163,
+   "marker_line": 4949,
+   "content_start_line": 4950,
+   "content_end_line": 4988,
+   "chars": 1575,
+   "headings": [
+    "（三） 检材采取和处理",
+    "（四） 检测方法",
+    "2. 显色反应"
+   ],
+   "first_text": "（secobarbital）。药效和毒性差异较大，一般治疗量的10倍以上可致中毒。常用药物的致死"
+  },
+  {
+   "page": 164,
+   "marker_line": 4990,
+   "content_start_line": 4991,
+   "content_end_line": 5017,
+   "chars": 1451,
+   "headings": [],
+   "first_text": "检出限 100～200μg。可区分含硫与不含硫巴比妥。取少许检样，加 1～2 滴 1% 硫酸铜 "
+  },
+  {
+   "page": 165,
+   "marker_line": 5019,
+   "content_start_line": 5020,
+   "content_end_line": 5042,
+   "chars": 1840,
+   "headings": [
+    "4. 色谱法"
+   ],
+   "first_text": "可根据这些光谱特性区别不同类型的巴比妥类及格鲁米特药物。"
+  },
+  {
+   "page": 166,
+   "marker_line": 5044,
+   "content_start_line": 5045,
+   "content_end_line": 5063,
+   "chars": 985,
+   "headings": [
+    "知识拓展",
+    "二、 吩噻嗪类药物",
+    "（一） 一般介绍"
+   ],
+   "first_text": "巴比妥类药物分为长时效、短时效和超短时效。巴比妥类药物口服或肌内注射均易吸收，并迅速分布于全身组"
+  },
+  {
+   "page": 167,
+   "marker_line": 5065,
+   "content_start_line": 5066,
+   "content_end_line": 5098,
+   "chars": 3613,
+   "headings": [
+    "（二） 检材采取和处理",
+    "（三） 检测方法",
+    "2. 光谱法"
+   ],
+   "first_text": "乙醇和氯仿，不溶于乙醚。此类药物极易氧化，暴露在空气中或光照下可变色并颜色渐深，结构上主要体现在"
+  },
+  {
+   "page": 168,
+   "marker_line": 5100,
+   "content_start_line": 5101,
+   "content_end_line": 5127,
+   "chars": 1430,
+   "headings": [
+    "3. 色谱法"
+   ],
+   "first_text": "峰，其中240nm的吸收最大；异丙嗪亚砜产物在0.1mol/L $ H_{2}SO_{4} $ "
+  },
+  {
+   "page": 169,
+   "marker_line": 5129,
+   "content_start_line": 5130,
+   "content_end_line": 5157,
+   "chars": 1299,
+   "headings": [
+    "三、 苯肼二氮杂草类药物",
+    "（一） 一般介绍"
+   ],
+   "first_text": "（3）气相色谱-质谱联用法：吩噻嗪类药物分子离子峰很弱，往往是脱去侧链后所形成的碎片离子具有很强"
+  },
+  {
+   "page": 170,
+   "marker_line": 5159,
+   "content_start_line": 5160,
+   "content_end_line": 5187,
+   "chars": 2952,
+   "headings": [
+    "（二） 中毒症状和体内过程",
+    "（三） 检材采取和处理"
+   ],
+   "first_text": "本类药物的纯品多为白色或黄色结晶性粉末，无臭，无味或具苦味；具有碱性，能与酸成盐；游离碱多难溶于"
+  },
+  {
+   "page": 171,
+   "marker_line": 5189,
+   "content_start_line": 5190,
+   "content_end_line": 5210,
+   "chars": 1251,
+   "headings": [
+    "（四） 检测方法",
+    "1. 显色反应与沉淀反应"
+   ],
+   "first_text": "易溶于有机溶剂，成盐后易溶于水，可在弱碱性等条件下用有机溶剂提取，萃取溶剂可选用乙醚或氯仿。例如"
+  },
+  {
+   "page": 172,
+   "marker_line": 5212,
+   "content_start_line": 5213,
+   "content_end_line": 5239,
+   "chars": 4132,
+   "headings": [
+    "2. 色谱法",
+    "3. 色谱 - 质谱联用分析法"
+   ],
+   "first_text": "氟西洋的水溶液和氯硝西泮的稀盐酸溶液遇碘化铋钾试液也生成红色沉淀，而后者放置后沉淀颜色变深，可以"
+  },
+  {
+   "page": 173,
+   "marker_line": 5241,
+   "content_start_line": 5242,
+   "content_end_line": 5265,
+   "chars": 972,
+   "headings": [
+    "四、 其他常见安眠镇静药物",
+    "（一） 佐匹克隆"
+   ],
+   "first_text": "（2）气相色谱-质谱联用法：生物样品的提取方法见其他章节，GC-MS分析法以地西泮为代表的三环类"
+  },
+  {
+   "page": 174,
+   "marker_line": 5267,
+   "content_start_line": 5268,
+   "content_end_line": 5298,
+   "chars": 1554,
+   "headings": [
+    "4. 检测方法"
+   ],
+   "first_text": "克隆自杀等相关事件日益增多。佐匹克隆纯品为白色至淡黄色结晶性粉末。无臭、味苦，易溶于二甲亚砜或氯"
+  },
+  {
+   "page": 175,
+   "marker_line": 5300,
+   "content_start_line": 5301,
+   "content_end_line": 5333,
+   "chars": 1437,
+   "headings": [
+    "（二） 唑吡坦"
+   ],
+   "first_text": "LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.5"
+  },
+  {
+   "page": 176,
+   "marker_line": 5335,
+   "content_start_line": 5336,
+   "content_end_line": 5362,
+   "chars": 1494,
+   "headings": [
+    "3. 检测方法"
+   ],
+   "first_text": "（1）高效液相色谱法：高效液相色谱法检材处理及操作举例：吸取 1ml 血液于 10ml 玻璃试管"
+  },
+  {
+   "page": 177,
+   "marker_line": 5364,
+   "content_start_line": 5365,
+   "content_end_line": 5399,
+   "chars": 1234,
+   "headings": [
+    "第二节 临床麻醉药",
+    "一、 丙泊酚",
+    "（一） 一般介绍",
+    "（二） 中毒症状和体内过程"
+   ],
+   "first_text": "膜过滤，收集滤液于氮吹仪下吹干，残留物用少量缓冲溶液复溶 200μl 进样分析。唑吡坦的分子离子"
+  },
+  {
+   "page": 178,
+   "marker_line": 5401,
+   "content_start_line": 5402,
+   "content_end_line": 5459,
+   "chars": 1539,
+   "headings": [],
+   "first_text": ""
+  },
+  {
+   "page": 179,
+   "marker_line": 5461,
+   "content_start_line": 5462,
+   "content_end_line": 5484,
+   "chars": 1465,
+   "headings": [
+    "知识链接",
+    "二、 利多卡因",
+    "（一） 一般介绍",
+    "（二） 中毒症状与体内过程"
+   ],
+   "first_text": "2. 液相色谱法 生物样品中丙泊酚的提取分析操作条件举例：通常采用 C₁₈ 等反相色谱柱，流动相"
+  },
+  {
+   "page": 180,
+   "marker_line": 5486,
+   "content_start_line": 5487,
+   "content_end_line": 5511,
+   "chars": 1136,
+   "headings": [
+    "（三） 检材采取和处理",
+    "（四） 检测方法",
+    "1. 化学方法"
+   ],
+   "first_text": "中毒后产生视神经炎、头昏、眩晕、恶心、呕吐、倦怠、语言不清、感觉异常及肌肉颤抖、惊厥、神志不清及"
+  },
+  {
+   "page": 181,
+   "marker_line": 5513,
+   "content_start_line": 5514,
+   "content_end_line": 5546,
+   "chars": 1296,
+   "headings": [
+    "三、 尼可刹米",
+    "（一） 一般介绍",
+    "（二） 中毒症状与体内过程",
+    "（三） 检材采取和处理"
+   ],
+   "first_text": "尼可刹米（nikethamide），即可拉明，为中枢呼吸兴奋的临床急救常见药物之一。尼可刹米在法"
+  },
+  {
+   "page": 182,
+   "marker_line": 5548,
+   "content_start_line": 5549,
+   "content_end_line": 5581,
+   "chars": 1142,
+   "headings": [
+    "四、 氯化琥珀胆碱",
+    "（一） 一般介绍",
+    "（二） 中毒症状及体内过程"
+   ],
+   "first_text": "上：尼可刹米；中：N-乙基烟酰胺；下：烟酰胺"
+  },
+  {
+   "page": 183,
+   "marker_line": 5583,
+   "content_start_line": 5584,
+   "content_end_line": 5616,
+   "chars": 1640,
+   "headings": [
+    "（三） 检材采取和处理",
+    "（四） 检测方法",
+    "1 \\. 化学显色方法",
+    "第三节 抗生素与甾体激素"
+   ],
+   "first_text": "显，具有窒息征象；心腔内血液呈暗红色流动性，肺胸膜、心外膜有点状出血，各器官显著淤血。"
+  },
+  {
+   "page": 184,
+   "marker_line": 5618,
+   "content_start_line": 5619,
+   "content_end_line": 5653,
+   "chars": 1419,
+   "headings": [
+    "（二） 检测方法",
+    "二、 甾体激素",
+    "（一） 一般介绍"
+   ],
+   "first_text": "由于具有游离的羧基，都具有酸性，所以注射液都是碱金属盐，遇酸可析出白色沉淀。头孢菌素族母核具有一"
+  },
+  {
+   "page": 185,
+   "marker_line": 5655,
+   "content_start_line": 5656,
+   "content_end_line": 5690,
+   "chars": 1456,
+   "headings": [
+    "（二） 中毒症状和检材采取",
+    "（三） 检测方法",
+    "1. 化学方法"
+   ],
+   "first_text": "本类药物的母核共有21个碳原子；有共轭的酮基，具有紫外吸收的特征；有卤素取代和多个部位的羟基取代"
+  },
+  {
+   "page": 186,
+   "marker_line": 5692,
+   "content_start_line": 5693,
+   "content_end_line": 5733,
+   "chars": 959,
+   "headings": [
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "1. 地塞米松；2. 氢化可的松"
+  },
+  {
+   "page": 187,
+   "marker_line": 5735,
+   "content_start_line": 5736,
+   "content_end_line": 5776,
+   "chars": 558,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "三唑仑（triazolam）"
+  },
+  {
+   "page": 188,
+   "marker_line": 5778,
+   "content_start_line": 5779,
+   "content_end_line": 5797,
+   "chars": 997,
+   "headings": [
+    "第九章 植物毒物",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "掌握植物毒物中毒和检验的特点；不同原理和特点的检验方法对于常见植物毒物及不同性质检材的适用性和结"
+  },
+  {
+   "page": 189,
+   "marker_line": 5799,
+   "content_start_line": 5800,
+   "content_end_line": 5824,
+   "chars": 1515,
+   "headings": [
+    "第一节 乌 头",
+    "一、 一般介绍",
+    "（一） 来源",
+    "（二） 成分结构和理化性质"
+   ],
+   "first_text": "乌头系毛茛科（Ranunculaceae）乌头属（Aconitum）植物，主要活性成分为二萜类生"
+  },
+  {
+   "page": 190,
+   "marker_line": 5826,
+   "content_start_line": 5827,
+   "content_end_line": 5855,
+   "chars": 13952,
+   "headings": [
+    "二、 中毒症状和体内过程",
+    "（一） 毒性及中毒症状"
+   ],
+   "first_text": "成双键，推测主要为热解所致，与溶剂关系不大。新乌头碱和次乌头碱等其他双酯型二萜生物碱以及三酯型和"
+  },
+  {
+   "page": 191,
+   "marker_line": 5857,
+   "content_start_line": 5858,
+   "content_end_line": 5880,
+   "chars": 1101,
+   "headings": [
+    "知识拓展",
+    "（二） 体内过程"
+   ],
+   "first_text": "1/2000～1/4000。双酯型生物碱的小鼠 LD $ _{50} $ 一般在 0.055～5"
+  },
+  {
+   "page": 192,
+   "marker_line": 5882,
+   "content_start_line": 5883,
+   "content_end_line": 5911,
+   "chars": 1517,
+   "headings": [
+    "三、 检材采取和处理",
+    "（一） 检材采取",
+    "（二） 检材处理",
+    "四、 检测方法"
+   ],
+   "first_text": "乌头生物碱主要通过尿排泄。有研究报道，兔尿中代谢产物16-O-去甲基乌头碱的浓度与乌头碱原药相当"
+  },
+  {
+   "page": 193,
+   "marker_line": 5913,
+   "content_start_line": 5914,
+   "content_end_line": 5936,
+   "chars": 1647,
+   "headings": [
+    "（二） 薄层色谱法",
+    "（三） 高效液相色谱法"
+   ],
+   "first_text": "的痕迹，被称作乌头（如川乌）或草乌（如北乌头）的中药多属于此类型；另一类乌头中药为长圆锥形或长圆"
+  },
+  {
+   "page": 194,
+   "marker_line": 5938,
+   "content_start_line": 5939,
+   "content_end_line": 5957,
+   "chars": 4162,
+   "headings": [
+    "（四） 液相色谱/串联质谱法"
+   ],
+   "first_text": "型乌头生物碱同时进行检测。"
+  },
+  {
+   "page": 195,
+   "marker_line": 5959,
+   "content_start_line": 5960,
+   "content_end_line": 5981,
+   "chars": 2599,
+   "headings": [],
+   "first_text": "化合物$ [M+H]^{+} $特征碎片离子16-O- 去甲基新乌头碱618$ 558(-CH_"
+  },
+  {
+   "page": 196,
+   "marker_line": 5983,
+   "content_start_line": 5984,
+   "content_end_line": 6025,
+   "chars": 1644,
+   "headings": [
+    "第二节 颠 茄 类",
+    "一、 一般介绍",
+    "（一） 来源及成分",
+    "（二） 成分结构和理化性质"
+   ],
+   "first_text": "颠茄（Atropa belladonna L.）系茄科颠茄属植物，原产于欧洲，其根和叶中含多种生"
+  },
+  {
+   "page": 197,
+   "marker_line": 6027,
+   "content_start_line": 6028,
+   "content_end_line": 6048,
+   "chars": 992,
+   "headings": [
+    "（二） 体内过程",
+    "三、 检材采取和处理"
+   ],
+   "first_text": "性较大，一次摄入5～8枚即可中毒。中毒多因误食有毒植物、饮用药酒过量、农药中毒抢救用药过量等意外"
+  },
+  {
+   "page": 198,
+   "marker_line": 6050,
+   "content_start_line": 6051,
+   "content_end_line": 6079,
+   "chars": 2717,
+   "headings": [
+    "四、 检测方法",
+    "（一） 形态学鉴定"
+   ],
+   "first_text": "物、饮料、迷幻剂以及剩余药物、输液、注射器、输液器等。成分简单且含量高的西药制剂、输液、注射器、"
+  },
+  {
+   "page": 199,
+   "marker_line": 6081,
+   "content_start_line": 6082,
+   "content_end_line": 6118,
+   "chars": 1238,
+   "headings": [
+    "（二） 动物试验（猫眼扩瞳试验）",
+    "（三） 紫外吸收光谱法",
+    "（四） 碘-碘化钾结晶反应",
+    "（五） 气相色谱法和气-质联用法"
+   ],
+   "first_text": "左：干洋金花 中：白曼陀罗花剖面 右：毛曼陀罗花剖面"
+  },
+  {
+   "page": 200,
+   "marker_line": 6120,
+   "content_start_line": 6121,
+   "content_end_line": 6139,
+   "chars": 1595,
+   "headings": [
+    "（六） 高效液相色谱法",
+    "（七） 液相色谱－串联质谱法"
+   ],
+   "first_text": "于提取物残渣中，加入 20μl N,O- 双-（三甲基硅）-三氟乙酰胺（BSTFA）-三甲基-氯"
+  },
+  {
+   "page": 201,
+   "marker_line": 6141,
+   "content_start_line": 6142,
+   "content_end_line": 6172,
+   "chars": 1588,
+   "headings": [
+    "（八） 毛细管电泳法",
+    "第三节 马钱子",
+    "一、 一般介绍",
+    "（一） 来源及成分"
+   ],
+   "first_text": "m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山莨菪碱及其代谢产物的质谱裂解"
+  },
+  {
+   "page": 202,
+   "marker_line": 6174,
+   "content_start_line": 6175,
+   "content_end_line": 6199,
+   "chars": 1525,
+   "headings": [
+    "二、 中毒症状和体内过程",
+    "（二） 体内过程",
+    "三、 检材采取和处理",
+    "四、 检测方法"
+   ],
+   "first_text": "马钱子生品属于剧毒中草药管制品种，口服7g可导致死亡，内服需要经过炮制。士的宁既是马钱子的主要药"
+  },
+  {
+   "page": 203,
+   "marker_line": 6201,
+   "content_start_line": 6202,
+   "content_end_line": 6236,
+   "chars": 1336,
+   "headings": [
+    "（二） 动物试验（青蛙毒性试验）",
+    "（三） 微量化学反应"
+   ],
+   "first_text": "缘较中部稍薄而上翘；表面密被灰黄色或浅棕色的绢状茸毛，较疏松粗糙，如图9-12下。刮取种子被毛置"
+  },
+  {
+   "page": 204,
+   "marker_line": 6238,
+   "content_start_line": 6239,
+   "content_end_line": 6263,
+   "chars": 2001,
+   "headings": [
+    "（四） 薄层色谱法",
+    "（五） 气相色谱法和气/质联用法",
+    "（六） 高效液相色谱法",
+    "（七） 液相色谱-串联质谱法"
+   ],
+   "first_text": "2. 重铬酸钾 - 硫酸反应 于瓷蒸发皿中，用 1～2 滴硫酸溶解提取物残渣，加入一小粒重铬酸钾"
+  },
+  {
+   "page": 205,
+   "marker_line": 6265,
+   "content_start_line": 6266,
+   "content_end_line": 6309,
+   "chars": 1371,
+   "headings": [
+    "（八） 毛细管电泳法",
+    "第四节 钩吻",
+    "一、 一般介绍",
+    "（一） 来源及成分"
+   ],
+   "first_text": "糖醛酸结合物（m/z 511）在二级质谱中，可脱去葡萄糖醛酸（-176u）中性碎片，生成士的宁的"
+  },
+  {
+   "page": 206,
+   "marker_line": 6311,
+   "content_start_line": 6312,
+   "content_end_line": 6352,
+   "chars": 1425,
+   "headings": [
+    "（二） 体内过程",
+    "三、 检材采取和处理",
+    "四、 检测方法",
+    "（一） 形态学鉴定"
+   ],
+   "first_text": "入量大时，1小时内可死亡。由于不同结构钩吻生物碱的毒理作用不尽相同，中毒症状比较复杂。钩吻为极强"
+  },
+  {
+   "page": 207,
+   "marker_line": 6354,
+   "content_start_line": 6355,
+   "content_end_line": 6379,
+   "chars": 1776,
+   "headings": [
+    "（四） 气相色谱法和气-质联用法",
+    "（五） 高效液相色谱法",
+    "第五节 秋 水 仙",
+    "一、 一般介绍"
+   ],
+   "first_text": "钩吻的成分复杂，薄层板上的斑点数目和位置可因品种差异而不同，最好能以当地植物品种同时对照。同一样"
+  },
+  {
+   "page": 208,
+   "marker_line": 6381,
+   "content_start_line": 6382,
+   "content_end_line": 6412,
+   "chars": 1350,
+   "headings": [
+    "二、 中毒症状和体内过程",
+    "（一） 毒性及中毒症状",
+    "案例9-1",
+    "（二） 体内过程"
+   ],
+   "first_text": "水仙碱（demecolcine）。降解型化合物是天然型化合物在微生物和酶作用下发生生物降解产生的"
+  },
+  {
+   "page": 209,
+   "marker_line": 6414,
+   "content_start_line": 6415,
+   "content_end_line": 6437,
+   "chars": 1672,
+   "headings": [
+    "三、 检材采取和处理",
+    "四、 检测方法",
+    "（一） 形态学鉴定"
+   ],
+   "first_text": "石达到血药浓度高峰，平均血浆峰浓度为（4.0～7.6ng/ml），24小时后平均血浆浓度下降至0"
+  },
+  {
+   "page": 210,
+   "marker_line": 6439,
+   "content_start_line": 6440,
+   "content_end_line": 6472,
+   "chars": 1544,
+   "headings": [
+    "（二） 化学反应",
+    "（三） 高效液相色谱法",
+    "（四） 液相色谱/质谱联用法",
+    "第六节 鱼 藤"
+   ],
+   "first_text": "成分简单、含量高的检材，如现场残留药片，可用甲醇溶解过滤后，取提取液直接用紫外光谱或化学反应预试"
+  },
+  {
+   "page": 211,
+   "marker_line": 6474,
+   "content_start_line": 6475,
+   "content_end_line": 6507,
+   "chars": 1393,
+   "headings": [
+    "二、 中毒症状和体内过程",
+    "（一） 毒性及中毒症状",
+    "（二） 体内过程",
+    "三、 检材采取及处理"
+   ],
+   "first_text": "鱼藤酮纯品为无色至褐色晶体或结晶性粉末，熔点 $ 165\\sim166^{\\circ} $C，不"
+  },
+  {
+   "page": 212,
+   "marker_line": 6509,
+   "content_start_line": 6510,
+   "content_end_line": 6548,
+   "chars": 1734,
+   "headings": [
+    "四、 检测方法",
+    "（一） 形态学鉴定",
+    "（二） 化学反应",
+    "（三） 高效液相色谱法"
+   ],
+   "first_text": "分散，用三倍体积的乙腈提取，再加适量无机盐如氯化钠，使水层与乙腈层分离，弃去水层。乙腈层用少量（"
+  },
+  {
+   "page": 213,
+   "marker_line": 6550,
+   "content_start_line": 6551,
+   "content_end_line": 6583,
+   "chars": 4446,
+   "headings": [
+    "案例9-2",
+    "本章小结"
+   ],
+   "first_text": "去一份子水的 m/z 393 离子，二级质谱中的强峰也是由 m/z 393 裂解得到 m/z 3"
+  },
+  {
+   "page": 214,
+   "marker_line": 6585,
+   "content_start_line": 6586,
+   "content_end_line": 6620,
+   "chars": 461,
+   "headings": [
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "定方法、动物试验、免疫学和各种色谱学方法进行预试和检测，尽可能用色-质联用法进行确证。生物检材宜"
+  },
+  {
+   "page": 215,
+   "marker_line": 6622,
+   "content_start_line": 6623,
+   "content_end_line": 6645,
+   "chars": 748,
+   "headings": [
+    "第十章 动物毒物",
+    "学习目标",
+    "章前案例",
+    "第一节 斑 蝥 素"
+   ],
+   "first_text": "掌握斑蝥素、河豚毒素、蟾蜍毒素、蛇毒和蜂毒的理化性质、中毒特点、检材采取、检材处理和检测原则。"
+  },
+  {
+   "page": 216,
+   "marker_line": 6647,
+   "content_start_line": 6648,
+   "content_end_line": 6693,
+   "chars": 1715,
+   "headings": [
+    "一、 一般介绍",
+    "（一） 毒物来源",
+    "（二） 理化性质",
+    "二、 中毒症状和体内过程"
+   ],
+   "first_text": "斑蝥素（cantharidin）主要来源于斑蝥、绿芫青等昆虫。斑蝥又名斑猫、斑毛、斑蚝、鸡公虫、"
+  },
+  {
+   "page": 217,
+   "marker_line": 6695,
+   "content_start_line": 6696,
+   "content_end_line": 6726,
+   "chars": 1477,
+   "headings": [
+    "三、 检材采集和处理",
+    "四、 检测方法",
+    "（一） 化学法",
+    "（二） 薄层色谱法"
+   ],
+   "first_text": "斑蝥素是很强的发泡剂，对皮肤、黏膜及胃肠道均有较强的刺激作用。皮肤接触后局部有烧灼感，继而形成红"
+  },
+  {
+   "page": 218,
+   "marker_line": 6728,
+   "content_start_line": 6729,
+   "content_end_line": 6755,
+   "chars": 1488,
+   "headings": [
+    "（三） 气相色谱法和气相色谱-质谱联用法",
+    "（四） 高效液相色谱法",
+    "第二节 河豚毒素",
+    "一、 一般介绍"
+   ],
+   "first_text": "斑蝥素分子较小，能升华且对热稳定，因此气相色谱法和气相色谱 - 质谱联用法是鉴定斑蝥素常用且有效"
+  },
+  {
+   "page": 219,
+   "marker_line": 6757,
+   "content_start_line": 6758,
+   "content_end_line": 6790,
+   "chars": 1627,
+   "headings": [
+    "（二） 理化性质",
+    "二、 中毒症状和体内过程",
+    "三、 检材采集和处理",
+    "四、 检测方法"
+   ],
+   "first_text": "河豚中毒多因不了解河豚毒性、贪其美味，误食其内脏、卵、不新鲜的鱼肉引起，利用河豚自杀或他杀的案件"
+  },
+  {
+   "page": 220,
+   "marker_line": 6792,
+   "content_start_line": 6793,
+   "content_end_line": 6815,
+   "chars": 1567,
+   "headings": [
+    "第三节 蟾蜍毒素",
+    "一、 一般介绍",
+    "（一） 毒物来源"
+   ],
+   "first_text": "质谱改善检测结果的信噪比，降低检测限，提高检出率。"
+  },
+  {
+   "page": 221,
+   "marker_line": 6817,
+   "content_start_line": 6818,
+   "content_end_line": 6842,
+   "chars": 1260,
+   "headings": [
+    "（二） 毒性成分与理化性质"
+   ],
+   "first_text": "背部有黄棕色略具棕红色斑纹，胸腹部具有不规则而较显著的灰色斑纹，瘰疣粒上有黑点或刺；雄性指基部内"
+  },
+  {
+   "page": 222,
+   "marker_line": 6844,
+   "content_start_line": 6845,
+   "content_end_line": 6875,
+   "chars": 1387,
+   "headings": [
+    "二、 中毒症状和体内过程",
+    "三、 检材采取和处理",
+    "四、 检测方法",
+    "（一） 化学显色法"
+   ],
+   "first_text": "蟾蜍毒素和蟾蜍配基，作用类似洋地黄，可兴奋迷走神经，直接影响心肌，引起心律失常。腹腔注射对小鼠 "
+  },
+  {
+   "page": 223,
+   "marker_line": 6877,
+   "content_start_line": 6878,
+   "content_end_line": 6909,
+   "chars": 1533,
+   "headings": [
+    "（三） 高效液相色谱法",
+    "（四） 高效液相色谱－串联质谱联用法",
+    "第四节 其他动物毒物",
+    "一、 蛇毒"
+   ],
+   "first_text": "板上，以环己烷 - 氯仿 - 丙酮（4:3:3）展开，双波长反射法锯齿形扫描， $ \\lambd"
+  },
+  {
+   "page": 224,
+   "marker_line": 6911,
+   "content_start_line": 6912,
+   "content_end_line": 6950,
+   "chars": 1587,
+   "headings": [
+    "（二） 中毒症状和体内过程",
+    "（三） 检材采取和处理"
+   ],
+   "first_text": "和连接两者的毒腺导管三部分组成。当毒蛇噬咬人或动物时，毒腺受到挤压，其分泌的毒液迅速通过毒牙导管"
+  },
+  {
+   "page": 225,
+   "marker_line": 6952,
+   "content_start_line": 6953,
+   "content_end_line": 6985,
+   "chars": 1861,
+   "headings": [
+    "（四） 检测方法",
+    "二、 蜂毒",
+    "（一） 一般介绍"
+   ],
+   "first_text": "2 次，合并提取液，用适量乙醚萃取 2～3 次除去脂溶性杂质，水相在室温下以氮气流适当浓缩，滤过"
+  },
+  {
+   "page": 226,
+   "marker_line": 6987,
+   "content_start_line": 6988,
+   "content_end_line": 7028,
+   "chars": 1422,
+   "headings": [
+    "（二） 中毒症状和体内过程",
+    "（三） 检材采取和处理",
+    "（四） 检测方法",
+    "本章小结"
+   ],
+   "first_text": "蜜蜂蜂毒中的酶主要有透明质酸酶（hyaluronidase）、酸性磷酸单脂酶（acid phos"
+  },
+  {
+   "page": 227,
+   "marker_line": 7030,
+   "content_start_line": 7031,
+   "content_end_line": 7041,
+   "chars": 122,
+   "headings": [
+    "思考题"
+   ],
+   "first_text": "1. 天然动物毒物有哪些特点？检测时需注意哪些问题？"
+  },
+  {
+   "page": 228,
+   "marker_line": 7043,
+   "content_start_line": 7044,
+   "content_end_line": 7066,
+   "chars": 1017,
+   "headings": [
+    "第十一章 毒品",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "掌握毒品、策划药等基本概念，毒品检测的取材要求及常用的分析方法。"
+  },
+  {
+   "page": 229,
+   "marker_line": 7068,
+   "content_start_line": 7069,
+   "content_end_line": 7093,
+   "chars": 1573,
+   "headings": [
+    "第一节 麻醉药品",
+    "一、 阿片生物碱",
+    "（一） 一般介绍"
+   ],
+   "first_text": "本章将按照国际公约及我国药品管理规定的分类，对部分有代表性的麻醉药品和精神药品的特性及分析方法分"
+  },
+  {
+   "page": 230,
+   "marker_line": 7095,
+   "content_start_line": 7096,
+   "content_end_line": 7120,
+   "chars": 1483,
+   "headings": [
+    "（二） 中毒症状和体内过程",
+    "（三） 检材采取和处理"
+   ],
+   "first_text": "溶于乙醚、氯仿。可待因在乙醇和酸性水溶液中的紫外吸收特征与吗啡的相似。"
+  },
+  {
+   "page": 231,
+   "marker_line": 7122,
+   "content_start_line": 7123,
+   "content_end_line": 7143,
+   "chars": 1735,
+   "headings": [
+    "（四） 检测方法"
+   ],
+   "first_text": "肝、肾是体内阿片生物碱定量分析常用的检材。服用海洛因较长时间以后，血中很难再检出吗啡，而组织（如"
+  },
+  {
+   "page": 232,
+   "marker_line": 7145,
+   "content_start_line": 7146,
+   "content_end_line": 7170,
+   "chars": 3844,
+   "headings": [
+    "4. 仪器分析法"
+   ],
+   "first_text": "法不能分辨结构相似的同类药物，例如商品化的吗啡免疫板在哌替啶浓度为500ng/ml可呈阳性反应，"
+  },
+  {
+   "page": 233,
+   "marker_line": 7172,
+   "content_start_line": 7173,
+   "content_end_line": 7209,
+   "chars": 2819,
+   "headings": [
+    "二、 哌替啶",
+    "（一） 一般介绍",
+    "（二） 中毒症状和体内过程",
+    "（三） 检材采取和处理"
+   ],
+   "first_text": "1. 来源 哌替啶（pethidine）又名度冷丁（dolantin），化学名为1-甲基-4-苯"
+  },
+  {
+   "page": 234,
+   "marker_line": 7211,
+   "content_start_line": 7212,
+   "content_end_line": 7250,
+   "chars": 1672,
+   "headings": [
+    "三、 美沙酮",
+    "（一） 一般介绍",
+    "（二） 中毒症状和体内过程",
+    "（三） 检材采取和处理"
+   ],
+   "first_text": "1. 来源 美沙酮（methadone）是阿片受体激动剂，属麻醉镇痛药，二次世界大战时由德国化学"
+  },
+  {
+   "page": 235,
+   "marker_line": 7252,
+   "content_start_line": 7253,
+   "content_end_line": 7281,
+   "chars": 1800,
+   "headings": [
+    "四、 可卡因",
+    "（一） 一般介绍",
+    "（二） 中毒症状和体内过程",
+    "（三） 检材采取和处理"
+   ],
+   "first_text": "析条件：（5%-苯基）-甲基聚硅氧烷毛细管柱（30m×0.25mm，0.25μm），柱温初温10"
+  },
+  {
+   "page": 236,
+   "marker_line": 7283,
+   "content_start_line": 7284,
+   "content_end_line": 7308,
+   "chars": 1806,
+   "headings": [
+    "（四） 检测方法",
+    "4. 仪器分析法"
+   ],
+   "first_text": "稀盐酸或稀硫酸浸泡或振荡，使可卡因与酸成盐而溶解；分离出酸水溶液，调至碱性后，再用氯仿等有机溶剂"
+  },
+  {
+   "page": 237,
+   "marker_line": 7310,
+   "content_start_line": 7311,
+   "content_end_line": 7327,
+   "chars": 6109,
+   "headings": [
+    "五、 大麻",
+    "（一） 一般介绍"
+   ],
+   "first_text": "从 95% 递减至 80%，4～14 分钟从 80% 递减至 60%，14～16 分钟从 60%"
+  },
+  {
+   "page": 238,
+   "marker_line": 7329,
+   "content_start_line": 7330,
+   "content_end_line": 7357,
+   "chars": 1601,
+   "headings": [
+    "（二） 中毒症状和体内过程",
+    "（三） 检材采取和处理"
+   ],
+   "first_text": "溶剂提取浓缩物，呈深绿色。由于产地的气候、土壤、品种、种植方法和生态环境的不同，大麻有效成分的含"
+  },
+  {
+   "page": 239,
+   "marker_line": 7359,
+   "content_start_line": 7360,
+   "content_end_line": 7386,
+   "chars": 1838,
+   "headings": [
+    "（四） 检测方法",
+    "1. 化学反应",
+    "4. 仪器分析法"
+   ],
+   "first_text": "类化合物及其代谢物均为脂溶性化合物，在水溶液中较易吸附在玻璃表面。因此，在存放和提取过程中，所用"
+  },
+  {
+   "page": 240,
+   "marker_line": 7388,
+   "content_start_line": 7389,
+   "content_end_line": 7405,
+   "chars": 5189,
+   "headings": [
+    "案例11-1",
+    "美沙酮戒毒治疗死亡案例"
+   ],
+   "first_text": "喷雾离子源，其中 CBD、CBN、THC 以正离子模式扫描，THC-COOH 以负离子模式扫描，"
+  },
+  {
+   "page": 241,
+   "marker_line": 7407,
+   "content_start_line": 7408,
+   "content_end_line": 7430,
+   "chars": 1448,
+   "headings": [
+    "第二节 精神药品",
+    "一、 苯丙胺类",
+    "（一） 一般介绍"
+   ],
+   "first_text": "比照“卫疾控发[2006]256号关于印发《滥用阿片类物质成瘾者社区药物维持治疗工作方案》的通知"
+  },
+  {
+   "page": 242,
+   "marker_line": 7432,
+   "content_start_line": 7433,
+   "content_end_line": 7461,
+   "chars": 1576,
+   "headings": [
+    "（二） 中毒症状和体内过程",
+    "（三） 检材采取和处理",
+    "（四） 检测方法",
+    "1. 化学反应"
+   ],
+   "first_text": "苯丙胺类药物为拟交感类中枢兴奋剂，服后产生欣快、自信、有活力的感觉，并使脉搏加快、血压升高、呼吸"
+  },
+  {
+   "page": 243,
+   "marker_line": 7463,
+   "content_start_line": 7464,
+   "content_end_line": 7509,
+   "chars": 2996,
+   "headings": [
+    "4. 仪器分析法",
+    "二、 氯胺酮",
+    "（一） 一般介绍"
+   ],
+   "first_text": "2. 薄层色谱法 以硅胶G为吸附剂，用碱性展开剂，如甲醇-浓氨水（100:1.5）或环己烷-甲苯"
+  },
+  {
+   "page": 244,
+   "marker_line": 7511,
+   "content_start_line": 7512,
+   "content_end_line": 7540,
+   "chars": 1585,
+   "headings": [
+    "（二） 中毒症状和体内过程",
+    "（三） 检材采取和处理",
+    "（四） 检测方法",
+    "三、 曲马多"
+   ],
+   "first_text": "外消旋氯胺酮中的 S-(+)-和 R(-)对映体有着不同的治疗和毒性作用。S-(+)-氯胺酮的镇"
+  },
+  {
+   "page": 245,
+   "marker_line": 7542,
+   "content_start_line": 7543,
+   "content_end_line": 7573,
+   "chars": 1595,
+   "headings": [
+    "（二） 中毒症状和体内过程",
+    "（三） 检材采取和处理",
+    "（四） 检测方法",
+    "2. 仪器分析法"
+   ],
+   "first_text": "2. 分子结构及理化性质 曲马多的化学名为 2-[(二甲氨基)甲基]-1-(3-甲氧基苯基)环己"
+  },
+  {
+   "page": 246,
+   "marker_line": 7575,
+   "content_start_line": 7576,
+   "content_end_line": 7588,
+   "chars": 4728,
+   "headings": [],
+   "first_text": "（1）高效液相色谱法：高效液相色谱法常用于临床上曲马多血药浓度监测。参考分析条件： $ C_{1"
+  },
+  {
+   "page": 247,
+   "marker_line": 7590,
+   "content_start_line": 7591,
+   "content_end_line": 7615,
+   "chars": 1426,
+   "headings": [
+    "四、 卡西酮类",
+    "（一） 一般介绍",
+    "（二） 中毒症状和体内过程"
+   ],
+   "first_text": "1. 来源 卡西酮（cathinone）是存在于一种称为恰特草 Catha edulis For"
+  },
+  {
+   "page": 248,
+   "marker_line": 7617,
+   "content_start_line": 7618,
+   "content_end_line": 7638,
+   "chars": 1894,
+   "headings": [
+    "（三） 检材采取和处理",
+    "（四） 检测方法"
+   ],
+   "first_text": "的释放并抑制其再摄取。由于卡西酮类策划药分子结构中氨基碳链 $ \\beta $位连有酮基，导致极"
+  },
+  {
+   "page": 249,
+   "marker_line": 7640,
+   "content_start_line": 7641,
+   "content_end_line": 7669,
+   "chars": 2527,
+   "headings": [
+    "案例11-2",
+    "氯胺酮慢性中毒死亡案例",
+    "知识拓展",
+    "手性药毒物"
+   ],
+   "first_text": "递增至90%，完成22分钟运行后B液递减至初始5%；柱温：30±1℃。②质谱参数：电喷雾离子源，"
+  },
+  {
+   "page": 250,
+   "marker_line": 7671,
+   "content_start_line": 7672,
+   "content_end_line": 7710,
+   "chars": 894,
+   "headings": [
+    "知识链接",
+    "药物依赖与脑奖赏环路",
+    "药物依赖性",
+    "脑奖赏系统"
+   ],
+   "first_text": "是指机体对某种药物表现出一种强迫性的要连续或定期使用的行为和其他反应，目的是要去感受该药的精神效"
+  },
+  {
+   "page": 251,
+   "marker_line": 7712,
+   "content_start_line": 7713,
+   "content_end_line": 7733,
+   "chars": 1057,
+   "headings": [
+    "第十二章 杀虫剂",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "掌握检材中不同化学结构有机杀虫剂的提取分离和分析的原理与方法。"
+  },
+  {
+   "page": 252,
+   "marker_line": 7735,
+   "content_start_line": 7736,
+   "content_end_line": 7766,
+   "chars": 1346,
+   "headings": [
+    "知识链接",
+    "第一节 有机磷杀虫剂",
+    "一、 一般介绍",
+    "（一） 基本结构"
+   ],
+   "first_text": "1932 年 Lange 与 Kruger 首先在柏林大学化学研究所发现了磷酸酯的生物活性，有机"
+  },
+  {
+   "page": 253,
+   "marker_line": 7768,
+   "content_start_line": 7769,
+   "content_end_line": 7772,
+   "chars": 10950,
+   "headings": [],
+   "first_text": "名称与分子量别名化学结构式蒸气压/Pa (°C)大鼠经口 $ LD_{50} $ mg/kg敌敌"
+  },
+  {
+   "page": 254,
+   "marker_line": 7774,
+   "content_start_line": 7775,
+   "content_end_line": 7782,
+   "chars": 4426,
+   "headings": [],
+   "first_text": "名称与分子量别名化学结构式蒸气压/Pa (°C)大鼠经口 $ LD_{50} $ mg/kg倍硫"
+  },
+  {
+   "page": 255,
+   "marker_line": 7784,
+   "content_start_line": 7785,
+   "content_end_line": 7803,
+   "chars": 1680,
+   "headings": [
+    "二、 中毒症状和体内过程",
+    "三、 检材采取和处理"
+   ],
+   "first_text": "4. 极性与溶解性 有机磷杀虫剂具有一定极性，部分有机磷杀虫剂的极性由弱至强的顺序大致为：辛硫磷"
+  },
+  {
+   "page": 256,
+   "marker_line": 7805,
+   "content_start_line": 7806,
+   "content_end_line": 7832,
+   "chars": 1587,
+   "headings": [
+    "（一） 提取"
+   ],
+   "first_text": "肥皂水等洗胃，导致胃内容物失去检验意义。杀虫剂品种多，特别是混配杀虫剂的出现，使杀虫剂中毒已不限"
+  },
+  {
+   "page": 257,
+   "marker_line": 7834,
+   "content_start_line": 7835,
+   "content_end_line": 7869,
+   "chars": 1631,
+   "headings": [
+    "（二） 净化",
+    "（三） 浓缩"
+   ],
+   "first_text": "或乙腈，加入量一般为检材体积的2倍。混匀后置高速旋转捣碎器中捣碎，而后过滤、离心或压榨，取其溶液"
+  },
+  {
+   "page": 258,
+   "marker_line": 7871,
+   "content_start_line": 7872,
+   "content_end_line": 7904,
+   "chars": 1149,
+   "headings": [
+    "四、 检测方法",
+    "（一） 胆碱酯酶活性的测定方法",
+    "（二） 化学显色法"
+   ],
+   "first_text": "气压较高或不耐热的杀虫剂大部分甚至全部损失。因此，常须在 K-D（Kuderna-Danish）"
+  },
+  {
+   "page": 259,
+   "marker_line": 7906,
+   "content_start_line": 7907,
+   "content_end_line": 7934,
+   "chars": 9603,
+   "headings": [
+    "（三） 色谱法"
+   ],
+   "first_text": "3. 氢氧化钠 - 亚硝酸铁氰化钠反应 有机磷杀虫剂中凡含有 $ \\mathrm{RO} \\si"
+  },
+  {
+   "page": 260,
+   "marker_line": 7936,
+   "content_start_line": 7937,
+   "content_end_line": 7963,
+   "chars": 1697,
+   "headings": [
+    "（四） 色-质联用法"
+   ],
+   "first_text": "为宜，如 OV-101、OV-17、QF-1、DC-200 等固定液的填充柱或混合填充柱。由于金"
+  },
+  {
+   "page": 261,
+   "marker_line": 7965,
+   "content_start_line": 7966,
+   "content_end_line": 7982,
+   "chars": 10262,
+   "headings": [],
+   "first_text": "杀虫剂名称分子量分子离子峰 (m/z)基峰 (m/z)主要碎片离子 (m/z)敌敌畏220.92"
+  },
+  {
+   "page": 262,
+   "marker_line": 7984,
+   "content_start_line": 7985,
+   "content_end_line": 8008,
+   "chars": 3393,
+   "headings": [
+    "（五） 代谢物分析"
+   ],
+   "first_text": "有机磷监测离子碎裂电压/V碰撞能/V离子对(1)离子对(2)甲拌磷261&gt;75.1261&"
+  },
+  {
+   "page": 263,
+   "marker_line": 8010,
+   "content_start_line": 8011,
+   "content_end_line": 8033,
+   "chars": 1610,
+   "headings": [],
+   "first_text": "气相色谱-质谱分析，可用 OV-1701 为固定相的填充柱或毛细管柱，用甲烷作反应气，以 CI "
+  },
+  {
+   "page": 264,
+   "marker_line": 8035,
+   "content_start_line": 8036,
+   "content_end_line": 8069,
+   "chars": 4867,
+   "headings": [
+    "第二节 氨基甲酸酯类杀虫剂",
+    "一、 一般介绍",
+    "（一） 基本结构"
+   ],
+   "first_text": "名称代谢产物名称代谢产物内吸磷DEP, DETP马拉硫磷DMP, DMTP, DMDTP二嗪农D"
+  },
+  {
+   "page": 265,
+   "marker_line": 8071,
+   "content_start_line": 8072,
+   "content_end_line": 8091,
+   "chars": 3942,
+   "headings": [
+    "（二） 理化性质",
+    "二、 中毒症状和体内过程"
+   ],
+   "first_text": "续表"
+  },
+  {
+   "page": 266,
+   "marker_line": 8093,
+   "content_start_line": 8094,
+   "content_end_line": 8122,
+   "chars": 970,
+   "headings": [
+    "三、 检材采取和处理",
+    "（一） 直接提取法"
+   ],
+   "first_text": "喃酚，在动植物体内的代谢产物如图12-7所示。其中酚类化合物在体内形成结合物或缀合物。呋喃酚较稳"
+  },
+  {
+   "page": 267,
+   "marker_line": 8124,
+   "content_start_line": 8125,
+   "content_end_line": 8157,
+   "chars": 4905,
+   "headings": [
+    "（二） 液-液萃取法",
+    "（三） 固相萃取法",
+    "（四） 酸水解法",
+    "四、 检测方法"
+   ],
+   "first_text": "酯、二氯甲烷或二氯甲烷与乙酸乙酯的混合溶剂提取，低温浓缩，再经中性氧化铝柱或硅镁型吸附柱净化，水"
+  },
+  {
+   "page": 268,
+   "marker_line": 8159,
+   "content_start_line": 8160,
+   "content_end_line": 8188,
+   "chars": 3844,
+   "headings": [
+    "（二） 色-质联用法"
+   ],
+   "first_text": "也能显色。碱水解后生成 $ \\alpha $-萘酚的化合物与硝酸铈铵反应生成紫色化合物。沸灭威、"
+  },
+  {
+   "page": 269,
+   "marker_line": 8190,
+   "content_start_line": 8191,
+   "content_end_line": 8211,
+   "chars": 6375,
+   "headings": [
+    "（三） 呋喃丹及其降解代谢产物的分析"
+   ],
+   "first_text": "2. 高效液相色谱 - 质谱联用分析 可选用 C₁₈ 柱 (100mm × 2.1mm, 1.7"
+  },
+  {
+   "page": 270,
+   "marker_line": 8213,
+   "content_start_line": 8214,
+   "content_end_line": 8244,
+   "chars": 1454,
+   "headings": [
+    "第三节 拟除虫菊酯类杀虫剂",
+    "一、 一般介绍"
+   ],
+   "first_text": "生物检材中呋喃丹的提取，可用直接提取法。提取溶剂选用乙酸乙酯－二氯甲烷（1:1）或苯，呋喃丹回收"
+  },
+  {
+   "page": 271,
+   "marker_line": 8246,
+   "content_start_line": 8247,
+   "content_end_line": 8261,
+   "chars": 3641,
+   "headings": [
+    "二、 中毒症状及体内过程"
+   ],
+   "first_text": "也较大。拟除虫菊酯类杀虫剂大多含有苯醚和环丙烷结构及卤素。分子中含有不对称碳原子，故具有各种光学"
+  },
+  {
+   "page": 272,
+   "marker_line": 8263,
+   "content_start_line": 8264,
+   "content_end_line": 8298,
+   "chars": 1477,
+   "headings": [
+    "三、 检材采取和处理",
+    "（一） 直接提取法",
+    "（二） 液-液萃取法",
+    "（三） 固相萃取法"
+   ],
+   "first_text": "拟除虫菊酯类杀虫剂可经胃肠道、呼吸道吸收，也可由皮肤吸收，但渗透性较小。吸收后分布于全身各脏器组"
+  },
+  {
+   "page": 273,
+   "marker_line": 8300,
+   "content_start_line": 8301,
+   "content_end_line": 8326,
+   "chars": 8056,
+   "headings": [],
+   "first_text": "构中大多含有卤素、氰基等电负性强的原子或基团，用63Ni-ECD检测器的检测灵敏度高，最小检出量"
+  },
+  {
+   "page": 274,
+   "marker_line": 8328,
+   "content_start_line": 8329,
+   "content_end_line": 8365,
+   "chars": 1408,
+   "headings": [
+    "（三） 高效液相色谱法",
+    "（四） 液相色谱-质谱联用法",
+    "知识拓展",
+    "第四节 其他杀虫剂"
+   ],
+   "first_text": "拟除虫菊酯类杀虫剂分子中含有苯醚结构，选用紫外检测器。用正相色谱或反相色谱分析均可。反相分析常用"
+  },
+  {
+   "page": 275,
+   "marker_line": 8367,
+   "content_start_line": 8368,
+   "content_end_line": 8406,
+   "chars": 1366,
+   "headings": [
+    "（二） 中毒症状与体内过程",
+    "（三） 检材采取和处理",
+    "（四） 检测方法",
+    "1. 化学分析法"
+   ],
+   "first_text": "一般在25%的水剂中异构体约占1/3，有效体含量只有15%～20%，在用杀虫双市售商品做对照品分"
+  },
+  {
+   "page": 276,
+   "marker_line": 8408,
+   "content_start_line": 8409,
+   "content_end_line": 8445,
+   "chars": 1589,
+   "headings": [
+    "二、 杀虫脒",
+    "（一） 理化性质与毒性",
+    "（二） 检材采取和处理"
+   ],
+   "first_text": "为橘红色。灵敏度 15～20μg。"
+  },
+  {
+   "page": 277,
+   "marker_line": 8447,
+   "content_start_line": 8448,
+   "content_end_line": 8484,
+   "chars": 2043,
+   "headings": [
+    "（三） 检测方法",
+    "三、 阿维菌素",
+    "（一） 理化性质"
+   ],
+   "first_text": "生物检材、胃内容物及含水较多的检材中杀虫脉的提取方法：将杀虫脉碱化后析出的氯苯脒用适当的有机溶剂"
+  },
+  {
+   "page": 278,
+   "marker_line": 8486,
+   "content_start_line": 8487,
+   "content_end_line": 8521,
+   "chars": 2178,
+   "headings": [
+    "（二） 毒性",
+    "（三） 检材采取和处理",
+    "（四） 检测方法",
+    "第五节 混配杀虫剂"
+   ],
+   "first_text": "阿维菌素大鼠急性经口 LD $ _{50} $ 为 10mg/kg，小鼠急性经口 LD $ _{"
+  },
+  {
+   "page": 279,
+   "marker_line": 8523,
+   "content_start_line": 8524,
+   "content_end_line": 8554,
+   "chars": 3517,
+   "headings": [
+    "（二） 拟除虫菊酯类与其他混配",
+    "二、 检材采取和处理",
+    "三、 检测方法",
+    "（一） 气相色谱法和气相色谱-质谱联用法"
+   ],
+   "first_text": "名称主要成分40% 氧敌乳油20% 氧乐果、20% 敌敌畏40% 甲效磷乳油15% 甲基对硫磷、"
+  },
+  {
+   "page": 280,
+   "marker_line": 8556,
+   "content_start_line": 8557,
+   "content_end_line": 8591,
+   "chars": 779,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "(ESI+)模式电离，多反应监测(MRM)模式检测。此条件可用于多种有机磷杀虫剂和氨基甲酸酯类杀"
+  },
+  {
+   "page": 281,
+   "marker_line": 8593,
+   "content_start_line": 8594,
+   "content_end_line": 8614,
+   "chars": 1029,
+   "headings": [
+    "第十三章 除草剂",
+    "学习目标",
+    "章前案例",
+    "第一节 百 草 枯"
+   ],
+   "first_text": "掌握检材中不同化学结构除草剂的提取分离和分析的原理与方法。"
+  },
+  {
+   "page": 282,
+   "marker_line": 8616,
+   "content_start_line": 8617,
+   "content_end_line": 8645,
+   "chars": 1560,
+   "headings": [
+    "一、 一般介绍",
+    "二、 毒性与体内过程",
+    "三、 检材采取和处理",
+    "（一） 液-液萃取法"
+   ],
+   "first_text": "百草枯为联吡啶类除草剂，化学名称为1,1'-二甲基-4,4'-联吡啶阳离子或其盐（氯化物、溴化物"
+  },
+  {
+   "page": 283,
+   "marker_line": 8647,
+   "content_start_line": 8648,
+   "content_end_line": 8682,
+   "chars": 1254,
+   "headings": [
+    "（二） 固相萃取法",
+    "（三） 其他方法",
+    "四、 检测方法",
+    "（一） 碱性连二亚硫酸钠反应"
+   ],
+   "first_text": "固相萃取法是生物样品中微量或痕量百草枯预处理的优选方法。百草枯极性强，结构中含有离子对，与一般的"
+  },
+  {
+   "page": 284,
+   "marker_line": 8684,
+   "content_start_line": 8685,
+   "content_end_line": 8707,
+   "chars": 1055,
+   "headings": [
+    "第二节 五氯酚钠",
+    "一、 一般介绍"
+   ],
+   "first_text": "谱柱(2.1mm×150mm, 5μm)；流动相：乙腈-20mmol/L 甲酸铵(甲酸调 pH "
+  },
+  {
+   "page": 285,
+   "marker_line": 8709,
+   "content_start_line": 8710,
+   "content_end_line": 8746,
+   "chars": 1766,
+   "headings": [
+    "二、 毒性与体内过程",
+    "三、 检材处理",
+    "四、 检测方法",
+    "（一） 化学分析法"
+   ],
+   "first_text": "五氯酚钠属中等毒性农药，纯品对大鼠急性经口 LD₅₀ 为 126～166mg/kg。五氯酚对鱼类"
+  },
+  {
+   "page": 286,
+   "marker_line": 8748,
+   "content_start_line": 8749,
+   "content_end_line": 8781,
+   "chars": 1536,
+   "headings": [
+    "（五） 高效液相色谱法",
+    "（六） 超高效液相色谱-质谱法",
+    "第三节 草 甘 膦",
+    "一、 一般介绍"
+   ],
+   "first_text": "ECD，温度 $ 300^{\\circ}C $。五氯酚的保留时间为7.2分钟。"
+  },
+  {
+   "page": 287,
+   "marker_line": 8783,
+   "content_start_line": 8784,
+   "content_end_line": 8818,
+   "chars": 1496,
+   "headings": [
+    "三、 检材处理",
+    "四、 检测方法",
+    "（一） 化学分析法",
+    "（二） 络合滴定法"
+   ],
+   "first_text": "草甘膦易溶于水，不易溶于一般有机溶剂，可利用水溶液进行提取。针对不同样品，可采取下列方法：土壤中"
+  },
+  {
+   "page": 288,
+   "marker_line": 8820,
+   "content_start_line": 8821,
+   "content_end_line": 8845,
+   "chars": 1417,
+   "headings": [
+    "（六） 高效液相色谱法",
+    "（七） 离子交换柱色谱法",
+    "五、 降解产物"
+   ],
+   "first_text": "气相色谱柱一般选择中等极性到非极性色谱柱，有DB-17、OV-1、DB-1、HP-5及DB-5M"
+  },
+  {
+   "page": 289,
+   "marker_line": 8847,
+   "content_start_line": 8848,
+   "content_end_line": 8878,
+   "chars": 1542,
+   "headings": [
+    "第四节 2,4-D 丁酯",
+    "一、 一般介绍",
+    "二、 毒性与体内过程",
+    "三、 检材处理"
+   ],
+   "first_text": "质类似于其母体，其极性与水溶性不利于对其进行提取，并且限制了很多常规气相色谱法标准衍生方法的采用"
+  },
+  {
+   "page": 290,
+   "marker_line": 8880,
+   "content_start_line": 8881,
+   "content_end_line": 8915,
+   "chars": 1418,
+   "headings": [
+    "（二） 固相萃取法",
+    "四、 检测方法",
+    "（一） 薄层扫描法",
+    "（二） 气相色谱法"
+   ],
+   "first_text": "准确量取 50ml 水样，用浓 NaOH 调至 pH 为 11，摇匀，放置 1 小时，再用浓盐酸"
+  },
+  {
+   "page": 291,
+   "marker_line": 8917,
+   "content_start_line": 8918,
+   "content_end_line": 8952,
+   "chars": 749,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "2,4-二氯苯酚（2,4-Dichlorophenol，2,4-DCP），接着是环的清除和降解生"
+  },
+  {
+   "page": 292,
+   "marker_line": 8954,
+   "content_start_line": 8955,
+   "content_end_line": 8979,
+   "chars": 1067,
+   "headings": [
+    "第十四章 杀鼠剂",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "掌握磷化锌、毒鼠强、氟乙酰胺、抗凝血杀鼠剂溴敌隆等常见杀鼠剂的理化性质、中毒特点、检材采取、检材"
+  },
+  {
+   "page": 293,
+   "marker_line": 8981,
+   "content_start_line": 8982,
+   "content_end_line": 9014,
+   "chars": 1638,
+   "headings": [
+    "第一节 无机磷化物杀鼠剂",
+    "一、 一般介绍",
+    "（一） 常见磷化物的理化性质",
+    "知识拓展"
+   ],
+   "first_text": "（4）天然植物性杀鼠剂：如红海葱、马钱子、曼陀罗、乌头等。"
+  },
+  {
+   "page": 294,
+   "marker_line": 9016,
+   "content_start_line": 9017,
+   "content_end_line": 9047,
+   "chars": 1623,
+   "headings": [
+    "（二） 毒性",
+    "二、 中毒症状和体内过程",
+    "三、 检材采取和处理",
+    "（一） 检材采取"
+   ],
+   "first_text": "氧层物质的受控名单。1997年该议定书的第九次缔约国大会决定到2015年发展中国家应完全停止使用"
+  },
+  {
+   "page": 295,
+   "marker_line": 9049,
+   "content_start_line": 9050,
+   "content_end_line": 9082,
+   "chars": 1888,
+   "headings": [
+    "四、 检测方法",
+    "（一） 磷化氢检测"
+   ],
+   "first_text": "将消解液定容至25ml容量瓶中待测。"
+  },
+  {
+   "page": 296,
+   "marker_line": 9084,
+   "content_start_line": 9085,
+   "content_end_line": 9118,
+   "chars": 1517,
+   "headings": [
+    "（二） 锌的检测",
+    "第二节 毒鼠强"
+   ],
+   "first_text": "谢产物还原为磷化氢的量。"
+  },
+  {
+   "page": 297,
+   "marker_line": 9120,
+   "content_start_line": 9121,
+   "content_end_line": 9141,
+   "chars": 1506,
+   "headings": [
+    "一、 一般介绍",
+    "（一） 理化性质",
+    "（二） 毒性",
+    "知识链接"
+   ],
+   "first_text": "毒鼠强纯品为白色粉末，无味，熔点 $ 250 \\sim 254^{\\circ} $C，在 $ 2"
+  },
+  {
+   "page": 298,
+   "marker_line": 9143,
+   "content_start_line": 9144,
+   "content_end_line": 9172,
+   "chars": 1550,
+   "headings": [
+    "三、 检材采取和处理",
+    "四、 检测方法",
+    "（一） 动物急性毒性试验"
+   ],
+   "first_text": "毒的典型症状。有半数中毒者在抽搐控制后出现精神症状。由于毒鼠强在机体内难以代谢和排泄，经治疗病情"
+  },
+  {
+   "page": 299,
+   "marker_line": 9174,
+   "content_start_line": 9175,
+   "content_end_line": 9203,
+   "chars": 1707,
+   "headings": [
+    "（二） 化学检测法",
+    "（三） 薄层色谱法",
+    "（四） 气相色谱法",
+    "（五） 气相色谱-质谱联用法"
+   ],
+   "first_text": "分钟不等，间歇期可缓解。毒鼠强量大者抽搐间隔时间较短，发作越来越频繁，2～3次抽搐后就可死亡，量"
+  },
+  {
+   "page": 300,
+   "marker_line": 9205,
+   "content_start_line": 9206,
+   "content_end_line": 9242,
+   "chars": 1496,
+   "headings": [
+    "知识拓展",
+    "第三节 氟乙酰胺与氟乙酸钠"
+   ],
+   "first_text": "在对实际送检的案件检材和市售鼠药的 GC-MS 分析中，除检测毒鼠强外，还检出了毒鼠强类似物六亚"
+  },
+  {
+   "page": 301,
+   "marker_line": 9244,
+   "content_start_line": 9245,
+   "content_end_line": 9281,
+   "chars": 1704,
+   "headings": [
+    "一、 一般介绍",
+    "（一） 理化性质",
+    "（二） 毒性",
+    "二、 中毒症状和体内过程"
+   ],
+   "first_text": "氟乙酰胺，又称敌蚜胺、氟索儿，代号1081，纯品为无臭、无味的白色针状结晶或白色粉末，分子式为 "
+  },
+  {
+   "page": 302,
+   "marker_line": 9283,
+   "content_start_line": 9284,
+   "content_end_line": 9310,
+   "chars": 1366,
+   "headings": [
+    "（二） 固相萃取法",
+    "四、 检测方法",
+    "（一） 化学显色反应"
+   ],
+   "first_text": "混合物浸出。体外检材可直接用甲醇、丙酮、乙腈、乙酸乙酯等极性有机溶剂浸泡提取。血、内脏组织等体内"
+  },
+  {
+   "page": 303,
+   "marker_line": 9312,
+   "content_start_line": 9313,
+   "content_end_line": 9341,
+   "chars": 1642,
+   "headings": [
+    "（二） 气相色谱法"
+   ],
+   "first_text": "因硫靛反应产物本身为洋红色，不需显色剂，所以操作比较方便。如果采用高效薄层板进行 HPTLC 分"
+  },
+  {
+   "page": 304,
+   "marker_line": 9343,
+   "content_start_line": 9344,
+   "content_end_line": 9364,
+   "chars": 1992,
+   "headings": [
+    "（三） 气相色谱/质谱联用法",
+    "（四） 高效液相色谱法",
+    "（五） 离子色谱法"
+   ],
+   "first_text": "2. GC/NPD 法 氟乙酸可与芳香胺反应，生成的衍生物可用 GC/NPD 进行检测。较多被采"
+  },
+  {
+   "page": 305,
+   "marker_line": 9366,
+   "content_start_line": 9367,
+   "content_end_line": 9397,
+   "chars": 1529,
+   "headings": [
+    "（六） 氟离子选择电极法",
+    "第四节 抗凝血杀鼠剂",
+    "一、 香豆素类杀鼠剂",
+    "（一） 一般介绍"
+   ],
+   "first_text": "出浸泡液，加入 0.1mol/L 氢氧化钠溶液调至 pH 10，后续操作同液体检材。用离子交换色"
+  },
+  {
+   "page": 306,
+   "marker_line": 9399,
+   "content_start_line": 9400,
+   "content_end_line": 9414,
+   "chars": 3462,
+   "headings": [],
+   "first_text": "名称别名化学名分子式与分子量熔点 (°C)稳定性大鼠口服 $ LD_{50} $/(mg/kg)"
+  },
+  {
+   "page": 307,
+   "marker_line": 9416,
+   "content_start_line": 9417,
+   "content_end_line": 9445,
+   "chars": 1565,
+   "headings": [
+    "（二） 中毒症状和体内过程",
+    "（三） 检材采取和处理",
+    "（四） 检测方法"
+   ],
+   "first_text": "省毒饵和人力的优点，灭鼠效果好，尤其是大面积应用效果十分显著，而且对人、畜相对比较安全，已广泛应"
+  },
+  {
+   "page": 308,
+   "marker_line": 9447,
+   "content_start_line": 9448,
+   "content_end_line": 9466,
+   "chars": 1629,
+   "headings": [],
+   "first_text": "用：①苯 - 丙酮（9:1）；②二氧六环 - 氯仿（2:3）；③甲醇 - 乙酸 - 二氯乙烷（8"
+  },
+  {
+   "page": 309,
+   "marker_line": 9468,
+   "content_start_line": 9469,
+   "content_end_line": 9501,
+   "chars": 1680,
+   "headings": [
+    "知识拓展",
+    "二、 茚二酮类杀鼠剂",
+    "（一） 一般介绍"
+   ],
+   "first_text": "因单级质谱软电离信息量有限，噪音高，为更准确地检测中毒者体内的香豆素类杀鼠剂，还可采用 HPLC"
+  },
+  {
+   "page": 310,
+   "marker_line": 9503,
+   "content_start_line": 9504,
+   "content_end_line": 9526,
+   "chars": 3537,
+   "headings": [
+    "（二） 中毒症状和体内过程"
+   ],
+   "first_text": "常见的茚二酮类杀鼠剂主要包括敌鼠（diphacinone）、氯鼠酮（chlorophacinon"
+  },
+  {
+   "page": 311,
+   "marker_line": 9528,
+   "content_start_line": 9529,
+   "content_end_line": 9559,
+   "chars": 1652,
+   "headings": [
+    "（三） 检材采取和处理",
+    "（四） 检测方法"
+   ],
+   "first_text": "4～6天。在体内代谢慢且积蓄时间较长。中毒症状表现为阵发性或持续性腹痛、头痛、头晕、咳嗽、痰中带"
+  },
+  {
+   "page": 312,
+   "marker_line": 9561,
+   "content_start_line": 9562,
+   "content_end_line": 9602,
+   "chars": 1114,
+   "headings": [
+    "本章小结",
+    "关键术语",
+    "思考题"
+   ],
+   "first_text": "三氯化硒氯仿溶液进行显色，前者阳性斑点呈暗红色，后者阳性斑点呈粉红色。甲酸能使此类杀鼠剂显红色，"
+  },
+  {
+   "page": 313,
+   "marker_line": 9604,
+   "content_start_line": 9605,
+   "content_end_line": 9629,
+   "chars": 1095,
+   "headings": [
+    "第十五章 金属毒物",
+    "学习目标",
+    "章前案例"
+   ],
+   "first_text": "掌握常见金属毒物的基本特点、如何正确处理检材、主要鉴定方法和判断要点，正确评价和运用金属毒物鉴定"
+  },
+  {
+   "page": 314,
+   "marker_line": 9631,
+   "content_start_line": 9632,
+   "content_end_line": 9654,
+   "chars": 3802,
+   "headings": [
+    "第一节 检材处理"
+   ],
+   "first_text": "金属毒物中毒剂量(g)中毒浓度\\n(血, $ \\mu g/ml $)致死量(g)致死浓度\\n(血"
+  },
+  {
+   "page": 315,
+   "marker_line": 9656,
+   "content_start_line": 9657,
+   "content_end_line": 9689,
+   "chars": 1384,
+   "headings": [
+    "一、 干灰化法",
+    "二、 湿消化法",
+    "（一） 硝酸-硫酸法",
+    "（二） 硝酸-高氯酸或硝酸-过氧化氢法"
+   ],
+   "first_text": "分，所以又称为无机化处理，适用于测定样品中的无机成分，如金属元素总量。全部分解法主要有干灰化法和"
+  },
+  {
+   "page": 316,
+   "marker_line": 9691,
+   "content_start_line": 9692,
+   "content_end_line": 9730,
+   "chars": 1949,
+   "headings": [
+    "一、 基本原理",
+    "二、 结果鉴别与确认",
+    "（一） 升华试验",
+    "（二） 确认试验"
+   ],
+   "first_text": "材，如现场可疑粉末、剩余的饮食物、胃内容物和呕吐物等，可用 Reinsch 试验直接快速检测其中"
+  },
+  {
+   "page": 317,
+   "marker_line": 9732,
+   "content_start_line": 9733,
+   "content_end_line": 9757,
+   "chars": 2379,
+   "headings": [
+    "第三节 金属毒物的仪器分析技术",
+    "一、 原子吸收光谱法"
+   ],
+   "first_text": "2. 汞的确认 在毛细管中近升华物处放置一小粒碘，放置1小时以后，在低倍显微镜下观察。若有汞，则"
+  },
+  {
+   "page": 318,
+   "marker_line": 9759,
+   "content_start_line": 9760,
+   "content_end_line": 9790,
+   "chars": 5665,
+   "headings": [
+    "二、 原子发射光谱法",
+    "（一） 电感耦合等离子体原子发射光谱法",
+    "（二） 微波等离子体发射光谱法",
+    "（三） 原子荧光光谱法"
+   ],
+   "first_text": "项目分析线 (nm)灯电流 (mA)石英管电压 (V)狭缝 (nm)载气流量 (ml/min)硼"
+  },
+  {
+   "page": 319,
+   "marker_line": 9792,
+   "content_start_line": 9793,
+   "content_end_line": 9817,
+   "chars": 5963,
+   "headings": [
+    "三、 电感耦合等离子体质谱法",
+    "第四节 砷及其化合物"
+   ],
+   "first_text": "项目负高压\\n(V)载气流速\\n(ml/min)屏蔽气流速\\n(ml/min)原子化器高度\\n("
+  },
+  {
+   "page": 320,
+   "marker_line": 9819,
+   "content_start_line": 9820,
+   "content_end_line": 9838,
+   "chars": 2821,
+   "headings": [
+    "一、 中毒症状和体内过程"
+   ],
+   "first_text": "甲基砷（DMA），在海产品中主要以砷甜菜碱（AsB）和砷胆碱（AsC）形式存在，还有砷糖（ars"
+  },
+  {
+   "page": 321,
+   "marker_line": 9840,
+   "content_start_line": 9841,
+   "content_end_line": 9863,
+   "chars": 882,
+   "headings": [
+    "知识拓展",
+    "二、 检材采取和处理"
+   ],
+   "first_text": "慢性砷摄入与皮肤癌密切相关，在长期食用含有无机砷的药物、水及工作场所暴露砷的人群中，常常发现皮肤"
+  },
+  {
+   "page": 322,
+   "marker_line": 9865,
+   "content_start_line": 9866,
+   "content_end_line": 9892,
+   "chars": 1221,
+   "headings": [
+    "三、 检测方法",
+    "（一） 与硝酸银的反应",
+    "（二） 转化为砷化氢进行检测"
+   ],
+   "first_text": "烧杯中。加入浓硝酸和30%过氧化氢，盖上表面皿，放置于控温电热板上，逐渐升温至120℃。消解至消"
+  },
+  {
+   "page": 323,
+   "marker_line": 9894,
+   "content_start_line": 9895,
+   "content_end_line": 9925,
+   "chars": 2714,
+   "headings": [
+    "（三） 神的形态分析",
+    "案例15-1"
+   ],
+   "first_text": "目前高效液相色谱-电感耦合等离子体质谱联用技术（HPLC-ICP-MS）在砷的形态分析方面得到了"
+  },
+  {
+   "page": 324,
+   "marker_line": 9927,
+   "content_start_line": 9928,
+   "content_end_line": 9946,
+   "chars": 3019,
+   "headings": [
+    "第五节 汞及其化合物",
+    "一、 中毒症状和体内过程"
+   ],
+   "first_text": "汞是唯一在常温下呈液体状态的金属，所以又称水银，呈银白色，平均原子量为 200.59，比重 $ "
+  },
+  {
+   "page": 325,
+   "marker_line": 9948,
+   "content_start_line": 9949,
+   "content_end_line": 9977,
+   "chars": 1356,
+   "headings": [
+    "二、 检材采取和处理"
+   ],
+   "first_text": "溃疡，尿蛋白阳性。轻症者大部分症状可逐渐消失，但胸闷、呼吸困难可持续一周或更久，重症者可发生休克"
+  },
+  {
+   "page": 326,
+   "marker_line": 9979,
+   "content_start_line": 9980,
+   "content_end_line": 10016,
+   "chars": 2890,
+   "headings": [
+    "三、 检测方法",
+    "（一） 化学分析方法",
+    "（二） 薄层色谱法",
+    "（三） 分光光度法"
+   ],
+   "first_text": "（通常为氯化亚锡）将样品中的汞还原为单质汞（单质汞即为原子汞，这样已实现了汞的原子化），并用载气"
+  },
+  {
+   "page": 327,
+   "marker_line": 10018,
+   "content_start_line": 10019,
+   "content_end_line": 10043,
+   "chars": 2072,
+   "headings": [
+    "第六节 铅化合物",
+    "知识链接",
+    "一、 中毒症状和体内过程",
+    "（一） 中毒症状"
+   ],
+   "first_text": "铅为灰蓝色金属，质软，具有延展性，相对原子质量为207.2，不溶于水，可溶于硝酸、醋酸（空气中氧"
+  },
+  {
+   "page": 328,
+   "marker_line": 10045,
+   "content_start_line": 10046,
+   "content_end_line": 10080,
+   "chars": 3042,
+   "headings": [
+    "（二） 体内过程"
+   ],
+   "first_text": "基铅易经皮肤吸收，经肺吸收也很快。急性铅中毒的临床表现为恶心、呕吐、口中金属味、腹绞痛、大便带血"
+  },
+  {
+   "page": 329,
+   "marker_line": 10082,
+   "content_start_line": 10083,
+   "content_end_line": 10121,
+   "chars": 1301,
+   "headings": [
+    "知识链接",
+    "二、 检材采取和处理",
+    "三、 检测方法",
+    "（一） 化学分析法"
+   ],
+   "first_text": "组织中相对含有较多高活性的可移动铅。这是儿童铅中毒时机体反应强烈的一个原因。"
+  },
+  {
+   "page": 330,
+   "marker_line": 10123,
+   "content_start_line": 10124,
+   "content_end_line": 10146,
+   "chars": 2678,
+   "headings": [
+    "一、 中毒症状和体内过程"
+   ],
+   "first_text": "三价铊盐。常见的铊化合物有醋酸铊、硫酸亚铊、硝酸亚铊、氧化铊、碳酸亚铊、溴化亚铊和碘化亚铊等。"
+  },
+  {
+   "page": 331,
+   "marker_line": 10148,
+   "content_start_line": 10149,
+   "content_end_line": 10185,
+   "chars": 2258,
+   "headings": [
+    "知识链接",
+    "二、 检材采取和处理",
+    "三、 检测方法",
+    "案例15-2"
+   ],
+   "first_text": "亚历山大·科特维年科是2000年叛逃至英国的前俄罗斯联邦安全局中校，2006年11月1日，科特维"
+  },
+  {
+   "page": 332,
+   "marker_line": 10187,
+   "content_start_line": 10188,
+   "content_end_line": 10218,
+   "chars": 1492,
+   "headings": [
+    "一、 中毒症状和体内过程",
+    "二、 检材采取和处理",
+    "三、 检测方法",
+    "（一） 化学分析法"
+   ],
+   "first_text": "Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的化合物中，氧化"
+  },
+  {
+   "page": 333,
+   "marker_line": 10220,
+   "content_start_line": 10221,
+   "content_end_line": 10265,
+   "chars": 1310,
+   "headings": [
+    "2. 铬酸盐的化学反应法",
+    "（二） 分光光度法",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "（1）铬酸盐沉淀试验：在中性或近中性的溶液中，铬酸根离子能与 $ Pb^{2+} $、 $ Ba"
+  },
+  {
+   "page": 334,
+   "marker_line": 10267,
+   "content_start_line": 10268,
+   "content_end_line": 10274,
+   "chars": 82,
+   "headings": [],
+   "first_text": "2. 进行金属毒物检测时，生物样本前处理方法主要有哪些？其主要原则是什么？"
+  },
+  {
+   "page": 335,
+   "marker_line": 10276,
+   "content_start_line": 10277,
+   "content_end_line": 10309,
+   "chars": 807,
+   "headings": [
+    "第十六章 水溶性无机毒物",
+    "学习目标",
+    "章前案例",
+    "第一节 提取分离方法"
+   ],
+   "first_text": "掌握亚硝酸盐的定性检验和定量方法。"
+  },
+  {
+   "page": 336,
+   "marker_line": 10311,
+   "content_start_line": 10312,
+   "content_end_line": 10342,
+   "chars": 1284,
+   "headings": [
+    "二、 透析法",
+    "（一） 透析法原理",
+    "（二） 透析法操作",
+    "（三） 透析法特点"
+   ],
+   "first_text": "透析法（dialysis）是利用半透膜的性质，将易溶于水的小分子物质与大分子物质如蛋白质、多糖等"
+  },
+  {
+   "page": 337,
+   "marker_line": 10344,
+   "content_start_line": 10345,
+   "content_end_line": 10383,
+   "chars": 1185,
+   "headings": [
+    "一、 一般介绍",
+    "二、 中毒症状和体内过程",
+    "（一） 中毒症状",
+    "（二） 体内过程"
+   ],
+   "first_text": "在还原酶的作用下，会转化为亚硝酸盐。新鲜蔬菜放置几天后叶子会逐渐发黄，在此过程中，亚硝酸盐含量迅"
+  },
+  {
+   "page": 338,
+   "marker_line": 10385,
+   "content_start_line": 10386,
+   "content_end_line": 10424,
+   "chars": 1211,
+   "headings": [
+    "1. 盐酸萘乙二胺法",
+    "（二） 1,8-萘二胺反应"
+   ],
+   "first_text": "反应如下："
+  },
+  {
+   "page": 339,
+   "marker_line": 10426,
+   "content_start_line": 10427,
+   "content_end_line": 10457,
+   "chars": 1551,
+   "headings": [
+    "（三） 丙咪嗪-盐酸反应",
+    "（四） 离子色谱法",
+    "（五） 高效液相色谱法",
+    "（六） 气相色谱-质谱法"
+   ],
+   "first_text": "检液中加入20%丙咪嗪盐酸溶液和浓盐酸，若有蓝色形成示有亚硝酸盐存在。灵敏度为0.1μg。此反应"
+  },
+  {
+   "page": 340,
+   "marker_line": 10459,
+   "content_start_line": 10460,
+   "content_end_line": 10484,
+   "chars": 3104,
+   "headings": [
+    "第三节 强酸",
+    "一、 一般介绍",
+    "二、 毒性特点"
+   ],
+   "first_text": "强酸主要有硫酸（sulfuric acid）、硝酸（nitric acid）、盐酸（hydroc"
+  },
+  {
+   "page": 341,
+   "marker_line": 10486,
+   "content_start_line": 10487,
+   "content_end_line": 10529,
+   "chars": 1424,
+   "headings": [
+    "知识拓展",
+    "三、 检测方法",
+    "（一） 酸性",
+    "（二） 硫酸根离子检验"
+   ],
+   "first_text": "硫酸对人体的危害可分为急性中毒和慢性损害两方面。硫酸对人体的长期影响表现为鼻黏膜萎缩伴有嗅觉减退"
+  },
+  {
+   "page": 342,
+   "marker_line": 10531,
+   "content_start_line": 10532,
+   "content_end_line": 10560,
+   "chars": 2596,
+   "headings": [
+    "（四） 氯离子检验",
+    "案例16-2",
+    "第四节 强 碱",
+    "一、 一般介绍"
+   ],
+   "first_text": "3. 硝酸能与马钱子碱反应生成红色产物。取检液2滴于瓷反应板上，加5%马钱子碱乙醇液1滴，出现红"
+  },
+  {
+   "page": 343,
+   "marker_line": 10562,
+   "content_start_line": 10563,
+   "content_end_line": 10603,
+   "chars": 1264,
+   "headings": [
+    "二、 毒性特点",
+    "知识拓展",
+    "三、 检测方法",
+    "（一） 碱性"
+   ],
+   "first_text": "强碱能溶解蛋白质，使组织液化坏死，受侵害的部位呈糜烂状腐蚀，与强酸的腐蚀现象有区别。强碱与人体接"
+  },
+  {
+   "page": 344,
+   "marker_line": 10605,
+   "content_start_line": 10606,
+   "content_end_line": 10658,
+   "chars": 1009,
+   "headings": [
+    "知识链接",
+    "一句玩笑酿成的后果",
+    "本章小结",
+    "关键术语"
+   ],
+   "first_text": "钾、钠、铵等离子化合物都属于正常成分之列，检验时必须有未受侵害部位的组织作对照。"
+  },
+  {
+   "page": 345,
+   "marker_line": 10660,
+   "content_start_line": 10661,
+   "content_end_line": 10669,
+   "chars": 152,
+   "headings": [],
+   "first_text": "现为口唇、指甲发绀，被店主急送医院抢救。医生怀疑食物中毒，取患者呕吐物和血液送检。请设计实验方案"
+  },
+  {
+   "page": 346,
+   "marker_line": 10671,
+   "content_start_line": 10672,
+   "content_end_line": 10740,
+   "chars": 904,
+   "headings": [
+    "附录一 麻醉药品品种目录（2013年版）"
+   ],
+   "first_text": "1. 醋托啡 Acetorphine"
+  },
+  {
+   "page": 347,
+   "marker_line": 10742,
+   "content_start_line": 10743,
+   "content_end_line": 10790,
+   "chars": 1064,
+   "headings": [],
+   "first_text": "34. 双氢吗啡 Dihydromorphine"
+  },
+  {
+   "page": 348,
+   "marker_line": 10792,
+   "content_start_line": 10793,
+   "content_end_line": 10879,
+   "chars": 1016,
+   "headings": [],
+   "first_text": "77. 去甲左啡诺 Norlevorphanol"
+  },
+  {
+   "page": 349,
+   "marker_line": 10881,
+   "content_start_line": 10882,
+   "content_end_line": 10892,
+   "chars": 132,
+   "headings": [],
+   "first_text": "120. 布桂嗪 $ ^{*} $ Bucinnazine"
+  },
+  {
+   "page": 350,
+   "marker_line": 10894,
+   "content_start_line": 10895,
+   "content_end_line": 10963,
+   "chars": 774,
+   "headings": [
+    "附录二 精神药品品种目录（2013年版）",
+    "第一类"
+   ],
+   "first_text": "1. 布苯丙胺 Brolamfetamine (DOB)"
+  },
+  {
+   "page": 351,
+   "marker_line": 10965,
+   "content_start_line": 10966,
+   "content_end_line": 11052,
+   "chars": 1379,
+   "headings": [
+    "第二类"
+   ],
+   "first_text": "33. 屈大麻酚 Dronabinol"
+  },
+  {
+   "page": 352,
+   "marker_line": 11054,
+   "content_start_line": 11055,
+   "content_end_line": 11104,
+   "chars": 1007,
+   "headings": [],
+   "first_text": "76. 戊巴比妥 * Pentobarbital"
+  },
+  {
+   "page": 353,
+   "marker_line": 11106,
+   "content_start_line": 11107,
+   "content_end_line": 11177,
+   "chars": 962,
+   "headings": [],
+   "first_text": "118. 去甲西泮 Nordazepam"
+  },
+  {
+   "page": 354,
+   "marker_line": 11179,
+   "content_start_line": 11180,
+   "content_end_line": 11198,
+   "chars": 270,
+   "headings": [
+    "附录三 毒性中药品种和西药毒药品种",
+    "一、 毒性中药品种（包括原药材和饮片）",
+    "二、 毒药化学药品种（仅指原料药，不包括制剂）",
+    "三、 毒药化学药品种（制剂）"
+   ],
+   "first_text": "砒石（红砒、白砒） 砒霜 水银 生马钱子 生川乌 生草乌 生白附子 生附子 生半夏 生南星 生巴"
+  },
+  {
+   "page": 355,
+   "marker_line": 11200,
+   "content_start_line": 11201,
+   "content_end_line": 11269,
+   "chars": 1264,
+   "headings": [
+    "参考文献"
+   ],
+   "first_text": "1. 国家药典委员会. 中华人民共和国药典（2015年版）. 北京：中国医药科技出版社，2015"
+  },
+  {
+   "page": 356,
+   "marker_line": 11271,
+   "content_start_line": 11272,
+   "content_end_line": 11308,
+   "chars": 1369,
+   "headings": [],
+   "first_text": "34. 李浩春．气相色谱分析（分析化学手册．第2版．第五分册）．北京：化学工业出版社，1999."
+  },
+  {
+   "page": 357,
+   "marker_line": 11310,
+   "content_start_line": 11311,
+   "content_end_line": 11352,
+   "chars": 748,
+   "headings": [
+    "中英文名对照索引",
+    "A"
+   ],
+   "first_text": "A"
+  },
+  {
+   "page": 358,
+   "marker_line": 11354,
+   "content_start_line": 11355,
+   "content_end_line": 11481,
+   "chars": 1320,
+   "headings": [
+    "C",
+    "D",
+    "E"
+   ],
+   "first_text": "薄层色谱法"
+  },
+  {
+   "page": 359,
+   "marker_line": 11483,
+   "content_start_line": 11484,
+   "content_end_line": 11613,
+   "chars": 1522,
+   "headings": [
+    "F",
+    "H"
+   ],
+   "first_text": "发射光谱"
+  },
+  {
+   "page": 360,
+   "marker_line": 11615,
+   "content_start_line": 11616,
+   "content_end_line": 11706,
+   "chars": 1111,
+   "headings": [],
+   "first_text": "河豚毒素"
+  },
+  {
+   "page": 361,
+   "marker_line": 11708,
+   "content_start_line": 11709,
+   "content_end_line": 11753,
+   "chars": 1224,
+   "headings": [],
+   "first_text": "雷因许 Reinsch 296"
+  },
+  {
+   "page": 362,
+   "marker_line": 11755,
+   "content_start_line": 11756,
+   "content_end_line": 11801,
+   "chars": 1116,
+   "headings": [
+    "Q"
+   ],
+   "first_text": "气体毒物 gas poison 133"
+  },
+  {
+   "page": 363,
+   "marker_line": 11803,
+   "content_start_line": 11804,
+   "content_end_line": 11834,
+   "chars": 768,
+   "headings": [],
+   "first_text": "碎片离子峰 fragment ions peak 88"
+  },
+  {
+   "page": 364,
+   "marker_line": 11836,
+   "content_start_line": 11837,
+   "content_end_line": 11928,
+   "chars": 1540,
+   "headings": [
+    "hemoglobin, Hb",
+    "Y"
+   ],
+   "first_text": "亚甲基二氧苯丙胺"
+  },
+  {
+   "page": 365,
+   "marker_line": 11930,
+   "content_start_line": 11931,
+   "content_end_line": 11952,
+   "chars": 500,
+   "headings": [],
+   "first_text": "质量分析器 mass analyzer 85"
+  }
+ ]
+}

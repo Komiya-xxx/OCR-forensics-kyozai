@@ -1,3 +1,4 @@
+<!-- PDF p1/322 -->
 供法医学类专业用
 
 ## 法医临床学
@@ -9,6 +10,7 @@
 副主编 邓振华 邓世雄 陈 腾 沈忆文
 
 ---
+<!-- PDF p2/322 -->
 
 # 法医临床学
 
@@ -63,6 +65,7 @@
 
 
 ---
+<!-- PDF p3/322 -->
 
 ## 图书在版编目(CIP)数据
 
@@ -113,6 +116,7 @@ E - mail: pmph@pmph.com
 打击盗版举报电话：010-59787491 E-mail：WQ@pmph.com （凡属印装质量问题请与本社市场营销中心联系退换）
 
 ---
+<!-- PDF p4/322 -->
 
 ## 全国高等医学院校法医学专业第五轮
 
@@ -125,6 +129,7 @@ E - mail: pmph@pmph.com
 全套教材16种，其中主教材11种，配套教材5种，于2016年全部出版。所有教材均为国家卫生和计划生育委员会“十三五”规划教材。
 
 ---
+<!-- PDF p5/322 -->
 
 ## 第5轮法医学专业教材目录
 
@@ -132,6 +137,7 @@ E - mail: pmph@pmph.com
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>1. 法医学概论</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>丁梅</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2. 法医病理学</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>丛斌</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>官大威</td><td style='text-align: center; word-wrap: break-word;'>王振原</td><td style='text-align: center; word-wrap: break-word;'>高彩荣</td><td style='text-align: center; word-wrap: break-word;'>刘敏</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3. 法医物证学</td><td style='text-align: center; word-wrap: break-word;'>第4版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>侯一平</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>丛斌</td><td style='text-align: center; word-wrap: break-word;'>王保捷</td><td style='text-align: center; word-wrap: break-word;'>郭大玮</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>4. 法医毒理学</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>刘良</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>张国华</td><td style='text-align: center; word-wrap: break-word;'>李利华</td><td style='text-align: center; word-wrap: break-word;'>负克明</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>5. 法医毒物分析</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>廖林川</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>王玉瑾</td><td style='text-align: center; word-wrap: break-word;'>刘俊亭</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>6. 法医临床学</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>刘技辉</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>邓振华</td><td style='text-align: center; word-wrap: break-word;'>邓世雄</td><td style='text-align: center; word-wrap: break-word;'>陈腾</td><td style='text-align: center; word-wrap: break-word;'>沈忆文</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>7. 法医精神病学</td><td style='text-align: center; word-wrap: break-word;'>第4版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>胡泽卿</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>赵虎</td><td style='text-align: center; word-wrap: break-word;'>谢斌</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>8. 法医人类学</td><td style='text-align: center; word-wrap: break-word;'>第3版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>张继宗</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>蔡继峰</td><td style='text-align: center; word-wrap: break-word;'>赖江华</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>9. 刑事科学技术</td><td style='text-align: center; word-wrap: break-word;'>第4版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>李生斌</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>张幼芳</td><td style='text-align: center; word-wrap: break-word;'>李剑波</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>10. 法医法学</td><td style='text-align: center; word-wrap: break-word;'>第3版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>常林</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>邓虹</td><td style='text-align: center; word-wrap: break-word;'>马春玲</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11. 法医现场学</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>万立华</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>阎春霞</td><td style='text-align: center; word-wrap: break-word;'>陈新山</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>12. 法医病理学实验指导</td><td style='text-align: center; word-wrap: break-word;'>第2版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>成建定</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>周韧</td><td style='text-align: center; word-wrap: break-word;'>王慧君</td><td style='text-align: center; word-wrap: break-word;'>周亦武</td><td style='text-align: center; word-wrap: break-word;'>莫耀南</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>13. 法医物证学实验指导</td><td style='text-align: center; word-wrap: break-word;'>第2版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>张林</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>黄代新</td><td style='text-align: center; word-wrap: break-word;'>庞灏</td><td style='text-align: center; word-wrap: break-word;'>孙宏钰</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>14. 法医毒理学实验指导</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>朱少华</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>黄飞骏</td><td style='text-align: center; word-wrap: break-word;'>李凡</td><td style='text-align: center; word-wrap: break-word;'>喻林升</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>15. 法医毒物分析实验指导</td><td style='text-align: center; word-wrap: break-word;'>第2版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>沈敏</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>金鸣</td><td style='text-align: center; word-wrap: break-word;'>周海梅</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>16. 法医临床学实验指导</td><td style='text-align: center; word-wrap: break-word;'>第2版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>刘兴本</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>顾珊智</td><td style='text-align: center; word-wrap: break-word;'>樊爱英</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>
 
 ---
+<!-- PDF p6/322 -->
 
 # 全国高等学校法医学专业第五轮
 
@@ -160,6 +166,7 @@ E - mail: pmph@pmph.com
 廖林川 潘 丽
 
 ---
+<!-- PDF p7/322 -->
 
 <div style="text-align: center;"><img src="imgs/img_in_image_box_64_225_272_483.jpg" alt="Image" width="19%" /></div>
 
@@ -171,6 +178,7 @@ E - mail: pmph@pmph.com
 1984年毕业于中国医科大学法医学专业，毕业后一直从事法医临床学教学、科研、鉴定及法律医学和保险医学的研究。1987年率先在国内开展了神经电生理检测技术及其在法医学上应用的研究，先后主持和完成国家、省、市等科研课题15项，发表论文60余篇，主编、参编法医学专业著作15部，分别获辽宁省人民政府科学技术进步奖二等奖、辽宁省公安厅科学技术进步奖一等奖、辽宁省教委科学技术进步奖二等奖、沈阳市社会科学优秀成果奖二等奖等。1999年首批入选辽宁省“跨世纪百千万人才工程”，2014年获第九届辽宁省优秀科技工作者荣誉称号。
 
 ---
+<!-- PDF p8/322 -->
 
 # 副主编简介
 
@@ -189,6 +197,7 @@ E - mail: pmph@pmph.com
 长期从事法医学教学、科研、检案工作。获重庆市教学成果一、二、三等奖。主编教材三部、合著专著二部、参编专著五部。先后主持国家自然科学基金、最高人民法院、公安部、重庆市科委等多个科研课题。在SCI及CSCD等期刊发表论文多篇。
 
 ---
+<!-- PDF p9/322 -->
 
 # 副主编简介
 
@@ -207,6 +216,7 @@ E - mail: pmph@pmph.com
 主要从事法医学教学、科研及司法鉴定。主持的《临床法医学》和《人身伤害的法医学鉴定》系复旦大学校级精品课程以及上海市教委重点建设课程。研究领域：周围神经损伤预后评估，心性猝死机制，死亡时间推断。近年获国家自然科学基金面上项目及重点项目（合作）各一项，以第一作者及通讯作者身份发表科研论文十余篇。
 
 ---
+<!-- PDF p10/322 -->
 
 ## 前言
 
@@ -223,6 +233,7 @@ E - mail: pmph@pmph.com
 全书按80学时编写，由20位来自全国16所高等医学院校法医临床学教学、科研、鉴定第一线的中青年教师编写。所有编者都为本书的编写做出了极大的努力，为了保证全书的风格一致，主编在体例、内容和文字上做了较大的修改，但由于处于不同地域的编者和各自认知水平的不同，对于具体内容的理解和语言表述也存在一定的差异，加之教学、科研和鉴定工作之繁忙，时间仓促等原因，不当之处在所难免，恳请读者提出宝贵的建议，使之日臻完善。
 
 ---
+<!-- PDF p11/322 -->
 
 本书是所有编者共同努力的结果，特别是中国医科大学、华中科技大学与贵州医科大学所提供的帮助。此外，博士研究生贾富全和硕士研究生罗方亮、熊妍荷对于本书的编排和校对做了大量事务性工作，特别是罗方亮在损伤程度与伤残等级鉴定标准有关条款编选方面为我提供了很多便利，一并表示感谢！
 
@@ -231,6 +242,7 @@ E - mail: pmph@pmph.com
 2015年12月15日于沈阳
 
 ---
+<!-- PDF p12/322 -->
 
 ## 内容提要
 
@@ -245,6 +257,7 @@ E - mail: pmph@pmph.com
 本书为全国法医学专业本科教材，供法医学专业本科生法医临床教学教学使用，也可供法医学专业研究生、法医学专业人士以及非法医学专业学生学习法医学和鉴定时参考。
 
 ---
+<!-- PDF p13/322 -->
 
 ## 目录
 
@@ -284,6 +297,7 @@ E - mail: pmph@pmph.com
 二、保外就医的鉴定
 
 ---
+<!-- PDF p14/322 -->
 
 三、保外就医鉴定的注意事项 ..... 20  
 第六节 人身损害相关的其他问题评定 ..... 20  
@@ -328,6 +342,7 @@ E - mail: pmph@pmph.com
 一、损伤分类 ..... 44
 
 ---
+<!-- PDF p15/322 -->
 
 二、主要症状与体征 ..... 44  
 三、法医学检查 ..... 45  
@@ -369,6 +384,7 @@ E - mail: pmph@pmph.com
 第三节 脊髓损伤 ..... 80
 
 ---
+<!-- PDF p16/322 -->
 
 ## 目录
 
@@ -412,6 +428,7 @@ E - mail: pmph@pmph.com
 三、鼻骨骨折 ..... 120
 
 ---
+<!-- PDF p17/322 -->
 
 四、鼻中隔损伤 ..... 121  
 五、鼻窦骨折 ..... 121  
@@ -453,6 +470,7 @@ E - mail: pmph@pmph.com
 三、法医学鉴定 ..... 143
 
 ---
+<!-- PDF p18/322 -->
 
 第五节 甲状腺与甲状旁腺损伤……144  
 一、损伤原因与机制……144  
@@ -496,6 +514,7 @@ E - mail: pmph@pmph.com
 三、法医学检查……164
 
 ---
+<!-- PDF p19/322 -->
 
 第二节 腹壁损伤……165    
 一、损伤原因和机制……165    
@@ -538,6 +557,7 @@ E - mail: pmph@pmph.com
 三、法医学鉴定……186
 
 ---
+<!-- PDF p20/322 -->
 
 第六节 阴茎损伤.....187  
 一、损伤原因和机制.....187  
@@ -580,6 +600,7 @@ E - mail: pmph@pmph.com
 八、尺神经损伤.....204
 
 ---
+<!-- PDF p21/322 -->
 
 九、坐骨神经损伤 ..... 205  
 十、腓总神经损伤 ..... 205  
@@ -621,6 +642,7 @@ E - mail: pmph@pmph.com
 一、性器官的解剖与生理 ..... 230
 
 ---
+<!-- PDF p22/322 -->
 
 二、正常性生理反应及过程 ..... 232    
 三、非法性行为 ..... 232    
@@ -664,6 +686,7 @@ E - mail: pmph@pmph.com
 三、法医学鉴定 ..... 254
 
 ---
+<!-- PDF p23/322 -->
 
 第三节 流产 …… 254    
 一、概述 …… 254    
@@ -707,6 +730,7 @@ E - mail: pmph@pmph.com
 九、伪装神经症 …… 272
 
 ---
+<!-- PDF p24/322 -->
 
 第二节 造作伤……272  
 一、造作伤的目的与动机……273  
@@ -728,6 +752,7 @@ E - mail: pmph@pmph.com
 中英文名词对照索引……285
 
 ---
+<!-- PDF p25/322 -->
 
 # 第一章 绪论
 
@@ -756,6 +781,7 @@ E - mail: pmph@pmph.com
 另外，关于法医临床学与法医精神病学的关系。法医精神病学是运用精神医学知识解决法律上有关精神方面问题的一门医学学科。由于精神医学属于临床医学范围，因此，广义上讲，法医精神病学属于法医临床学范畴。但由于法医精神病学学科的独特特点，目前已成为法医学一个独立的分支学科。尽管法医精神病学是法医学的一门独立的分支学科，但作为一名法医临床学鉴定人同样也需要了解和掌握法医精神病学的相关知识，因为在法医临床学鉴定中经常会遇到精神障碍等问题，特别是颅脑损伤所导致的精神障碍的问题。不过，在司法鉴定理论上，法医精神病学的鉴定属于情况（行为）鉴定，主要根据“案情”进行鉴定，而法医临床学的鉴定属于事实鉴定，主要根据“事实”进行鉴定。
 
 ---
+<!-- PDF p26/322 -->
 
 ## （二） 与临床医学关系
 
@@ -790,6 +816,7 @@ E - mail: pmph@pmph.com
 2. 活体检查 根据我们国家有关法律规定，为了确定被害人、被告人的某些特征、伤害情况、生理或病理状态，应对其人身进行检查。因此，活体检查是法医临床学的重要工作内容。
 
 ---
+<!-- PDF p27/322 -->
 
 3. 物证检验 主要指与法医临床学鉴定有关物证的检验，比如致伤物的检验和比对。
 
@@ -812,6 +839,7 @@ E - mail: pmph@pmph.com
 教学是教师按照教学目的，引导学生了解和掌握教材的一种教育活动。教学由教与学两个方面构成，对于教师而言，首先要考虑教什么，如何教；对于学生而言，则要考虑学什么，如何学。为了规范教学活动，需要制订教学计划，确定教学目的、教学任务、教学内容、教学方法等。但教学目的、教学内容、教学方法等，随着社会与经济的发展，也在不断地发生变化。特别是进入21世纪，社会已步入一个知识与经济型社会，因此，要求高等院校不仅仅是知识传授的地方，更重要的是培养具有知识
 
 ---
+<!-- PDF p28/322 -->
 
 创新能力的摇篮。
 
@@ -838,6 +866,7 @@ E - mail: pmph@pmph.com
 3. 法医临床学的教学目的与要求。
 
 ---
+<!-- PDF p29/322 -->
 
 ## 第二章 法医临床学鉴定
 
@@ -871,6 +900,7 @@ E - mail: pmph@pmph.com
 根据司法鉴定通则规定，有下列情形之一的，司法鉴定机构可以根据委托人的请求进行补充鉴
 
 ---
+<!-- PDF p30/322 -->
 
 定：①委托人增加新的鉴定要求的；②委托人发现委托的鉴定事项有遗漏的；③委托人在鉴定过程中又提供或者补充了新的鉴定材料的；④其他需要补充鉴定的情形。
 
@@ -937,6 +967,7 @@ E - mail: pmph@pmph.com
 法律上需要证明的待定医学客观事实包括：原因、行为、特征、后果与责任等。在法医临床学上主要有如下几个方面：
 
 ---
+<!-- PDF p31/322 -->
 
 1. 损伤 确定损伤的原因与性质，推断损伤机制与作用方式，评定损伤程度与伤残等级，判断损伤时间和损伤预后等。
 
@@ -983,6 +1014,7 @@ E - mail: pmph@pmph.com
 确定性意见一般分为：①肯定性意见与否定性意见；②条件性意见与分析性意见。
 
 ---
+<!-- PDF p32/322 -->
 
 由于受鉴定资料、诊断技术与方法、个人的能力与经验所限，不是任何鉴定都能得出确定性意见。
 
@@ -1017,6 +1049,7 @@ E - mail: pmph@pmph.com
 《人体损伤程度鉴定标准》附录A为损伤等级划分原则（规范性附录）；附录B为标准使用说明（规范性附录），功能损害的判定基准及使用说明以及细则中有关条款确定的标准及依据；附录C为常用标准（资料性附录），人体损伤鉴定的常用技术。
 
 ---
+<!-- PDF p33/322 -->
 
 ## （二） 《人体损伤程度鉴定标准》分级原则
 
@@ -1047,6 +1080,7 @@ E - mail: pmph@pmph.com
 一般来说，以原发性损伤为主要鉴定依据的，伤后即可进行鉴定；以损伤所致的并发症为主要鉴定依据的，在伤情稳定后进行鉴定；以容貌损害或者组织器官功能障碍为主要鉴定依据的，在损伤90日后进行鉴定；在特殊情况下可以根据原发性损伤及其并发症出具鉴定意见，但须对有可能出现的后遗症加以说明，必要时应进行复检并予以补充鉴定；疑难、复杂的损伤，在临床治疗终结或者伤情稳定后进行鉴定。
 
 ---
+<!-- PDF p34/322 -->
 
 3. 人体损伤程度鉴定伤病关系的处理 损伤为主要作用的，既往伤 / 病为次要或者轻微作用的，应依据本标准相应条款进行鉴定；损伤与既往伤 / 病共同作用的，即二者作用相当的，应依据本标准相应条款适度降低损伤程度等级；既往伤 / 病为主要作用的，即损伤为次要或者轻微作用的，不宜进行损伤程度鉴定，只说明因果关系。
 
@@ -1067,6 +1101,7 @@ E - mail: pmph@pmph.com
 法律责任一般分为行政、民事与刑事责任。在犯罪构成上分为结果犯与行为犯，在刑事处罚上分为加重、从重、减轻、从轻。根据我们国家法律规定，损伤的有无是伤害等案件是否成立的前提，损伤程度是法律责任确认的基础。但由于损伤后果往往受伤害行为、致伤方式、机体状态和医疗条件等多种因素影响。因此，在法律责任认定时应根据损伤程度综合分析：①对于条件性损伤的法律责任，一般不应该以完全结果责任论处，在适用法律时应注意区分主要原因、次要原因、直接原因、间接原因，以及案件的性质、危害行为的主观恶性程度、悔罪态度与情节以及损害的后果适当减免刑事责任。例如，在特定病理基础上受外力作用下形成的损伤，属于条件性损伤。对于这类损伤在法律实施中应注意减轻或从轻处罚；②对于数个行为人所致的损伤后果难以分别认定时，如为共同犯罪，应分别追究刑事责任。在民事赔偿上，无论是否共同犯罪，均应承担连带责任；③对于精神刺激所引起的功能障碍已不属于“损伤程度”评定的范畴。因此，一般不应该追究刑事责任，但应当承担精神损害赔偿的民事责任。例如外伤后所引起的癌症，不能把癌症作为损伤的后果来进行损伤程度评定，因为损伤行为与癌症之间无刑事责任上的因果关系，但癌症与精神刺激有关，因此，应承担相应的民事责任；④对于病情稳定但通过进一步治疗可以改变损伤程度的，应视具体情况来确定相应的法律责任。例如外伤后白内障致盲的病人，如晶状体摘除或置换人工晶体可使视力得到一定的恢复。因此，对于这样的案例，应首先确认民事责任，使加害人承担进一步治疗的义务，待治疗终止后再进行
 
 ---
+<!-- PDF p35/322 -->
 
 损伤程度评定确认刑事责任。对于加害方不承担进一步治疗义务的，应按病情稳定时损伤程度追究刑事责任； $ ^{⑤} $对于损伤因果关系难以明确认定的，为了保护被害人利益和对违法行为进行必要的法律制裁，应根据损伤行为和损伤后果的可能性大小（即参与度）推定承担相应的民事法律责任。
 
@@ -1119,6 +1154,7 @@ E - mail: pmph@pmph.com
 广义的残疾（disability）是指由于各种疾病、损伤、发育缺陷或者精神因素所造成人的机体、精神不同程度的永久性功能障碍，从而使患者不能正常工作、生活和学习的一种状态。
 
 ---
+<!-- PDF p36/322 -->
 
 ## 第二章 法医临床学鉴定
 
@@ -1153,6 +1189,7 @@ E - mail: pmph@pmph.com
 我们国家现行的伤残等级评定标准基本采用10级划分法，即从1级到10级，最重为1级，最轻为10级。如《道路交通事故受伤人员伤残评定》（GB18667-2002）、《劳动能力鉴定职工工伤与职业病致残等级》（GB/T16180-2014）以及《医疗事故分级标准（试行）》。其中《医疗事故分级标准（试行）》把医疗事故分为4级12等，即一级甲、乙等，二级甲、乙、丙、丁等，三级甲、乙、丙、丁、戊等，四级不分等，同时规定，从一级乙等至三级戊等分别对应10个级别的伤残。
 
 ---
+<!-- PDF p37/322 -->
 
 2013年6月8日由中国保险行业协会、中国法医学会联合发布的《人身保险伤残评定标准》（JR/T 0083-2013）也由原来标准的7个伤残等级、34项残情条目，扩展到10个伤残等级、281项伤残条目，扩充了赔偿范围，细化了赔付条件。
 
@@ -1187,6 +1224,7 @@ Barthel 指数评定标准（the Barthel index of ADL）（表2-1）是由美国
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>ADL 项目</td><td style='text-align: center; word-wrap: break-word;'>自理</td><td style='text-align: center; word-wrap: break-word;'>稍依赖</td><td style='text-align: center; word-wrap: break-word;'>较大依赖</td><td style='text-align: center; word-wrap: break-word;'>完全依赖</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>进食</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>洗澡</td><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>修饰（洗脸、梳头、刷牙、刮脸）</td><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>穿衣</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>控制大便</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>控制小便</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr></table>
 
 ---
+<!-- PDF p38/322 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>ADL 项目</td><td style='text-align: center; word-wrap: break-word;'>自理</td><td style='text-align: center; word-wrap: break-word;'>稍依赖</td><td style='text-align: center; word-wrap: break-word;'>较大依赖</td><td style='text-align: center; word-wrap: break-word;'>完全依赖</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>上厕所</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>床椅转移</td><td style='text-align: center; word-wrap: break-word;'>15</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>行走(平地 45m)</td><td style='text-align: center; word-wrap: break-word;'>15</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>上下楼梯</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr></table>
@@ -1214,6 +1252,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 （2）道路交通事故受伤人员划分依据：《道路交通事故受伤人员伤残评定》（GB18667-2002）10个伤残级别的划分主要依据四方面能力：日常生活能力，各种活动的能力，工作能力以及社会交往能力。附录A（规范性附录）对各个级别的伤残等级划分依据均有详细说明，是伤残鉴定的重要参考依据之一，尤其是对标准中未涉及的伤残类型的评定。
 
 ---
+<!-- PDF p39/322 -->
 
 （3）伤残等级划分与赔偿的关系：①伤残赔偿指数：伤残赔偿指数是指伤残者应当得到伤残赔偿的比例。本标准是以伤残等级作为伤残者的赔偿比例进行赔偿的，其中第I级赔偿指数为100%，第X级为10%，每级相差10%。例如受伤人员的伤残等级为八级，其残疾比例为30%，即赔偿指数应为30%，其伤残赔偿亦按照赔偿总额的30%计算；②多等级的伤残赔偿：该标准的附录B（资料性附录）针对身体多处伤残的赔偿规定了综合计算的方法和具体公式，即多等级伤残的综合计算办法。该计算方法是根据伤残赔偿总额、赔偿责任系数、赔偿指数等，运用标准中的计算公式计算伤残者所应得到的实际赔偿数额。对于道路交通事故中多处伤残的受伤人员，以最重的一处伤残等级作为赔偿的主要依据，身体每增加一处伤残，则增加一定的赔偿比例，但是，所有增加赔偿的比例之和不超过10%，伤残赔偿指数的总数不超过100%，亦即增加的伤残不能使受伤人员的伤残等级提高一个级别。因此，对于道路交通事故受伤人员的伤残评定，应对每处损伤的伤残等级分别作出评定。
 
@@ -1238,6 +1277,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 1）一级伤残：器官缺失或功能完全丧失，其他器官不能代偿，存在特殊医疗依赖，或完全或大部
 
 ---
+<!-- PDF p40/322 -->
 
 分或部分生活自理障碍。
 
@@ -1274,6 +1314,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 根据保险性质的不同，保险分为社会保险和商业保险；根据实施形式的不同分为强制保险和自愿保险；根据保险标的的不同分为财产保险、人身保险、责任保险和保证保险；根据承保方式的不同分为原保险和再保险等。法医临床学鉴定主要涉及与伤病相关的人身保险和责任保险。
 
 ---
+<!-- PDF p41/322 -->
 
 人身保险（personal insurance，life insurance）是以人的生命、健康和劳动能力为保险标的的保险。当人们遭受不幸事故或因疾病、年老以致丧失工作能力、伤残、死亡或年老退休时，根据保险合同的约定，保险人应对被保险人或受益人给付保险金。传统人身保险的产品种类繁多，大致分为人寿保险、健康保险、伤害保险及年金保险等。
 
@@ -1300,6 +1341,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 医疗纠纷的发生可能是由于医院对患者的诊疗行为存在过错而引起，也可能是由于患者对医院的医疗行为的不理解、不满而导致。医疗行为是否存在过错，一般需要通过医疗事故或者医疗损害鉴定认定（详见第十九章）。如果鉴定意见认为医院对患者的医疗行为构成医疗事故或者存在医疗过错，则需要对医疗事故等级或被鉴定人的伤残等级进行鉴定。
 
 ---
+<!-- PDF p42/322 -->
 
 ## 一、 医疗事故与医疗损害
 
@@ -1342,6 +1384,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 （2）三级乙等医疗事故：器官大部分缺损或畸形，有中度功能障碍，可能存在一般医疗依赖，生
 
 ---
+<!-- PDF p43/322 -->
 
 活能自理。
 
@@ -1380,6 +1423,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 从上述规定可以看出，根据国家相关规定，保外就医的鉴定主要是由指定医院承担，但根据司法鉴定有关规定，也可以委托法医临床学司法鉴定人对在押的犯罪嫌疑人或罪犯进行鉴定，以确定其是否符合保外就医的条件。
 
 ---
+<!-- PDF p44/322 -->
 
 ## 三、 保外就医鉴定的注意事项
 
@@ -1414,6 +1458,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 判定是否存在护理依赖及其程度时，应注意以下几点：①伤残者是否存在护理依赖的基础，即伤残者是否存在器官缺失或者功能完全丧失等情况；②护理依赖程度应根据残疾程度和个体情况综合
 
 ---
+<!-- PDF p45/322 -->
 
 确定。一般情况下，伤残等级越高，其生活自理障碍的程度就愈大，例如在《劳动能力鉴定职工工伤与职业病致残等级》（GB/T 16180-2014）中，明确规定一级伤残至四级伤残存在不同程度的生活自理障碍，而五级到十级则不存在生活自理障碍。但是对少数情况则需要结合伤残类型和个体情况综合进行判定，如双眼盲目的患者，其伤残等级虽属一级，但是其护理依赖程度则不属于完全护理依赖的情况；③护理依赖程度应结合伤残者是否配备残疾辅助器具情况判定。对已经配备残疾辅助器具的伤残者，应注意所配备残疾辅助器具对其生活自理能力的改善情况判定其护理依赖程度。
 
@@ -1452,6 +1497,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 1. 医疗费用是否合理 医疗费用合理性判定主要是指伤者在治疗损伤过程中的医疗费用支出是否合理。如果伤者治疗与损伤无关的疾病、进行与损伤诊治无关的检查、小病大养、故意延长住院时间等均为不合理医疗费用支出。评定医疗费用是否合理时，还应注意医疗期限的问题。
 
 ---
+<!-- PDF p46/322 -->
 
 2. 后续医疗费用评估后续治疗是指伤残者经过临床治疗后，已经达到临床一期治疗目的，但是由于身体康复的需要，需要在后期继续进行治疗或者康复锻炼。例如颅骨修补手术需在患者颅内情况稳定后进行、骨折后内固定需在骨折完全愈合后取出，以及出院后仍需进行的美容治疗、器官功能恢复训练等。
 
@@ -1490,6 +1536,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 由于法医临床学鉴定本身就是一个证明的过程，因此“以医学事实为根据，以鉴定标准为准绳”是法医临床学鉴定的基本原则，因果关系的判定、鉴定时机的选择和鉴定标准的正确适用是法医临
 
 ---
+<!-- PDF p47/322 -->
 
 床学鉴定的关键。对于损伤的因果关系判定，主要是根据损伤机制和病理学基础，应用动态观察、综合分析和逐一排除其他可能原因的方法进行判定。
 
@@ -1542,6 +1589,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 14.《人体损伤程度鉴定标准》适用原则。
 
 ---
+<!-- PDF p48/322 -->
 
 ## 第二章 法医临床学鉴定
 
@@ -1552,6 +1600,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 17. 残疾人辅助用具鉴定的注意事项。
 
 ---
+<!-- PDF p49/322 -->
 
 ## 第三章 活体损伤总论
 
@@ -1580,6 +1629,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 损伤的分类方法很多，下面介绍几种比较常用的分类方法：
 
 ---
+<!-- PDF p50/322 -->
 
 ## （一） 根据外界因素作用的性质
 
@@ -1620,6 +1670,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 原发性损伤、继发性损伤和迟发性损伤是根据损伤的病理基础和损伤的机制划分的，与急性损伤、亚急性损伤和慢性损伤是有区别的。急性损伤、亚急性损伤和慢性损伤是根据损伤的临床表现出现的时间来划分的。因此，原发性损伤、继发性损伤和迟发性损伤均可以表现为急性损伤、亚急性损伤或慢性损伤。
 
 ---
+<!-- PDF p51/322 -->
 
 ## 三、 损伤的表现
 
@@ -1654,6 +1705,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 损伤从炎症开始，一般需要经历渗出、细胞增殖和组织再成型三个阶段。人体的皮肤、黏膜和多数腺细胞的增殖能力强，损伤可完全再生；肌细胞、神经细胞等增殖能力弱，只能由纤维细胞产生胶原纤维来修复。
 
 ---
+<!-- PDF p52/322 -->
 
 ## （一） 闭合性损伤的修复
 
@@ -1698,6 +1750,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 （5）肌组织：分为骨骼肌、平滑肌和心肌，其中心肌无再生能力、平滑肌与骨骼肌轻微的损伤通过再生可以恢复。严重损伤形成瘢痕，会影响收缩能力。
 
 ---
+<!-- PDF p53/322 -->
 
 （6）神经组织：脑与脊髓中枢的神经元细胞基本无再生能力。受损伤后，多由周围神经胶质细胞充填，形成神经胶质性瘢痕。周围神经纤维损伤，通过神经元的轴芽可以再生。神经纤维断裂通过手术吻合神经鞘可以防止神经纤维瘤形成，有助于神经轴突生长。
 
@@ -1732,6 +1785,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 火器损伤（firearm injury）是指以火药为动力的武器所造成的损伤，主要包括枪弹创（bullet wound）和爆炸伤（explosion injury）。严格上讲，火器损伤不单纯是弹头、弹片的机械作用，往往还伴有弹头、弹片所具有的热能烧伤。
 
 ---
+<!-- PDF p54/322 -->
 
 ## 二、 临床表现
 
@@ -1772,6 +1826,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 钝器所致的皮下出血，挫裂创和损伤的形态特征在一定程度上可以反映致伤物的性状，如木棒常表现出条状出血、条状挫裂创或线状骨折。
 
 ---
+<!-- PDF p55/322 -->
 
 骨损伤可以反映外力性质和外力大小，骨折的类型可以帮助分析、判断外力作用的方式；关节脱位方向和程度也可以帮助分析外力作用的大小和外力作用的方式。
 
@@ -1818,6 +1873,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 1. 烧伤深度判断 最常用的方法是“三度四分法”（见表3-1），对于法医临床学鉴定而言，浅Ⅱ度和深Ⅱ度烧伤的区分往往需要通过愈合后是否留有瘢痕来确定。
 
 ---
+<!-- PDF p56/322 -->
 
 <div style="text-align: center;">表3-1 烧伤深度分度</div>
 
@@ -1852,6 +1908,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 2. 冰晶的高渗作用 由于冰晶发生在组织间隙，使细胞间液形成高渗状态，导致细胞发生脱水、变性。
 
 ---
+<!-- PDF p57/322 -->
 
 3. 冻融性损伤 在复温阶段，表浅的皮肤冻结，局部呈一般炎性反应。深部组织的冻结，由于复温后冻伤区微血管显著扩张，致使毛细血管通透性和渗出性增加，出现明显的水疱和水肿，严重者可形成弥漫性血栓，导致组织坏死。因此，对冻伤的损伤程度和范围的评定，需要经过一段时间（数日）的观察才能判定。
 
@@ -1894,6 +1951,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 局部性损伤是指电流在其传导受阻的组织产生热力，造成组织细胞变质、坏死，组织蛋白凝固或炭化、血栓形成等，也称电烧伤。
 
 ---
+<!-- PDF p58/322 -->
 
 ## 二、 临床表现
 
@@ -1944,6 +2002,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 休克（shock）是由于各种原因引起的有效循环血量急剧减少，致全身微循环障碍，生命重要器官（脑、心、肺、肾、肝）严重缺血、缺氧而引起的代谢障碍、功能减退与细胞损害的病理状态。
 
 ---
+<!-- PDF p59/322 -->
 
 ## （一） 原因和机制
 
@@ -1972,6 +2031,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 2. 休克中期（失代偿期） 患者神志淡漠，反应迟钝，血压下降，脉压差明显缩小（<30mmHg），脉搏细数（>120次/分钟），呼吸急促，尿量少（<20ml/h）。进一步加重时，进入休克晚期。
 
 ---
+<!-- PDF p60/322 -->
 
 3. 休克晚期（微循环衰竭期）神志不清，全身青紫，四肢厥冷，血压明显下降甚至测不出，脉搏细弱不能触及（>140次/分钟），体温不升，无尿。本期可发生DIC和广泛的内脏器质性损害。前者引起出血，可有皮肤、黏膜和内脏出血、消化道出血。后者可发生心力衰竭、急性呼吸衰竭、急性肾衰竭、脑功能障碍和急性肝功能衰竭等。
 
@@ -2008,6 +2068,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 伤残等级主要根据原发性损伤所引起机体的组织结构破坏和（或）遗留功能障碍情况依据相关标准和条款进行评定。
 
 ---
+<!-- PDF p61/322 -->
 
 ## 二、 呼吸困难
 
@@ -2040,6 +2101,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 （2）呼吸困难的分级：0级：只在剧烈运动时呼吸困难；1级：平路快走或上坡时呼吸困难；2级：由于呼吸困难，平路行走比同龄人慢；即使按照自己的节奏行走，也要停下来喘气；3级：平路行走几分钟或100m，要停下来喘气；4级：呼吸困难严重，出不了家门；穿衣、脱衣都呼吸困难。
 
 ---
+<!-- PDF p62/322 -->
 
 2. 损伤程度与伤残等级《人体损伤程度鉴定标准》规定，呼吸功能障碍，出现窒息征象的为轻伤二级；伤残等级根据原发性损伤及其后遗症进行评定。
 
@@ -2080,6 +2142,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 此外，血常规和血气分析可以估计失血、血浆成分丢失、贫血或少尿期水潴留的程度以及代谢性酸中毒；测定肌肉缺血坏死所释放出的酶，如谷草转氨酶（GOT）、肌酸激酶（CK），可以了解肌肉坏死
 
 ---
+<!-- PDF p63/322 -->
 
 程度及其消长规律；血钾、血镁等电解质测定可以帮助判断病情的程度。
 
@@ -2114,6 +2177,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 脂肪栓塞综合征好发于骨创伤后12～48小时，呼吸功能障碍常早期出现，症状轻重不等，轻者有呼吸急促、呼吸困难，重者类似成人呼吸窘迫综合征（adult respiratory distress syndrome，ARDS）。
 
 ---
+<!-- PDF p64/322 -->
 
 脑功能障碍常发生于呼吸功能障碍之后，可有意识状态改变、惊厥及局部脑损害。瘀斑常出现在头颈部、前胸部及腋下。50%的患者存在严重的低氧血症，需要机械通气。典型的脂肪栓塞综合征包括呼吸功能不全、脑功能障碍及皮肤瘀斑三联征。
 
@@ -2156,6 +2220,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 引起急性呼吸窘迫综合征的因素主要有：严重肺部感染、胃内容物误吸、吸入有毒气体、淹溺、氧
 
 ---
+<!-- PDF p65/322 -->
 
 中毒、肺挫伤及肺部脂肪栓塞以及严重的非胸部创伤、重症急性胰腺炎、大量输血、体外循环、弥散性血管内凝血等。
 
@@ -2184,6 +2249,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 2. 临床转归 急性呼吸窘迫综合征是一个连续的病理过程，早期阶段为急性肺损伤（acute lung injury，ALI），晚期多诱发或合并多脏器功能障碍综合征（multiple organ dysfunction syndrome，MODS），甚至多脏器功能衰竭（multiple organ failure，MOF），病情凶险，预后恶劣，病死率高达50%～60%。
 
 ---
+<!-- PDF p66/322 -->
 
 急性呼吸窘迫综合征大多数的死亡归因于脓毒症和多器官功能不全，而不是原发性呼吸衰竭。如急性呼吸窘迫综合征能迅速得到缓解，大部分病人能恢复正常，若经治疗后， $ PaO_{2} $ 明显上升，预后较好。
 
@@ -2212,6 +2278,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 1. 损伤的定义与损伤的分类。
 
 ---
+<!-- PDF p67/322 -->
 
 2. 影响损伤修复的主要因素。
 
@@ -2236,6 +2303,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 12. 急性呼吸窘迫综合征的诊断标准。
 
 ---
+<!-- PDF p68/322 -->
 
 # 第四章 颅脑损伤
 
@@ -2266,6 +2334,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 （1）嗜睡：是程度最浅的一种意识障碍。患者经常处于睡眠状态，给予较轻微的刺激即可被唤醒，醒后意识活动接近正常，但对周围环境的鉴别能力较差，反应迟钝，刺激停止又复入睡。
 
 ---
+<!-- PDF p69/322 -->
 
 （2）昏睡：较嗜睡更深的意识障碍，表现为意识范围明显缩小，精神活动极迟钝，对较强刺激有反应，但不易被唤醒。醒时睁眼，缺乏表情，对反复问话仅能作简单回答，但回答时含混不清，常答非所问，各种生理反射活动存在。
 
@@ -2304,6 +2373,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 （7）腰椎穿刺术：可以测定颅内压的高低，了解脑脊液的生化与细胞改变，明确是否有颅内感染、蛛网膜下腔出血等。
 
 ---
+<!-- PDF p70/322 -->
 
 ## 四、 颅脑损伤程度临床评价的医学标准
 
@@ -2336,6 +2406,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 3. 头皮血肿（scalp hematoma）由钝性外力直接作用头部所致，按血肿在头皮内出现部位的不同分为：
 
 ---
+<!-- PDF p71/322 -->
 
 （1）皮下血肿（subscale hematoma）：血肿位于皮下组织层。由于此层与皮肤层和帽状腱膜层之间连接紧密以及皮下纤维隔的限制，故血肿不易扩散而较小，直径多小于3cm，可自行吸收，无需特殊治疗。血肿的大小和形状可反映致伤物作用面的特征。血肿周围的组织肿胀增厚，触之有凹陷感，易被误诊为凹陷性骨折，可拍X线片或CT来鉴别。
 
@@ -2366,6 +2437,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 4. 致伤物推定 头皮损伤的形态特点是头部损伤推定致伤物的主要依据，但根据瘢痕推定致伤
 
 ---
+<!-- PDF p72/322 -->
 
 物时应考虑手术缝合清创对瘢痕形态的影响。一般根据损伤或瘢痕的形态特征，能够区别钝器伤与锐器伤，对于一些具有特征性的致伤物（如活扳手、齿轮等）可以对具体致伤物进行同一认定。
 
@@ -2404,6 +2476,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 无错位的线状骨折有时还需与血管沟进行鉴别，血管沟位于血管解剖位置，一般为平直或轻度
 
 ---
+<!-- PDF p73/322 -->
 
 弯曲的向终末逐渐变细的带状分支透亮影，血管沟边缘的骨质密度常轻度增高。此外，血管沟常呈对称性分布。
 
@@ -2440,6 +2513,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 1. 损伤认定 颅底骨折主要根据临床表现和影像学所见来确定，对于耳鼻流出液体可进行葡萄
 
 ---
+<!-- PDF p74/322 -->
 
 糖定量实验确定是否为脑脊液，进而判断是否为颅底骨折。
 
@@ -2476,6 +2550,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 1. 损伤认定 脑震荡缺乏客观体征，因此在诊断上容易产生分歧。由于伤者提供的病史真实性难以确切判断或因某些医生滥用“脑震荡”的诊断，致使临床上对脑震荡的诊断标准混乱。在法医学上脑震荡认定的标准为：①头部外伤史；②确证的原发性意识障碍（一般不超过30分钟）；③神经系统
 
 ---
+<!-- PDF p75/322 -->
 
 统检查无阳性定位体征；④影像学检查脑无器质性损伤。参考条件：①逆行性遗忘；②头痛、头晕、记忆力减退、失眠、多梦等自觉症状。
 
@@ -2512,6 +2587,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 1. 损伤认定 脑挫裂伤的认定主要依据头部外伤史和影像学所见，脑 CT 或 MRI 扫描具有确诊价值。脑 CT 或 MRI 扫描不但能够明确脑挫裂伤的有无，而且还能显示脑挫裂伤的部位、程度和范围，以及与其他类型颅脑损伤相鉴别。
 
 ---
+<!-- PDF p76/322 -->
 
 2. 损伤转归脑挫裂伤病理上轻者可见脑皮质表面点片状出血、水肿，蛛网膜或软脑膜常有裂口，脑脊液呈血性；严重者脑实质挫碎，局部出血、水肿、坏死。一般伤后4～5天坏死的脑组织开始液化，血液分解，脑组织坏死、液化区逐渐吸收囊变，周围脑胶质细胞增生修复，附近脑组织可萎缩，最终形成脑胶质瘢痕，病变区常与脑膜粘连。损伤后形成的瘢痕、囊肿或脑膜之间的粘连会引发外伤性癫痫；如果蛛网膜与软脑膜粘连影响脑脊液吸收和循环可导致外伤性脑积水；广泛的脑挫裂伤不仅可导致外伤性脑萎缩，还可遗有神经系统功能障碍或导致精神和智能方面的障碍。
 
@@ -2548,6 +2624,7 @@ Barthel 指数评分结果：最高分是100分，60分以上者为良，生活�
 5. 其他 脑干损伤可出现肢体中枢性瘫痪、肌张力增高和病理反射阳性等锥体束征；累及脑神
 
 ---
+<!-- PDF p77/322 -->
 
 经核时，可出现动眼神经、外展神经、面神经麻痹及吞咽困难等；如伴随脑其他部位损伤，则出现相应脑损伤局灶症状和体征。
 
@@ -2592,6 +2669,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 3. 损伤程度与伤残等级《人体损伤程度鉴定标准》对于DAI无具体规定，由于DAI属于严重
 
 ---
+<!-- PDF p78/322 -->
 
 的器质性脑损伤，一般根据其神经系统症状和体征以及遗留的神经功能障碍的程度可评定轻伤一级、重伤二级或重伤一级；其伤残等级根据愈后遗留的神经功能障碍程度进行评定，最高可评定为一级伤残。
 
@@ -2626,6 +2704,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 （5）生命体征变化：常为进行性的血压升高、心率减慢和体温升高，系枕骨大孔疝时，脑干呼吸循环中枢受压所致。
 
 ---
+<!-- PDF p79/322 -->
 
 （6）影像学检查：CT：急性期为颅骨内板下的双凸形高密度影，脑室可受压变形，中线结构可移位。随着时间的推移，血肿的密度逐渐减低，2周以上的血肿可呈略高密度、等密度或低密度。密度减低的速度与血肿的大小有关；MRI：颅骨内板下双凸形异常信号影，硬脑膜呈细线状位于血肿与脑之间，此点有助于硬脑膜外血肿与硬脑膜下血肿的鉴别，其他改变与CT相似。
 
@@ -2658,6 +2737,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 （3）影像学检查：CT：急性者可见颅骨内板下呈新月形高密度影，亚急性者可呈高密度、等密度
 
 ---
+<!-- PDF p80/322 -->
 
 或低密度影。血肿可覆盖一侧半球的大部分，如果出血量大而又未扩散，则血肿可表现为双凸形，与硬脑膜外血肿不易鉴别，但硬脑膜下血肿的内缘不十分清楚。慢性硬脑膜下血肿可表现为低密度、混合密度、等密度和高密度四种类型，但多数为低密度或等密度。等密度者可根据血肿的占位表现来诊断。MRI对硬脑膜下血肿诊断优于CT，尤其对小的血肿，特别是对位于颅底部的血肿可更好地显示，对硬脑膜下与硬脑膜外血肿间的鉴别有帮助。
 
@@ -2690,6 +2770,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 （1）原发性脑内血肿：与急性硬脑膜下血肿的临床表现甚相似，其意识障碍过程受原发性脑损伤程度和血肿形成速度的影响。脑挫裂伤重者，伤后持续昏迷，且呈进行性加重；脑挫裂伤轻者，原发性昏迷较轻或缺如，有中间清醒期，当血肿增大到一定程度时，出现二次昏迷。可有颅内压增高和脑
 
 ---
+<!-- PDF p81/322 -->
 
 疝的其他征象，部分病人出现脑损伤的局灶性症状。脑内血肿无特异性症状，单凭临床表现难与其他颅内血肿区分。CT扫描可见脑实质内团块状高密度影，周围有低密度水肿带。
 
@@ -2734,6 +2815,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 （4）损伤程度与伤残等级：《人体损伤程度鉴定标准》规定，外伤性蛛网膜下腔出血为轻伤二级；外伤性蛛网膜下腔出血，伴有神经系统症状和体征为重伤二级。其中神经系统症状和体征是指头剧
 
 ---
+<!-- PDF p82/322 -->
 
 烈疼痛、喷射状呕吐、颈强直以及克氏征阳性等，鉴定时应结合原发性脑损伤以及是否危及生命等综合评定，单一的脑膜刺激症状或体征不宜评定为重伤。伤残等级根据是否遗留中枢神经系统功能障碍及其障碍程度依照相关标准规定进行评定。
 
@@ -2774,6 +2856,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 无特异的临床表现，酷似硬脑膜下血肿。随着积液量的增多或演变为慢性硬膜下血肿时，主要表现为颅内压增高症状和局部脑受压表现。CT显示硬膜下腔有新月形脑脊液密度的阴影，CT值<20Hu，无包膜强化。MRI在 $ T_{1} $、 $ T_{2} $加权像上均为高信号影。
 
 ---
+<!-- PDF p83/322 -->
 
 ## （三） 法医学鉴定
 
@@ -2806,6 +2889,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 起病急骤，在1～2天内脑损害症状达到高峰，大多数病人在数周内可有不同程度的明显恢复。
 
 ---
+<!-- PDF p84/322 -->
 
 此后，功能进一步缓慢恢复。
 
@@ -2842,6 +2926,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 颅脑损伤时可直接或间接引起颅神经损伤（cranial nerves injury），颅神经损伤是颅脑损伤的常见并发症。以嗅神经、视神经、面神经和听神经损伤常见，动眼神经、滑车神经、外展神经次之，其他神经损伤少见。
 
 ---
+<!-- PDF p85/322 -->
 
 ## （一） 损伤原因和机制
 
@@ -2882,6 +2967,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 1. 损伤认定 不同颅神经损伤都有特定的临床表现，因此，一般根据外伤史和临床表现可以认定颅神经损伤。在法医学鉴定中，应采用电生理检查方法客观评定颅神经是否损伤以及功能障碍的程度。由于颅神经损伤多系颅底骨折所致，因此颅底 CT 薄层扫描与三维重建对颅神经损伤的定位及确诊具有重要意义。另外，对于迟发性面瘫应注意与面神经炎相鉴别。
 
 ---
+<!-- PDF p86/322 -->
 
 2. 损伤转归 不同颅神经损伤后的临床表现是不同的，根据损伤程度可分为完全性损伤和部分性损伤。颅神经属于周围神经，神经损伤后可以部分或全部恢复，恢复的时间一般需要数月。
 
@@ -2922,6 +3008,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 外伤性脑脊液漏最初多为血性脑脊液，数日后颜色逐渐变淡，最终转为澄清无色液体，同时可伴有嗅觉丧失，听力减退，中耳腔积血、积液及其他颅底骨折征象。由于脑脊液流失，可引起头痛、头
 
 ---
+<!-- PDF p87/322 -->
 
 晕，大量流失时可引起低颅压综合征。气体进入颅内可引起颅内积气，甚至张力性气颅。迁延不愈的脑脊液漏易并发颅内感染。
 
@@ -2968,6 +3055,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 急性局限性脑炎期，CT上可见病灶呈边缘模糊的低密度区，具有占位效应；脓肿形成期，CT上可见低密度周边等密度环状影像，增强扫描为强化的脓肿壁。
 
 ---
+<!-- PDF p88/322 -->
 
 ## （三） 法医学鉴定
 
@@ -3006,6 +3094,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 3. 损伤程度与伤残等级 关于脑损伤后综合征的损伤程度和伤残等级，《人体损伤程度鉴定标准》
 
 ---
+<!-- PDF p89/322 -->
 
 准》、《道路交通事故受伤人员伤残评定》（GB 18667-2002）、《劳动能力鉴定职工工伤与职业病致残等级》（GB/T 16180-2014）均无明确规定。
 
@@ -3040,6 +3129,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 （2）外伤性癫痫的认定：在明确癫痫诊断的基础上，诊断外伤性癫痫应具备以下条件：①既往无癫痫病史；②伤后出现癫痫发作；③癫痫发作类型与脑损伤的部位和脑电图改变相一致；④有引起癫痫发作的器质性颅脑损伤，如脑挫裂伤、颅内出血或血肿、脑萎缩、颅内异物等；⑤排除其他继发性癫痫的可能。
 
 ---
+<!-- PDF p90/322 -->
 
 2. 鉴别诊断 在临床上，外伤后癔症性抽搐较为常见，因此认定外伤性癫痫时必须与癔症性抽搐相鉴别（表4-2）。
 
@@ -3074,6 +3164,7 @@ CT对轻、中度DAI的诊断常出现假阳性，MRI T $ _{2} $加权像具有�
 外伤性脑积水的早期临床症状有时与脑损伤的原发症状难以相互区分。部分病人可转变为代偿性脑积水，而不出现脑积水的晚期表现。外伤后正常颅内压脑积水可表现为进行性智力下降、痴呆、
 
 ---
+<!-- PDF p91/322 -->
 
 共济运动障碍、尿失禁等。
 
@@ -3106,6 +3197,7 @@ CT 与 MRI 征象：① 脑室系统对称性扩大，以侧脑室前角最为�
 脑损伤所致的器质性精神障碍的发病机制仍不完全清楚，目前认为脑损伤后脑组织出血、水肿、坏死以及颅内压增高，局部脑血流量明显减少，脑细胞缺血、水肿，神经功能紊乱等所产生一系列生化、循环以及电生理改变等导致。另外，与精神活动有关的边缘系统的直接损伤也是引起精神障碍的重要原因。
 
 ---
+<!-- PDF p92/322 -->
 
 ## （二） 临床表现
 
@@ -3140,6 +3232,7 @@ CT 与 MRI 征象：① 脑室系统对称性扩大，以侧脑室前角最为�
 由于智商测试属于主观测试方法，其结果直接受被试者配合程度影响，鉴定时必须根据脑损伤的程度、功能影像学和电生理学检测结果以及行为观察等综合判断，不能机械、简单地套用智商检测结果。
 
 ---
+<!-- PDF p93/322 -->
 
 ## 本章小结
 
@@ -3180,6 +3273,7 @@ CT 与 MRI 征象：① 脑室系统对称性扩大，以侧脑室前角最为�
 5. 颅内出血与血肿的区别、临床特点及其法医学鉴定的注意事项。
 
 ---
+<!-- PDF p94/322 -->
 
 6. 外伤性脑积水的概念、形成机制、临床特点及其法医学鉴定。
 
@@ -3188,6 +3282,7 @@ CT 与 MRI 征象：① 脑室系统对称性扩大，以侧脑室前角最为�
 8. 外伤性癫痫的原因机制、诊断及其法医学鉴定。
 
 ---
+<!-- PDF p95/322 -->
 
 # 第五章 脊柱与脊髓损伤
 
@@ -3224,6 +3319,7 @@ CT 与 MRI 征象：① 脑室系统对称性扩大，以侧脑室前角最为�
 6. 神经反射异常 脊髓是神经系统初级反射中枢，脊髓损伤可引起神经反射异常，包括躯体运动反射和内脏自主神经反射。前者有牵张反射和屈肌反射，后者有发汗反射、排便反射、排尿反射、阴茎勃起反射等。
 
 ---
+<!-- PDF p96/322 -->
 
 ## 三、 法医学检查
 
@@ -3262,6 +3358,7 @@ CT 与 MRI 征象：① 脑室系统对称性扩大，以侧脑室前角最为�
 脊柱损伤根据部位的不同分为颈椎损伤、胸椎损伤、腰椎损伤、骶尾椎损伤；根据组织结构的不同分为椎骨损伤和椎间盘损伤。
 
 ---
+<!-- PDF p97/322 -->
 
 脊柱损伤可由压缩、屈曲、牵张、旋转等外力引起，根据损伤的机制分为屈曲压缩型损伤、垂直压缩型损伤、牵张屈曲型损伤、伸展压缩型损伤、牵张伸展型损伤、侧方屈曲型损伤等。
 
@@ -3296,6 +3393,7 @@ CT 与 MRI 征象：① 脑室系统对称性扩大，以侧脑室前角最为�
 4）寰枢关节脱位：是上颈椎最常见的屈曲型损伤，寰枢椎关节囊大而松弛，关节面平坦，活动范围大，头部运动约90%发生于此关节。寰枢关节的稳定性主要取决于本身骨性结构的完整性和附着于寰椎两侧块前方的横韧带的牢固性。当头颅遭受突然屈曲作用时，头部的动能大部分集中在横韧带上，造成横韧带撕裂或枢椎齿状突骨折，而发生寰枢关节脱位。
 
 ---
+<!-- PDF p98/322 -->
 
 寰枢关节脱位（atlantoaxial dislocation）多见于运动或车祸受伤。当寰枢椎存在先天发育畸形（如齿状突发育不良）或老年人各类退行性骨关节病损，关节不稳定，轻微外伤也可导致脱位。
 
@@ -3332,6 +3430,7 @@ CT 与 MRI 征象：① 脑室系统对称性扩大，以侧脑室前角最为�
 寰枢椎关节脱位法医学认定要点：①寰椎侧块与枢椎外侧缘不在一条垂直直线；②寰椎前移，寰齿间隙（寰椎前弓后缘与齿状突前缘）增大（正常人<2.5mm，儿童<4.5mm），张口正位片两侧关节至
 
 ---
+<!-- PDF p99/322 -->
 
 齿状突距离不相等（大于5mm）；③寰枢椎关节韧带等软组织损伤的征象；④排除因体位、先天偏位生长，齿状突发育不良等因素导致的寰齿间隙改变。另外，外伤性寰枢关节脱位常伴有齿状突骨折。
 
@@ -3364,6 +3463,7 @@ CT 与 MRI 征象：① 脑室系统对称性扩大，以侧脑室前角最为�
 胸腰段脊椎处于两个生理弯曲的交汇处，是应力相对集中的部位。因此，胸腰椎的损伤最常发
 
 ---
+<!-- PDF p100/322 -->
 
 生在胸椎与腰椎交界处，即  $ T_{11} \sim L_{2} $ 段。一般来说， $ T_{12} \sim L_{2} $ 骨折占脊柱骨折的 60%， $ T_{11} \sim L_{4} $ 骨折占脊柱骨折的 90%。胸腰椎骨折以压缩性骨折最常见，其中爆裂性骨折好发于  $ T_{12} \sim L_{1} $ 节段。
 
@@ -3400,6 +3500,7 @@ CT 与 MRI 征象：① 脑室系统对称性扩大，以侧脑室前角最为�
 （2）影像学所见：①椎体压缩性骨折：椎体呈楔形，前缘阶梯样改变，椎体内可见致密骨折线；②爆
 
 ---
+<!-- PDF p101/322 -->
 
 裂型骨折：椎体可见多个骨折块，骨折片向前突出或向后突进椎管。X线可以显示脊椎骨折、脊椎畸形；③附件骨折：可有附件骨折和移位；④脊椎脱位：损伤节段椎体向前移位，棘突间距增大，可伴有附件骨折。
 
@@ -3432,6 +3533,7 @@ CT 与 MRI 征象：① 脑室系统对称性扩大，以侧脑室前角最为�
 （4）损伤程度与伤残等级：《人体损伤程度鉴定标准》规定，胸腰椎骨折或者脱位（尾椎脱位不影响
 
 ---
+<!-- PDF p102/322 -->
 
 响功能的除外）为轻伤二级；一节椎体压缩骨折超过1/3以上、二节以上椎体骨折、三处以上横突、棘突或者椎弓骨折为轻伤一级。
 
@@ -3468,6 +3570,7 @@ CT 与 MRI 征象：① 脑室系统对称性扩大，以侧脑室前角最为�
 （2）侧方型：神经根受压。主要表现为颈痛，疼痛可放射至肩部或枕部，一侧上肢有疼痛和麻木
 
 ---
+<!-- PDF p103/322 -->
 
 感。查体可见头颈部常处于僵直位，活动受限，下颈椎棘突及肩胛部可有压痛，臂丛神经牵拉试验阳性等。感觉障碍因椎间盘突出平面不同而表现各异。发病间歇期，患者可以毫无症状。
 
@@ -3500,6 +3603,7 @@ MRI 检查可从水平位、冠状位和矢状位三个方向观察脊柱的解�
 （1）新鲜与陈旧椎间盘突出的鉴别：新发的椎间盘突出为椎间盘急性突出，一般在外伤后立即出现临床症状与体征，CT上可显示突出的间盘组织，其密度与正常椎间盘一致。陈旧性椎间盘突出，临床表现不典型，有时与影像学显示不一致。陈旧的椎间盘突出组织由于脱水，密度不均或增高，
 
 ---
+<!-- PDF p104/322 -->
 
 MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 
@@ -3536,6 +3640,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 2. 脊髓挫裂伤 脊髓挫裂伤（contusion and laceration of spinal cord）主要是由于脊柱骨折、脱位或椎间盘脱出的髓核刺破、挤压脊髓，或锐器、枪弹直接作用于脊髓所致。包括脊髓表面的轻微挫伤、不全性裂伤、横贯性损伤和脊髓完全横断等。此外，椎管内的解剖结构对脊髓挫裂伤也有一定影响，如齿状韧带是把脊髓固定于椎管内硬脊膜上的结构，但在受到外力作用时齿状韧带又是导致脊
 
 ---
+<!-- PDF p105/322 -->
 
 髓挫裂伤的一个重要因素。
 
@@ -3576,6 +3681,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 （2）颈中段 $ \left(\mathrm{C}_{4}\sim\mathrm{C}_{6}\right) $：四肢瘫痪，以肩部及膈肌、肋间肌运动障碍最为明显，肱二头肌及肩部运动
 
 ---
+<!-- PDF p106/322 -->
 
 肌肉为下运动神经元瘫痪并出现肌萎缩，肱三头肌反射亢进，肌张力增高。屈肘时阻力较大，伸肘时松弛。肩部及上臂外侧有浅感觉减退或缺失。躯干的感觉减退或缺失常限于 $ T_{2} $水平以下，神经根痛的部位仍限于肩部或肩胛部。
 
@@ -3614,6 +3720,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 5. 神经根损伤 脊髓神经的前根损伤，表现为下位神经元瘫痪。后根损伤仅表现为感觉障碍。臂丛损伤主要表现为上肢感觉和运动功能障碍。腰骶丛损伤，主要表现为下肢感觉、运动及括约肌功能的障碍。
 
 ---
+<!-- PDF p107/322 -->
 
 ## （五） 脊髓损伤的并发症和后遗症
 
@@ -3644,6 +3751,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 女性脊髓损伤的病人不论损伤平面和程度，其卵巢功能都很少发生长期的紊乱，一般多于伤后6周左右恢复月经。在完全性瘫痪的女病人中，由于阴蒂、阴道失去感觉，性交时不会引起快感，但可以正常怀孕。
 
 ---
+<!-- PDF p108/322 -->
 
 ## （六） 影像学检查
 
@@ -3680,6 +3788,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 6. 无颈椎骨折脱位的脊髓损伤 多发生在患颈椎病老年人，或疑为急性椎间盘突出或暂时性脱位已自然复位青壮年。跌倒、额部撞墙或下颌部受暴力打击为颈椎过伸型损伤的常见原因，X线片多无异常，脊髓损伤多为脊髓中央型损伤。在受伤瞬间发生颈椎过伸和暂时性向后半脱位，脊髓受前
 
 ---
+<!-- PDF p109/322 -->
 
 后的挤压，前方的压迫来自骨赘或暂时向后移位的椎体，后方则由增厚的黄韧带在过伸位发生皱褶所致。
 
@@ -3706,6 +3815,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 （2）椎间盘突出症：是指椎间盘的髓核或部分软骨盘通过环状韧带的薄弱点向外突出。如向椎体的前方或侧方突出，可压迫脊髓和神经根。外伤性椎间盘突出一般指外伤后急性发病的椎间盘突出，损伤为椎间盘突出直接原因。对此，在法医学上认定一般应具备以下几点：①有明确的外伤史。外力强度足以促使椎间盘突出，特别是椎间盘环状韧带的破裂；②伤后急性发病；③MRI和CT
 
 ---
+<!-- PDF p110/322 -->
 
 上无陈旧性改变，即 CT 无钙化所见，MRI 上椎间盘水分无脱失。
 
@@ -3742,6 +3852,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 脊柱损伤可由压缩、屈曲、牵张、旋转等外力引起，根据损伤的机制分为屈曲压缩型损伤、垂直压缩型损伤、牵张屈曲型损伤、伸展压缩型损伤、牵张伸展型损伤、侧方屈曲型损伤等。脊柱损伤主要
 
 ---
+<!-- PDF p111/322 -->
 
 是根据外伤史与临床表现，特别是影像学所见认定，脊柱三柱理论学说是判断脊柱损伤机制和脊柱稳定性的重要依据。
 
@@ -3768,6 +3879,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 6. 创伤后脊髓空洞症和先天性脊髓空洞症的鉴别。
 
 ---
+<!-- PDF p112/322 -->
 
 # 第六章 眼 损 伤
 
@@ -3804,6 +3916,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 6. 结膜充血与睫状充血 结膜充血仅限于结膜表面血管，与结膜损伤或表浅刺激有关；睫状充血则为睫状血管系统充血，包括角膜、巩膜、前部色素膜的充血；如果两种充血同时存在，称为混合充血。眼球损伤及其导致的结膜、角膜、虹膜、睫状体炎症以及继发性青光眼等，可以出现结膜充血、睫
 
 ---
+<!-- PDF p113/322 -->
 
 状充血或混合充血。
 
@@ -3840,6 +3953,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>分类</td><td style='text-align: center; word-wrap: break-word;'>远视力低于</td><td style='text-align: center; word-wrap: break-word;'>远视力等于或优于</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>轻度或无视力损害</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>0.3</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>中度视力损害（视力损害1级）</td><td style='text-align: center; word-wrap: break-word;'>0.3</td><td style='text-align: center; word-wrap: break-word;'>0.1</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>重度视力损害（视力损害2级）</td><td style='text-align: center; word-wrap: break-word;'>0.1</td><td style='text-align: center; word-wrap: break-word;'>0.05</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>盲目3级</td><td style='text-align: center; word-wrap: break-word;'>0.05</td><td style='text-align: center; word-wrap: break-word;'>0.02</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>盲目4级</td><td style='text-align: center; word-wrap: break-word;'>0.02</td><td style='text-align: center; word-wrap: break-word;'>光感</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>盲目5级</td><td colspan="2">无光感</td></tr></table>
 
 ---
+<!-- PDF p114/322 -->
 
 如中心视力好而视野缩小，以注视点为中心，视野半径小于 $ 10^{\circ} $而大于 $ 5^{\circ} $者为盲目3级，半径小于 $ 5^{\circ} $者属盲目4级。
 
@@ -3880,6 +3994,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 眼睑机械性损伤根据致伤物不同通常分为钝器伤和锐器伤；根据组织结构完整性分为眼睑挫伤和眼睑裂伤。
 
 ---
+<!-- PDF p115/322 -->
 
 ## （二） 临床表现
 
@@ -3918,6 +4033,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 1. 损伤认定 通过外观和裂隙灯显微镜检查认定。当球结膜下大片状出血、眼球膨隆时，应注
 
 ---
+<!-- PDF p116/322 -->
 
 意与颅底骨折、眶骨骨折、眼外肌损伤甚至眼球破裂相鉴别。
 
@@ -3964,6 +4080,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 （1）眶内侧壁骨折：单纯的眶内壁骨折可无明显症状和体征，严重者可有眼球运动障碍、复视、眼球内陷等，特征性的表现是水平性复视，眼球外展运动障碍，如骨折累及泪囊及泪道可造成泪道狭窄、阻塞，形成溢泪。
 
 ---
+<!-- PDF p117/322 -->
 
 （2）眶外侧壁骨折：颧骨上颌突部的骨折伤及眶下神经时可出现眶下区麻木，颧弓骨折累及面神经颧支时可导致患侧眼睑闭合不全，另外，眶外侧壁骨折还能造成外眦下移甚至下睑外翻、张口受限等后果。
 
@@ -4006,6 +4123,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 4. 代偿头位 亦称眼性斜颈。患者为避免复视和视觉混淆，在一定视野内得到双眼单视而表现
 
 ---
+<!-- PDF p118/322 -->
 
 出的特殊姿势。严重的眼外肌麻痹不能通过代偿头位得以补救，故多无代偿头位。
 
@@ -4050,6 +4168,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 （2）损伤转归：轻度角膜挫伤预后良好，损伤程度重且位于瞳孔区时，往往预后不佳。角膜全层破裂能造成虹膜嵌顿或脱出、前房变浅或消失、瞳孔变形、高眼压等严重后果。
 
 ---
+<!-- PDF p119/322 -->
 
 （3）损伤程度与伤残等级：角膜挫伤的法医学鉴定需病情稳定后进行，对于遗有角膜瘢痕等还应考虑是否影响面容（如角膜白斑等）。
 
@@ -4100,6 +4219,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 （1）损伤原因和机制：外力作用于眼球，由于房水的挤压或角膜的冲击致虹膜括约肌的撕裂，一般多为较重的挫伤才可导致虹膜括约肌撕裂。
 
 ---
+<!-- PDF p120/322 -->
 
 （2）临床表现：撕裂较轻时，瞳孔缘虹膜有细小裂口，呈三角形，基底朝向瞳孔，双侧瞳孔不等大；严重的撕裂伤则有明显的瞳孔散大，瞳孔可呈“泪滴样”变形或更严重的变形，但瞳孔对光反射一般均存在。
 
@@ -4142,6 +4262,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 1）损伤认定：根据外伤史、裂隙灯显微镜和前房角镜检查确认，但需注意挫伤性虹膜睫状体炎与原发性虹膜睫状体炎的鉴别。两者在临床表现上无明显差别，但前者外伤史明确，无反复发作史，而
 
 ---
+<!-- PDF p121/322 -->
 
 后者有反复发作史，并具有自限性。
 
@@ -4184,6 +4305,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 挫伤性白内障一般具有下列特点：①有明确的眼部或邻近部位外伤史；②伤后视力较伤前明显下降，可以伴有复视；③年龄较轻，眼部其他结构无病理性改变或病变轻微；④晶状体混浊多从某一固定部位开始，发生在后极者，常沿晶状体纤维走行呈羽毛状混浊；⑤晶状体混浊因外伤的性质、程
 
 ---
+<!-- PDF p122/322 -->
 
 度和时间的不同而有不同的表现形态，但多发生于皮质，少见于髓核；⑥伤后可见囊膜破裂外卷或内褶，但因晶状体囊膜薄且有弹性，混浊发生于囊膜者较少。
 
@@ -4222,6 +4344,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 1. 损伤原因和机制 损伤导致视网膜、脉络膜、睫状体血管破裂出血，经玻璃体后界膜进入玻璃
 
 ---
+<!-- PDF p123/322 -->
 
 体内形成玻璃体积血（vitreous hemorrhage）。
 
@@ -4258,6 +4381,7 @@ MRI信号逐渐减弱，CT及X线片有时可见突出的间盘组织钙化。
 （2）损伤转归：脉络膜出血量较少，未累及黄斑或未进入玻璃体者一般对视功能影响较小；出血量大，合并视网膜、脉络膜破裂会严重影响视力。此外，脉络膜破裂处常伴有萎缩变性，使视网膜外
 
 ---
+<!-- PDF p124/322 -->
 
 层营养障碍，损害色素上皮和视细胞功能。
 
@@ -4304,6 +4428,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 《人体损伤程度鉴定标准》规定，外伤性视网膜出血为轻伤二级。《道路交通事故受伤人员伤残评定》（GB 18667-2002）和《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）对于视网膜挫伤均无具体规定，导致视功能损害的可根据视力损害、视野缺损的情况评定损伤程度和伤残等级。
 
 ---
+<!-- PDF p125/322 -->
 
 ### 3. 外伤性黄斑裂孔（traumatic macular hole）
 
@@ -4334,6 +4459,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 （2）临床表现：外伤性视网膜脱离早期主要表现为眼前有漂浮物或闪光感，视物模糊，进一步发展则出现视野缺损，若波及黄斑，则表现为中心视力严重下降或丧失。
 
 ---
+<!-- PDF p126/322 -->
 
 视网膜部分脱离时，B超可显示视网膜回声光带与球壁不相连，光带后方为无回声的视网膜下积液，光带与相对应球壁的距离反映脱离的程度。完全脱离时，眼轴位切面显示强光带呈“V”形，一端连于视盘，一端止于视网膜锯齿缘。还可显示伴随的其他眼损伤。
 
@@ -4368,6 +4494,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 1. 创口 角膜穿孔伤创口较小时，前房多不消失，创口也常自行闭合；创口较长时，可导致前房变浅或消失，虹膜嵌顿于创口或脱出。角、巩膜同时穿孔且创口较大时，不仅睫状体和玻璃体，甚至
 
 ---
+<!-- PDF p127/322 -->
 
 脉络膜与视网膜也会部分脱出眼外。
 
@@ -4406,6 +4533,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 眼部的神经支配丰富，与眼相关的脑神经共有6对。第Ⅱ脑神经—视神经；第Ⅲ脑神经—动眼神经，支配所有眼内肌、上睑提肌和除外直肌、上斜肌以外的眼外肌；第Ⅳ脑神经—滑车神经，支配上斜
 
 ---
+<!-- PDF p128/322 -->
 
 肌：第V脑神经—三叉神经，司眼部感觉；第VI脑神经—展神经，支配外直肌；第Ⅶ脑神经—面神经，支配眼轮匝肌。第Ⅲ和第V脑神经与自主神经在眼眶内还形成特殊的神经结构，动眼神经核、滑车神经核与外展神经核共同构成两眼的协调运动。眼部神经损伤可以表现为视力损害、眼肌麻痹，瞳孔大小改变、瞳孔反射异常以及复视、斜视等功能障碍。
 
@@ -4444,6 +4572,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 头部外伤是动眼神经损伤（oculomotor nerve injury）最常见的原因。颅内血肿、脑挫裂伤以及颅内压增高压迫动眼神经，或动眼神经滋养血管痉挛、血栓等可以导致动眼神经麻痹；颅底骨折可以直
 
 ---
+<!-- PDF p129/322 -->
 
 接损伤动眼神经，也可以因骨折、周围出血、水肿等挤压动眼神经，或引起局部血液循环障碍损伤动眼神经。
 
@@ -4488,6 +4617,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 3. 损伤程度与伤残等级 主要依据复视、获得性斜视等视功能障碍进行评定。鉴定时限至少在
 
 ---
+<!-- PDF p130/322 -->
 
 伤后3个月以上，手术干预者需治疗终结后进行鉴定。
 
@@ -4532,6 +4662,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 辐射性眼损伤（radiational ocular injury）是指电离辐射（X线、 $ \gamma $射线、远紫外线）和非电离辐射（近紫外线、红外线、可见光、微波等）所造成的眼损伤。红外线主要来源于高热物体，如熔化的玻璃、钢铁等，紫外线来自高热固体和气体。
 
 ---
+<!-- PDF p131/322 -->
 
 ## （一） 损伤原因和机制
 
@@ -4568,6 +4699,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 2. 晶状体脱位 晶状体脱位导致的青光眼多数为闭角型青光眼，少数为开角型。闭角型青光眼
 
 ---
+<!-- PDF p132/322 -->
 
 的机制为晶状体脱位引起的瞳孔阻滞，进而房水循环受阻，眼压升高；而开角型青光眼是因晶状体后脱位合并有房角损伤、睫状体受晶状体刺激后房水生成量增加形成。
 
@@ -4608,6 +4740,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 《人体损伤程度鉴定标准》规定，外伤性青光眼为轻伤二级；外伤性青光眼，经治疗难以控制眼压为轻伤一级。
 
 ---
+<!-- PDF p133/322 -->
 
 《道路交通事故受伤人员伤残评定》（GB18667-2002）对于外伤性青光眼无具体规定。
 
@@ -4644,6 +4777,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 眶骨骨折的类型较多，其中除应注意掌握与区分不同的临床表现外，还应注意合理应用影像学技术进行鉴别诊断，包括新鲜与陈旧性骨折鉴别，同时不要误把眼眶结构正常变异、血管压迹、骨缝认定为眶骨骨折等。
 
 ---
+<!-- PDF p134/322 -->
 
 眼外肌直接损伤与支配眼外肌的眼神经损伤，所导致的眼肌麻痹临床表现特征相似，法医学鉴定中需注意确定区分肌源性或神经源性损伤。
 
@@ -4668,6 +4802,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 6. 外伤性青光眼的鉴定依据及与病理性青光眼的鉴别要点。
 
 ---
+<!-- PDF p135/322 -->
 
 # 第七章 耳鼻咽喉损伤
 
@@ -4700,6 +4835,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 3. 耳漏 又称耳溢，是指外耳道有异常的液体存积或外流，其液体可来自外耳道、耳部周围组织、中耳、迷路或颅内。溢液的性质可为浆液性、黏液性、脓性、血性、脑脊液性等。外耳道或中耳黏
 
 ---
+<!-- PDF p136/322 -->
 
 膜损伤多为血性，颞骨骨折伴有脑脊液耳漏时，溢液可呈淡红色或者水样液体。
 
@@ -4734,6 +4870,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 （2）感音性聋：也称耳蜗性聋。其病变位于耳蜗，主要是由于耳蜗螺旋器听毛细胞损害所致，称为感音性聋。由于感音性聋和神经性聋的临床表现基本一致，过去统称为感音神经性聋，常见损伤
 
 ---
+<!-- PDF p137/322 -->
 
 为内耳（迷路）震荡伤。
 
@@ -4772,6 +4909,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 5. 影像学检查 影像学检查是耳损伤必不可少的诊断手段。常规的 X 线、CT 可用于判断乳突和颞骨岩部的气化程度，了解病变部位及病损的程度；MRI 具有很高的分辨率，主要用于中枢听觉神经通路病变的判定。
 
 ---
+<!-- PDF p138/322 -->
 
 ## 二、 外耳损伤
 
@@ -4806,6 +4944,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 《人体损伤程度鉴定标准》规定，耳廓离断、缺损或者挛缩畸形累计相当于一侧耳廓面积15%以上，或者耳廓创口或瘢痕长度累计6.0cm以上，为轻伤二级；一耳外耳道横截面1/2以上狭窄为轻伤二级；双侧外耳道闭锁为轻伤一级；耳廓离断、缺损或者挛缩畸形累计相当于一侧耳廓面积30%以上为轻伤一级；耳廓离断、缺损或者挛缩畸形累计相当于一侧耳廓面积50%以上为重伤二级。对于耳廓贯通伤或撕裂伤，耳廓前后创口或瘢痕应累加计算。
 
 ---
+<!-- PDF p139/322 -->
 
 《道路交通事故受伤人员伤残评定》（GB18667-2002）规定，一侧耳廓缺失（或畸形）10%以上为X级伤残，50%以上为Ⅸ级伤残；一侧耳廓缺失（或严重畸形）为Ⅷ级伤残；一侧耳廓缺失（或严重畸形）、另一侧耳廓缺失（或畸形）10%以上为Ⅶ级伤残；一侧耳廓缺失（或严重畸形），另一侧耳廓缺失（或畸形）50%以上为Ⅵ级伤残；双侧耳廓缺失（或严重畸形）为V级伤残。
 
@@ -4840,6 +4979,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>鉴别要点</td><td style='text-align: center; word-wrap: break-word;'>外伤性</td><td style='text-align: center; word-wrap: break-word;'>中耳炎</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>外伤史</td><td style='text-align: center; word-wrap: break-word;'>明确</td><td style='text-align: center; word-wrap: break-word;'>有或无</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>穿孔部位</td><td style='text-align: center; word-wrap: break-word;'>紧张部</td><td style='text-align: center; word-wrap: break-word;'>任何部位</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>形态特征</td><td style='text-align: center; word-wrap: break-word;'>不规则形、裂隙状或放射状，边缘薄</td><td style='text-align: center; word-wrap: break-word;'>圆形、椭圆形或肾形，边缘较厚</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>穿孔周边或血痂</td><td style='text-align: center; word-wrap: break-word;'>边缘不整齐，多附有血迹</td><td style='text-align: center; word-wrap: break-word;'>边缘整齐无血痂，或有异常分泌物</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>穿孔大小</td><td style='text-align: center; word-wrap: break-word;'>多为中、小裂孔</td><td style='text-align: center; word-wrap: break-word;'>大小不定，大穿孔多见</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>鼓室黏膜</td><td style='text-align: center; word-wrap: break-word;'>正常</td><td style='text-align: center; word-wrap: break-word;'>肿胀、增厚</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>乳突X线</td><td style='text-align: center; word-wrap: break-word;'>乳突气化良好</td><td style='text-align: center; word-wrap: break-word;'>乳突气房密度增高，或有骨质破坏</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>预后</td><td style='text-align: center; word-wrap: break-word;'>不合并感染多能自行愈合</td><td style='text-align: center; word-wrap: break-word;'>多长期不愈合</td></tr></table>
 
 ---
+<!-- PDF p140/322 -->
 
 <div style="text-align: center;">表 7-3 直接外力与间接外力所致鼓膜穿孔的鉴别</div>
 
@@ -4878,6 +5018,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 头部受到外力作用加速运动时，由于惯性导致听觉及前庭末梢感受器发生移位或强大的震荡波
 
 ---
+<!-- PDF p141/322 -->
 
 经颅骨传导至内耳造成耳石移位，迷路水肿、出血或迷路窗破裂等。
 
@@ -4908,6 +5049,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 （5）癔症性聋（hysterical deafness）：一般耳聋起病突然，往往与焦虑、失意或受惊吓等精神刺激
 
 ---
+<!-- PDF p142/322 -->
 
 有关。患者常呈单耳或双耳全聋或重度聋，伴神态紊乱或淡漠寡言，无耳鸣、眩晕等前庭症状，在不同时间内听力变异较大，纯音和语言测验与客观测听的结果不符，听力障碍可恢复。
 
@@ -4950,6 +5092,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 1. 合并中耳损伤 表现为听小骨脱位或骨折，呈传音性耳聋。鼓膜未破时，鼓室内积血，鼓膜呈
 
 ---
+<!-- PDF p143/322 -->
 
 蓝色，唾液中可带血；鼓膜破裂时，有血液自外耳道流出，如脑膜破裂，则有脑脊液耳漏，长期脑脊液耳漏可引起脑膜炎。
 
@@ -4994,6 +5137,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 1. 鼻的检查 注意观察鼻软组织肿胀程度、鼻出血的部位、鼻梁有无塌陷、歪斜、呼吸是否通畅等。鼻腔检查主要通过鼻镜观察有无鼻腔黏膜肿胀、鼻中隔的形状、有无出血及穿孔等改变。
 
 ---
+<!-- PDF p144/322 -->
 
 2. 辅助检查 怀疑有鼻骨骨折、鼻窦骨折者，行 X 线拍片或 CT 扫描，均有较高的诊断率，尤其是 CT 三维重建对鼻骨骨折的部位、程度具有很好的诊断价值。
 
@@ -5038,6 +5182,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 局部软组织肿胀、鼻梁偏斜或骨折侧鼻背塌陷，有时可触及骨擦感；伤及鼻黏膜时可有鼻出血，擤鼻后可出现伤侧下眼睑及颜面部皮下气肿及捻发感。X线断层拍片和CT检查可显示鼻骨骨折部位、类型和程度。
 
 ---
+<!-- PDF p145/322 -->
 
 ## （三） 法医学鉴定
 
@@ -5082,6 +5227,7 @@ ERG 检查见 a 波、b 波振幅下降，其中 b 波下降越明显，表示�
 鼻窦骨折根据解剖部位的不同分为额窦骨折（fracture of frontal sinus）、上颌窦骨折（fracture of
 
 ---
+<!-- PDF p146/322 -->
 
 maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨折（fracture of sphenoidal sinus）等。
 
@@ -5124,6 +5270,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 咽喉损伤分为闭合性咽喉损伤、开放性咽喉损伤和咽喉腔内部损伤三种类型。
 
 ---
+<!-- PDF p147/322 -->
 
 ## （二） 主要症状和体征
 
@@ -5166,6 +5313,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 3. 损伤转归喉损伤最常见的并发症为声嘶或失音，如咽喉部外伤仅为体表软组织挫伤时预后
 
 ---
+<!-- PDF p148/322 -->
 
 较好，如果喉部损伤涉及声带、喉返神经等需要一个康复过程。同样，因咽喉部损伤引起吞咽困难、呼吸困难者需要一定时间的恢复。
 
@@ -5202,6 +5350,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 咽喉腔内部损伤（injuries within pharynx and larynx）指致伤物经过口鼻腔，直接作用于咽喉腔内部表面所造成的损伤。
 
 ---
+<!-- PDF p149/322 -->
 
 ## （一） 损伤原因和机制
 
@@ -5244,6 +5393,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 2. 鼓膜穿孔鉴定时应注意哪些鉴别诊断及鉴别要点。
 
 ---
+<!-- PDF p150/322 -->
 
 3. 迷路震荡的法医学鉴定原则。
 
@@ -5254,6 +5404,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 6. 咽喉部损伤的特点及常见的并发症与损伤的鉴定时机。
 
 ---
+<!-- PDF p151/322 -->
 
 # 第八章 口腔颌面部损伤
 
@@ -5296,6 +5447,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 8. 面部畸形 口腔及颌面部损伤会对面容产生影响，严重损伤可导致面部畸形与容貌毁损。
 
 ---
+<!-- PDF p152/322 -->
 
 ## 三、 法医学检查
 
@@ -5340,6 +5492,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 口唇肿胀，唇黏膜破裂，可见出血，唇全层破裂，创口哆开明显，由于口轮匝肌的收缩，初期易造成组织缺损的假象。
 
 ---
+<!-- PDF p153/322 -->
 
 ## （三） 法医学鉴定
 
@@ -5388,6 +5541,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 牙齿遭受外力作用，可引起牙体硬组织、牙周组织、牙髓组织等损伤。上颌前牙及牙槽骨位置突
 
 ---
+<!-- PDF p154/322 -->
 
 出，直接外力作用发生损伤的机会相对较多，间接外力作用时（如外力撞击颏部），损伤多发生在磨牙。牙损伤常伴有牙龈撕裂、牙槽骨骨折等，单独牙与牙槽骨损伤多见于前牙区，特别是切牙区。
 
@@ -5432,6 +5586,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 此外，牙龈萎缩导致牙周组织暴露，口腔中的各种细菌（尤其是厌氧菌）及牙结石直接侵袭牙周组织还可引发牙周炎，牙周炎又反过来加剧牙龈萎缩，加速牙槽骨吸收。
 
 ---
+<!-- PDF p155/322 -->
 
 因此，法医学鉴定时首先应确定损伤前牙齿的状况，排除被鉴定人原有的蛀齿、牙周炎以及牙齿原本松动等。如果被鉴定人既往是经过牙髓治疗的死髓牙，伤前虽然牙齿外形完整，但由于缺乏牙髓的营养，牙齿质地变脆易碎，较轻外力作用即可以导致牙折。另外，既往患有牙周炎等病变，由于牙周炎症和牙槽骨质疏松等原因，受到轻微外力也可导致牙齿脱落，因此法医学鉴定时，应进行伤病关系分析，进而决定损伤程度与伤残等级的评定。
 
@@ -5466,6 +5621,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 牙槽骨骨折可以是单条骨折线、多条骨折线或粉碎性骨折。
 
 ---
+<!-- PDF p156/322 -->
 
 ## （三） 法医学鉴定
 
@@ -5510,6 +5666,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 （1）容貌毁损程度的划分标准：重度：面部瘢痕畸形，并有以下6项中4项者：①眉毛缺失；②双
 
 ---
+<!-- PDF p157/322 -->
 
 睑外翻或者缺失；③外耳缺失；④鼻缺失；⑤上、下唇外翻或者小口畸形；⑥颈颏粘连。中度：具有以下6项中3项者：①眉毛部分缺失；②眼睑外翻或者部分缺失；③耳廓部分缺失；④鼻翼部分缺失；⑤唇外翻或者小口畸形；⑥颈部瘢痕畸形。轻度：含中度畸形6项中2项者。
 
@@ -5548,6 +5705,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 1. 损伤认定 根据外伤史、临床表现及电生理检查等认定，但需要与中枢性面瘫和面神经炎所致的面瘫进行鉴别。
 
 ---
+<!-- PDF p158/322 -->
 
 （1）完全性面瘫：是指面神经5个分支（颞支、颧支、颊支、下颌缘支和颈支）支配的全部颜面肌肉瘫痪，表现为：额纹消失，不能皱眉；眼睑不能充分闭合，鼻唇沟变浅；口角下垂，不能示齿、鼓腮、吹口哨，饮食时汤水流逸。
 
@@ -5588,6 +5746,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 （2）下颌骨骨折：下颌骨骨折主要分为单侧骨折和双侧骨折，单发骨折还是多发骨折。骨折断端移位与骨折发生的部位、致伤力的大小、骨折线的走向、骨折单发还是多发等因素均有密切关系。如单发的正中颏部骨折，骨折线两侧的肌肉牵引力量相当，常无明显移位；如为斜形移位，一端骨折片有颊棘，另一骨折片无颊棘，则可能发生移位；如是双侧骨折，正中骨折片因颏孔区附着的肌肉牵引，可以向后下方退缩。
 
 ---
+<!-- PDF p159/322 -->
 
 ### 3. 临床表现
 
@@ -5626,6 +5785,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 （1）瘀斑：颧骨眶壁骨折时，眶周皮下、眼睑和结膜下可出现出血性瘀斑。
 
 ---
+<!-- PDF p160/322 -->
 
 （2）复视：颧骨骨折移位后，可因眼球移位、外展肌渗血和局部水肿及撕裂的眼下斜肌嵌入骨折线中，限制眼球运动等而发生复视。
 
@@ -5668,6 +5828,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）规定，一侧颞下颌关节强直，张口困难Ⅰ度为十级伤残；双侧颞下颌关节强直，张口困难Ⅱ度为八级伤残；单侧或双侧颞下颌关节强直，张口困难Ⅲ度为六级伤残。
 
 ---
+<!-- PDF p161/322 -->
 
 ## 本章小结
 
@@ -5694,6 +5855,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 4. 面神经损伤的主要表现。
 
 ---
+<!-- PDF p162/322 -->
 
 ## 第九章 颈部损伤
 
@@ -5736,6 +5898,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 7. 机体代谢障碍 甲状腺与甲状旁腺损伤可导致甲状腺与甲状旁腺功能障碍，影响机体的代谢。
 
 ---
+<!-- PDF p163/322 -->
 
 ## 三、 法医学检查
 
@@ -5782,6 +5945,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）规定，颈部瘢痕面积 $ \geq $1%、<5%为十级伤残，颈部瘢痕挛缩，影响颈部活动的为七级伤残。
 
 ---
+<!-- PDF p164/322 -->
 
 ## 二、 颈部血管损伤
 
@@ -5832,6 +5996,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 颈部动静脉瘘根据血管损伤部位的差异分为直接瘘和间接瘘。相邻的动、静脉在同一平面受损后，由于动、静脉之间压力差较大，彼此吸附在一起可形成直接瘘。若动、静脉创口不能直接对合，而
 
 ---
+<!-- PDF p165/322 -->
 
 在二者之间形成血肿，血肿机化后形成贯通动、静脉之间的囊或管则称为间接瘘。
 
@@ -5876,6 +6041,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 （3）喉返神经：单侧喉返神经损伤可出现声嘶及发声无力，一段时间后健侧声带于发声时可超过中线，并与患侧声带接触，则声音改善。部分单侧喉返神经损伤的患者，只有轻度声嘶及发声无力，易被漏诊。双侧喉返神经损伤一般出现短暂的声嘶，咳嗽无力。由于双侧声带近中线，吸气时不能
 
 ---
+<!-- PDF p166/322 -->
 
 外展，发声不受影响，但伴有严重的呼吸困难。
 
@@ -5920,6 +6086,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 2. 损伤程度与伤残等级《人体损伤程度鉴定标准》规定，食管损伤，遗留吞咽功能障碍（只能进半流食）为轻伤一级；食管损伤，遗留吞咽功能障碍（只能进流食）为重伤二级；食管广泛毁损，进食完全依赖胃管或者造口为重伤一级。
 
 ---
+<!-- PDF p167/322 -->
 
 《道路交通事故受伤人员伤残评定》（GB 18667-2002）对食管损伤无具体规定，如遗留吞咽功能障碍，根据吞咽功能障碍程度分别为X、V、Ⅳ、Ⅲ、Ⅱ和Ⅰ级伤残。
 
@@ -5956,6 +6123,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 《道路交通事故受伤人员伤残评定》（GB18667-2002）规定，轻度影响呼吸功能为X级伤残；影响呼吸功能为V级伤残；影响呼吸为IV级伤残；严重影响呼吸功能为Ⅲ级伤残；呼吸功能障碍为Ⅱ级；呼吸功能严重障碍为Ⅰ级伤残。
 
 ---
+<!-- PDF p168/322 -->
 
 《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）规定，支气管成形术为八级伤残；气管部分切除术为七级伤残；支气管（或气管）胸膜瘘为六级伤残。
 
@@ -5990,6 +6158,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）规定，甲状腺功能轻度损害为八级伤残；甲状腺功能中度损害为六级伤残；甲状腺功能重度损害为五级伤残；甲状旁腺功能轻度损害为八级伤残；甲状旁腺功能中度损害为六级伤残；甲状旁腺功能重度损害为四级伤残。
 
 ---
+<!-- PDF p169/322 -->
 
 甲状腺功能减退根据程度分为：①重度：临床症状严重；T3、T4 或者 FT3、FT4 低于正常值，TSH > 50μU/L；②中度：临床症状较重；T3、T4 或者 FT3、FT4 正常，TSH > 50μU/L；③轻度：临床症状较轻；T3、T4 或者 FT3、FT4 正常，TSH 轻度增高但 < 50μU/L。
 
@@ -6032,6 +6201,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）规定，发声及言语困难和发声及言语不畅分别为九级和八级伤残。
 
 ---
+<!-- PDF p170/322 -->
 
 ## 本章小结
 
@@ -6062,6 +6232,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 4. 颈部扼勒伤的临床表现及法医学鉴定注意事项。
 
 ---
+<!-- PDF p171/322 -->
 
 ## 第十章 胸部损伤
 
@@ -6096,6 +6267,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 3. 咯血 咯血是肺或支气管损伤的证据。周边肺的损伤出现咯血时间较晚，量也较少，但邻近
 
 ---
+<!-- PDF p172/322 -->
 
 肺门的肺实质或气管、较大的支气管损伤，伤后出血早且量多；肺冲击伤的咯血常为血性泡沫样。
 
@@ -6142,6 +6314,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 闭合性损伤局部可见擦伤、挫伤，软组织肿胀等，开放性损伤局部可见创口、出血等。有时胸壁皮肤完整，但深部软组织（含胸膜壁层）可发生裂伤，裂口对应部位的肺组织可通过裂口疝入皮下。
 
 ---
+<!-- PDF p173/322 -->
 
 ## （三） 法医学鉴定
 
@@ -6182,6 +6355,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 此外，评定乳房损伤程度时应注意下列问题：①女性乳房缺失程度的精确测量有时非常困难，相对精确的方法是通过图像分析和测量软件进行计算；②完全丧失哺乳功能是指双侧乳房均有乳腺、输乳管、输乳管窦或乳头等结构的破坏，无法进行哺乳；③对于绝经期妇女，生理上已无法产生乳汁，评定损伤程度时不宜用丧失哺乳功能的条款进行评定。
 
 ---
+<!-- PDF p174/322 -->
 
 ## 三、 胸骨和肋骨骨折
 
@@ -6222,6 +6396,7 @@ maxillary sinus）、筛窦骨折（fracture of ethmoidal sinus）、蝶窦骨�
 《道路交通事故受伤人员伤残评定》（GB18667-2002）规定，4肋以上骨折或2肋以上缺失评定为
 
 ---
+<!-- PDF p175/322 -->
 
 X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以上骨折评定为Ⅷ级伤残。
 
@@ -6270,6 +6445,7 @@ X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以
 肩胛骨骨折若累及肩关节并影响肩关节功能的，依据医疗终结后肩关节功能障碍程度评定损伤程度和伤残等级，具体参阅四肢骨与关节损伤。
 
 ---
+<!-- PDF p176/322 -->
 
 ## 第三节 肺 损 伤
 
@@ -6302,6 +6478,7 @@ X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以
 2. 损伤转归 不同类型的肺损伤，愈后情况不一。由于肺循环压力较低，少量出血能自止，同时肺组织有很强的自行修复能力，一般预后较好。无合并呼吸功能不全的单纯性肺挫伤及小的肺裂伤等通过一般的观察治疗，可以完全自愈而不留后遗症，严重的肺裂伤多需手术修补或切除。广泛性肺挫伤、爆震伤合并呼吸功能不全的，因缺氧及呼吸功能障碍可继发缺氧性脑病等，甚至危及生命。
 
 ---
+<!-- PDF p177/322 -->
 
 3. 损伤程度与伤残等级 首先需要明确原发性损伤的部位、类型、范围，注意损伤治疗期间有无明显的呼吸困难及失血性休克，是否经过手术治疗以及治疗终结后是否遗留明显呼吸功能障碍等。
 
@@ -6336,6 +6513,7 @@ X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以
 3. 损伤程度与伤残等级 损伤程度主要根据损伤当时是否危及生命以及是否遗留呼吸功能障碍等依据相关规定进行评定，伤残等级主要依据医疗终结后是否遗留呼吸功能障碍和是否继发缺氧性脑病等进行评定。
 
 ---
+<!-- PDF p178/322 -->
 
 ## 第四节 胸膜腔损伤
 
@@ -6366,6 +6544,7 @@ X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以
 3. 张力性气胸 胸痛剧烈，呼吸困难，口唇发绀，气管和纵隔向健侧移位，可有广泛的皮下气肿。肺组织有裂伤时可出现咯血。X线检查可见纵隔显著移位，膈肌下降；有纵隔气肿或皮下气肿时，可见纵隔或皮下组织有大量空气影。
 
 ---
+<!-- PDF p179/322 -->
 
 ## （三） 法医学鉴定
 
@@ -6408,6 +6587,7 @@ X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以
 外伤性血胸的伤残等级主要是根据原发性损伤以及是否遗有胸膜粘连、呼吸功能以及心功能障碍
 
 ---
+<!-- PDF p180/322 -->
 
 碍等依照相关标准进行评定。
 
@@ -6446,6 +6626,7 @@ X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以
 心肌挫伤的伤残等级根据是否后遗心功能障碍以及障碍程度依据相关标准进行评定。评定心功能不全时，应首先查明心脏结构损伤基础，并行全面客观的心功能检验。
 
 ---
+<!-- PDF p181/322 -->
 
 《道路交通事故受伤人员伤残评定》（GB18667-2002）规定，心功能不全，心功能Ⅰ级为Ⅸ级伤残；心功能Ⅳ级或心功能Ⅲ级伴明显器质性心律失常为Ⅰ级伤残。
 
@@ -6486,6 +6667,7 @@ X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以
 心贯穿伤的伤残等级需要根据异物存留、心律失常与心功能障碍程度以及手术修补情况进行评定。
 
 ---
+<!-- PDF p182/322 -->
 
 ## 二、 气管、支气管损伤
 
@@ -6528,6 +6710,7 @@ X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以
 食管损伤多因锐器、枪弹直接作用、误吞异物或因食管镜、胃镜检查操作不当导致。食管发生全层穿孔后，胃液等刺激性物质，连同气体及厌氧菌等经裂孔进入纵隔，并沿纵隔疏松结缔组织扩散，
 
 ---
+<!-- PDF p183/322 -->
 
 可引起纵隔气肿、急性纵隔炎、纵隔脓肿等。如果合并气管破裂，则可形成食管气管瘘。
 
@@ -6568,6 +6751,7 @@ X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以
 胸导管破裂早期只有胸部原发损伤的症状，约2～10天后乳糜液进入胸膜腔，表现为胸腔积液的症状与体征。若裂口在颈部，则在锁骨上出现囊肿，或经伤口流出大量乳糜液。乳糜液大量流失，伤者有口渴、尿少、水肿、脱水、电解质紊乱、低蛋白血症、抵抗力降低等一系列症状。X线可见胸腔积液，淋巴管造影有助判断胸导管破裂部位。
 
 ---
+<!-- PDF p184/322 -->
 
 ## （三） 法医学鉴定
 
@@ -6610,6 +6794,7 @@ X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以
 膈肌破裂见于胸部和腹部严重的挤压或致伤物的直接作用，如刀刺、火器伤等。挤压伤常见的
 
 ---
+<!-- PDF p185/322 -->
 
 破裂部位是膈肌的顶部、左膈的后部和食管的裂孔处。
 
@@ -6650,6 +6835,7 @@ X级伤残；8肋以上骨折或4肋以上缺失评定为Ⅸ级伤残；12肋以
 1. 主动脉损伤 胸痛、呼吸困难、血压下降等。主动脉壁全层破裂造成大出血可以迅速导致死亡；主动脉弓损伤，如在颈部形成血肿可以压迫气管，出现呼吸困难；如合并心包内血管或心脏上的血管破裂，可表现为急性心包压塞；如形成假性动脉瘤，可引起部分主动脉栓塞，导致急性主动脉缩窄综合征，出现上肢血压和脉压增高，下肢血压与脉压降低；如形成假性动脉瘤还可以压迫气管、食管、喉返神经，引起相应的症状（如 Horner 综合征）。当主动脉瘤破裂出血，患者可有胸背部疼痛、胸闷，出血量大者可导致休克甚至死亡。
 
 ---
+<!-- PDF p186/322 -->
 
 X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >8cm $（纵隔/胸比率 $ >0.28 $）等。
 
@@ -6682,6 +6868,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 胸膜腔及纵隔器官损伤主要是通过影像学和手术中所见认定。由于胸膜腔及纵隔器官损伤通常复杂而紧急，临床医生有时在诊断尚未完全明确之前即采取紧急诊疗措施，包括手术探查等，因此是否具有手术指征往往是法医学判断损伤程度的重要依据之一。对此，法医学鉴定时需要仔细分析原
 
 ---
+<!-- PDF p187/322 -->
 
 发性损伤的性质、部位、程度以及临床演变的过程。
 
@@ -6702,6 +6889,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 5. 胸腔大血管损伤的原因与机制以及法医学鉴定。
 
 ---
+<!-- PDF p188/322 -->
 
 # 第十一章 腹部损伤
 
@@ -6740,6 +6928,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 法医学检查的目的在于明确有无损伤、损伤的部位和损伤的性质以及目前的状况。
 
 ---
+<!-- PDF p189/322 -->
 
 1. 一般检查 注意腹壁有无创口或瘢痕，根据解剖标志准确的描述和记录损伤的部位、大小和性状，并拍照留存。
 
@@ -6782,6 +6971,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 单纯腹壁损伤在伤后即可进行法医学鉴定，对于腹壁损伤存在并发症和后遗症的，应待伤情稳
 
 ---
+<!-- PDF p190/322 -->
 
 定或治疗终止后进行鉴定。
 
@@ -6826,6 +7016,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 外伤性胃穿孔有明确的外伤史，除穿孔外还可见胃壁及周围组织的损伤，通过组织病理学检查
 
 ---
+<!-- PDF p191/322 -->
 
 可以进一步明确。
 
@@ -6866,6 +7057,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 十二指肠破裂，由于十二指肠球部及降部的前外侧有腹膜遮盖，而水平部和升部位于腹膜后，因此十二指肠损伤可分为腹腔内与腹膜后两种类型：①腹腔内十二指肠破裂伤：右上腹剧烈刀割样疼痛、恶心、呕吐，腹痛迅速蔓延至全腹；因胃液、肠液、胆汁、食糜流入腹腔内，可引起强烈的腹膜刺激症状，与胃破裂相似；②腹膜后十二指肠破裂：肠腔内的内容物、气体、胆汁、胰液等进入腹膜后的疏松组织内并向肾周围以及沿升结肠旁沟向盆腔扩张，进而造成腹膜后炎症和感染，表现为上腹
 
 ---
+<!-- PDF p192/322 -->
 
 和右腰部疼痛，疼痛向肩胛、会阴及大腿内侧扩散且进行性加重；少数伤者可出现右侧睾丸疼痛和阴茎异常勃起，并伴恶性呕吐，有时可出现血性呕吐物；如后腹膜发生破裂，可呈现典型的腹膜刺激征。
 
@@ -6900,6 +7092,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 1. 闭合性小肠损伤 钝性暴力直接或间接作用于腹部均可造成闭合性小肠损伤，包括挫伤、破裂和小肠系膜撕裂等。
 
 ---
+<!-- PDF p193/322 -->
 
 （1）直接暴力损伤：根据作用方式分为：①挤压伤：外力垂直作用于腹壁，将肠管挤压在较坚硬的脊椎体及骶岬上，使小肠破裂；或腹部受压，致肠内压骤升，使充满气体和液体的小肠在肠袢曲折处突然破裂；②撕裂伤：外力以斜向、切线的方向作用于腹壁，引起肠管在系膜附着处撕裂；③肌肉收缩：身体猛然用力或突然过度后仰时，因腹肌的强力收缩致腹内压骤然升高，引起肠管破裂或系膜撕裂。
 
@@ -6940,6 +7133,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 小肠被大量切除后，吸收最差的是脂肪，其次是蛋白质。根据临床实践，空肠与回肠保留100cm
 
 ---
+<!-- PDF p194/322 -->
 
 以上并有回盲部，经过机体的代偿，仍能维持营养的消化、吸收。末段回肠对蛋白质、脂肪、碳水化合物有良好的吸收功能，并具有对某些微量物质（铜、维生素 $ B_{12} $）与胆汁的特定吸收功能，因此营养不良在回肠被切除的病例中较为明显。
 
@@ -6984,6 +7178,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 2. 损伤转归 结肠和直肠内容物细菌含量较多，且直肠周围为疏松结缔组织，故损伤后易发生严重感染，常并发直肠膀胱瘘、直肠阴道瘘、直肠外瘘、直肠狭窄等。另外，由于结肠壁薄，结肠腔内压力高，血供较差，愈合能力弱等原因，术后结肠胀气常导致吻合口破裂和结肠瘘。
 
 ---
+<!-- PDF p195/322 -->
 
 3. 损伤程度与伤残等级 《人体损伤程度鉴定标准》规定，肠挫伤为轻伤二级；肠道非全层破裂为轻伤一级；肠管壁全层破裂须手术治疗或发生肠瘘为重伤二级。结直肠损伤的伤残等级主要根据是否手术修补、有无损伤并发症和后遗症而定。
 
@@ -7022,6 +7217,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 3. 损伤程度与伤残等级《人体损伤程度鉴定标准》规定，胆道挫伤为轻伤二级；胆道非全层破裂为轻伤一级；胆道全层破裂须手术治疗、弥漫性腹膜炎或感染性休克为重伤二级。
 
 ---
+<!-- PDF p196/322 -->
 
 《道路交通事故受伤人员伤残评定》（GB18667-2002）规定，胆囊破裂修补为X级伤残；胆囊切除为Ⅸ级伤残；影响消化吸收功能的可依照有关条款进行评定。
 
@@ -7064,6 +7260,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 腹主动脉闭合性损伤主要根据外伤史、进行性下肢缺血与瘫痪、股动脉及肢体远端脉搏消失，结
 
 ---
+<!-- PDF p197/322 -->
 
 合血管造影、CT等影像学检查来判断，腹腔探查术可以确认腹主动脉壁的挫伤与外伤性动脉瘤。
 
@@ -7104,6 +7301,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 小儿肋骨韧性好，暴力往往通过肋骨传导至腹腔深部作用到肝，同时小儿肝体积相对较大，故肝损伤的发生率较成人为高；此外，因病变引起肝体积增大时，不仅受伤的机会增多，而且受到轻微的外力便可引发肝破裂。
 
 ---
+<!-- PDF p198/322 -->
 
 刺创和枪弹创是造成肝开放性损伤最常见的原因。尖锐的刺器进入肝内时，由于呼吸引起肝的移动，常使创口扩大，加重肝的损伤。
 
@@ -7142,6 +7340,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 《道路交通事故受伤人员伤残评定》（GB18667-2002）规定，肝破裂修补为X级伤残；肝部分切除为Ⅸ级伤残；肝部分切除，影响消化吸收功能者为Ⅷ级伤残；肝部分切除，严重影响消化吸收功能者为V级伤残；肝部分切除，消化吸收功能障碍者为Ⅲ级伤残；消化腺部分切除，消化吸收功能严重障碍，日常生活完全不能自理者为I级伤残。
 
 ---
+<!-- PDF p199/322 -->
 
 《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）规定，肝挫伤、包膜下破裂及中央型破裂经保守治疗无后遗症者为十级伤残；肝破裂修补者为九级伤残；肝部分切除，根据切除比例、有无肝功能障碍和并发症，最低可评为八级伤残，最高评为二级伤残；肝切除后原位肝移植为一级伤残。
 
@@ -7190,6 +7389,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 4. 损伤程度与伤残等级 《人体损伤程度鉴定标准》规定，脾包膜下或者实质内出血为轻伤二级；脾包膜破裂或脾实质内血肿直径2.0cm以上者为轻伤一级；脾破裂须手术治疗者为重伤二级。
 
 ---
+<!-- PDF p200/322 -->
 
 病理性脾大发生破裂者，与病理性肝破裂者相似，应注意分析外伤与脾破裂之间的因果关系，综合评定。
 
@@ -7232,6 +7432,7 @@ X线检查可见主动脉轮廓模糊、气管和食管移位、纵隔增宽 $ >
 B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊肿等，但因胰腺体尾部受到肠道气体干扰常无法探测，对胰腺损伤的诊断价值有限；CT 扫描可显示胰腺肿胀、胰脾间积液、胰腺形态异
 
 ---
+<!-- PDF p201/322 -->
 
 常、胰腺破裂、出血以及腹内积液等，但“阴性”结论并不能除外胰腺损伤。
 
@@ -7272,6 +7473,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 2. 肾挫裂伤约占肾损伤的10%，分为不完全性挫裂伤和完全性挫裂伤。不完全性挫裂伤者仅累及肾包膜或集合系统，无尿外渗。此类损伤较轻，常无需手术治疗；完全性挫裂伤指裂伤贯穿整个
 
 ---
+<!-- PDF p202/322 -->
 
 肾实质，累及肾包膜与集合系统，若肾被膜破裂，则形成肾周血肿；如肾盂肾盏黏膜破裂，则有尿外渗，出现明显的肉眼血尿，常需手术治疗。
 
@@ -7306,6 +7508,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）规定，一侧肾切除为七级伤残；肾损伤性高血压为六级伤残；一侧肾切除，对侧肾功能不全代偿期为五级伤残；肾修补术后，肾功能
 
 ---
+<!-- PDF p203/322 -->
 
 不全失代偿期为四级伤残；一侧肾切除，对侧肾功能不全失代偿期为三级伤残；孤肾部分切除后，肾功能不全失代偿期为二级伤残；双肾切除或孤肾切除术后，用透析维持或同种肾移植术后肾功能不全尿毒症期为一级伤残。肾功能不全分期见表11-2。
 
@@ -7340,6 +7543,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 4. 腹腔实质性器官损伤的临床表现与法医学鉴定。
 
 ---
+<!-- PDF p204/322 -->
 
 # 第十二章 盆与会阴部损伤
 
@@ -7376,6 +7580,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 6. 性功能障碍 骨盆骨折、性器官以及支配会阴部的神经和血管等损伤，可导致性功能和生殖功能障碍。
 
 ---
+<!-- PDF p205/322 -->
 
 ## 三、 法医学检查
 
@@ -7418,6 +7623,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 2. 间接暴力 高坠时单足着地，通过髋关节向上传递可致该侧骨盆壁骨折并向上错位，当股骨头撞击髋臼引起髋关节脱位时，常合并髋臼骨折。暴力造成耻骨、坐骨和髂骨骨折，有时也波及髋
 
 ---
+<!-- PDF p206/322 -->
 
 白；作用于骨盆的挤压性暴力，则远离着力部位，即受力变形最严重处的骨折脱位、耻骨联合分离和骶髂关节分离。
 
@@ -7460,6 +7666,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 6. 髋关节脱位与髋臼骨折 髋臼骨折伴股骨头后脱位或中心性脱位，患者髋关节可呈现屈曲、内收、内旋，患侧肢体短缩，如合并前脱位，伤侧髋呈现伸直、外展、外旋，患肢变长。
 
 ---
+<!-- PDF p207/322 -->
 
 ## 四、 法医学鉴定
 
@@ -7496,6 +7703,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 由外来暴力所致的输尿管损伤（ureteral injury）多伴有其他部位的损伤，如脊柱或腰椎横突骨折所引起输尿管的刺伤或挫伤，锐器及火器所造成的输尿管开放性损伤等。
 
 ---
+<!-- PDF p208/322 -->
 
 ## 二、 临床表现
 
@@ -7532,6 +7740,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 膀胱在排空时，深藏在骨盆内，受到周围筋膜、骨盆及其他软组织的保护，故除贯通伤和骨盆骨折外，很少为外界暴力直接损伤。当膀胱充盈膨胀时，体积增大，肌壁变薄而紧张，可高出耻骨联合，此时膀胱壁紧贴着腹前壁，容易受到外界暴力作用而损伤。
 
 ---
+<!-- PDF p209/322 -->
 
 膀胱损伤（bladder injury）通常分为开放性损伤和闭合性损伤。
 
@@ -7574,6 +7783,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 女性尿道粗而短，长约5cm，起于尿道内口，经阴道前方，开口于阴道前庭。女性尿道在穿过尿生殖膈时，有尿道阴道括约肌环绕，受意志控制。
 
 ---
+<!-- PDF p210/322 -->
 
 由于上述解剖学特点，尿道损伤多发生在男性，女性损伤则相对少见。尿道损伤可分为尿道挫伤、尿道破裂和尿道断裂三种情况。
 
@@ -7616,6 +7826,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 根据外伤史、临床表现、尿道镜等检查认定。尿道口滴血是尿道损伤最常见的症状，但没有尿道
 
 ---
+<!-- PDF p211/322 -->
 
 口滴血并不能排除尿道损伤的诊断，手术探查所见是尿道损伤的确认依据。对于未经手术探查尿道损伤认定困难的，可通过尿道镜或逆行尿道造影明确。
 
@@ -7658,6 +7869,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 4. 阴茎绞窄 阴茎绞窄是一种特殊类型的阴茎损伤，是指阴茎被环状物套入后使阴茎远端部分
 
 ---
+<!-- PDF p212/322 -->
 
 血液循环受阻，进而导致阴茎组织水肿、缺血与坏死等。环状物有金属环、螺丝帽、丝线、橡皮筋等，多见于性欲异常、精神不正常或恶作剧者。
 
@@ -7692,6 +7904,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 阴囊是位于阴茎后下方的囊袋，由皮肤和浅筋膜构成。阴囊的皮肤薄而柔软，色素沉着明显，有少量阴毛。皮肤内有皮脂腺、汗腺及大量弹性纤维，富有伸展性。皮肤深面的浅筋膜称为肉膜，主要由致密结缔组织、弹力纤维和散在平滑肌束组成，缺乏脂肪组织，与皮肤紧密连接。其中的平滑肌能随温度变化而反射性地舒缩，以调节阴囊内的温度，使之适合精子的生长发育。肉膜在相当于阴囊
 
 ---
+<!-- PDF p213/322 -->
 
 缝处向深部发出阴囊隔，将阴囊内腔分为左、右两部，容纳睾丸、附睾及精索下段。
 
@@ -7728,6 +7941,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 睾丸及其附件损伤主要包括睾丸损伤（injury of testis）、附睾损伤（injury of epididymis）和精索损伤（injury of spermatic cord）等，分为开放性和闭合性损伤，以闭合性损伤多见。睾丸单纯损伤较少，往往伴有精索及鞘膜组织等损伤。睾丸根据损伤的性质和程度不同，分为睾丸挫伤、睾丸内血肿、睾丸
 
 ---
+<!-- PDF p214/322 -->
 
 丸破裂、睾丸脱位等。
 
@@ -7766,6 +7980,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 输卵管是女性生殖系统的重要组成部分，具有输送精子、卵子、受精卵，并提供精子贮存、获能、顶体反应和受精场所等生理功能。输卵管长为6～15cm，由黏膜、环状平滑肌和浆膜构成。卵巢是妇女性腺器官，为一对扁椭圆体，位于输卵管的下方，从卵巢系膜连接于阔韧带后叶的部位为卵巢门，
 
 ---
+<!-- PDF p215/322 -->
 
 卵果皿官与仲经通过卵果系膜经卵巢进入卵巢，外侧以骨盆漏斗韧带连于盆壁，内层以子宫卵巢韧带与子宫相连。卵巢具有产生卵子和分泌类固醇激素的功能。
 
@@ -7802,6 +8017,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 2. 鉴别诊断 输卵管破裂多为医源性损伤或自发性破裂，自发性破裂常见于异位妊娠。卵巢破裂常缺乏典型症状，且常发生于右侧，易与急性阑尾炎和营外孕混淆。卵巢破裂与月经周期有一定关系，一般发生在月经周期第10～18天，可作为诊断的依据之一。外伤性输卵管破裂大多数合并其
 
 ---
+<!-- PDF p216/322 -->
 
 他脏器损伤，主要根据手术探查认定。
 
@@ -7834,6 +8050,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 锐器造成的外阴部开放性损伤，可伤及阴道及内脏（如肛管、直肠、膀胱等）。由于开放性的伤口位于肛门、泌尿道及阴道开口周围，易受阴道、尿道及肛门排泄物污染，不易愈合。此外，会阴修补后的瘢痕可能影响排便、排尿功能和性功能。
 
 ---
+<!-- PDF p217/322 -->
 
 ## 三、 法医学鉴定
 
@@ -7872,6 +8089,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 6. 会阴部裂伤的分度及检查方法。
 
 ---
+<!-- PDF p218/322 -->
 
 # 第十三章 四肢损伤
 
@@ -7910,6 +8128,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 1. 体表检查 局部皮肤有无损伤，肢体有无畸形或功能障碍等。对于创口或瘢痕的形状需要详
 
 ---
+<!-- PDF p219/322 -->
 
 细描述，创口或瘢痕的大小需要用标尺准确测量，并拍照留存。
 
@@ -7948,6 +8167,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 6. 体感诱发电位（somatosensory evoked potential, SEP）对躯体感觉系统末梢进行电刺激，冲动通过后索和内侧丘系上传达皮层，在体表特定的位置记录其躯体感觉神经反应电位，称之为体感
 
 ---
+<!-- PDF p220/322 -->
 
 诱发电位。
 
@@ -7986,6 +8206,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 肩关节功能活动占该侧上肢功能的60%，其前屈（屈曲）活动占该关节功能的40%，后伸运动占该关节功能的10%；外展运动占该关节功能的20%，内收运动占该关节功能的10%；内旋活动占该关节功能的10%，外旋运动占该关节功能的10%。
 
 ---
+<!-- PDF p221/322 -->
 
 3. 下肢各关节运动功能障碍的评估与换算 髋关节占下肢功能的 100%，膝关节占下肢功能的 90%，踝关节占下肢功能的 70%。
 
@@ -8024,6 +8245,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 3. 肌肉肌腱断裂 局部疼痛、肿胀、关节功能减弱或丧失，抗阻力试验无力。闭合性损伤，超声
 
 ---
+<!-- PDF p222/322 -->
 
 和 MRI 检查可见肌肉、肌腱等软组织断裂以及水肿、出血等改变。开放性损伤，可见肌肉、肌腱完全或部分断裂。
 
@@ -8060,6 +8282,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 血管损伤（vascular injury）是四肢软组织损伤中常见的损伤之一，平时以切割伤、刺伤、挤压伤等多见。肢体大动脉断裂后，可发生失血性休克危及生命，也可因肢体供血不足而发生缺血性改变。
 
 ---
+<!-- PDF p223/322 -->
 
 血管损伤根据血管壁结构是否完整分为血管开放性损伤和血管闭合性损伤，闭合性损伤又分为血管痉挛、血管受压等。
 
@@ -8102,6 +8325,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 周围神经是指中枢神经系统（脑和脊髓）以外的神经成分，包括神经干、神经节和神经丛。周围神经根据所连接中枢神经系统的部位分为脑神经和脊神经，脑神经和脊神经均含有躯体神经和内脏神经的成分，因此周围神经系统又根据所支配的区域和器官分为脑神经、脊神经和内脏神经三部分。
 
 ---
+<!-- PDF p224/322 -->
 
 脊神经是由运动、感觉、交感神经三种神经纤维组成的混合性神经，共31对，借主司运动的前根和主司感觉的后根与脊髓相连，交感神经与脊髓侧角的交感神经节相连。周围神经的主要功能是传递感觉与运动神经冲动以及局部组织营养的功能。
 
@@ -8136,6 +8360,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 2. 损伤程度 包括周围神经本身损伤程度、周围组织有无损伤及损伤程度。如果神经损伤是由于震荡或压迫所导致，神经功能可在伤后数天或数周可完全恢复；如果神经轴突断裂，神经鞘尚完整，轴突可从损伤部位再生至终末器官，神经功能亦可完全恢复。如果轴突和神经鞘均断裂，神经
 
 ---
+<!-- PDF p225/322 -->
 
 位生长或受瘢痕干扰，神经功能难以自行恢复；如果伤后时间过长（一般超过2年的话），神经肌肉接头处的运动终板已经变性，即使神经纤维再生至此，肌肉的运动功能也难以恢复。
 
@@ -8170,6 +8395,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 2. 鉴别诊断 胸廓出口综合征是因骨性和纤维性增生及第7颈椎增长或锁骨骨折畸形愈合等，使臂丛神经、锁骨下动脉通过胸廓上口时受到压迫，从而引起一系列神经受压或神经、血管受压的症状。
 
 ---
+<!-- PDF p226/322 -->
 
 状和体征。临床上主要是臂丛神经受压的表现，如不同程度的肢体疼痛、麻木、感觉减退、握物无力、手部肌肉萎缩等。如果伴有锁骨下动脉受压，还表现为肢体发凉，色泽较健侧苍白等。胸廓出口综合征一般通过X线、CT和MRI检查可明确神经受压原因。
 
@@ -8212,6 +8438,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 肘关节不能屈，前臂外侧皮肤感觉障碍，肱二头肌萎缩。
 
 ---
+<!-- PDF p227/322 -->
 
 ## （三） 法医学鉴定
 
@@ -8254,6 +8481,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 正中神经由颈6～8、胸1组成，内侧根来自于臂丛神经的内侧束，外侧根来自于臂丛神经的外侧束。正中神经在上臂无分支，在肘部以下发出肌支和皮支，肌支支配前臂的前群肌（肱桡肌、尺侧腕屈肌和指深屈肌尺侧半除外）、手的鱼际肌（拇收肌除外）和第1、2蚓状肌，皮支分布于掌心、鱼际、桡侧三个半手指的掌面以及其中节和远节背面的皮肤。
 
 ---
+<!-- PDF p228/322 -->
 
 旋前圆肌和旋前方肌具有前臂的旋前和屈曲功能，桡侧腕屈肌和掌长肌具有屈腕和外展功能，指浅屈肌具有屈第2、3、4、5指中节功能，指深屈肌具有屈第2、3指中节、末节功能，拇长屈肌具有屈拇指末节功能；拇短展肌具有拇指外展功能，拇对掌肌具有拇指对掌功能，拇短屈肌具有拇指掌指关节屈曲功能；第1、2蚓状肌具有屈掌指关节、伸指间关节的功能。
 
@@ -8290,6 +8518,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 屈腕力弱，无名指、小指掌指关节过伸，指间关节屈曲，不能在屈掌指关节同时伸直指间关节，各手指不能外展、内收；骨间肌和拇内收肌萎缩，拇指外展，呈“爪形手”畸形；手掌尺侧及尺侧一个半手指皮肤感觉丧失。
 
 ---
+<!-- PDF p229/322 -->
 
 ## （三） 法医学鉴定
 
@@ -8332,6 +8561,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 腓总神经自大腿下1/3处从坐骨神经分出，由腰4、5，骶1、2神经纤维组成，在腓骨头前面分为
 
 ---
+<!-- PDF p230/322 -->
 
 腓浅神经和腓深神经。腓浅神经肌支支配腓骨长肌和腓骨短肌（外展和提举足外缘），皮支分布于小腿外侧、足背及第2～5趾背皮肤。腓深神经肌支支配胫骨前肌（伸足、内收和提举足内缘）、踇长伸肌（伸踇趾、伸足、足内收）、踇短伸肌和趾短伸肌（伸踇趾及各指并使其稍向外侧分开），皮支分布于小腿前面及第1趾背侧和第1、2趾间皮肤。
 
@@ -8376,6 +8606,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 股神经（femoral nerve）起自腰丛，由 $ L_{2}\sim L_{4} $ 神经组成，由腰大肌外缘穿出，向下斜行于髂筋膜深
 
 ---
+<!-- PDF p231/322 -->
 
 面，在髂窝发出髂肌支与腰大肌支后经腹股沟韧带与髂肌之间进入股三角，与股动脉伴行，穿出腹股沟后发出股内侧皮神经和股中间皮神经（支配股前内侧皮肤）及肌支（支配缝匠肌、耻骨肌、股四头肌），后又分出隐神经，伴随股动静脉在膝关节以下走行于皮下与大隐静脉相伴达内踝负责感觉，分布于小腿内侧及内踝皮肤。
 
@@ -8412,6 +8643,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 2. 间接暴力 通过传导、扭转或杠杆作用使非外力直接作用部位发生骨折的外力，称之为间接暴力。高处坠落时，传导力可以导致胫骨上端、脊椎等发生骨折；扭转力可形成螺旋骨折；杠杆力则可导致力学支点处骨折。
 
 ---
+<!-- PDF p232/322 -->
 
 3. 肌肉拉力 肌肉突然猛烈收缩，可拉断肌肉或肌腱附着处的骨质。此外，骨骼的隆起部位多是强大肌肉的肌腱起止点，因此可发生撕脱骨折（avulsion fracture）。撕脱骨折的骨折线常为横形，撕脱的骨折块随肌肉牵拉方向移位。如股四头肌收缩所引起髌骨骨折为横形，而跌倒膝部撞击地面或暴力直接打击多为粉碎性骨折。
 
@@ -8456,6 +8688,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 骨折直接愈合的特点是骨折愈合的过程中没有明显的骨质吸收，坏死骨在被吸收的同时即由新的板层骨替代，进而达到皮质骨之间的直接愈合。
 
 ---
+<!-- PDF p233/322 -->
 
 2. 骨折的间接愈合又称二期愈合，是骨折愈合的常见方式，其特点是通过血肿诱导、骨折断端间隙加宽、纤维血管性肉芽组织机化，软硬骨痂形成基础上最后完成骨的重建。
 
@@ -8496,6 +8729,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 1. 尺桡骨双骨折 直接和间接暴力均可以导致尺桡骨双骨折。直接暴力以横形、粉碎性骨折或多段骨折居多，常合并较重的软组织损伤；间接暴力多为跌倒时手掌着地，暴力沿桡骨纵轴向上传导，在桡骨中、上段发生横断或锯齿状骨折后，残余暴力通过向下斜行的骨间膜纤维牵拉尺骨，可造成尺骨斜形骨折；扭转暴力多为前臂被旋转机器绞伤或跌倒时手掌着地，在遭受纵向传导暴力的同时，前臂又受到扭转外力，造成两骨的螺旋形骨折或斜形骨折，其骨折线方向一致。
 
 ---
+<!-- PDF p234/322 -->
 
 2. 桡骨骨折 直接暴力、间接暴力均可引起桡骨骨折，特别是桡骨远端骨折 3cm 以内是骨松质与骨密质交界处易发生骨折。
 
@@ -8540,6 +8774,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 局部疼痛、肿胀、畸形、功能障碍等。
 
 ---
+<!-- PDF p235/322 -->
 
 ## （三） 法医学鉴定
 
@@ -8580,6 +8815,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 1. 损伤认定 根据外伤史、临床表现和影像学检查确认。影像学检查可以明确股骨骨折部位、类型和程度等。
 
 ---
+<!-- PDF p236/322 -->
 
 股骨颈的外展嵌插骨折，由于有时局部疼痛、症状和体征等可不明显，因此当X线检查显示不清或骨折线隐匿时，应行CT或MRI检查。
 
@@ -8620,6 +8856,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 1. 损伤认定 根据外伤史、临床表现和影像学检查认定。通过影像学检查可以明确骨折部位、类型、程度等。
 
 ---
+<!-- PDF p237/322 -->
 
 2. 损伤转归 胫腓骨骨折的并发症和后遗症主要有：① 胫骨的滋养动脉从胫骨干上、中 1/3 交界处穿入骨内，当胫骨上 1/3 段骨折损伤血管时可引起肢体严重血液循环障碍；② 胫骨、腓骨与小腿深筋膜和胫腓骨间膜共同形成 4 个骨筋膜间室，胫骨中 1/3 段骨折后，血管出血、肌肉挫伤、局部肿胀均可导致骨筋膜室内压力增高，发生骨筋膜室综合征；③ 胫骨中下段血供主要来自滋养动脉、骨膜血管及下干骺动脉，由于血供较差且无肌肉包绕，胫骨下 1/3 段骨折易发生骨折延迟愈合或骨折不愈合。
 
@@ -8654,6 +8891,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 跟骨骨折在影像学上主要表现为足跟增宽和足弓塌陷等。在X线侧位片上，跟骨结节上缘（跟骨结节与跟骨后关节突的连线）与跟距关节面（跟骨前后关节突连线）形成的夹角，称为跟骨结节关节角（Bohler角），正常为 $ 25^{\circ}\sim40^{\circ} $。跟骨骨折后，如此角减小、消失或成负角，说明足弓塌陷，足底三点负重关系发生改变会导致足的负重与运动等功能障碍。
 
 ---
+<!-- PDF p238/322 -->
 
 2. 损伤程度与伤残等级《人体损伤程度鉴定标准》规定，距骨、跟骨、骰骨、楔骨或者足舟骨骨折，两跖骨骨折或者一跖骨完全骨折，两节趾骨骨折，一节趾骨骨折合并一跖骨骨折为轻伤二级。
 
@@ -8698,6 +8936,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 对于骺板损伤导致骺板发育障碍、肢体短缩畸形的损伤程度和伤残等级，依据有关标准的相关条款进行评定。
 
 ---
+<!-- PDF p239/322 -->
 
 ## 第五节 关节损伤
 
@@ -8740,6 +8979,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 1. 损伤认定 根据外伤史、临床表现和影像学检查结果认定。X线可见肩锁关节间隙增大，锁骨远端移位以及骨折等。MRI可显示软组织损伤的情况。
 
 ---
+<!-- PDF p240/322 -->
 
 2. 损伤转归 肩锁关节脱位的后遗症包括永久肩锁关节脱位或半脱位、关节僵硬、肩锁关节周围骨化等。
 
@@ -8776,6 +9016,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 肘关节由肱尺关节、肱桡关节和上尺桡关节组成并处于一个关节囊内。肱骨下端、尺骨鹰嘴窝和桡骨头构成肱尺关节、肱桡关节，尺骨鹰嘴和桡骨头构成上尺桡关节。肘关节连接上臂和前臂，具备旋前、旋后、屈伸功能。因生活和工作中的大部分动作如洗脸、梳头、进食、写字、系纽扣等均需屈
 
 ---
+<!-- PDF p241/322 -->
 
 肘活动方能完成，因此屈肘较伸肘重要。此外，前臂的旋转活动对手功能的发挥也极为重要，只有内、外旋转各约 $ 45^{\circ} $活动范围才能满足手功能的需要。
 
@@ -8822,6 +9063,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 1. 损伤认定 根据外伤史、临床表现与影像学检查结果认定。
 
 ---
+<!-- PDF p242/322 -->
 
 2. 损伤程度与伤残等级《人体损伤程度鉴定标准》规定，腕关节脱位、月骨脱位为轻伤二级。
 
@@ -8862,6 +9104,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 膝关节由内、外侧胫股关节和髌股关节组成，内、外侧胫股关节由股骨内外侧髁、胫骨内外侧髁
 
 ---
+<!-- PDF p243/322 -->
 
 构成，髌股关节有髌骨和股骨滑车构成。膝关节内的交叉韧带和半月板等具有增加膝关节稳定性的作用。半月板为纤维软骨，富有弹性，具有吸收冲击和振荡的功能。
 
@@ -8904,6 +9147,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）规定，膝关节半月板损伤、膝关节交叉韧带损伤未做手术者为十级伤残；外伤后膝关节半月板切除、髌骨切除、膝关节交叉韧带修补术后为九级伤残；膝关节韧带损伤术后关节不稳定，伸屈功能正常者为七级伤残；一膝关节功能重度障碍为六级伤残，功能完全丧失为五级伤残。
 
 ---
+<!-- PDF p244/322 -->
 
 ## 八、 踝关节损伤
 
@@ -8948,6 +9192,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 骨筋膜室综合征可分为缺血期、挛缩期和坏疽期。神经缺血30分钟即可出现功能性异常，如感觉过敏或减退，缺血达到12～24小时即可发生不可逆的神经损害；肌肉缺血2～4小时即可出现功能
 
 ---
+<!-- PDF p245/322 -->
 
 障碍，缺血4～12小时即发生不可逆的功能障碍，最终肌肉因缺血坏死、机化，形成特有的畸形。
 
@@ -8992,6 +9237,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 早期关节疼痛、功能障碍、关节有摩擦感；晚期肌力下降、关节周围组织挛缩。早期在X线片上多无异常，当出现增生骨化时，病变已至晚期。典型的影像学表现：①关节间隙变窄，关节面骨性增生硬化、轮廓凸凹不平，特别是负重点骨质致密；②关节面边缘有骨刺或唇状增生；③关节周围软组织纤维化、钙化；④关节周围骨质疏松、关节畸形。
 
 ---
+<!-- PDF p246/322 -->
 
 ## （三） 法医学鉴定
 
@@ -9034,6 +9280,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 关节强直的伤残等级应在治疗终止后，依据《人体损伤程度鉴定标准》《道路交通事故受伤人员伤残评定》（GB 18667-2002）、《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）等标准有关规定进行鉴定。
 
 ---
+<!-- PDF p247/322 -->
 
 ## 五、 缺血性骨坏死
 
@@ -9078,6 +9325,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 骨折畸形愈合（malunion of fracture）是指骨折愈合后未能解剖复位所遗有的形态变化，为骨折常见的后遗症。
 
 ---
+<!-- PDF p248/322 -->
 
 ## （一） 原因与机制
 
@@ -9118,6 +9366,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 骨折不愈合原因较多，主要取决于骨折部位血运状况、骨折类型、临床治疗的方法和措施等，尤其与骨折固定和是否合并感染等因素有关。具体包括以下几个方面：①原发损伤严重、局部血供不
 
 ---
+<!-- PDF p249/322 -->
 
 足、骨折端间隙较大或存在骨缺损；②骨折内固定手术复位时，由于广泛的骨膜剥离以及在置入内固定物的过程中严重损害了邻近组织；③固定不当，骨折断端仍呈分离状；④内固定物松动、弯曲和折断；⑤过早运动和锻炼，骨折端异常活动引起骨折端间隙扩大，即使有良好的血供和骨痂逐步增生，仍不能形成连续骨痂；⑥感染引起的皮质骨坏死或溶骨性感染肉芽组织所造成的骨折断端间隙和分离；⑦全身因素，如老年、营养不良等。
 
@@ -9158,6 +9407,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 2. 慢性骨髓炎以死骨形成和新生骨形成为主。局部深处紧张性疼痛、骨外露、窦道形成、皮肤
 
 ---
+<!-- PDF p250/322 -->
 
 缺损及感染性骨不连或骨缺损是慢性骨髓炎的特征性表现。当脓肿穿破骨质、骨膜至皮下时，即有波动，穿破皮肤后，形成窦道。当脓液通过瘘管穿破流出后疼痛常平息。
 
@@ -9204,6 +9454,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 手功能包括手的感觉与运动功能，其中拇指、示指、中指、环指、小指分别占整个手功能的40%、20%、20%、10%、10%。拇指除抓、握功能外，主要功能是对指，即与示、中、环、小指腹相捏；示、中、环、小指的结构与功能基本相同，主要包括抓、握、夹、捏等基本功能。
 
 ---
+<!-- PDF p251/322 -->
 
 ## （一） 原因
 
@@ -9242,6 +9493,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 《劳动能力鉴定 职工工伤与职业病致残等级》（GB/T 16180-2014）规定，不同手指的缺失、畸形与功能障碍根据具体损伤部位和程度以及不同的组合，伤残等级从十级到二级不等，其中一手功能完全丧失为五级伤残，双手功能完全丧失为二级伤残。
 
 ---
+<!-- PDF p252/322 -->
 
 ## 十一、 足功能障碍
 
@@ -9280,6 +9532,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 四肢体表软组织损伤分为开放性损伤和闭合性损伤。体表软组织损伤可以提供外力作用的指征，有助于帮助分析致伤物、成伤方式与损伤机制。在法医学鉴定时，应注意对损伤类型、程度、大
 
 ---
+<!-- PDF p253/322 -->
 
 小、形态的检查、记录与拍照。对于创口长度与瘢痕长度不一致的损伤程度评定，原则上以创口的长度评定损伤程度。无法准确确定创口长度的，以瘢痕长度评定损伤程度。此外，肌腱损伤与皮肤瘢痕的粘连，有时也可以导致肢体运动功能的障碍。
 
@@ -9316,6 +9569,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 6. 关节功能障碍评定的方法和原则。
 
 ---
+<!-- PDF p254/322 -->
 
 # 第十四章 非法性行为与反常性行为
 
@@ -9350,6 +9604,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 3. 输精管起自附睾尾部，与精囊腺汇合形成射精管，主要功能是将精子由附睾输送到尿道。
 
 ---
+<!-- PDF p255/322 -->
 
 4. 精囊腺 为一长椭圆形的囊状器官，左、右各一，位于输精管壶腹的外侧，前列腺的上方，膀胱底与直肠之间，主要功能是分泌精囊液，参与精液的组成，稀释精液使精子易于活动。
 
@@ -9392,6 +9647,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 根据处女膜的形态特征，可分为环状、半月状、唇状、锯齿状、叶状、剪彩状、中隔状、筛状及无孔处女膜等，但真正锯齿状、叶状或剪彩状处女膜并不多见，常见者为在环状处女膜或唇状处女膜等的
 
 ---
+<!-- PDF p256/322 -->
 
 基础上有1～2条或2～3条浅表的自然切迹，而且深度可不一致。
 
@@ -9428,6 +9684,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 反常性行为，又称性变态（sexual perversion）或性倒错（sexual deviation），主要特征是性爱对象异
 
 ---
+<!-- PDF p257/322 -->
 
 常或者满足性欲方式的异常，包括同性恋、异性装扮癖、恋物癖、露阴癖、窥阴癖、性虐待癖、性受虐癖、恋兽癖、恋童癖、恋尸癖和性窒息等。
 
@@ -9458,6 +9715,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 3. 目的性 强奸的目的就是性交。性交在生物学上是指男性阴茎插入女性的阴道内并完成射精的过程。但在法律上不强调上述两个过程，只要阴茎接触女性的阴道前庭，不论射精与否，或处女膜是否破裂，均构成强奸既遂。
 
 ---
+<!-- PDF p258/322 -->
 
 ## （三） 强奸的刑事责任
 
@@ -9496,6 +9754,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 2. 被强奸的具体经过 包括罪犯的个人特征、衣着特征以及体力情况；强奸案发生的时间、地点、加害手段及过程，有无抵抗和搏斗，有无撕破罪犯的衣服，有无咬伤、抓伤罪犯的情况及其咬伤或抓伤的部位，罪犯有无射精等。
 
 ---
+<!-- PDF p259/322 -->
 
 ## （二） 现场勘验
 
@@ -9528,6 +9787,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 3）处女膜新鲜与陈旧破裂区别：处女膜新鲜破裂见于初次性交后1～2天，表现为破裂的处女膜色红、肿胀、触痛明显。其病理演变过程及形态变化为新鲜破裂的处女膜，1～2天内局部红、肿、痛，裂缘不平直、呈撕裂状，裂缘两边尚可吻合，裂口基底部有血痂、炎症等现象；3～5天后经过修复裂缘变得稍为钝圆，尚为粉红色；1周以后裂口两侧边缘呈收缩状、裂隙变大，用镊子将对应两边破裂缘夹住拉平，尚能吻合。痊愈后的处女膜形成陈旧性裂口，裂缘钝、厚、圆，裂缘失去正常红嫩色，色较淡，不能吻合，裂口基底部呈钝角、较厚。处女膜一旦破裂，裂口一般不再愈合。
 
 ---
+<!-- PDF p260/322 -->
 
 4）处女膜自然切迹与破裂的区别：检查处女膜时，必须严格区别处女膜的自然切迹与处女膜的破裂。
 
@@ -9562,6 +9822,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 （2）妊娠的检验：性成熟的女子被强奸后可能妊娠，妊娠说明有过性交，但不一定是强奸所致。妊娠37天胚胎组织可检出ABO血型，胎龄6周可以测出HLA抗原。根据胎儿或婴儿的血型或DNA检验结果可以判断妊娠与嫌疑人是否有关。
 
 ---
+<!-- PDF p261/322 -->
 
 2. 性传播疾病的检验 强奸时可感染性传播疾病（sexually transmitted disease, STD），如淋病、梅毒、艾滋病、软性下疳、硬性下疳、淋病性淋巴肉芽肿等。
 
@@ -9596,6 +9857,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 新的《刑法修正案（九）》将此条修改为：以暴力、胁迫或者其他方法强制猥亵他人或者侮辱妇女的，处五年以下有期徒刑或者拘役。因此，猥亵的对象已不再局限于女性。
 
 ---
+<!-- PDF p262/322 -->
 
 ## 二、 表现形式
 
@@ -9632,6 +9894,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 另外，部分同性恋者同时有多个性伴侣，容易导致性疾病的感染与传播。目前我们国家艾滋病感染者，特别是青少年艾滋病感染者，同性恋之间的性行为是艾滋病感染的重要途径之一。
 
 ---
+<!-- PDF p263/322 -->
 
 ## （二） 异装癖
 
@@ -9688,6 +9951,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 所谓性行为是指性成熟之后，有性繁殖的个体所表现出来与性有关的各种行为的统称，通常是指两性之间发生的性接触活动，包括拥抱、接吻、抚摸和通过性器官的体液交换。
 
 ---
+<!-- PDF p264/322 -->
 
 人类社会在长期生活实践过程中，对自身性活动的认识逐渐发展形成了一定的性禁忌，有些性行为受法律规范，有些性行为受道德规范。法律明确做出相应规定并对其进行否定性评价的性行为属于非法性行为，包括违背妇女意志的性行为、婚外性行为、乱伦行为、卖淫嫖娼等。
 
@@ -9708,6 +9972,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 3. 常见反常性行为的类型与表现。
 
 ---
+<!-- PDF p265/322 -->
 
 # 第十五章 性功能障碍
 
@@ -9738,6 +10003,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 在正常的男性激素水平基础上，阴茎感觉神经感受器受刺激后，通过阴茎背神经和盆腔神经传导，引起脊髓骶段的初级中枢兴奋并传导至高级中枢，高级中枢被刺激激活后发放神经冲动依次传导至阴茎勃起中枢，使之兴奋；勃起中枢通过副交感神经释放神经递质使阴茎动脉及螺旋动脉扩张，进入阴茎的血流明显增加。同时神经递质与血窦内皮细胞上的受体结合，产生大量一氧化氮（NO），并在血液中经扩散作用透过海绵体平滑肌细胞，激活鸟苷酸环化酶，使海绵体平滑肌舒张，海绵窦腔隙扩大，腔内血流增多，压力增高；因受海绵体白膜的限制，海绵窦与白膜之间的静脉受压关闭，静脉回流受阻，此外阴茎背静脉有漏斗状静脉瓣作用以及坐骨海绵体肌的收缩同时限制了静脉回流，促使和维持阴茎的勃起。
 
 ---
+<!-- PDF p266/322 -->
 
 阴茎勃起分为反射性勃起、心理性勃起和夜间勃起三种。
 
@@ -9770,6 +10036,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 性功能障碍（sexual dysfunction, SD）分为广义和狭义两种，广义的性功能障碍是指性交能力障碍和生殖能力障碍；狭义的性功能障碍是指性行为和性感觉的障碍并影响正常的性生活，具体表现为性生理反应的异常或性反应周期的缺失。
 
 ---
+<!-- PDF p267/322 -->
 
 ## 第二节 男性性功能障碍
 
@@ -9812,6 +10079,7 @@ B 超检查有助于明确胰腺周围液体积聚、是否存在假性胰腺囊
 阴茎勃起功能障碍（erectile dysfunction, ED）根据功能障碍的性质分为心理性 ED、器质性 ED 和混合性 ED；根据发病的时间和环境分为原发性 ED、继发性 ED 和境遇性 ED；根据功能的障碍程度分为完全性 ED 和不完全性 ED。其中器质性 ED 根据病因不同又分为神经性 ED、血管性 ED、内分泌性 ED 和药物性 ED。
 
 ---
+<!-- PDF p268/322 -->
 
 ## （一） 原因与机制
 
@@ -9848,6 +10116,7 @@ ED 的临床检查包括了解详细的病史、系统的体格检查、性心�
 （2）激素序列测定：包括血浆睾酮（T）、促黄体激素（LH）、促卵泡激素（FSH）、促乳激素（PRL）、雌二醇（E_{2}）、甲状腺素（T3、T4）等。此外还可选做刺激试验，如HCG和氯米芬刺激试验。
 
 ---
+<!-- PDF p269/322 -->
 
 5. 夜间阴茎勃起试验（nocturnal penile tumescence testing, NPT）NPT 是指正常男性在夜间睡眠快速动眼期发生的阴茎自然勃起，夜间阴茎勃起从婴儿到老年人都可发生，每夜可有 2～3 次勃起，历时总共约 100 分钟。NPT 是中枢神经系统快速动眼期发放冲动至骶神经丛所产生的阴茎充血反应，其发生机制和心理性刺激所引起的阴茎勃起机制相似。由于没有情绪紧张和焦虑等精神因素干扰，NPT 是目前已被公认的最好的无创伤性鉴别诊断心理性 ED 和器质性 ED 的方法。NPT 正常说明阴茎有正常的勃起能力，NPT 异常或消失，则提示有器质性 ED 的可能，需做进一步的神经、血管、内分泌的检测。
 
@@ -9874,6 +10143,7 @@ ICI 除对于血管性 ED 具有诊断价值外，还是治疗 ED 的有效手�
 （1）球海绵体肌反射潜伏期（bulbo cavernous reflex latency，BCR）：又称骶髓反射潜伏期（sacral
 
 ---
+<!-- PDF p270/322 -->
 
 reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌群收缩并通过肌电图记录。正常 BCR 传导时间 25～42ms。若 BCR > 50ms 时考虑神经源性 ED 及下位神经元病变。
 
@@ -9908,6 +10178,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 口服药物根据作用部位，分为中枢性和周围性两大类。根据作用部位又可分为中枢启动剂（如阿
 
 ---
+<!-- PDF p271/322 -->
 
 朴吗啡）、中枢调节剂（如曲唑酮）、周围启动剂（如前列腺E2）、周围调节剂（如西地那非，国内名万艾可，该药是高度选择性磷酸二酯酶V型抑制剂，是目前药物治疗ED的第一线口服药物，它的安全性和有效性已得到肯定）。
 
@@ -9952,6 +10223,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 3. 性欲亢进 女性性欲亢进临床上少见，发生的原因主要有内分泌功能失调和神经精神因素两方面，此外某些药物也可引起性欲亢进。
 
 ---
+<!-- PDF p272/322 -->
 
 ## （二） 性唤起障碍
 
@@ -9998,6 +10270,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 通过血尿常规、肝肾功能、空腹血糖、糖耐量试验、血胆固醇、甘油三酯、低密度和高密度脂蛋白等检查，分析判断有无慢性肝肾疾病、糖尿病和动脉粥样硬化等。
 
 ---
+<!-- PDF p273/322 -->
 
 激素的检测应包括促黄体激素（LH）、促卵泡激素（FSH）、促乳激素（PRL）、雌激素（E_{2}）、甲状腺激素（T_{3}T_{4}）、黄体酮（P）、睾酮（T）等。
 
@@ -10040,6 +10313,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 4. 女性性功能障碍的分类与表现。
 
 ---
+<!-- PDF p274/322 -->
 
 # 第十六章 妊娠、分娩、流产
 
@@ -10074,6 +10348,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 正常妊娠期按公历计算为9个月零7天（农历为10个月），共40周，平均280天。推算方法是按
 
 ---
+<!-- PDF p275/322 -->
 
 末次月经的第一天开始计算，直至分娩止。实际上每一个妇女的妊娠期可因个人的因素而有所变动，由于对成熟胎儿标准的认定不一致，妊娠期也有一些差异。Poten 认为成熟儿妊娠期短为 250 天，长可达 308 天，甚至更长；也有学者认为成熟儿的妊娠期为 250～306 天，最短为 226 天。
 
@@ -10110,6 +10385,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 1. 异位妊娠（ectopic pregnancy）习称营外孕，包括输卵管妊娠、腹腔妊娠、卵巢妊娠、阔韧带妊娠、宫颈妊娠等，其中输卵管妊娠常见。当异位妊娠发展到一定程度（多在妊娠后2～3个月）会突然
 
 ---
+<!-- PDF p276/322 -->
 
 破裂，因此有时可能涉及破裂与暴力之间因果关系问题。
 
@@ -10142,6 +10418,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 1. 发育停滞与死胎的原因 ①胎盘及脐带因素：如前置胎盘、胎盘早剥、脐带扭转等；②胎儿因素：胎儿严重畸形、胎儿宫内发育迟缓、胎儿宫内感染、遗传性疾病、母儿血型不合等；③子宫局部因素：子宫张力过大或收缩力过强、子宫肌瘤、子宫畸形、子宫破裂等局部缺血而影响胎盘、胎儿；④孕妇因素：严重的妊娠合并症、并发症，如妊娠高血压疾病、过期妊娠、糖尿病、慢性肾炎、心血管疾病、全身和腹腔感染、各种原因引起的休克等。胚胎停育，孕妇的妊娠反应会逐步消失。首先是恶心、呕吐等早孕反应和乳房发胀的感觉逐渐减弱；其次，阴道流血，常为暗红色血性白带；最后下腹疼痛，排出胚胎，也有直接出现腹痛，然后流产或胚胎停育后无明显症状。
 
 ---
+<!-- PDF p277/322 -->
 
 2. 发育停滞与死胎的判定 B 超检查可见妊娠囊内胎芽或胎儿形态不整，无胎心搏动，或妊娠囊枯萎。具体表现为：①如≥6周无妊娠囊，或虽有妊娠囊但变形皱缩；②当妊娠囊已≥4cm却看不到胎芽；③胎芽的头臂长度≥1.5cm却无胎心搏动。
 
@@ -10180,6 +10457,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 3. 其他变化 ①阴道壁黏膜松弛，皱褶消失，处女膜破裂失去原形，残留处女膜痕。阴道外口充血、水肿，可伴外阴及阴道裂创，阴唇系带断裂，充血水肿经2～3周瘢痕修复；②胎盘娩出后的宫颈充血、水肿，较薄而松软，呈外翻状，子宫颈口张开，发生横裂，约经7～10天，内口关闭，产后4周恢复正常；③继妊娠期乳房增大，松软，结节状乳晕增宽，乳头明显，乳晕、乳头着色更明显，同时乳汁分泌；④产后腹壁明显松弛、起皱，有妊娠纹，腹壁紧张度需在产后6～8周恢复。
 
 ---
+<!-- PDF p278/322 -->
 
 ## 三、 法医学鉴定
 
@@ -10226,6 +10504,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 除遗传因素外，感染、药物等因素也可引起胚胎染色体异常。
 
 ---
+<!-- PDF p279/322 -->
 
 胚胎因素导致的流产，多为空孕囊或已退化的胚胎，少数发育至妊娠足月也多为畸形儿、代谢异常儿或功能缺陷儿。
 
@@ -10260,6 +10539,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 流产的主要症状与体征是阴道流血和腹痛。早期流产的全过程均伴有阴道流血，出现阴道流血后，胚胎分离及宫腔内存有的血块刺激子宫收缩，出现阵发性下腹疼痛；晚期流产时，胎盘已形成，流产过程与早产相似，先有阵发性子宫收缩，然后胎盘剥离，阴道流血出现在腹痛之后。
 
 ---
+<!-- PDF p280/322 -->
 
 ## （三） 流产的类型
 
@@ -10302,6 +10582,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 损伤局部，特别是腹部可见皮下出血、擦伤、挫裂伤的外力作用指征；阴道流血，胎盘剥离，胚胎排出体外，严重者可导致阴道大出血、感染及子宫破裂等并发症。
 
 ---
+<!-- PDF p281/322 -->
 
 ## （三） 法医学鉴定
 
@@ -10336,6 +10617,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 2. 药物作用 使用能引起宫缩或痉挛的药物，如麦角、奎宁、催产素等引发流产；使用能引起盆腔及子宫内膜充血、出血的药物，如硫酸镁等引发流产；使用能引起胎儿中毒死亡的药物，如黄磷、
 
 ---
+<!-- PDF p282/322 -->
 
 铅、汞、亚砷酸等引发流产；使用能损害血管壁使胎盘血循环障碍的药物，如磷、砷等引发流产；还有一些对子宫根本没有作用而被误传可以堕胎的药物或食品。
 
@@ -10378,6 +10660,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 妊娠后孕妇会出现一系列的症状与体征，妊娠试验和超声检查是了解胚胎发育并判断是否早孕的重要方法。
 
 ---
+<!-- PDF p283/322 -->
 
 胚胎停育是指妊娠早期胚胎因某种原因所导致的发育停止。死胎是指妊娠20周后胎儿在子宫内死亡，如果胎儿在分娩过程中死亡，则称死产，也是死胎的一种。死胎在宫腔内停留过久，能引起母体凝血功能障碍与感染，因此在临床上如果胚胎未流出的话，需要进行人工流产或引产。
 
@@ -10410,6 +10693,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 4. 非法终止妊娠的常见方法与非法终止妊娠的不良后果。
 
 ---
+<!-- PDF p284/322 -->
 
 # 第十七章 虐待
 
@@ -10440,6 +10724,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 虐待罪是指对共同生活的家庭成员，经常以打骂、捆绑、冻饿、限制自由、凌辱人格、不给治病或
 
 ---
+<!-- PDF p285/322 -->
 
 者强迫作过度劳动等方法，从肉体上和精神上进行摧残迫害，情节恶劣的行为。
 
@@ -10478,6 +10763,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 4. 性侵害和性虐待 是指对被虐待者在其非自愿的情形下实施性侵犯、其性行为以攻击和折磨为特征，可伴发躯体的损伤。具体的表现形式和手段包括：暴露展示与抚弄性器官，强行手淫，强制
 
 ---
+<!-- PDF p286/322 -->
 
 性通过口腔、肛门进行性行为，将异物置入生殖道、肛门和直肠内等。
 
@@ -10518,6 +10804,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 1. 个人特征 注意检查被虐待者的身高、体重、营养及发育状态等；注意检查衣着情况，如清洁程度、是否褴褛、有无补丁等；注意观察被虐待者的精神和情绪状态，观察有无害怕及胆怯的情况。
 
 ---
+<!-- PDF p287/322 -->
 
 2. 身体检查 详细检查全身有无损伤，损伤的种类和形状，并用文字和拍照方法记录损伤的具体部位、数目，确定损伤的时间及损伤程度。对儿童还应注意有无长期受虐所致耳聋或视力障碍等。
 
@@ -10548,6 +10835,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 2. 精神虐待 也称情感虐待，是指父母或照看人不提供适于孩子情感和智能发育的条件。任何对儿童忽视进而导致其行为异常均为情感虐待，如限制儿童的行动、自由，批评、诋毁、嘲讽、威胁和恐吓、歧视、排斥，以及通过非语言的方式拒绝和排斥孩子等。
 
 ---
+<!-- PDF p288/322 -->
 
 3. 性侵害 包括向儿童暴露生殖器，在儿童面前手淫，对儿童进行性挑逗，触摸或抚弄儿童的身体（包括乳房或外阴部），迫使儿童对其进行性挑逗和性挑逗式地触摸其身体，在儿童身上故意摩擦其性器官，用口接触儿童的外阴部，迫使儿童用口接触性侵者的性器官，试图与儿童进行性交或强迫儿童进行性交等。
 
@@ -10586,6 +10874,7 @@ reflex latency，SRL），刺激阴茎头引起球海绵体肌及肛周其他肌
 虐待儿的眼损伤最常见为拳击伤，眼损伤主要表现为眼内出血，如视网膜出血及玻璃体积血，还可见视网膜破裂、视网膜脱离及伤后视网膜黄斑部瘢痕形成等。视网膜出血后血液积聚于视网膜下，
 
 ---
+<!-- PDF p289/322 -->
 
 常引起视网膜脱离，出血也可进入玻璃体内或视神经鞘内，引起上述部位继发性出血。
 
@@ -10626,6 +10915,7 @@ X线检查对确证骨骼的损伤有重要价值。如发现有多发性骨折�
 对于虐待儿的损伤程度和伤残等级主要根据虐待造成虐待儿组织结构的破坏与形态改变以及所遗留的功能障碍，依照相应标准进行评定。
 
 ---
+<!-- PDF p290/322 -->
 
 ## 第三节 虐待老人
 
@@ -10654,6 +10944,7 @@ X线检查对确证骨骼的损伤有重要价值。如发现有多发性骨折�
 4. 忽视和疏漏 无视老年人基本的医疗或身体护理需求的行为，拒绝提供生活的必需品、医疗、保健或社会保障等服务。
 
 ---
+<!-- PDF p291/322 -->
 
 ## 四、 临床表现
 
@@ -10692,6 +10983,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 根据案情、临床表现和辅助检查的结果分析判断被鉴定人有无损伤、有无营养不良等。老年人由于行动不便，往往容易造成意外损伤，因此是虐待形成还是意外伤害需要进行鉴别。此外，还有一些老年人由于精神方面的问题，也会无中生有的控告被其子女虐待。
 
 ---
+<!-- PDF p292/322 -->
 
 ## （二） 损伤程度与伤残等级
 
@@ -10722,6 +11014,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 4. 虐待与相关的法律规定。
 
 ---
+<!-- PDF p293/322 -->
 
 # 第十八章 诈病与造作伤
 
@@ -10756,6 +11049,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 5. 临床表现与临床转归不符 由于诈病者的文化素质以及对医学知识掌握程度的不同，其临床表现也不同。诈病者常突然发病，“病情”反复无常，治疗后甚至反而加重，不符合一般临床表现和临床转归规律，但当其目的或要求达到时，病情迅速痊愈。
 
 ---
+<!-- PDF p294/322 -->
 
 诈病者可发生在除婴幼儿以外的任何年龄，伪装的症状与体征，与伪装者本人的医学知识、过去患病的经历或他人患病后的症状与体征密切相关。若诈病者精通医术及疾病的演变规律，其伪装可达以假乱真的程度。此外，诈病者常选择一些临床常规检查方法不易检查、难以鉴别的疾病进行伪装，如伪装疼痛、听力障碍、视力障碍、精神障碍等。
 
@@ -10796,6 +11090,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 伪聋（simulated deafness，feigned deaf）是指故意伪装听力障碍或夸大其听力障碍的行为。
 
 ---
+<!-- PDF p295/322 -->
 
 1. 伪聋的特点 伪聋者可伪装成单耳聋或双耳聋，由于伪装单耳聋不易被识破，又不明显影响日常工作和生活，因此伪装者常伪装成单耳聋。伪聋者常答非所问或回答问题迟疑，说话时声音往往并不增大，主观听力障碍，但客观听力检查正常。
 
@@ -10836,6 +11131,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 器质性瘫痪根据损伤部位分为痉挛性瘫痪（硬瘫）和弛缓性瘫痪（软瘫）。前者系上运动神经元病变所致，又称中枢性瘫，表现为肌胀力增强，腱反射亢进，病理反射阳性；后者系下运动神经元或周围神经病变所致，表现为肌张力下降，腱反射消失或减弱，早期肌肉即出现萎缩，并与损伤神经所支配区域一致。截瘫的病人除双下肢瘫痪外，还常有二便失禁和鞍区感觉障碍。
 
 ---
+<!-- PDF p296/322 -->
 
 伪装瘫痪者无神经系统的定位体征，肌肉无萎缩。影像学检查无器质性病变所见，运动诱发电位、肌电图和神经传导速度检查结果正常。
 
@@ -10874,6 +11170,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 为了达到某种个人目的，自己或授意他人对自己身体造成损伤或故意扩大和加重原有损伤，称为造作伤（artificial injury）。广义的造作伤也包括造作病。
 
 ---
+<!-- PDF p297/322 -->
 
 ## 一、 造作伤的目的与动机
 
@@ -10906,6 +11203,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 3. 现场勘查 如果条件许可，法医鉴定人应赴案发现场，了解案发现场的环境并收集有关证据，包括现场有无搏斗痕迹、血迹的滴注、喷溅方向、损伤时伤者的体位等。
 
 ---
+<!-- PDF p298/322 -->
 
 4. 损伤检查 损伤性质、损伤部位、损伤类型、损伤程度以及损伤机制和成伤方式是判断造作伤的重要依据。因此，对于损伤必须进行全面细致地检查、详尽记录损伤性质、部位、类型、程度等并拍照保存。
 
@@ -10938,6 +11236,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 癔症是一种常见的非器质性精神性疾病，可表现为多种方式，如失明、失语、瘫痪、抽搐等，有时癔症与诈病容易混淆。癔症患者常具有癔症性性格：①情感性：感情色彩浓厚、反应鲜明强烈，易从一个极端转向另一极端；②暗示性：周围人的只言片语、神态，都可以具有暗示作用。此外，癔症患者好表现和夸耀自己，富有幻想，但有时分不清幻想与现实间的界限，往往给人以爱说谎和夸大的
 
 ---
+<!-- PDF p299/322 -->
 
 感觉。但癔症患者多数不承认自己有病，而诈病者对症状常过分夸大、渲染，唯恐别人以为自己“正常”；癔症患者对检查者或医生的言行常漠不关心，而诈病者相反，对检查者的一言一行非常敏感。
 
@@ -10952,6 +11251,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 3. 诈病与造作伤的法医学鉴定要点。
 
 ---
+<!-- PDF p300/322 -->
 
 # 第十九章 医疗损害及其司法鉴定
 
@@ -10980,6 +11280,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 2. 医疗纠纷（medical dispute, medical tangle）是指医患双方对诊疗与护理过程中是否存在过失或不良后果所发生的争执。
 
 ---
+<!-- PDF p301/322 -->
 
 3. 医疗事故（medical negligence）是指医疗机构及其医务人员在医疗活动中，违反医疗卫生管理相关的法律、法规以及部门规章、制度和诊疗、护理规范等，过失造成患者人身损害的事件。
 
@@ -11024,6 +11325,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 1. 患方的权利 患方有了解患者病情的权利；患者或者其近亲属具有选择治疗方案的权利；患
 
 ---
+<!-- PDF p302/322 -->
 
 者有权复印或者复制其门诊病历、住院志、体温单、医嘱单、化验单（检验报告）、医学影像检查资料、特殊检查同意书、手术同意书、手术及麻醉记录单、病理资料、护理记录以及国务院卫生行政部门规定的其他病历资料的权利。
 
@@ -11064,6 +11366,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 2. 未尽到诊治义务 医方未给予患者及时、规范、正确的诊断与治疗。包括误诊（诊断的错误）、漏诊（未及时作出全面与完整的诊断）、误治（治疗方案或治疗方法错误，也包括未及时进行全面与系统的治疗）等。
 
 ---
+<!-- PDF p303/322 -->
 
 3. 未尽到注意义务 医务人员在诊疗活动中未尽到密切注意病情变化，积极防范医疗风险，避免不良后果发生的义务。
 
@@ -11102,6 +11405,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 5. 患者及亲属的精神损害《侵权责任法》第22条规定“侵害他人人身权益，造成他人严重精神损害的，被侵权人可以请求精神损害赔偿。”医疗侵权无论损害了患者的生命权、健康权、身体权，还
 
 ---
+<!-- PDF p304/322 -->
 
 是名誉权、隐私权与肖像权都会造成患者及其亲属的精神损害，因此精神损害作为医疗损害的间接后果，同样也给予精神损害赔偿（精神损害抚慰金）。
 
@@ -11136,6 +11440,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 在医疗过错司法鉴定过程中，鉴定人需要运用临床医学以及法医学专业知识，分析医疗过错行为与患者损害后果之间的内在客观联系，进而分析、归纳、确定导致损害后果的原因。
 
 ---
+<!-- PDF p305/322 -->
 
 ## （一） 医疗损害因果关系的定性判定
 
@@ -11182,6 +11487,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 医疗损害司法鉴定的委托人应该是处理医疗纠纷案件的司法行政机关，例如人民法院、卫生行政机关等。鉴定资料由委托单位审查、认可并提交。因所提供鉴定材料不真实导致鉴定意见错误的，由委托方承担责任。
 
 ---
+<!-- PDF p306/322 -->
 
 ## （二） 鉴定的受理
 
@@ -11224,6 +11530,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 5. 医疗过错参与度的分类与判定方法。
 
 ---
+<!-- PDF p307/322 -->
 
 ## 参考文献
 
@@ -11294,6 +11601,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 33. 王旭. 医疗过失鉴定需遵循的原则. 证据科学，2010，18（4）：434-443
 
 ---
+<!-- PDF p308/322 -->
 
 34. 魏仁国，谭利华. 肺压缩容积影像学测量方法. 医学综述，2011，17（23）：3639-3641
 
@@ -11320,6 +11628,7 @@ X线、CT和MRI等影像学检查手段有助于确认骨骼及其周围的软�
 45. Frazão SL, Silva MS, Norton P, et al. Domestic violence against elderly with disability. J Forensic Leg Med, 2014, 28: 19-24
 
 ---
+<!-- PDF p309/322 -->
 
 ## 中英文名对照索引
 
@@ -11430,6 +11739,7 @@ angulated deformity 224
 adult respiratory distress syndrome, ARDS 39
 
 ---
+<!-- PDF p310/322 -->
 
 迟发性损伤
 
@@ -11610,6 +11920,7 @@ illegal abortion 257
 common peroneal nerve injury 206
 
 ---
+<!-- PDF p311/322 -->
 
 肺损伤
 
@@ -11757,6 +12068,7 @@ arthrodial cartilage injury 215
 joint injury 27, 215
 
 ---
+<!-- PDF p312/322 -->
 
 关节脱位
 
@@ -11895,6 +12207,7 @@ injury of spine 72
 spondylolisthesis 77
 
 ---
+<!-- PDF p313/322 -->
 
 继发性损伤  
 sequential damage 26  
@@ -12002,6 +12315,7 @@ rib fracture 150
 恋兽癖
 
 ---
+<!-- PDF p314/322 -->
 
 恋童癖 pedophilia 238  
 恋物癖 fetishism 238  
@@ -12051,6 +12365,7 @@ N
 女性性高潮障碍 sexual orgasm disorder 248
 
 ---
+<!-- PDF p315/322 -->
 
 女性性交障碍
 
@@ -12175,6 +12490,7 @@ fracture of ethmoidal sinus 122
 gradation disability 13
 
 ---
+<!-- PDF p316/322 -->
 
 上颌骨骨折 maxillary fracture 134  
 烧伤 burn injury 31  
@@ -12244,6 +12560,7 @@ auditory nerve injury 61
 hearing threshold 113
 
 ---
+<!-- PDF p317/322 -->
 
 同性恋
 
@@ -12387,6 +12704,7 @@ mandibular fracture
 congenital deafness
 
 ---
+<!-- PDF p318/322 -->
 
 先兆流产 threatened abortion 256  
 纤维性强直 fibrous ankylosis 222  
@@ -12464,6 +12782,7 @@ absence of eyelid 91
 fractures of the orbit 92
 
 ---
+<!-- PDF p319/322 -->
 
 眼球穿通伤 ocular perforating injury 10  
 眼热烧伤 ocular burn 10  
@@ -12529,6 +12848,7 @@ hypertrophic scar
 诈病
 
 ---
+<!-- PDF p320/322 -->
 
 正中神经损伤 median nerve injury 204  
 肢体瘫痪 paralysis 45  
@@ -12555,6 +12875,7 @@ hypertrophic scar
 坐骨神经损伤 sciatic nerve injury 205
 
 ---
+<!-- PDF p321/322 -->
 
 ## 供法医学类专业用
 
@@ -12611,6 +12932,7 @@ hypertrophic scar
 9787117222495>
 
 ---
+<!-- PDF p322/322 -->
 
 [General Information]
 

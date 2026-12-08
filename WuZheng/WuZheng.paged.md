@@ -1,3 +1,4 @@
+<!-- PDF p1/295 -->
 供法医学类专业用
 
 # 法医物证学
@@ -9,6 +10,7 @@
 副主编 丛 斌 王保捷 郭大玮
 
 ---
+<!-- PDF p2/295 -->
 
 # 法医物证学
 
@@ -63,6 +65,7 @@
 秘书张霁（四川大学）
 
 ---
+<!-- PDF p3/295 -->
 
 ## 图书在版编目(CIP)数据
 
@@ -115,6 +118,7 @@ E - mail: pmph@pmph.com
 打击盗版举报电话：010-59787491 E-mail：WQ@pmph.com （凡属印装质量问题请与本社市场营销中心联系退换）
 
 ---
+<!-- PDF p4/295 -->
 
 ## 全国高等医学院校法医学专业第五轮规划教材修订说明
 
@@ -125,6 +129,7 @@ E - mail: pmph@pmph.com
 全套教材16种，其中主教材11种，配套教材5种，于2016年全部出版。所有教材均为国家卫生和计划生育委员会“十三五”规划教材。
 
 ---
+<!-- PDF p5/295 -->
 
 ## 第5轮法医学专业教材目录
 
@@ -132,6 +137,7 @@ E - mail: pmph@pmph.com
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>1. 法医学概论</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>丁梅</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2. 法医病理学</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>丛斌</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>官大威</td><td style='text-align: center; word-wrap: break-word;'>王振原</td><td style='text-align: center; word-wrap: break-word;'>高彩荣</td><td style='text-align: center; word-wrap: break-word;'>刘敏</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3. 法医物证学</td><td style='text-align: center; word-wrap: break-word;'>第4版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>侯一平</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>丛斌</td><td style='text-align: center; word-wrap: break-word;'>王保捷</td><td style='text-align: center; word-wrap: break-word;'>郭大玮</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>4. 法医毒理学</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>刘良</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>张国华</td><td style='text-align: center; word-wrap: break-word;'>李利华</td><td style='text-align: center; word-wrap: break-word;'>负克明</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>5. 法医毒物分析</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>廖林川</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>王玉瑾</td><td style='text-align: center; word-wrap: break-word;'>刘俊亭</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>6. 法医临床学</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>刘技辉</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>邓振华</td><td style='text-align: center; word-wrap: break-word;'>邓世雄</td><td style='text-align: center; word-wrap: break-word;'>陈腾</td><td style='text-align: center; word-wrap: break-word;'>沈忆文</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>7. 法医精神病学</td><td style='text-align: center; word-wrap: break-word;'>第4版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>胡泽卿</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>赵虎</td><td style='text-align: center; word-wrap: break-word;'>谢斌</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>8. 法医人类学</td><td style='text-align: center; word-wrap: break-word;'>第3版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>张继宗</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>蔡继峰</td><td style='text-align: center; word-wrap: break-word;'>赖江华</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>9. 刑事科学技术</td><td style='text-align: center; word-wrap: break-word;'>第4版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>李生斌</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>张幼芳</td><td style='text-align: center; word-wrap: break-word;'>李剑波</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>10. 法医法学</td><td style='text-align: center; word-wrap: break-word;'>第3版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>常林</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>邓虹</td><td style='text-align: center; word-wrap: break-word;'>马春玲</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11. 法医现场学</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>万立华</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>阎春霞</td><td style='text-align: center; word-wrap: break-word;'>陈新山</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>12. 法医病理学实验指导</td><td style='text-align: center; word-wrap: break-word;'>第2版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>成建定</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>周韧</td><td style='text-align: center; word-wrap: break-word;'>王慧君</td><td style='text-align: center; word-wrap: break-word;'>周亦武</td><td style='text-align: center; word-wrap: break-word;'>莫耀南</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>13. 法医物证学实验指导</td><td style='text-align: center; word-wrap: break-word;'>第2版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>张林</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>黄代新</td><td style='text-align: center; word-wrap: break-word;'>庞灏</td><td style='text-align: center; word-wrap: break-word;'>孙宏钰</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>14. 法医毒理学实验指导</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>朱少华</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>黄飞骏</td><td style='text-align: center; word-wrap: break-word;'>李凡</td><td style='text-align: center; word-wrap: break-word;'>喻林升</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>15. 法医毒物分析实验指导</td><td style='text-align: center; word-wrap: break-word;'>第2版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>沈敏</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>金鸣</td><td style='text-align: center; word-wrap: break-word;'>周海梅</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>16. 法医临床学实验指导</td><td style='text-align: center; word-wrap: break-word;'>第2版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>刘兴本</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>顾珊智</td><td style='text-align: center; word-wrap: break-word;'>樊爱英</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>
 
 ---
+<!-- PDF p6/295 -->
 
 # 全国高等学校法医学专业第五轮
 
@@ -162,6 +168,7 @@ E - mail: pmph@pmph.com
 廖林川 潘 丽
 
 ---
+<!-- PDF p7/295 -->
 
 ## 主编简介
 
@@ -173,6 +180,7 @@ E - mail: pmph@pmph.com
 
 
 ---
+<!-- PDF p8/295 -->
 
 # 副主编简介
 
@@ -196,6 +204,7 @@ E - mail: pmph@pmph.com
 郭大玮，教授，博士研究生导师，山西医科大学法医学院法医物证学教研室主任。中国法医学会物证专业委员会委员。留学美国、荷兰。从事教学工作30余年，曾参加国家规划教材《法医物证学》（第2版）、《现代法医学》（第2版）和《刑事科学技术大全法医学分册》等编写，“十二五”普通高等教育本科国家级规划教材《法医物证学》（第3版）副主编。研究领域涉及遗传标记及表观遗传标记的法医学应用和真核基因表达调控机制。曾主持国家自然科学基金重大研究计划，山西省自然科学基金及山西省青年自然科技基金等项目。
 
 ---
+<!-- PDF p9/295 -->
 
 ## 前言
 
@@ -216,6 +225,7 @@ E - mail: pmph@pmph.com
 2015年7月于成都
 
 ---
+<!-- PDF p10/295 -->
 
 ## 目录
 
@@ -252,6 +262,7 @@ E - mail: pmph@pmph.com
 三、非父排除概率
 
 ---
+<!-- PDF p11/295 -->
 
 第三章 DNA多态性的分子基础 ……21    
 第一节 DNA分子结构与功能 ……21    
@@ -296,6 +307,7 @@ E - mail: pmph@pmph.com
 三、STR分型的法医学特点 ……53
 
 ---
+<!-- PDF p12/295 -->
 
 第二节 STR 命名 ..... 54  
 一、基因座命名 ..... 54  
@@ -340,6 +352,7 @@ E - mail: pmph@pmph.com
 四、X-STR 法医学应用参数 ..... 99
 
 ---
+<!-- PDF p13/295 -->
 
 第八章 法医 DNA 测序 ..... 102  
 第一节 第一代 DNA 测序技术 ..... 102  
@@ -385,6 +398,7 @@ E - mail: pmph@pmph.com
 五、TaqMan 技术 ..... 141
 
 ---
+<!-- PDF p14/295 -->
 
 第十一章 表达产物水平遗传标记 ..... 144  
 第一节 红细胞血型 ..... 144  
@@ -427,6 +441,7 @@ E - mail: pmph@pmph.com
 一、检材包装和保存 ..... 196
 
 ---
+<!-- PDF p15/295 -->
 
 ## 目录
 
@@ -473,6 +488,7 @@ E - mail: pmph@pmph.com
 第五节 精液斑的个人识别 ..... 221
 
 ---
+<!-- PDF p16/295 -->
 
 一、精液斑的 ABO 血型测定 ..... 221    
 二、精液斑的 DNA 分析 ..... 222    
@@ -518,6 +534,7 @@ E - mail: pmph@pmph.com
 一、软组织的特性 ..... 243
 
 ---
+<!-- PDF p17/295 -->
 
 ## 目录
 
@@ -560,6 +577,7 @@ E - mail: pmph@pmph.com
 中英文名词对照索引 ..... 266
 
 ---
+<!-- PDF p18/295 -->
 
 ## 第一章 绪论
 
@@ -584,6 +602,7 @@ E - mail: pmph@pmph.com
 物质特征是指物品所特有的属性，它包括物品的外部特征和内部特征。物品的外部特征是指物品的外形、颜色、体积、数量、重量及存在的位置等；内部特征包括物品的物理结构、化学成分、生物成分及特性。物品或物质痕迹证明案件事实依据其物质特征，例如刑事案件中的血痕，往往以其 DNA 特征证明案件事实。以物质特征证明案件事实，是物证的一个重要特点。
 
 ---
+<!-- PDF p19/295 -->
 
 ## （二） 物证对案件事实的证明具有间接性
 
@@ -610,6 +629,7 @@ E - mail: pmph@pmph.com
 2. 法医物证是查明案件事实的依据 案件是过去发生的事件，办案人员无法直接感知那些与案件有关的事实，只能通过各种证据来查明或“重建”案件事实。在许多案件中，法医物证都是这种“案件重建”的主要依据。它能帮助办案人员查明案件的性质，发案的时间和地点、过程和原因，以及案
 
 ---
+<!-- PDF p20/295 -->
 
 件中涉及的人和物。以事实为依据的法律原则，包含了与案件有关的物证及其鉴定意见对重建案件事实的重要作用。
 
@@ -642,6 +662,7 @@ E - mail: pmph@pmph.com
 需要正确理解同一认定的概念，首先，同一认定是一种认识活动，这种认识活动的目的是判断案件中多次出现的法医物证检材是否同一。应该明确“同一”的内涵，“同一”与“相同”“相似”有严格的区别。法医物证学中所说的“同一”是指一个人自身与自身的同一关系，而“相同”“相似”是指两个人相同或相似的关系。其次，要认识到同一认定所使用的方法是比较的方法，是具有专门知识、经验的
 
 ---
+<!-- PDF p21/295 -->
 
 专业人员对案件中多次出现的物证检材分别进行检验，通过比较分析其异同，从而得出结论。
 
@@ -662,6 +683,7 @@ E - mail: pmph@pmph.com
 个体遗传标记的反映性与人类的认识能力之间有着密切的关系。一般来说，个体遗传标记的反映性是客观存在的，但是这种反映性能否在同一认定中加以利用则取决于我们的认识能力和技术水
 
 ---
+<!-- PDF p22/295 -->
 
 平。随着科学技术的发展，对遗传标记的认识能力不断提高，法医物证鉴定的遗传标记从血型发展到DNA遗传标记。在这一发展过程中，个体遗传标记本身并没有发生什么变化，而是随着人类认识能力与科学技术水平的提高，原来无法识别的遗传标记转化成为可以识别的遗传标记。
 
@@ -690,6 +712,7 @@ E - mail: pmph@pmph.com
 8. 遗传学方法 亲子鉴定应用遗传学原理对假设父母与子女的血缘关系进行分析。人类的遗传标记，包括各种血型、红细胞酶型及 DNA 多态性，均按孟德尔定律遗传。不同遗传标记的表型不
 
 ---
+<!-- PDF p23/295 -->
 
 同，遗传规律亦不完全相同，因此亲子鉴定必须具备基本的遗传学知识。计算各种遗传标记否定父权的概率，父权指数等量化指标均需遗传标记的基因频率，后者从群体遗传学调查结果获得，理论基础是群体遗传学。
 
@@ -722,6 +745,7 @@ E - mail: pmph@pmph.com
 3. 非法律评价性 鉴定意见的内容是鉴定人就案件中某些专门性问题所作的判断性结论。鉴定人依据案件调查和鉴定结果等资料，向法庭提供的是符合案件客观的科学证据，而不是对相关事实做出的法律评价。被告是否有罪的法律评价属于司法机关的职权范围。
 
 ---
+<!-- PDF p24/295 -->
 
 ## 第四节 法医物证学发展概况
 
@@ -736,6 +760,7 @@ E - mail: pmph@pmph.com
 ISFG 主要通过制定并发表 ISFG 专家委员会的科学建议、定期的国际会议来促进遗传标记应用于法医科学领域。每两年定期举办 1 次国际性学术会议。自 1989 年以来，ISFG 的 DNA 委员会已陆续发布了许多针对法医遗传学相关问题的建议和指南，对世界范围内 DNA 分型的规范化、标准化发挥了关键作用。2007 年，ISFG 与 Elsevier 出版集团联合创办了专门针对法医遗传学领域的国际性学术期刊 Forensic Sci Int Genet。ISFG 网址为：http://www.isfg.org
 
 ---
+<!-- PDF p25/295 -->
 
 至今，法医物证检测由常量检测发展到了微量检测，从蛋白质水平进入了DNA水平，国内外法医物证实验室在同步发展，分析技术日臻完善，理论知识日趋丰富，解决检案问题的能力已经得到了极大的提高。
 
@@ -770,6 +795,7 @@ ISFG 主要通过制定并发表 ISFG 专家委员会的科学建议、定期的
 5. 法医物证鉴定意见的特点有哪些？
 
 ---
+<!-- PDF p26/295 -->
 
 ## 第二章 法医物证分析的遗传学基础
 
@@ -788,6 +814,7 @@ ISFG 主要通过制定并发表 ISFG 专家委员会的科学建议、定期的
 遗传标记分析涉及基因、基因型和表型。在遗传学史上，奥地利的孟德尔（G.Mendel）发现了两大遗传规律。他指出，生物体表现出来的形状、颜色等性状是由某种内在因素所控制。Mendel把这种决定性状的内在因素称为“遗传因子”，这是Mendel学说的基本概念。1909年，丹麦遗传学家Johannsen称孟德尔的“遗传因子”为“gene”，我国遗传学家谈家祯将其翻译为“基因”。此后，学术界将决定和控制生物遗传与变异的内在因子称为“基因”。1903年，W.Sutton将染色体同Mendel的“遗传因子”联系起来，他观察到生殖细胞分裂中，线状的染色体也一分为二，使每一子代细胞仅接受形态完整的一套染色体，符合Mendel杂交试验所表明的遗传因子在杂交子代中的分配规则。据此，他提出了一个假说：染色体是基因的载体。这一假说很快被各项实验所证实。目前，基因的分子生物学概念是指能够表达出特定功能的产物，并决定生物体特定性状的一段DNA序列。基因在染色体上的一个特定位置被称为基因座（locus）。例如：ABO血型的基因座在9号染色体上，TH01短串联重复序列基因座则位于11号染色体上。同一个基因座上的基因可以有多个，它们之间存在DNA一级结构的差异，
 
 ---
+<!-- PDF p27/295 -->
 
 这种有差异的基因互称为等位基因（allele）。对群体而言，一个基因座上具有3种或3种以上的等位基因，称为复等位基因。例如ABO血型基因座上常见的等位基因有A，B和O三个，TH01基因座上常见的等位基因有7个，即5，6，7，8，9，9.3和10。因此，ABO血型基因和TH01都是具有复等位基因的基因座。
 
@@ -814,6 +841,7 @@ ISFG 主要通过制定并发表 ISFG 专家委员会的科学建议、定期的
 孟德尔分离律(law of segregation)指体细胞核中的基因以成对的形式出现并决定着生物体的遗传性状，在生殖细胞通过减数分裂形成配子时，成对的等位基因彼此分离，分别进入不同配子。每个配子中就只含有亲代一对基因中的一个，完成不同遗传性状的独立传递。例如MN血型中的杂合子基因MN在形成配子时，等位基因M、N分别进入不同的配子，各自独立遗传(图2-2)。
 
 ---
+<!-- PDF p28/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_image_box_267_108_747_355.jpg" alt="Image" width="45%" /></div>
 
@@ -840,6 +868,7 @@ ISFG 主要通过制定并发表 ISFG 专家委员会的科学建议、定期的
 孟德尔（Gregor Johann Mendel，1822年7月20日—1884年1月6日），奥地利天主教圣职人员，出生于西里西亚一个贫寒的农民家庭，自幼年时就对植物感兴趣。他在1856年到1863年间进行了8年的豌豆杂交实验，对一些稳定、容易区分的性状进行了由单一性状到多性状的观察，并对观察结果进行了统计学分析，研究成果于1866年发表在布吕恩自然科学研究协会会刊。在这篇题为《植物杂交试验》的论文中，孟德尔提出了遗传单位是遗传因子（现代遗传学称为基因）的论点，以及显性性状、隐性性状等重要概念，并对分离规律和自由组合规律进行了论述，为遗传学的诞生和发展奠定了基础，他也因此被誉为“现代遗传学之父”。
 
 ---
+<!-- PDF p29/295 -->
 
 ## 三、 其他遗传规律
 
@@ -874,6 +903,7 @@ Y 染色体 DNA 中，除拟常染区（pseudoautosomal region）外，Y 染色�
 基因频率，确切的应该是等位基因频率（allelic frequency）是指群体中某种等位基因数目占该基
 
 ---
+<!-- PDF p30/295 -->
 
 因座上所有等位基因总数目的百分比。在一个基因座中，无论有多少等位基因，所有等位基因频率之和应为1。
 
@@ -920,6 +950,7 @@ N等位基因的数目为：
 由于方根法是以 Hardy-Weinberg 定律为基本原理，故在计算时需注意所调查的群体应符合 Hardy-Weinberg 群体的条件。
 
 ---
+<!-- PDF p31/295 -->
 
 ## 三、 Hardy-Weinberg 平衡定律
 
@@ -956,6 +987,7 @@ Hardy-Weinberg 定律只有在满足上述假设条件的“理想群体”中�
  $$ \begin{align*}(p_{1}\mathrm{A}_{1}+p_{2}\mathrm{A}_{2}+p_{3}\mathrm{A}_{3}+\cdots+p_{n}\mathrm{A}_{\mathrm{n}})^{2}=&p_{1}^{2}\mathrm{A}_{1}\mathrm{~A}_{1}+p_{2}^{2}\mathrm{A}_{2}\mathrm{~A}_{2}+p_{3}^{2}\mathrm{A}_{3}\mathrm{~A}_{3}+\cdots+p_{n}^{2}\mathrm{A}_{\mathrm{n}}\mathrm{~A}_{\mathrm{n}}+2p_{1}p_{2}\mathrm{A}_{1}\mathrm{A}_{2}+2p_{1}p_{3}\mathrm{A}_{1}\mathrm{A}_{3}+\\2p_{1}p_{4}\mathrm{A}_{1}\mathrm{A}_{4}\cdots\cdots+2p_{n-1}p_{n}\mathrm{A}_{\mathrm{n}-1}\mathrm{A}_{\mathrm{n}}\end{align*} $$ 
 
 ---
+<!-- PDF p32/295 -->
 
 上述等式的左侧称配子组数；等式的右侧称合子组数。从二项式展开的公式，归纳出基因频率与基因型频率的数量关系为：
 
@@ -1000,6 +1032,7 @@ Hardy-Weinberg 定律只有在满足上述假设条件的“理想群体”中�
  $$ \begin{aligned} 杂合子基因型 12-13 的期望值 &=2\times( 基因 12 频率 )\times( 基因 13 频率 )\times 样本含量 \\&=2\times0.043\times0.140\times128\\&=1.5411\\ \end{aligned} $$ 
 
 ---
+<!-- PDF p33/295 -->
 
 <div style="text-align: center;">表2-5 成都地区汉族群体 D18S51 基因型分布及等位基因频率（n=128）</div>
 
@@ -1036,6 +1069,7 @@ Hardy-Weinberg 定律只有在满足上述假设条件的“理想群体”中�
 在法医学个人识别和亲权鉴定中，常常要检测多个遗传标记来形成极小概率事件，来支持同一性或认定亲子关系的结论。一般的方法是经一组遗传标记测定，采用统计学中的乘积定律（product rule）
 
 ---
+<!-- PDF p34/295 -->
 
 将各个单独的遗传标记组合成为了一种具有极小概率的表型组合。运用统计学中的乘积定律的先决条件是所检测的各个系统遗传标记之间具备独立性。一般来说，位于不同染色体的基因座，或者位于同一染色体但相距较远的基因座之间常常是按照随机原则进行组合的，呈不连锁遗传。这种基因座间没有相关性的状态称之为连锁平衡（linkage equilibrium，LE）。各个遗传标记处于连锁平衡状态，表明各遗传标记之间相对独立，在分析系统的累积概率时就可以运用乘积定理。
 
@@ -1062,6 +1096,7 @@ Hardy-Weinberg 定律只有在满足上述假设条件的“理想群体”中�
 生殖细胞形成过程中，同一染色体上相邻基因座位上的等位基因作为一个整体向下传递给子代，称为连锁相。一对同源染色体上的不同基因座位上的等位基因之间可以发生交换，称为交换相或互换相。连锁和互换是造成生物多样性的重要原因之一。一般而言，两个基因座位相距越远，他们之间发生交换的机会越大，即交换率越高；反之，相距越近，交换率越低。如果两个基因之间只有连锁没有交换，这种连锁被称为完全连锁，此时后代只表现出亲本类型。如果基因在向下一代传递的过程中不仅有连锁，还出现了交换，这种遗传被称为不完全连锁遗传，此时后代会表现出不同于亲本的类型。
 
 ---
+<!-- PDF p35/295 -->
 
 ## 第四节 遗传标记的法医学应用参数
 
@@ -1096,6 +1131,7 @@ Hardy-Weinberg 定律只有在满足上述假设条件的“理想群体”中�
 式中  $ P_j $ 为第  $ j $ 个遗传标记的  $ P_m $ 值， $ \prod P_j $ 为  $ k $ 个遗传系统的总  $ P_m $ 值。鉴定多个遗传标记，先用公式求出每种遗传标记的  $ P_m $ 值，再求出累积  $ P_m $ 值，最后求出累积 DP 值。通常在鉴定中使用的遗传标记数越多，DP 值就会越高，累积的个人识别能力就会越强。必须强调的是，所有检测遗传标记是独立遗传的，符合乘积定律的要求。表 2-8 中列出了成都地区汉族群体 13 个 STR 基因座的个人识别能力计算。
 
 ---
+<!-- PDF p36/295 -->
 
 <div style="text-align: center;">表2-8 成都汉族群体13个STR基因座的个人识别概率及累积个人识别概率</div>
 
@@ -1124,6 +1160,7 @@ Hardy-Weinberg 定律只有在满足上述假设条件的“理想群体”中�
 基因座（locus）
 
 ---
+<!-- PDF p37/295 -->
 
 ## 第二章 法医物证分析的遗传学基础
 
@@ -1170,6 +1207,7 @@ Hardy-Weinberg 定律只有在满足上述假设条件的“理想群体”中�
 5. 基因座独立性分析的意义是什么？
 
 ---
+<!-- PDF p38/295 -->
 
 # 第三章 DNA 多态性的分子基础
 
@@ -1194,6 +1232,7 @@ DNA 的基本结构单位是脱氧核苷酸，由碱基、脱氧核糖和磷酸�
 1. 含氮碱基 含氮碱基分嘌呤碱和嘧啶碱两种，DNA 分子中的嘌呤（purine）碱主要有腺嘌呤（adenine，A）和鸟嘌呤（guanine，G）；嘧啶（pyrimidine）碱主要有胞嘧啶（cytosine，C）和胸腺嘧啶（thymin，T）。
 
 ---
+<!-- PDF p39/295 -->
 
 对各种生物 DNA 的碱基组成定量分析证明，分子中 A 和 T 的克分子含量相等；G 和 C 的克分子含量相等。因此，嘌呤总含量和嘧啶总含量相等，即  $ A + G = C + T $。
 
@@ -1216,6 +1255,7 @@ DNA 一级结构是指 DNA 分子中核苷酸的排列顺序，二级结构指�
 DNA 多核苷酸分子中脱氧核苷酸的排列顺序称为 DNA 一级结构。因为不同单核苷酸中的戊
 
 ---
+<!-- PDF p40/295 -->
 
 糖和磷酸是相同的，可直接用单核苷酸中的碱基顺序表示 DNA 的核苷酸序列（nucleotide sequence）。规范的表达方式是从左至右，由 5' 端开始，按顺序逐一记录碱基至 3' 末端。DNA 一级结构是遗传信息的载体，生物的遗传信息以核苷酸的不同排列顺序贮存在 DNA 分子中。如果核苷酸的排列顺序发生改变，它的生物学含义也就改变。DNA 的碱基虽然只有 4 种，可是碱基的排列组合却是无穷尽的。
 
@@ -1232,6 +1272,7 @@ DNA 分子结构的碱基配对原则具有重要的生物学意义，是 DNA �
 3. DNA 的三级结构 DNA 双螺旋进一步盘曲，形成更加复杂的超螺旋结构，即 DNA 的三级结构。真核生物 DNA 三级结构的特征性形式是核小体（nucleosome）。核小体由 4 种组蛋白（H₂A，H₂B，H₃ 和 H₄）各 2 分子组成八聚体，长约 140bp 的 DNA 双链在组蛋白八聚体上缠绕 1.75 圈。在相邻核小
 
 ---
+<!-- PDF p41/295 -->
 
 体间有 60bp 的连接链，连接链结合有组蛋白 H₁。所以，核小体结构总共由 5 种组蛋白及 200bp 长的 DNA 双链组成。串珠样 DNA 线性分子通过扭曲盘旋，可形成更复杂的、多层次的超螺旋大环状结构，进而盘旋形成染色单体。DNA 的三级超螺旋结构的主要意义是压缩 DNA 分子体积，有利于在细胞中的包装。例如 200bp 的 DNA 缠绕核小体后，长度 10nm，200bp 长度的 DNA 分子被压缩了 7 倍。人类基因组 DNA 直线长度约 2m，形成 23 对染色体并组装在直径约 5μm 的细胞核中，DNA 分子已经被压缩了近一万倍。
 
@@ -1262,6 +1303,7 @@ DNA 最重要的理化特性是变性和复性。
 
 
 ---
+<!-- PDF p42/295 -->
 
 DNA 的 Tm 值可以估计分子中 G/C 的含量，二者之间的关系可用下式表示：
 
@@ -1286,6 +1328,7 @@ DNA 分子复性受多种因素的影响。首先是温度对复性过程影响�
 不同染色体所包含的 DNA 长度不同，最短的为  $ 5.5 \times 10^7 $ bp，最长的为  $ 25.0 \times 10^7 $ bp。人类基因组 DNA 中基因及其与基因有关的序列大约占基因组的 25%～30%，基因外的其他序列约占 70%～80%（图 3-4）。然而，随着对人类基因组结构及功能的深入研究发现，所谓“基因外的序列”也与基因的转录及表达有关系。
 
 ---
+<!-- PDF p43/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_image_box_162_102_892_498.jpg" alt="Image" width="69%" /></div>
 
@@ -1304,6 +1347,7 @@ DNA 是遗传信息的载体，人类基因组能够携带多少信息？假定�
 与基因有关的序列有前导序列（leader sequences）和尾随序列（trailer sequences），这部分序列能被转录，但不被翻译。启动序列（promoter sequences）位于结构基因转录起点的上游，在基因的5'端
 
 ---
+<!-- PDF p44/295 -->
 
 约1kb处，是DNA链上能够与RNA聚合酶结合并能起始mRNA转录的特殊序列，在调控基因表达上起重要作用。增强子（enhancer）是一些特殊的序列，一般位于基因上游，具有促进基因转录的活性，增强启动子的作用。
 
@@ -1330,6 +1374,7 @@ DNA 是遗传信息的载体，人类基因组能够携带多少信息？假定�
 2. 小卫星 DNA 小卫星 DNA（minisatellite DNA）是一类由 15～30bp 长度重复单位组成的卫星 DNA，序列总长度 100bp～20kb。小卫星 DNA 在基因组中广泛分布，多位于染色体的近端粒处。小卫星 DNA 的特征是高度变异性，重复单位的重复次数变化极大，构成极其复杂的 DNA 片段长度多态性。在小卫星 DNA 重复单位中，几乎都有一共同的核心序列 GGGCAGGAXG，可能与 DNA 同源重组有关，是基因组中的重组热点。绝大多数高度变异的小卫星 DNA 是非编码序列，极少数以编码
 
 ---
+<!-- PDF p45/295 -->
 
 序列形式出现。例如编码 18S、5.8S、28S rRNA 前体的基因就约有 10～10 000 个拷贝在核仁区重复排列。组蛋白的 5 个基因串联成簇，可以多达数百次。这些串联形式的基因多与细胞分裂间期合成大量的 rRNA、组蛋白有关。
 
@@ -1356,6 +1401,7 @@ LINEs 与 SINEs 类似，只是序列较长。例如 Kpn I 序列，用 Kpn I �
 除基因组印迹外，人类 DNA 差异甲基化（differential methylation）格局还反映在同一个体不同组织细胞上。这类型的差异甲基化可以用来进行组织或体液来源鉴定。
 
 ---
+<!-- PDF p46/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_image_box_80_106_556_627.jpg" alt="Image" width="45%" /></div>
 
@@ -1384,6 +1430,7 @@ LINEs 与 SINEs 类似，只是序列较长。例如 Kpn I 序列，用 Kpn I �
 碱基替代在基因组中是最常见的突变形式，分转换（transition）和颠换（transversion）两种；转换指突变类型为嘌呤互换或嘧啶互换，而颠换为嘌呤（嘧啶）与嘧啶（嘌呤）互换。从理论上分析，转换
 
 ---
+<!-- PDF p47/295 -->
 
 的发生率要比颠换高一倍。对编码区序列的研究发现，转换与颠换的频率略高于2:1。在编码区，碱基替换突变有两种效应，即同义突变和非同义突变。同义突变是指不改变基因产物序列的突变，又称中性突变。编码氨基酸的密码子具有简并性的特点，其中第三位碱基摆动不影响正常的翻译。因此涉及第三碱基的突变多是同义密码子，不会造成产物氨基酸序列的改变。
 
@@ -1406,6 +1453,7 @@ LINEs 与 SINEs 类似，只是序列较长。例如 Kpn I 序列，用 Kpn I �
 传统的基因概念是指一段具有功能的 DNA 片段，碱基序列携带有指导蛋白质合成的编码信息，是一个能够转录的独立功能单位。DNA 分型技术建立后，DNA 多态性靶基因绝大多数属于基因组中非编码序列，DNA 遗传标记是特定的碱基序列，具备遵循孟德尔遗传规律和终身不变等遗传标记
 
 ---
+<!-- PDF p48/295 -->
 
 特征。除了没有编码产物外，其他所有的遗传学特征与编码基因没有区别。多年来，在描述 DNA 多态性座位上等位基因时一直“借用”了传统基因的名称。
 
@@ -1435,6 +1483,7 @@ DNA 长度多态性（DNA length polymorphisms）是指同一基因座上各等�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>$ \alpha $珠蛋白HVR</td><td style='text-align: center; word-wrap: break-word;'>GGGGCACAGGTTGT</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>胰岛素HVR</td><td style='text-align: center; word-wrap: break-word;'>GGGGACAGGGGTCT</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>z珠蛋白基因HVR</td><td style='text-align: center; word-wrap: break-word;'>GGGGACAGTGAGGA</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Ha-ras基因-HVR</td><td style='text-align: center; word-wrap: break-word;'>CCTGGAGAGAAGGGGAGTGTGCCCTCC</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>核心序列</td><td style='text-align: center; word-wrap: break-word;'>GGAGGTGGGCAGGAXG</td></tr></table>
 
 ---
+<!-- PDF p49/295 -->
 
 因此，不同座位的小卫星 VNTR 序列间具有同源性，可发生相互杂交。如果以小卫星的核心序列作为探针，在特定的杂交条件下可与多个小卫星 VNTR 序列形成杂交，可同时检测出多个靶 VNTR 座位的等位基因，理论上可以获得多至 100 个小卫星座位的多态性信息。这个特征是多基因座 DNA 探针 RFLP 分析的理论基础。
 
@@ -1459,6 +1508,7 @@ DNA 长度多态性（DNA length polymorphisms）是指同一基因座上各等�
 1981 年，Miesfield 等在人  $ \delta $ 和  $ \beta $ 珠蛋白基因之间发现一类 [TG]n 组成的双核苷酸重复序列。1989 年，Litt 和 Weber 等在研究心肌肌动蛋白基因时，也发现 [CA] 二碱基为核心序列的串联重复。同年，Edwards 等应用测序方法分析“自毁容貌综合征”患者的基因突变，首次发现由 3 个或 4 个碱基为重复单位构成的串联重复序列。这类特殊的碱基序列结构称为短串联重复序列（short tandem repeats, STR），也称简单串联重复序列（simple tandem repeats, STR）。后来 Edwards 等又报道了 10 个
 
 ---
+<!-- PDF p50/295 -->
 
 核心序列均为3～4bp的STR基因座，确定了各基因座的等位基因数和杂合度。证实STR基因座长度多态性的实质也是VNTR，等位基因的长度差异是重复单位长度的整倍数。
 
@@ -1485,6 +1535,7 @@ STR 序列在人类基因组中占 5% 左右，估计有 20 万～50 万个，�
 滑动链错配是形成 STR 多态性主要原因，具有以下几个特点：①滑动链错配多发生在同源碱基结构区域，更倾向于较短的串联重复序列，因为局部的滑动错配对 DNA 构象影响较小。当滑动链错配机制形成较长的短串联重复序列后，仍有可能靠不等交换的形式使重复序列继续延长。②在滑动
 
 ---
+<!-- PDF p51/295 -->
 
 链错配事件中，形成重复单位插入比缺失多见，卫星序列链有自我加速复制、延长的倾向，这类序列可以减轻编码区承受的选择压力。③滑动链错配是 DNA 双链内姐妹染色体间的关系，只要 DNA 复制或修复过程中出现不配对环（unpaired loop）时，多为滑动错配。在遗传变异的各类机制中，就微卫星序列而言，滑动错配是比不等交换更常见的事件。
 
@@ -1507,6 +1558,7 @@ DNA 序列多态性（sequence polymorphism）是指一个基因座上，因不�
 与具有多个等位基因（multi-allelic）的短串联重复序列基因座相比，由于 SNPs 呈现二等位基因变化，其单个基因座的多态性程度不高。因此，在混合斑个体识别中其效能远低于短串联重复序列基因座。但对于法医学个人识别或亲缘鉴定，多个 SNPs 基因座组合仍可达到指认个体或确定亲缘关系的目的，据估计，大约 20～50 个 SNPs 基因座组合的个体识别能力相当于 10～15 个短串联重复
 
 ---
+<!-- PDF p52/295 -->
 
 序列基因座组合。少部分 SNPs 基因座含两个以上等位基因，在混合斑个体识别中的效能比二等位基因 SNPs 强。
 
@@ -1531,6 +1583,7 @@ InDel 基因座在人类核基因组 DNA 分布较广，以包括 SNPs，STR 和
 人类基因组草图的完成及测序技术的不断提高，SNPs基因座被大量揭示。常染色体某些SNPs基因座在不同地理人群中等位基因频率分布有明显的差别，加之SNPs的遗传稳定性好并且
 
 ---
+<!-- PDF p53/295 -->
 
 在基因组 DNA 中分布较广等特点促使人们尝试用多个群体特异性 SNPs 推测个体的不同地理群体来源。文献报道用 650 000 个 SNPs 对来自 51 个世界不同地理位置群体的 938 个个体进行研究，结果显示不同地理区域的群体特征可以以某些特定的 SNPs 等位基因频率分布格局反映。也即有可能采用 SNPs 分型方法对个体的生物地理祖先（biogeographic ancestries, BGA）进行推测。这类 SNPs 归类于祖先信息遗传标记（ancestry informative Markers, AIMs）。
 
@@ -1581,6 +1634,7 @@ DNA 多态性（DNA polymorphisms）
 5. STR 多态性形成的机制如何？
 
 ---
+<!-- PDF p54/295 -->
 
 # 第四章 法医 DNA 分析技术基础
 
@@ -1605,6 +1659,7 @@ DNA 提取（DNA extraction）是法医物证学最重要的基本技术之一�
 DNA 提取方法的关键是将蛋白质和其他细胞成分与 DNA 分离开来。细胞核 DNA 与蛋白质互
 
 ---
+<!-- PDF p55/295 -->
 
 相紧密缠绕构成染色质，染色质高度螺旋卷曲形成染色体。只要将染色质中的其他成分去掉，即可提取到 DNA，这主要可以通过酶、蛋白质变性剂、盐、酚和氯仿等有机溶剂达到。依据所要求的 DNA 质量，有些提取步骤可以省略或者简化，提取粗制 DNA 一般只需几分钟。
 
@@ -1635,6 +1690,7 @@ Chelex-100 是一种由苯乙烯、二乙烯苯共聚体组成的化学螯合树
 法医物证检材提取的 DNA 量受组织种类、检材量和检材保存条件等因素影响，同时也与提取方法有关。常用的 DNA 定量（DNA quantitation）方法有凝胶电泳法、紫外分光光度计测定、探针杂交法和荧光实时定量 PCR 技术。
 
 ---
+<!-- PDF p56/295 -->
 
 ## 一、 法医 DNA 定量的特点
 
@@ -1657,6 +1713,7 @@ Chelex-100 是一种由苯乙烯、二乙烯苯共聚体组成的化学螯合树
 法医 DNA 定量本质的目的是估计可扩增 DNA 的量。PCR 扩增反应可能由于抑制物的存在、DNA 高度降解、DNA 量不够或者几方面的综合原因导致反应失败。所以，一种能准确反映样本中 DNA 质和量的试验方法对于下一步的检验是非常有益的。实时定量 PCR 就是这样一种方法。实时定量 PCR（real-time Q-PCR）的理论基础知识包括拓展 4-1。
 
 ---
+<!-- PDF p57/295 -->
 
 ## 知识拓展4-1
 
@@ -1673,6 +1730,7 @@ Chelex-100 是一种由苯乙烯、二乙烯苯共聚体组成的化学螯合树
 
 
 ---
+<!-- PDF p58/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_image_box_274_112_756_665.jpg" alt="Image" width="46%" /></div>
 
@@ -1691,6 +1749,7 @@ Chelex-100 是一种由苯乙烯、二乙烯苯共聚体组成的化学螯合树
 PCR 技术的基本原理是在体外模拟体内 DNA 复制的过程，即以拟扩增的 DNA 分子为模板，4 种 dNTP 为底物，用一对正反向寡核苷酸片段为引物，分别与拟扩增靶 DNA 两侧互补结合，在 DNA 聚合酶作用下，按照半保留复制的机制沿模板链延伸，直至完成新的 DNA 合成。重复这一过程，可使靶 DNA 片段得到几何级数扩增。反应时先将模板 DNA 在高温下变性，双链解开为单链状态；然后降低温度，使合成引物在低温与其靶序列配对，形成部分双链，称为退火；再将温度升至合适温度，在 DNA 聚合酶的催化下，以 dNTP 为原料，引物沿  $ 5'\rightarrow3' $ 方向延伸，形成新的 DNA 片段，该片段又可作为下一轮反应的模板。因此，PCR 循环过程主要由三步完成，即模板变性（高温）、引物退火（低温）和 DNA 链延伸（中温）。
 
 ---
+<!-- PDF p59/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_image_box_261_93_735_1132.jpg" alt="Image" width="45%" /></div>
 
@@ -1710,6 +1769,7 @@ PCR 反应体系中主要包含特异性寡核苷酸引物、DNA 模板、DNA �
 PCR 引物为与模板 DNA 序列完全互补的核苷酸，其长度一般为 20～24 个核苷酸，但也有 15～30 个核苷酸序列。引物设计应当遵循以下原则：①引物的碱基尽可能随机分布，G+C 的含量宜在 40%～60%；②引物内部不应形成二级结构，尤其在其 3' 端；③两条引物之间，特别是 3' 端，不应有互
 
 ---
+<!-- PDF p60/295 -->
 
 补序列存在，避免形成引物二聚体；④引物的3'端与模板DNA一定要配对，否则影响延伸效率，以AT含量多为好，避免GC过多。PCR反应体系中引物浓度一般介于0.1～1.0μmol/L。引物浓度过低时，扩增产物量较少；引物浓度过高，则易引起非特异性扩增或引物二聚体形成。
 
@@ -1742,6 +1802,7 @@ PCR 反应的基本步骤是在反应管中按最佳配比依次加入 PCR 反�
 将反应混合物温度降低至 37～65℃时，寡核苷酸引物与单链模板杂交，形成 DNA 模板 - 引物复合物。退火所需要的温度和时间取决于引物与靶序列的同源性程度及寡核苷酸的碱基组成。退火温
 
 ---
+<!-- PDF p61/295 -->
 
 决定 PCR 的扩增特异性。退火温度的选择，可以根据引物的长度和其 G+C 含量确定。引物长度介于 15～25bp 时，可根据公式  $  \text{Tm} = 4(G+C) + 2(A+T)  $ 估算退火温度。在 Tm 允许的范围内，选择较高的退火温度可大大减少引物与模板之间的非特异性结合，提高 PCR 反应的特异性。一般要求引物的浓度大大高于模板 DNA 的浓度，并由于引物的长度显著短于模板的长度，因此在退火时，引物与模板中的互补序列的配对速度比模板之间重新配对成双链的速度要快得多。通常，退火时间设置为 30s，足以保证引物与模板 DNA 完全结合。
 
@@ -1766,6 +1827,7 @@ PCR 反应的基本步骤是在反应管中按最佳配比依次加入 PCR 反�
 3.  $ Mg^{2+} $ 浓度也是影响反应效率和特异性的重要因素之一 Taq DNA 聚合酶对  $ Mg^{2+} $ 浓度非常敏感， $ Mg^{2+} $ 可与模板 DNA、引物及 dNTP 等的磷酸根结合，不同反应体系中应适当调整  $ Mg^{2+} $ 的浓度，
 
 ---
+<!-- PDF p62/295 -->
 
 一般以比 dNTP 总浓度高出 0.5～1.0mmol/L 为宜，Mg²⁺ 过量能增加非特异扩增。
 
@@ -1806,6 +1868,7 @@ PCR 技术在物证鉴定中尚存在一些值得注意的问题。法医生物�
 1909 年 Michaelis 最早提出电泳（Electrophoresis）的概念。瑞典学者 Svedberg 教授的团队对电泳的发展做出了大量贡献。1937 年，Arne Tiselius 利用电泳现象，建立了最早的自由界面电泳，用于蛋白质分离的研究，开创了电泳技术的新纪元。Arne Tiselius 因此获得了诺贝尔奖。此后，各种电泳技术及仪器相继问世，在生命科学领域的研究和应用中发挥了重要作用，也成为法医 DNA 分析的基本技术。
 
 ---
+<!-- PDF p63/295 -->
 
 ## 一、 电泳的基本概念和原理
 
@@ -1832,6 +1895,7 @@ DNA 电泳是分子生物学中最基本的技术，DNA 制备及浓度测定、
 2. DNA 分子的构象 当 DNA 分子处于不同构象时，它在电场中迁移率不仅和分子量有关，还
 
 ---
+<!-- PDF p64/295 -->
 
 和它本身构象有关。如相同分子量的线状、开环和超螺旋质粒 DNA 在琼脂糖凝胶中移动的速度是不一样的，超螺旋 DNA 移动得最快，而开环状 DNA 移动最慢。
 
@@ -1860,6 +1924,7 @@ DNA 电泳是分子生物学中最基本的技术，DNA 制备及浓度测定、
 、毛细管电泳（capillary electrophoresis，CE）是发展很快的技术。在法医学应用领域主要采用毛细管凝胶电泳（capillary gel electrophoresis，CGE）对STR进行DNA分型，与传统聚丙烯酰胺凝胶电泳相比，CGE具有更高的精确性，分辨率可高达1bp。应用不同荧光标记可以解决不同STR扩增产物
 
 ---
+<!-- PDF p65/295 -->
 
 长度的重叠，更有利于进行复合扩增产物的检测，极大地提高了效率。
 
@@ -1886,6 +1951,7 @@ CGE 的分离机制是在毛细管中灌注一定浓度的聚合物溶液，聚�
 支持介质的浓度（筛孔大小）对待分离生物大分子的电泳迁移速度有明显的影响。在筛孔大的介质中泳动速度快，反之，则泳动速度慢。
 
 ---
+<!-- PDF p66/295 -->
 
 ## 知识链接4-1
 
@@ -1928,6 +1994,7 @@ DNA 定量（DNA quantitation）
 5. DNA 电泳的原理?
 
 ---
+<!-- PDF p67/295 -->
 
 # 第五章 STR 长度多态性
 
@@ -1948,6 +2015,7 @@ DNA 定量（DNA quantitation）
 限制性片段长度多态性（restriction fragment length polymorphism，RFLP）分析是一种传统的分子生物学检测技术，广泛应用于突变分析、基因诊断、基因定位等各个方面。法医物证鉴定应用 RFLP 技术主要是对人类基因组中的 VNTR 基因座进行分型，其技术核心是 DNA 分子杂交，决定 RFLP 分析图谱个体特异性的因素是限制性核酸内切酶的特异性和探针的特异性。检测所用的探针多是由人类基因组 DNA 中筛选出的小卫星序列，选择特异性不同的探针，在不同的杂交条件下，可以只检出单个 VNTR 基因座，也可同时检出多个 VNTR 基因座，前者称之为 DNA 纹印（DNA profile），后者称之为 DNA 指纹（DNA fingerprint），相应探针分别被称为单基因座探针和多基因座探针。DNA 指纹技术检测多个 VNTR 基因座，图谱由多条条带组成，类似商品的条形码，具有高度个体特异性（仅同卵双生子相同），个体之间的差异表现为图谱中 DNA 片段的数
 
 ---
+<!-- PDF p68/295 -->
 
 目和位置不同。DNA纹印技术检测单个VNTR基因座，得到的RFLP图谱简单明了，杂合子呈二条不等长度的片段，纯合子仅显现一条片段。无论是DNA指纹还是DNA纹印技术，其主要缺点是对DNA的质和量要求较高，因而灵敏度低且实验周期长。
 
@@ -1968,6 +2036,7 @@ STR 基因座重复单位 2～6bp，按重复单位碱基数称为二核苷酸�
 2. 复合序列（compound repeats）同一基因座内有两种或两种以上的基序，且重复单位的长度基本一致。例如：D2S1338 基因座的重复区结构为（TGCC） $ _{m} $（TTCC） $ _{n} $；D12S391 基因座的重复区结构为（AGAT） $ _{8-17} $（AGAC） $ _{6-10} $（AGAT） $ _{0-1} $。
 
 ---
+<!-- PDF p69/295 -->
 
 3. 复杂序列（complex repeats）同一基因座内等位基因之间的基序既有序列差异，也有长度差异。例如 D21S11 基因座，重复序列为 TCTA/TCTG，迄今该基因座已报道的等位基因有 90 余个。序列分析证实重复单位序列由 3 个可变区和一个恒定区组成（表 5-2）。从表 5-2 可以看出，即使相同片段长度的等位基因中也存在重复单位结构的不一致，如 30a、30b、30c 和 30d 等。
 
@@ -1978,6 +2047,7 @@ STR 基因座重复单位 2～6bp，按重复单位碱基数称为二核苷酸�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td rowspan="2">等位基因</td><td rowspan="2">片段长度 (bp)</td><td colspan="3">序列结构</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>I</td><td style='text-align: center; word-wrap: break-word;'>II</td><td style='text-align: center; word-wrap: break-word;'>III</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>24</td><td style='text-align: center; word-wrap: break-word;'>202</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_4  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_6  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>25</td><td style='text-align: center; word-wrap: break-word;'>206</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_4  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_3 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{10}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>26</td><td style='text-align: center; word-wrap: break-word;'>210</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_4  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_8  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>27a</td><td style='text-align: center; word-wrap: break-word;'>214</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_4  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_9  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>27b</td><td style='text-align: center; word-wrap: break-word;'>214</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_6  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_8  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>27c</td><td style='text-align: center; word-wrap: break-word;'>214</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_9  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>28a</td><td style='text-align: center; word-wrap: break-word;'>218</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_4  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{10}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>28b</td><td style='text-align: center; word-wrap: break-word;'>218</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_9  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>29a</td><td style='text-align: center; word-wrap: break-word;'>222</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_4  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{11}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>29b</td><td style='text-align: center; word-wrap: break-word;'>222</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_6  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{10}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>30a</td><td style='text-align: center; word-wrap: break-word;'>226</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_6  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{11}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>30b</td><td style='text-align: center; word-wrap: break-word;'>226</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{11}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>30c</td><td style='text-align: center; word-wrap: break-word;'>226</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_4  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{12}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>30d</td><td style='text-align: center; word-wrap: break-word;'>226</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_6  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{10}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>31a</td><td style='text-align: center; word-wrap: break-word;'>230</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_6  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{12}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>31b</td><td style='text-align: center; word-wrap: break-word;'>230</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{12}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>31c</td><td style='text-align: center; word-wrap: break-word;'>230</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_6  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{11}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>31d</td><td style='text-align: center; word-wrap: break-word;'>230</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_7  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{11}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>32a</td><td style='text-align: center; word-wrap: break-word;'>234</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_6  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{13}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>32b</td><td style='text-align: center; word-wrap: break-word;'>234</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{13}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>33</td><td style='text-align: center; word-wrap: break-word;'>238</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{14}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>34a</td><td style='text-align: center; word-wrap: break-word;'>242</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{10}  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{11}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>34b</td><td style='text-align: center; word-wrap: break-word;'>242</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{15}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>35a</td><td style='text-align: center; word-wrap: break-word;'>246</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{11}  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{11}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>35b</td><td style='text-align: center; word-wrap: break-word;'>246</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{10}  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{12}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>36a</td><td style='text-align: center; word-wrap: break-word;'>250</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{10}  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{13}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>36b</td><td style='text-align: center; word-wrap: break-word;'>250</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{11}  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{12}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>36c</td><td style='text-align: center; word-wrap: break-word;'>250</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{10}  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{12}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>37</td><td style='text-align: center; word-wrap: break-word;'>254</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{11}  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{13}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>38</td><td style='text-align: center; word-wrap: break-word;'>258</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{13}  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{12}  $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>28.2</td><td style='text-align: center; word-wrap: break-word;'>220</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_8  $ TA TCTA</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>29.2</td><td style='text-align: center; word-wrap: break-word;'>224</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{10}  $ TA TCTA</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>30.2a</td><td style='text-align: center; word-wrap: break-word;'>228</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{10}  $ TA TCTA</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>30.2b</td><td style='text-align: center; word-wrap: break-word;'>228</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_5 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{11}  $ TA TCTA</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>31.2</td><td style='text-align: center; word-wrap: break-word;'>232</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{11}  $ TA TCTA</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>32.2a</td><td style='text-align: center; word-wrap: break-word;'>236</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_5  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{12}  $ TA TCTA</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>32.2b</td><td style='text-align: center; word-wrap: break-word;'>236</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_4  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_6 - (恒定区)  $</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{13}  $ TA TCTA</td></tr></table>
 
 ---
+<!-- PDF p70/295 -->
 
 续表
 
@@ -2015,6 +2085,7 @@ STR 基因座重复单位 2～6bp，按重复单位碱基数称为二核苷酸�
 高分辨率的毛细管电泳技术结合分子量内标及等位基因分型标准物（allelic ladder）的应用，不仅能准确确定样品检材中各等位基因的片段大小，而且能使生物检材的STR基因型能够准确地按照重复单位的重复次数命名。这是STR基因座标准化分型的基础，也是DNA数据库建立的必要条件。
 
 ---
+<!-- PDF p71/295 -->
 
 ## 第二节 STR命名
 
@@ -2039,6 +2110,7 @@ STR 长度多态性的本质为可变数目的串联重复序列，即同一基�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan="2">D13S317</td><td colspan="2">TH01</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>等位基因</td><td style='text-align: center; word-wrap: break-word;'>重复区结构</td><td style='text-align: center; word-wrap: break-word;'>等位基因</td><td style='text-align: center; word-wrap: break-word;'>重复区结构</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>8</td><td style='text-align: center; word-wrap: break-word;'>(TATC) $ _{8} $</td><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>(AATG) $ _{5} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>9</td><td style='text-align: center; word-wrap: break-word;'>(TATC) $ _{9} $</td><td style='text-align: center; word-wrap: break-word;'>6</td><td style='text-align: center; word-wrap: break-word;'>(AATG) $ _{6} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>(TATC) $ _{10} $</td><td style='text-align: center; word-wrap: break-word;'>7</td><td style='text-align: center; word-wrap: break-word;'>(AATG) $ _{7} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11</td><td style='text-align: center; word-wrap: break-word;'>(TATC) $ _{11} $</td><td style='text-align: center; word-wrap: break-word;'>8</td><td style='text-align: center; word-wrap: break-word;'>(AATG) $ _{8} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>12</td><td style='text-align: center; word-wrap: break-word;'>(TATC) $ _{12} $</td><td style='text-align: center; word-wrap: break-word;'>9</td><td style='text-align: center; word-wrap: break-word;'>(AATG) $ _{9} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>13</td><td style='text-align: center; word-wrap: break-word;'>(TATC) $ _{13} $</td><td style='text-align: center; word-wrap: break-word;'>9.3</td><td style='text-align: center; word-wrap: break-word;'>(AATG) $ _{6} $ATG (AATG) $ _{3} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>14</td><td style='text-align: center; word-wrap: break-word;'>(TATC) $ _{14} $</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>(AATG) $ _{10} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>15</td><td style='text-align: center; word-wrap: break-word;'>(TATC) $ _{15} $</td><td style='text-align: center; word-wrap: break-word;'>11</td><td style='text-align: center; word-wrap: break-word;'>(AATG) $ _{11} $</td></tr></table>
 
 ---
+<!-- PDF p72/295 -->
 
 ## 知识拓展5-1
 
@@ -2063,6 +2135,7 @@ STR 是目前法医物证鉴定中常规使用的长度多态性遗传标记，�
 经过筛选的 STR 基因座，扩增条件基本相同，可以在同一个 PCR 反应体系中同时扩增多个靶基因座，叫做复合扩增（multiplex amplification）或复合 PCR（multiplex PCR）。复合扩增不仅可以提高
 
 ---
+<!-- PDF p73/295 -->
 
 单次检测的信息量，从而提高个人识别能力，也可降低成本和检材的消耗，对微量生物检材的鉴定特别有价值。目前的复合扩增体系已可同时扩增15～26个STR基因座，个体识别能力已达到或超过DNA指纹的水平。同时，复合扩增技术已经具备比较严格的自动化操作程序、完善的质量控制和质量保证措施。标准化的分型数据有利于计算机的数据处理、贮存和联网检索，为建立大规模的法医DNA数据库打下良好的基础。
 
@@ -2095,6 +2168,7 @@ STR 是目前法医物证鉴定中常规使用的长度多态性遗传标记，�
 荧光标记 STR 分型检测技术主要包括模板 DNA 提取与定量、PCR 扩增、电泳分离、数据的采集及分析。
 
 ---
+<!-- PDF p74/295 -->
 
 1. 模板 DNA 提取与定量 与银染检测技术相同。
 
@@ -2126,6 +2200,7 @@ STR 是目前法医物证鉴定中常规使用的长度多态性遗传标记，�
 2. 荧光标记复合扩增检测 构建多基因座荧光标记复合扩增检测系统时通常采用多色荧光染料标记，其原则是相同荧光染料标记的基因座等位基因片段长度范围必须互不重叠，不同荧光染料标记的基因座之间等位基因片段长度范围可以重叠。由此可根据荧光的颜色及等位基因片段大小区域区别不同的基因座。因不同荧光染料标记的基因座间因不受等位基因片段长度重叠的影响，故可以设
 
 ---
+<!-- PDF p75/295 -->
 
 计更多的基因座复合扩增，明显提高了检测信息量。例如，AmpFISTR Identifier复合扩增系统同时扩增15个常染色体STR基因座和1个性别位点：D8S1179、D21S11、D7S820和CSF1PO用荧光染料6-FAM标记；D3S1358、TH01、D13S317、D16S539和D2S1338用VIC标记；D19S433、vWA、TPOX和D18S51用NED标记；Amelogenin、D5S818和FGA用PET标记。近年来，激光诱导荧光标记STR自动分析技术的研究进展很快，应用的荧光染料种类逐渐增多，最新的技术采用了六色荧光，现已开发出多个24～27个基因座荧光复合扩增的试剂盒。目前国内外常用的常染色体荧光复合扩增系统见表5-5。
 
@@ -2148,6 +2223,7 @@ STR 是目前法医物证鉴定中常规使用的长度多态性遗传标记，�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>名称</td><td style='text-align: center; word-wrap: break-word;'>基因座数</td><td style='text-align: center; word-wrap: break-word;'>包含的 STR 基因座</td><td style='text-align: center; word-wrap: break-word;'>平均匹配概率</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AmpFISTR Cofiler</td><td style='text-align: center; word-wrap: break-word;'>7</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, D16S539, TH01, TPOX, CSF1PO, D7S820</td><td style='text-align: center; word-wrap: break-word;'>$ 1.19 \times 10^{-6} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PowerPlex CS7</td><td style='text-align: center; word-wrap: break-word;'>7</td><td style='text-align: center; word-wrap: break-word;'>LPL, F13B, FES/FPS, F13A01, Penta D, Penta C, Penta E</td><td style='text-align: center; word-wrap: break-word;'>$ 1.73 \times 10^{-6} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PowerPlex 1.1</td><td style='text-align: center; word-wrap: break-word;'>8</td><td style='text-align: center; word-wrap: break-word;'>D16S539, D7S820, D13S317, D5S818, CSF1PO, TPOX, TH01, vWA</td><td style='text-align: center; word-wrap: break-word;'>$ 8.77 \times 10^{-9} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PowerPlex 2.1</td><td style='text-align: center; word-wrap: break-word;'>9</td><td style='text-align: center; word-wrap: break-word;'>Penta E, D18S51, D21S11, TH01, D3S1358, FGA, TPOX, D8S1179, vWA</td><td style='text-align: center; word-wrap: break-word;'>$ 1.18 \times 10^{-11} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Mentype Nonaplex I、PowerPlex ES 及 genRESMPX-2</td><td style='text-align: center; word-wrap: break-word;'>9</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, TH01, D21S11, D18S51, SE33, vWA, D8S1179, FGA</td><td style='text-align: center; word-wrap: break-word;'>$ 4.54 \times 10^{-11} $</td></tr></table>
 
 ---
+<!-- PDF p76/295 -->
 
 续表
 
@@ -2155,11 +2231,13 @@ STR 是目前法医物证鉴定中常规使用的长度多态性遗传标记，�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>名称</td><td style='text-align: center; word-wrap: break-word;'>基因座数</td><td style='text-align: center; word-wrap: break-word;'>包含的STR基因座</td><td style='text-align: center; word-wrap: break-word;'>平均匹配概率</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AmpFISTR Profiler</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>Amel, vWA, FGA, D3S1358, TH01, TPOX, CSF1PO, D5S818, D13S317, D7S820</td><td style='text-align: center; word-wrap: break-word;'>$ 2.79 \times 10^{-10} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AmpFISTR Profiler Plus</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>Amel, vWA, FGA, D3S1358, D8S1179, D21S11, D18S51, D5S818, D13S317, D7S820</td><td style='text-align: center; word-wrap: break-word;'>$ 1.04 \times 10^{-11} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AmpFISTR VeriFiler</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>Amel, D10S1248, D1S1656, D2S1338, D22S1045, D19S433, TH01, D2S441, D6S1043, D12S391</td><td style='text-align: center; word-wrap: break-word;'>$ 7.75 \times 10^{-12} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>STRtyper-10F/G</td><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>Amel, D18S1364, D12S391, D13S325, D6S1043, D2S1772, D11S2368, D22-GATA198B05, D8S1132, D7S3048</td><td style='text-align: center; word-wrap: break-word;'>$ 4.69 \times 10^{-13} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AmpFISTR SGM Plus</td><td style='text-align: center; word-wrap: break-word;'>11</td><td style='text-align: center; word-wrap: break-word;'>Amel, vWA, D3S1358, D16S539, D2S1338, D8S1179, D21S11, D18S51, D19S433, TH01, FGA</td><td style='text-align: center; word-wrap: break-word;'>$ 2.99 \times 10^{-13} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Beckman Coulter GenomeLab Human STR Primer Set</td><td style='text-align: center; word-wrap: break-word;'>11</td><td style='text-align: center; word-wrap: break-word;'>Amel, TH01, D18S51, D13S317, D16S539, Penta E, Penta D, D3S1358, D8S1179, TPOX, CSF1PO</td><td style='text-align: center; word-wrap: break-word;'>$ 3.11 \times 10^{-12} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AGCU 10+1</td><td style='text-align: center; word-wrap: break-word;'>11</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, D13S317, D7S820, D16S539, D8S1179, D21S11, D18S51, vWA, D5S818, FGA</td><td style='text-align: center; word-wrap: break-word;'>$ 1.51 \times 10^{-12} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AmpFISTR SEfiler Plus及Investigator Decaplex SE</td><td style='text-align: center; word-wrap: break-word;'>12</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, vWA, D16S539, D2S1338, D8S1179, SE33, D19S433, TH01, FGA, D21S11, D18S51</td><td style='text-align: center; word-wrap: break-word;'>$ 7.46 \times 10^{-14} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Investigator HDplex及Mentype Chimera</td><td style='text-align: center; word-wrap: break-word;'>13</td><td style='text-align: center; word-wrap: break-word;'>Amel, D2S1360, D3S1744, D4S2366, D5S2500, D6S474, D7S1517, D8S1132, D10S2325, D12S391, D18S51, D21S2055, SE33</td><td style='text-align: center; word-wrap: break-word;'>$ 4.01 \times 10^{-17} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Investigator Nonaplex ESS</td><td style='text-align: center; word-wrap: break-word;'>14</td><td style='text-align: center; word-wrap: break-word;'>Amel, D1S1656, D2S441, D3S1358, D8S1179, D10S1248, D12S391, D18S51, D21S11, D22S1045, FGA, TH01, vWA, SE33</td><td style='text-align: center; word-wrap: break-word;'>$ 3.03 \times 10^{-17} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DNATyper 15</td><td style='text-align: center; word-wrap: break-word;'>15</td><td style='text-align: center; word-wrap: break-word;'>Amel, D6S1043, D21S11, D7S820, CSF1PO, D2S1338, D3S1358, D13S317, D8S1179, D16S539, vWA, D5S818, Penta E, D18S51, FGA</td><td style='text-align: center; word-wrap: break-word;'>$ 2.63 \times 10^{-18} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PowerPlex 16及Goldeneye 16A</td><td style='text-align: center; word-wrap: break-word;'>16</td><td style='text-align: center; word-wrap: break-word;'>Amel, CSF1PO, FGA, TPOX, TH01, vWA, D3S1358, D5S818, D7S820, D8S1179, D13S317, D16S539, D18S51, D21S11, Penta D, Penta E</td><td style='text-align: center; word-wrap: break-word;'>$ 5.46 \times 10^{-18} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PowerPlex 18D</td><td style='text-align: center; word-wrap: break-word;'>16</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, TH01, D21S11, D18S51, Penta E, D5S818, D13S317, D7S820, D16S539, vWA, D8S1179, TPOX, FGA, D19S433, D2S1338</td><td style='text-align: center; word-wrap: break-word;'>$ 1.56 \times 10^{-18} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PowerPlex ESX/ESI 16、AmpFISTR NGM及Investigator ESSplex Plus</td><td style='text-align: center; word-wrap: break-word;'>16</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, TH01, D21S11, D18S51, D10S1248, D1S1656, D2S1338, D16S539, D22S1045, vWA, D8S1179, FGA, D2S441, D12S391, D19S433</td><td style='text-align: center; word-wrap: break-word;'>$ 2.76 \times 10^{-19} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AmpFISTR Identifier及Investigator IDplex Plus</td><td style='text-align: center; word-wrap: break-word;'>16</td><td style='text-align: center; word-wrap: break-word;'>Amel, D8S1179, D21S11, D7S820, CSF1PO, D3S1358, TH01, D13S317, D16S539, D2S1338, D19S433, vWA, TPOX, D18S51, D5S818, FGA</td><td style='text-align: center; word-wrap: break-word;'>$ 5.01 \times 10^{-18} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AmpFISTR Sinofiler</td><td style='text-align: center; word-wrap: break-word;'>16</td><td style='text-align: center; word-wrap: break-word;'>Amel, D8S1179, D21S11, D7S820, CSF1PO, D3S1358, D5S818, D13S317, D16S539, D2S1338, D19S433, vWA, D12S391, D18S51, D6S1043, FGA</td><td style='text-align: center; word-wrap: break-word;'>$ 8.37 \times 10^{-19} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AGCU Expressmarker 16</td><td style='text-align: center; word-wrap: break-word;'>16</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, TH01, D21S11, D18S51, vWA, D8S1179, TPOX, FGA, D5S818, D13S317, D7S820, D16S539, CSF1PO, D2S1338, D6S1043</td><td style='text-align: center; word-wrap: break-word;'>$ 6.79 \times 10^{-18} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>STRtyper-16GC</td><td style='text-align: center; word-wrap: break-word;'>16</td><td style='text-align: center; word-wrap: break-word;'>Amel, D8S1179, D21S11, D7S820, CSF1PO, D3S1358, D12S391, D13S317, D16S539, D2S1338, D19S433, vWA, D6S1043, D18S51, D5S818, FGA</td><td style='text-align: center; word-wrap: break-word;'>$ 5.49 \times 10^{-19} $</td></tr></table>
 
 ---
+<!-- PDF p77/295 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>名称</td><td style='text-align: center; word-wrap: break-word;'>基因座数</td><td style='text-align: center; word-wrap: break-word;'>包含的STR基因座</td><td style='text-align: center; word-wrap: break-word;'>平均匹配概率</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PowerPlex ESX/ESI 17、AmpFISTR NGM SELECT及Investigator ESSplex SE Plus</td><td style='text-align: center; word-wrap: break-word;'>17</td><td style='text-align: center; word-wrap: break-word;'>Amel, D10S1248, vWA, D16S539, D2S1338, D8S1179, D21S11, D18S51, D22S1045, D19S433, TH01, FGA, D2S441, D3S1358, D1S1656, D12S391, SE33</td><td style='text-align: center; word-wrap: break-word;'>$ 2.35 \times 10^{-21} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AGCU 17+1</td><td style='text-align: center; word-wrap: break-word;'>18</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, D13S317, D7S820, D16S539, Penta E, TPOX, TH01, D2S1338, CSF1PO, D19S433, vWA, D5S818, FGA, D6S1043, D8S1179, D21S11, D18S51</td><td style='text-align: center; word-wrap: break-word;'>$ 5.38 \times 10^{-21} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DNATyper 19</td><td style='text-align: center; word-wrap: break-word;'>19</td><td style='text-align: center; word-wrap: break-word;'>Amel, D6S1043, D21S11, D7S820, CSF1PO, D2S1338, D3S1358, D13S317, D8S1179, D16S539, vWA, D5S818, Penta E, D18S51, FGA, TPOX, TH01, D19S433, D12S391</td><td style='text-align: center; word-wrap: break-word;'>$ 1.22 \times 10^{-22} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AGCU Expressmarker 20及Goldeneye 20A</td><td style='text-align: center; word-wrap: break-word;'>20</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, TH01, D21S11, D18S51, vWA, D8S1179, TPOX, FGA, D5S818, D13S317, D7S820, D16S539, CSF1PO, D2S1338, D6S1043, D12S391, D19S433, Penta D, Penta E</td><td style='text-align: center; word-wrap: break-word;'>$ 6.75 \times 10^{-23} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PowerPlex 21及STRtyper-21G</td><td style='text-align: center; word-wrap: break-word;'>21</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, D1S1656, D6S1043, D13S317, Penta E, D16S539, D18S51, D2S1338, CSF1PO, Penta D, TH01, vWA, D21S11, D7S820, D5S818, TPOX, D8S1179, D12S391, D19S433, FGA</td><td style='text-align: center; word-wrap: break-word;'>$ 5.35 \times 10^{-25} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AGCU 21+1</td><td style='text-align: center; word-wrap: break-word;'>22</td><td style='text-align: center; word-wrap: break-word;'>Amel, D6S474, D22S1045, D12ATA63, D10S1248, D1S1677, D11S4463, D2S441, D1S1627, D3S4529, D6S1017, D4S2408, D19S433, D17S1301, D1GATA113, D18S853, D20S482, D14S1434, D9S1122, D2S1776, D10S1435, D5S2500</td><td style='text-align: center; word-wrap: break-word;'>$ 2.26 \times 10^{-20} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AGCU Expressmarker 22</td><td style='text-align: center; word-wrap: break-word;'>22</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, TH01, D21S11, D18S51, vWA, D8S1179, TPOX, FGA, D5S818, D13S317, D7S820, D16S539, CSF1PO, D2S1338, D6S1043, D12S391, D19S433, D2S441, D10S1248, Penta D, Penta E</td><td style='text-align: center; word-wrap: break-word;'>$ 1.55 \times 10^{-25} $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AmpFISTR GlobalFiler</td><td style='text-align: center; word-wrap: break-word;'>24</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, vWA, D16S539, CSF1PO, TPOX, Y-InDel, D8S1179, D21S11, D18S51, DYS391, D2S441, D19S433, TH01, FGA, D22S1045, D5S818, D13S317, D7S820, SE33, D10S1248, D1S1656, D12S391, D2S391</td><td style='text-align: center; word-wrap: break-word;'>$ 3.71 \times 10^{-26} $（不包括Y-InDel和DYS391）</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PowerPlex Fusion</td><td style='text-align: center; word-wrap: break-word;'>24</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, D1S1656, D2S441, D10S1248, D13S317, Penta E, D16S539, D18S51, D2S1338, CSF1PO, Penta D, TH01, vWA, D21S11, D7S820, D5S818, TPOX, DYS391, D8S1179, D12S391, D19S433, FGA, D22S1045</td><td style='text-align: center; word-wrap: break-word;'>$ 9.66 \times 10^{-27} $（不包括DYS391）</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Goldeneye 25A</td><td style='text-align: center; word-wrap: break-word;'>25</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, TH01, D21S11, D18S51, vWA, D8S1179, TPOX, FGA, D5S818, D13S317, D7S820, D16S539, CSF1PO, Penta E, Penta D, D19S433, D2S1338, D6S1043, D12S391, D1S1656, D2S441, D10S1248, D19S253, DYS391</td><td style='text-align: center; word-wrap: break-word;'>$ 6.16 \times 10^{-28} $（不包括DYS391）</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>STRtyper-26G</td><td style='text-align: center; word-wrap: break-word;'>26</td><td style='text-align: center; word-wrap: break-word;'>Amel, D3S1358, D1S1656, D6S1043, D13S317, Penta E, D16S539, D18S51, D2S1338, CSF1PO, Penta D, TH01, vWA, D21S11, D7S820, D5S818, TPOX, D8S1179, D12S391, D19S433, FGA, D2S441, D10S1248, D22S1045, DYS391, Y-InDel</td><td style='text-align: center; word-wrap: break-word;'>$ 8.25 \times 10^{-28} $（不包括DYS391和Y-InDel）</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PowerPlex Fusion 6C</td><td style='text-align: center; word-wrap: break-word;'>27</td><td style='text-align: center; word-wrap: break-word;'>Amel, CSF1PO, FGA, TH01, vWA, D1S1656, D2S1338, D2S441, D3S1358, D5S818, D7S820, D8S1179, D10S1248, D12S391, D13S317, D16S539, D18S51, D19S433, D21S11, DYS391, Penta D, Penta E, D22S1045, TPOX, SE33, DYS570, DYS576</td><td style='text-align: center; word-wrap: break-word;'>$ 1.50 \times 10^{-28} $（不包括DYS391、DYS570和DYS576）</td></tr></table>
 
 ---
+<!-- PDF p78/295 -->
 
 ## （二） 基因型结果分析
 
@@ -2182,6 +2260,7 @@ STR 是目前法医物证鉴定中常规使用的长度多态性遗传标记，�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>染色体</td><td style='text-align: center; word-wrap: break-word;'>基因座</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>F13B, RENA4, D1GATA113, D1S518, D1S1171, D1S1627, D1S1656, D1S1677, D1S2142, D1S3733, Penta W</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2</td><td style='text-align: center; word-wrap: break-word;'>TPOX (hTPO), D2S410, D2S436, D2S441, D2S1242, D2S1338, D2S1353, D2S1360, D2S1772, D2S1774, D2S1776, Penta Z</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3</td><td style='text-align: center; word-wrap: break-word;'>D3S1349, D3S1352, D3S1358, D3S1359, D3S1545, D3S1744, D3S1766, D3S2388, D3S2402, D3S2452, D3S2459, D3S3051, D3S3053, D3S4529, D3S4554</td></tr></table>
 
 ---
+<!-- PDF p79/295 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>染色体</td><td style='text-align: center; word-wrap: break-word;'>基因座</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>4</td><td style='text-align: center; word-wrap: break-word;'>FGA (FIBRA), FABP, GABRB15, D4S2364, D4S2366, D4S2404, D4S2408, D4S2639, Penta X</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>CSF1PO, D5S373, D5S818, D5S2500</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>6</td><td style='text-align: center; word-wrap: break-word;'>F13A01, ACTBP2 (SE33), FOLP23 (DHFRP2), D6S366, D6S474, D6S477, D6S502, D6S957, D6S965, D6S1017, D6S1027, D6S1043</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>7</td><td style='text-align: center; word-wrap: break-word;'>D7S460, D7S809, D7S820, D7S1517, D7S1520, D7S2201, D7S2846, D7S3048, Penta B</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>8</td><td style='text-align: center; word-wrap: break-word;'>LPL (LIPOL), D8S306, D8S320, D8S344, D8S347, D8S639, D8S1110, D8S1115, D8S1132, D8S1179</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>9</td><td style='text-align: center; word-wrap: break-word;'>D9S52, D9S302, D9S320, D9S324, D9S825, D9S1118, D9S1122, D9S2157, Penta C</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'>D10S89, D10S1248, D10S1415, D10S1430, D10S1435, D10S2325, D10S2327</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11</td><td style='text-align: center; word-wrap: break-word;'>TH01 (TC11), APOAI1, D11S488, D11S554, D11S2000, D11S2368, D11S4463</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>12</td><td style='text-align: center; word-wrap: break-word;'>vWA (vWF), CD4, PLA2A1, D12ATA63, D12S67, D12S391, D12S1090, Penta Y</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>13</td><td style='text-align: center; word-wrap: break-word;'>D13S308, D13S317, D13S325, D13S765, D13S1492</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>14</td><td style='text-align: center; word-wrap: break-word;'>D14S297, D14S306, D14S579, D14S608, D14S1434</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>15</td><td style='text-align: center; word-wrap: break-word;'>FES/FPS, CYAR04, D15S659, D15S817, Penta E</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>16</td><td style='text-align: center; word-wrap: break-word;'>D16S537, D16S539, D16S3253, D16S3391</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>17</td><td style='text-align: center; word-wrap: break-word;'>D17S974, D17S975, D17S976, D17S1288, D17S1294, D17S1301, AC001348A, AC001348B</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>18</td><td style='text-align: center; word-wrap: break-word;'>MBP, D18S51, D18S535, D18S536, D18S849, D18S853, D18S1270, D18S1364</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>19</td><td style='text-align: center; word-wrap: break-word;'>D19S246, D19S253, D19S400, D19S433</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>20</td><td style='text-align: center; word-wrap: break-word;'>D20S85, D20S161, D20S470, D20S480, D20S482, D20S1082</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>21</td><td style='text-align: center; word-wrap: break-word;'>D21S11, D21S226, D21S1409, D21S1437, D21S2055, Penta D</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>22</td><td style='text-align: center; word-wrap: break-word;'>D22S444, D22S445, D22S533, D22S683, D22S685, D22S686, D22S689, D22S1045, GATA198B05</td></tr></table>
@@ -2197,6 +2276,7 @@ STR 是目前法医物证鉴定中常规使用的长度多态性遗传标记，�
 CODIS 计划（http://www.fbi.gov/about-us/lab/biometric-analysis/codis）由美国联邦调查局（FBI）于 1990 年开始发起，最初仅有 14 个州和地方实验室参加。1994 年，美国国会通过了“DNA 鉴定法案”（DNA identification act），对 DNA 实验的论证、能力测试、实验室改造、DNA 鉴定的技术标
 
 ---
+<!-- PDF p80/295 -->
 
 准都作出了原则性规定，从立法上保证了 DNA 鉴定的质量，也确立了 FBI 在建设国家 DNA 检索系统（national DNA index system，NDIS）中的权威性。CODIS 计划设计有严格的国家、州和地方三级管理模式，便于各实验室在国家层面进行 DNA 数据的交换和比对。目前，全美已有 190 余个实验室参与到 NDIS 中。国际上有 40 余个国家的 70 多个实验室使用 CODIS 系统建立各自的 DNA 数据库。NDIS 是迄今世界上最大的 DNA 数据库。截至 2012 年 7 月，已录入了 981 万余名罪犯、118 万余名被拘捕者以及 44 万余份法医现场生物检材的 DNA 分型结果，并为 17 万余次案件调查进行了 18 万余次数据库比对。
 
@@ -2221,6 +2301,7 @@ CODIS 计划（http://www.fbi.gov/about-us/lab/biometric-analysis/codis）由美
 3. D5S818 定位于 5q23.2 的简单序列 STR 基因座，重复序列为（AGAT），重复次数 6～18。该基因座核心重复区上游 13bp 处碱基易出现 C→T 突变（rs25768，中国人群的发生频率约为 8.9%），若
 
 ---
+<!-- PDF p81/295 -->
 
 上游引物设计在该区域可影响引物退火过程，导致突变基因的丢失，形成无效等位基因（null allele），因此引物设计时应避开此区域或设计成简并引物（degenerate primer），即包含突变碱基的引物混合物。该基因座在汉族人群中的杂合度为0.76，DP、PE及PIC值分别为0.91、0.52及0.73，突变率为0.12%。标准参考物质007、2800M、9947A、9948和K562 DNA的基因型分别为11,11、12,12、11,11、11,13和11,12。
 
@@ -2237,6 +2318,7 @@ CODIS 计划（http://www.fbi.gov/about-us/lab/biometric-analysis/codis）由美
 9. D21S11 定位于 21q21.1 的复杂序列 STR 基因座，数目可变的 (TCTA) 和 (TCTG) 重复区围绕着长 43bp、构成为  $ -\left(TCTA\right)_{3}TA\left(TCTA\right)_{3}TCA\left(TCTA\right)_{2}TCCATA- $ 的恒定序列。x.2 微变异等位基因主要是源于重复区域 3' 末端 2bp (TA) 的插入。D21S11 是一个多态性很高的基因座，已报道该基因座有 90 多个等位基因，其中很多等位基因具有相同长度，但一些重复核心的位置变换导致插入序列结构不同，这些微小变异结构只能通过测序分析。该基因座在汉族人群中的杂合度为 0.82，DP、PE 及 PIC 值分别为 0.94、0.63 及 0.78，突变率为 0.21%。标准参考物质 007、2800M、9947A、9948 和 K562
 
 ---
+<!-- PDF p82/295 -->
 
 DNA 的基因型分别为 28,31、29,31.2、30,30、29,30 和 29,30,31。
 
@@ -2255,6 +2337,7 @@ DNA 的基因型分别为 28,31、29,31.2、30,30、29,30 和 29,30,31。
 16. D12S391 定位于 12p12 的复合序列 STR 基因座，重复序列为（AGAT）和（AGAC），重复区结构为 -（AGAT） $ _{m} $（AGAC） $ _{n} $（AGAT） $ _{0-1} $，等位基因范围 14～27。总重复次数相同但各重复单位构成
 
 ---
+<!-- PDF p83/295 -->
 
 不同的现象在该基因座较为普遍。该基因座在汉族人群中的杂合度为 0.86，DP、PE 及 PIC 值分别为 0.95、0.71 及 0.81，突变率为 0.08%。标准参考物质 007、2800M、9947A、9948 和 K562 DNA 的基因型分别为 18,19、18,23、18,20、18,24 和 23,23。
 
@@ -2277,6 +2360,7 @@ DNA 的基因型分别为 28,31、29,31.2、30,30、29,30 和 29,30,31。
 25. D19S253 定位于 19p13.1 的简单序列 STR 基因座，重复单位为（GATA），重复次数 7～15。
 
 ---
+<!-- PDF p84/295 -->
 
 重复区上游靠近重复区位置存在（AGAC）4bp 缺失，其发生率约为1%，设计引物时应避开，以免导致无效等位基因。该基因座在汉族人群中的杂合度为0.81，DP、PE及PIC值分别为0.93、0.61及0.78，突变率为0.11%。标准参考物质9948 DNA的基因型为11,12。
 
@@ -2295,6 +2379,7 @@ miniSTR 分型中，等位基因扩增片段大小的缩减程度与传统 STR �
 大量研究及法医学应用实践证明，与传统 STR 分型相比，miniSTR 在检测极微量及严重降解生物检材时具有极大的优势。为了保持良好的数据库兼容性，目前大多数 miniSTR 分型仍选用传统 STR 商品化试剂盒包含的基因座。现有的商品化 miniSTR 复合扩增系统见表 5-8。除了 CODIS 遗传标记系统及目前常用于法医 DNA 分析的其他基因座外，一些等位基因较少、片段长度范围较窄的新基因座也逐渐被选用于构建 miniSTR 分型系统，以增加复合检测的基因座数目，进一步提高识别能力。例如，2005 年美国国家标准与技术研究院（National Institute of Standards and Technology，NIST）的法庭科学家筛选了 D10S1248、D14S1434、D22S1045、D4S2364、D2S441、D1S1677、D3S3053、D6S474、D20S482、D1GATA113、D2S1776、D4S2408、D1S1627、D5S2500、D8S1115、D3S4529、
 
 ---
+<!-- PDF p85/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_image_box_216_92_850_572.jpg" alt="Image" width="60%" /></div>
 
@@ -2311,6 +2396,7 @@ A. 引物结合位置；B. 分型检测结果
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>基因座</td><td style='text-align: center; word-wrap: break-word;'>miniSTR 片段长度(等位基因范围)</td><td style='text-align: center; word-wrap: break-word;'>与传统 STR 分型比较\n产物长度的缩减</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TH01</td><td style='text-align: center; word-wrap: break-word;'>61～85bp(等位基因 5～10)</td><td style='text-align: center; word-wrap: break-word;'>-103bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TPOX</td><td style='text-align: center; word-wrap: break-word;'>58～86bp(等位基因 6～13)</td><td style='text-align: center; word-wrap: break-word;'>-157bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>FES/FPS</td><td style='text-align: center; word-wrap: break-word;'>81～105bp(等位基因 8～14)</td><td style='text-align: center; word-wrap: break-word;'>-132bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TH01</td><td style='text-align: center; word-wrap: break-word;'>74～98bp(等位基因 5～11)</td><td style='text-align: center; word-wrap: break-word;'>-90bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TPOX</td><td style='text-align: center; word-wrap: break-word;'>107～135bp(等位基因 6～13)</td><td style='text-align: center; word-wrap: break-word;'>-110bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>CSF1PO</td><td style='text-align: center; word-wrap: break-word;'>90～122bp(等位基因 7～15)</td><td style='text-align: center; word-wrap: break-word;'>-194bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>vWA</td><td style='text-align: center; word-wrap: break-word;'>99～143bp(等位基因 10～21)</td><td style='text-align: center; word-wrap: break-word;'>-53bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TH01</td><td style='text-align: center; word-wrap: break-word;'>51～98bp(等位基因 3～14)</td><td style='text-align: center; word-wrap: break-word;'>-105bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TPOX</td><td style='text-align: center; word-wrap: break-word;'>65～101bp(等位基因 5～14)</td><td style='text-align: center; word-wrap: break-word;'>-148bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>CSF1PO</td><td style='text-align: center; word-wrap: break-word;'>89～129bp(等位基因 6～16)</td><td style='text-align: center; word-wrap: break-word;'>-191bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>vWA</td><td style='text-align: center; word-wrap: break-word;'>88～148bp(等位基因 10～15)</td><td style='text-align: center; word-wrap: break-word;'>-64bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>FGA</td><td style='text-align: center; word-wrap: break-word;'>125～281bp(等位基因 12.2～51.2)</td><td style='text-align: center; word-wrap: break-word;'>-71bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D3S1358</td><td style='text-align: center; word-wrap: break-word;'>72～120bp(等位基因 8～20)</td><td style='text-align: center; word-wrap: break-word;'>-25bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D5S818</td><td style='text-align: center; word-wrap: break-word;'>81～117bp(等位基因 7～16)</td><td style='text-align: center; word-wrap: break-word;'>-53bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D7S820</td><td style='text-align: center; word-wrap: break-word;'>136～176bp(等位基因 5～15)</td><td style='text-align: center; word-wrap: break-word;'>-117bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D8S1179</td><td style='text-align: center; word-wrap: break-word;'>86～134bp(等位基因 7～19)</td><td style='text-align: center; word-wrap: break-word;'>-37bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D13S317</td><td style='text-align: center; word-wrap: break-word;'>88～132bp(等位基因 5～16)</td><td style='text-align: center; word-wrap: break-word;'>-105bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D16S539</td><td style='text-align: center; word-wrap: break-word;'>81～121bp(等位基因 5～15)</td><td style='text-align: center; word-wrap: break-word;'>-152bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D18S51</td><td style='text-align: center; word-wrap: break-word;'>113～193bp(等位基因 7～27)</td><td style='text-align: center; word-wrap: break-word;'>-151bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D21S11</td><td style='text-align: center; word-wrap: break-word;'>153～211bp(等位基因 24～38.2)</td><td style='text-align: center; word-wrap: break-word;'>-33bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Penta D</td><td style='text-align: center; word-wrap: break-word;'>94～167bp(等位基因 2.2～17)</td><td style='text-align: center; word-wrap: break-word;'>-282bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Penta E</td><td style='text-align: center; word-wrap: break-word;'>80～175bp(等位基因 5～24)</td><td style='text-align: center; word-wrap: break-word;'>-299bp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D2S1338</td><td style='text-align: center; word-wrap: break-word;'>90～142bp(等位基因 15～28)</td><td style='text-align: center; word-wrap: break-word;'>-198bp</td></tr></table>
 
 ---
+<!-- PDF p86/295 -->
 
 D6S1017、D9S2157、D9S1122、D10S1435、D12ATA63、D17S1301、D18S853、D20S1082、D17S974 和 D11S4463 共 26 个新的非 CODIS 基因座 (non-CODIS locus, NC)，构建了 NC01～NC09 九个 miniSTR 分型系统用于降解 DNA 样本的分析，其中 D2S441、D10S1248 和 D22S1045 三个基因座后来被 ENFS1/EDNAP 采纳为新的欧洲标准基因座，D2S441 和 D10S1248 亦被 CODIS 核心基因座工作组确定为新 CODIS 核心基因座，D22S1045 被确定为新 CODIS 系统之外优先选择的基因座。
 
@@ -2337,6 +2423,7 @@ miniSTR 分型在实际应用中也存在一些局限性：
 
 
 ---
+<!-- PDF p87/295 -->
 
 4. 当 PCR 扩增产物过小时，未消耗引物上的染料分子或称“染料污斑”（dye blobs）可使产物峰变宽、信号变弱。这种影响在检测降解生物样本时更为明显。
 
@@ -2373,6 +2460,7 @@ miniSTR 分型在实际应用中也存在一些局限性：
 5. 美国和欧洲分别确立了 CODIS 核心基因座和欧洲标准基因座(ESS)，你认为我国有必要确立我们自己的核心基因座吗？为什么？
 
 ---
+<!-- PDF p88/295 -->
 
 # 第六章 STR 自动分型
 
@@ -2393,6 +2481,7 @@ miniSTR 分型在实际应用中也存在一些局限性：
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>荧光染料</td><td style='text-align: center; word-wrap: break-word;'>最大激发光谱 (nm)</td><td style='text-align: center; word-wrap: break-word;'>最大发射光谱 (nm)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>荧光素 (FL)</td><td style='text-align: center; word-wrap: break-word;'>490</td><td style='text-align: center; word-wrap: break-word;'>520</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>5-FAM</td><td style='text-align: center; word-wrap: break-word;'>493</td><td style='text-align: center; word-wrap: break-word;'>522</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>6-FAM</td><td style='text-align: center; word-wrap: break-word;'>495</td><td style='text-align: center; word-wrap: break-word;'>520</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TET</td><td style='text-align: center; word-wrap: break-word;'>522</td><td style='text-align: center; word-wrap: break-word;'>538</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>JOE</td><td style='text-align: center; word-wrap: break-word;'>528</td><td style='text-align: center; word-wrap: break-word;'>554</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>HEX</td><td style='text-align: center; word-wrap: break-word;'>535</td><td style='text-align: center; word-wrap: break-word;'>553</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>VIC</td><td style='text-align: center; word-wrap: break-word;'>538</td><td style='text-align: center; word-wrap: break-word;'>554</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>NED</td><td style='text-align: center; word-wrap: break-word;'>546</td><td style='text-align: center; word-wrap: break-word;'>575</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>CY3</td><td style='text-align: center; word-wrap: break-word;'>550</td><td style='text-align: center; word-wrap: break-word;'>570</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>PET</td><td style='text-align: center; word-wrap: break-word;'>558</td><td style='text-align: center; word-wrap: break-word;'>595</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TMR (TAMRA)</td><td style='text-align: center; word-wrap: break-word;'>560</td><td style='text-align: center; word-wrap: break-word;'>583</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>ROX (CXR)</td><td style='text-align: center; word-wrap: break-word;'>587</td><td style='text-align: center; word-wrap: break-word;'>607</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Texas Red</td><td style='text-align: center; word-wrap: break-word;'>595</td><td style='text-align: center; word-wrap: break-word;'>613</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>LIZ</td><td style='text-align: center; word-wrap: break-word;'>638</td><td style='text-align: center; word-wrap: break-word;'>655</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>CY5</td><td style='text-align: center; word-wrap: break-word;'>650</td><td style='text-align: center; word-wrap: break-word;'>670</td></tr></table>
 
 ---
+<!-- PDF p89/295 -->
 
 荧光标记复合扩增系统中，同一种荧光染料标记的不同 STR 基因座，等位基因片段大小不能重叠，考虑到稀有等位基因的因素，前一个基因座的最大等位基因与后一个基因座的最小等位基因之间最好相差 10bp 以上，且二者的差值不宜为 4 的整倍数。在选择荧光染料组合时，组合荧光染料的发射波长相差越大越好。这是由于不同荧光染料在进行光信号检测时存在相互干扰，发射波长越接近，干扰越大。如 HEX 和 VIC 的发射波长非常接近，用 HEX 和 VIC 分别标记等位基因长度重叠的 STR 基因座引物进行复合扩增，后续检测将不能分辨扩增产物是何种荧光标记及哪个 STR 基因座的产物。商品 DNA 分子量内标常用 ROX 或 LIZ 标记。通常选择标记 STR 基因座组合的荧光染料之间发射波长相差 20～30nm，如扩增 16 个基因座的复合扩增系统中，用荧光素（FL）标记 D3S1358、TH01、D21S11、D18S51、Penta E 基因座的引物；用 JOE 标记 D5S818、D13S317、D7S820、D16S539、CSF1PO、Penta D 的引物；Amelogenin、vWA、D8S1179、TPOX、FGA 引物则用 TMR 标记；CXR 标记 DNA 分子量内标。
 
@@ -2411,6 +2500,7 @@ miniSTR 分型在实际应用中也存在一些局限性：
 毛细管电泳设备由一根或多根阵列的细长毛细管，两个缓冲液瓶以及两个连接高电压的电极组成。完整的毛细管电泳系统包括高电压直流输出、激光激发光源、荧光检测器、自动样品盘和控制进样、电泳、检测与记录的计算机（图6-1）。毛细管电泳所用的毛细管内径50～100μm，长度25～75cm，由熔融的二氧化硅玻璃构成，除在检测窗有一小段为裸露透明外，其他部分涂有涂层以提高毛细管
 
 ---
+<!-- PDF p90/295 -->
 
 韧性。电泳所用分离介质为一种黏性多聚溶液，起到分子筛作用。毛细管电泳在每次进样前都要重新灌注新的多聚溶液，相当于凝胶电泳中进样前的胶制备。毛细管电泳电场强度是300V/cm左右，电泳速度很快，40分钟左右就可完成对500bp以下的DNA片段的电泳分离。
 
@@ -2427,6 +2517,7 @@ miniSTR 分型在实际应用中也存在一些局限性：
 毛细管电泳的灌胶、进样、分离、检测、记录等全过程完全由设备自动完成，在无人值守的情况下，可对多个样本进行连续自动电泳。荧光检测器灵敏度高，有利于法医学微量检材的成功检出。每次电泳所需的样本量很少，便于PCR产物重复电泳。采用小电流高电压电泳，大大提高了电泳分
 
 ---
+<!-- PDF p91/295 -->
 
 离速度，25～40分钟即可完成一次电泳分离。电泳得到的数据采用数字格式存储，便于后期分析处理和保存。荧光信号强度与标记 DNA 片段数量正相关，峰图上的峰高和峰面积与标记 DNA 片段的相对数量关联。样品单独进样电泳分离，能够避免样本之间的交叉污染。单根毛细管电泳设备，每个样本需依次电泳分析，对大量样本的分析效率较低；多道毛细管电泳系统的应用，可大大提高样本检测通量。
 
@@ -2445,6 +2536,7 @@ miniSTR 分型在实际应用中也存在一些局限性：
 荧光检测器对多色荧光信号检测记录时，实际上并不能做到单波长检测，不同荧光染料间存在明显的光谱交叉重叠，当检测一个荧光素标记的蓝色片段峰时，会同时记录较强的绿色荧光信号峰，比绿色弱一些的黄色荧光信号峰，以及更弱的红色和橙色荧光信号峰（图6-3/文末彩色插图6-3）；当检测记录一个JOE标记的绿色荧光片段时，绿色信号峰最强，同时也能检测到较强的蓝色和黄色荧光信号峰，稍弱的红色荧光信号峰，以及更弱的橙色信号峰。荧光染料之间的发射波长差值越小，光谱交叉重叠所形成的干扰信号越强，当干扰信号达到和超过数据分析设定的阈值时，将被错误判定为一个片段峰。这样，一个荧光素标记的扩增产物片段，除在蓝色荧光检出一个峰，还将在绿色、黄色甚至红色和橙色荧光中的相同位置也显示同样片段大小的伪峰。大量由于荧光干扰形成的伪峰存在，将导致不能正确识别真的扩增产物片段，不能识别等位基因片段。
 
 ---
+<!-- PDF p92/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_chart_box_189_124_839_486.jpg" alt="Image" width="62%" /></div>
 
@@ -2459,6 +2551,7 @@ miniSTR 分型在实际应用中也存在一些局限性：
 Matrix 数值表精确测算了不同颜色之间干扰信号的强度比值，根据数值表列出的数值，对一个绿色峰，扣减 20.39% 的蓝色信号、62.79% 的黄色信号、36.53% 的红色信号和 4.02% 的橙色信号就可完全消除该绿色片段峰由于光谱重叠在蓝色、黄色、红色和橙色产生的干扰性伪峰。对每个颜色的每个峰进行同样的干扰信号扣除处理后，就使每个峰只保留单一的颜色信号，此颜色信号是该峰的最强信号。在扣除干扰颜色信号过程中，未对此颜色信号强度进行扣减，其强度在处理前后没有变化。
 
 ---
+<!-- PDF p93/295 -->
 
 调用 Matrix 文件对每个荧光标记片段峰进行干扰颜色信号扣减消除，可完成多色荧光分析体系的颜色分离（图 6-4/文末彩色插图 6-4）。使用不适合设备的 Matrix 数值表，将导致不能有效消除干扰信号或基线偏离。
 
@@ -2479,6 +2572,7 @@ Matrix 数值表精确测算了不同颜色之间干扰信号的强度比值，�
 以上对毛细管电泳结果数据的颜色分离，片段大小测量及与分型标准品比对，确定 STR 基因座等位基因数字化分型，均是由计算机软件程序化完成。在此基础上，专业人员可对软件自动生成的命名进行检查，根据经验来决定是否修改完善软件标记的命名。检查修改后的等位基因分型可以通过软件功能生成特定的表格进行进一步的数据处理、分析或录入 DNA 数据库。基因座的 STR 分型是比对样本与 ladder 相应基因座等位基因的大小而确定的，因而每次电泳原则上需要同批电泳 ladder 和阴性对照及分型参考样本，才能较好保证人类等位基因分型标准品与未知样本间正确比对。
 
 ---
+<!-- PDF p94/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_chart_box_75_141_933_442.jpg" alt="Image" width="82%" /></div>
 
@@ -2501,6 +2595,7 @@ Matrix 数值表精确测算了不同颜色之间干扰信号的强度比值，�
 上第1张图为分离前，其下4张图为分离后，由上至下分别为蓝、绿、黑、红色
 
 ---
+<!-- PDF p95/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_chart_box_185_96_865_251.jpg" alt="Image" width="65%" /></div>
 
@@ -2535,6 +2630,7 @@ Matrix 数值表精确测算了不同颜色之间干扰信号的强度比值，�
 图中3组峰由上至下分别为蓝、绿、黄色
 
 ---
+<!-- PDF p96/295 -->
 
 ## 知识链接6-1
 
@@ -2555,6 +2651,7 @@ Matrix 数值表精确测算了不同颜色之间干扰信号的强度比值，�
 内标信号太低，标准品峰信号太低，电泳系统不能有效分辨邻近的两个等位基因等情况下，自动分型系统将不能完成对分型标准品的数字化命名。内标识别错误的常见原因是信号太低，分析范围设置错误，电泳数据不全和内标出现拔起峰。信号过低有时通过调整峰阈值可正确识别内标，若仍不能识别需要增加内标量重新电泳；分析范围设置错误可通过调整分析范围纠正；电泳数据不全表现为内标片段没有被全部收集，数据未包含大片段的内标。如内标中包含80～500bp片段，电泳收
 
 ---
+<!-- PDF p97/295 -->
 
 集到400bp片段后被终止。这种情况下，通过修改分子量内标参数可以正确识别内标，但只能对小于400bp的片段进行分析。实践中，电泳时的环境温度对电泳速度有显著影响。25℃室温与10℃室温条件下的电泳速度有明显差异。电极缓冲液和毛细管使用次数过多，将使电泳分辨率下降。当电泳系统不能有效分辨标准品中TH01基因座的9.3和10等位基因时，数据分析软件会把这两个等位基因峰识别为1个峰，软件对ladder进行等位基因命名时，找不到等位基因9.3或10而不能完成对ladder的数字化命名。另一种不能对ladder进行数字化命名的情况是电泳中发生了超过设定范围的电泳漂移，使某个基因座ladder的第1个等位基因超出了软件设定的范围。程序找不到该基因座的第1个等位基因，不能完成对ladder的数字化命名。毛细管质量问题，缓冲液错误及两者超期使用，是形成分辨率下降和严重漂移的重要原因。内标出现拔起峰时拔起峰有可能被错误地识别为内标峰造成内标识别错误，一般通过减少样本上样量或将产物稀释后重新电泳可消除拔起峰。
 
@@ -2581,6 +2678,7 @@ STR 扩增过程中，常出现复制滑脱，与基因组 DNA 复制中的 STR 
 PCR 过程中还有一种现象，即对扩增产物的非模板依赖加 A。DNA 聚合酶能够在扩增产物的 3' 末端非特异性地连接一个腺苷酸。通常情况下，通过引物设计和扩增循环结束后的保温，可以使每个扩增产物片段 3' 末端都被添加一个 A，这样，每个等位基因片段的所有扩增产物 DNA 分子的碱基数是完全相同的。电泳分析是呈单一峰图。如果这个加 A 过程只完成了一部分，则会使扩增的同一个等位基因片段含有加 A 和未加 A 的两中 DNA 片段，二者相差 1 个碱基。这种一个等位基因的两个
 
 ---
+<!-- PDF p98/295 -->
 
 个扩增产物在电泳分析时被识别为2个峰，2个峰紧邻，2个峰在基部融为一个峰，尖部分叉形成两个峰尖，称为双尖峰（图6-8）。双尖峰被计算机程序识别为2个峰，加A产物峰片段大小与ladder中的相应等位基因大小相同，被数字化命名，未加A的产物在ladder中没有对应的等位基因，被标为off-ladder。形成部分加A的常见原因是扩增时DNA模板过量，扩增体系中含有PCR抑制物，聚合酶量过少或活性严重衰减。同一个复合扩增体系中，双尖峰现象在小片段等位基因比大片段等位基因更常见。如果在一个样本数据中，小片段等位基因没有双尖峰，而在大片段某个特定等位基因出现单一的双尖峰，则要考虑样本在该基因座可能出现等位基因微变异。
 
@@ -2609,6 +2707,7 @@ STR 复合扩增检测体系通常包含用于识别样本性别的 Amelogenin �
 基因突变可能导致个别样本的杂合性丢失（Loss of heterozygosity，LOH）或偶尔出现3等位基因（triallelic）。杂合性丢失的样本在相应基因座只检出1个等位基因，与纯合子的检测结果相似，但峰
 
 ---
+<!-- PDF p99/295 -->
 
 面积值与信号强度接近和其他杂合样本的杂合子峰面积相当。分析单一样本数据较难判定杂合性丢失，采用不同引物设计的两种检测体系可发现杂合性丢失，亲缘样本间分析比对时的矛盾结果能够提示杂合性丢失。怀疑杂合性丢失时可更换其他试剂盒或重新设计引物进行验证。由基因突变形成的基因座两个等位基因同时丢失的情况比较罕见。基因座出现3等位基因时通常会考虑污染或混合样本，但在多基因座分析检测体系中，仅极个别样本在一个基因座出现3等位基因，不符合混合样本特征，混合样本应当在多个基因座检出3个和4个等位基因。污染常会波及同批次检测的多个样本。
 
@@ -2640,6 +2739,7 @@ STR 复合扩增检测体系通常包含用于识别样本性别的 Amelogenin �
 表明 OL 峰比 Ladder 等位基因 30 大了 1.05bp，可以将 OL 峰命名为 30.1。
 
 ---
+<!-- PDF p100/295 -->
 
 座 ladder 之间。前一种情况是由于等位基因片段出现个别碱基的缺失或插入引起的基因微变异所致，后一种情况一般是 STR 基因座滑动突变形成的稀有等位基因。前一种情况经过漂移校正计算后，根据 off-ladder 峰比 ladder 对应峰大 1bp、2bp、3bp 还是 4bp 的接近值来人工修订峰的数字命名为 N.1，N.2，N.3 或 N.4（图 6-9）。off-ladder 峰出现在两个邻近基因座 ladder 之间，首先要确定这个峰是属于哪个基因座的等位基因。两个邻近基因座分型区内，一个基因座已经检出两个片段，可判断 off-ladder 峰属于只检出一个片段的基因座。而两个基因座分型区都只检出 1 个片段时，要判断 off-ladder 峰属于哪个基因座有一定困难。此时，off-ladder 峰与两个基因座中最近 ladder 片段的碱基数差值，哪一个是重复单位的整倍数，峰面积的定量分析，可辅助判断。
 
@@ -2656,6 +2756,7 @@ STR 复合扩增检测体系通常包含用于识别样本性别的 Amelogenin �
 STR 检测技术对质量符合要求的 1ng 以上的基因组 DNA，可获得理想的分型结果。但在一些案
 
 ---
+<!-- PDF p101/295 -->
 
 件中，仅能获得极微量的样本，DNA含量远低于1ng。这类样本又往往是案件中的关键唯一样本，若能成功分型这些DNA含量极低的样本，分型结果将为案件调查和审理提供非常有价值的信息。一般把基因组含量小于100pg的样本称为低拷贝DNA（low copy number，LCN）。检测低拷贝DNA样本时，应采取更严格的防污染措施，尽量选择产率高的DNA提取方法，提取体积尽量减小以提高DNA相对浓度；小体积扩增和增加扩增周期可提高扩增产物量；在电泳分析环节，可采用纯化扩增产物去除电进样竞争物，增加上样量，选用纯度更高的甲酰胺，增加进样时间等措施提高扩增产物片段的峰信号强度。数据分析时调低峰阈值可识别信号更弱的峰。这些措施都是尽量提高系统检测灵敏度，以期检出低拷贝DNA样本更多的等位基因。通常，低拷贝DNA峰图信号仍然很弱，峰图中，部分基因座无峰、等位基因丢失、峰不平衡等现象普遍存在。由于检测系统灵敏度被提高，极微弱的污染都将被检出，造成峰图中常出现额外等位基因峰。对同一个低拷贝DNA样本进行多次扩增检测发现，额外峰的出现是随机的，一般不会在多次检测中都出现；而样本具有的等位基因峰则在多次检测中都能检出。低拷贝DNA检测峰图通常质量不高，分型结果可靠性明显下降，对结果的解释应非常慎重。
 
@@ -2688,6 +2789,7 @@ STR 自动分型技术广泛应用于法医 DNA 分型实验室，具有自动�
 5. 何谓 LCN?
 
 ---
+<!-- PDF p102/295 -->
 
 # 第七章 性染色体 STR 分型
 
@@ -2706,6 +2808,7 @@ Y 染色体仅存在于男性体细胞中，属近端着丝粒染色体，由长
 Y 染色体上有五类多态性遗传标记，包括卫星 DNA、小卫星 DNA、微卫星 DNA（即 STR）、InDel 及 SNP。Y 染色体 STR（Y-chromosome STR，Y-STR）是其中一类重要的遗传标记。与常染色体 STR 基因座相比，大多数 Y-STR 基因座具有复杂的串联重复结构：一个基因座内常含有两种以上不同的重复单位，恒定重复序列和可变重复序列同时存在。Y-STR 基因座和等位基因的命名与常染色体 STR 的命名原则上相同，但以下两点需予以注意：
 
 ---
+<!-- PDF p103/295 -->
 
 ## （一） 多拷贝基因座采用单一基因座命名
 
@@ -2737,11 +2840,13 @@ Y 染色体上有五类多态性遗传标记，包括卫星 DNA、小卫星 DNA�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>基因座</td><td style='text-align: center; word-wrap: break-word;'>GenBank 序列号</td><td style='text-align: center; word-wrap: break-word;'>重复单位结构</td><td style='text-align: center; word-wrap: break-word;'>等位基因</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>YCA-II a/b</td><td style='text-align: center; word-wrap: break-word;'>AC015978</td><td style='text-align: center; word-wrap: break-word;'>(CA) $ _{n} $</td><td style='text-align: center; word-wrap: break-word;'>11-25</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>YCA-III a/b (DYS413)</td><td style='text-align: center; word-wrap: break-word;'>AC006370</td><td style='text-align: center; word-wrap: break-word;'>(CA) $ _{n} $</td><td style='text-align: center; word-wrap: break-word;'>12-26</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS19 (DYS394)</td><td style='text-align: center; word-wrap: break-word;'>X77751</td><td style='text-align: center; word-wrap: break-word;'>(TAGA) $ _{3} $tagg (TAGA) $ _{n} $</td><td style='text-align: center; word-wrap: break-word;'>10-19</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS385 a/b</td><td style='text-align: center; word-wrap: break-word;'>Z93950</td><td style='text-align: center; word-wrap: break-word;'>(aagg) $ _{6-7} $ (GAAA) $ _{n} $</td><td style='text-align: center; word-wrap: break-word;'>7-25, 28</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS388</td><td style='text-align: center; word-wrap: break-word;'>AC004810</td><td style='text-align: center; word-wrap: break-word;'>(ATT) $ _{n} $</td><td style='text-align: center; word-wrap: break-word;'>10-18</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS389I</td><td style='text-align: center; word-wrap: break-word;'>G09600</td><td style='text-align: center; word-wrap: break-word;'>(TCTG) $ _{3} $ (TCTA) $ _{n} $</td><td style='text-align: center; word-wrap: break-word;'>9-17</td></tr></table>
 
 ---
+<!-- PDF p104/295 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>基因座</td><td style='text-align: center; word-wrap: break-word;'>GenBank序列号</td><td style='text-align: center; word-wrap: break-word;'>重复单位结构</td><td style='text-align: center; word-wrap: break-word;'>等位基因</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS389II</td><td style='text-align: center; word-wrap: break-word;'>G09600</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTG)_{n}(TCTA)_{n}N_{48}(TCTG)_{3}(TCTA)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>25-35</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS390</td><td style='text-align: center; word-wrap: break-word;'>G09611</td><td style='text-align: center; word-wrap: break-word;'>$  (tcta)_{2}(TCTG)_{n}(TCTA)_{n}(TCTG)_{n}(TCTA)_{n}tca(tcta)_{2}  $</td><td style='text-align: center; word-wrap: break-word;'>17-28</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS391</td><td style='text-align: center; word-wrap: break-word;'>G09613</td><td style='text-align: center; word-wrap: break-word;'>$  (tctg)_{3}(TCTA)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>6-14</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS392</td><td style='text-align: center; word-wrap: break-word;'>G09867</td><td style='text-align: center; word-wrap: break-word;'>$  (TAT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>6-18</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS393 (DYS395)</td><td style='text-align: center; word-wrap: break-word;'>G09601</td><td style='text-align: center; word-wrap: break-word;'>$  (AGAT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>8-17</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS425</td><td style='text-align: center; word-wrap: break-word;'>AC095380</td><td style='text-align: center; word-wrap: break-word;'>$  (TGT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>10-14</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS426</td><td style='text-align: center; word-wrap: break-word;'>AC007034</td><td style='text-align: center; word-wrap: break-word;'>$  (GTT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>10-12</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS434</td><td style='text-align: center; word-wrap: break-word;'>AC002992</td><td style='text-align: center; word-wrap: break-word;'>$  (TAAT)_{1-2}(CTAT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>9-12</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS435</td><td style='text-align: center; word-wrap: break-word;'>AC002992</td><td style='text-align: center; word-wrap: break-word;'>$  (TGGGA)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>9-13</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS436</td><td style='text-align: center; word-wrap: break-word;'>AC005820</td><td style='text-align: center; word-wrap: break-word;'>$  (GTT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>9-15</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS437</td><td style='text-align: center; word-wrap: break-word;'>AC002992</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTA)_{n}(TCTG)_{1-3}(TCTA)_{4}  $</td><td style='text-align: center; word-wrap: break-word;'>13-17</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS438</td><td style='text-align: center; word-wrap: break-word;'>AC002531</td><td style='text-align: center; word-wrap: break-word;'>$  (TTTTC)_{1}(TTTTA)_{0-1}(TTTTC)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>6-14</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS439 (GATA A4)</td><td style='text-align: center; word-wrap: break-word;'>AC002992</td><td style='text-align: center; word-wrap: break-word;'>$  (GATA)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>8-15</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS441</td><td style='text-align: center; word-wrap: break-word;'>AC004474</td><td style='text-align: center; word-wrap: break-word;'>$  (TTCC)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>12-18</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS442</td><td style='text-align: center; word-wrap: break-word;'>AC004810</td><td style='text-align: center; word-wrap: break-word;'>$  (TATC)_{2}(TGTC)_{3}(TATC)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>10-14</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS443</td><td style='text-align: center; word-wrap: break-word;'>AC007274</td><td style='text-align: center; word-wrap: break-word;'>$  (TTCC)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>12-17</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS444</td><td style='text-align: center; word-wrap: break-word;'>AC007043</td><td style='text-align: center; word-wrap: break-word;'>$  (ATAG)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>11-15</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS445</td><td style='text-align: center; word-wrap: break-word;'>AC009233</td><td style='text-align: center; word-wrap: break-word;'>$  (TTTA)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>10-13</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS446</td><td style='text-align: center; word-wrap: break-word;'>AC006152</td><td style='text-align: center; word-wrap: break-word;'>$  (TCTCT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>10-18</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS447</td><td style='text-align: center; word-wrap: break-word;'>AC005820</td><td style='text-align: center; word-wrap: break-word;'>$  (TAATA)_{n}(TAAAA)_{1}(TAATA)_{n}(TAAAA)_{1}(TAATA)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>22-29</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS448</td><td style='text-align: center; word-wrap: break-word;'>AC025227</td><td style='text-align: center; word-wrap: break-word;'>$  (AGAGAT)_{n}N_{42}(AGAGAT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>20-26</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS449</td><td style='text-align: center; word-wrap: break-word;'>AC051663</td><td style='text-align: center; word-wrap: break-word;'>$  (TTTC)_{n}N_{50}(TTTC)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>26-36</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS450</td><td style='text-align: center; word-wrap: break-word;'>AC051663</td><td style='text-align: center; word-wrap: break-word;'>$  (TTTTA)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>8-11</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS452</td><td style='text-align: center; word-wrap: break-word;'>AC010137</td><td style='text-align: center; word-wrap: break-word;'>$  (TATAC)_{2}(TGTAC)_{2}(TATAC)_{n}(CATAC)_{1}(TATAC)_{1}  $  $  (CATAC)_{1}(TATAC)_{3-4}(CATAC)_{0-2}(TATAC)_{0-3}(CATAC)_{1}  $  $  (TATAC)_{3}  $</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS453</td><td style='text-align: center; word-wrap: break-word;'>AC006157</td><td style='text-align: center; word-wrap: break-word;'>$  (AAAT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>9-13</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS454</td><td style='text-align: center; word-wrap: break-word;'>AC025731</td><td style='text-align: center; word-wrap: break-word;'>$  (AAAT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>10-12</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS455</td><td style='text-align: center; word-wrap: break-word;'>AC012068</td><td style='text-align: center; word-wrap: break-word;'>$  (AAAT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>8-12</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS456</td><td style='text-align: center; word-wrap: break-word;'>AC010106</td><td style='text-align: center; word-wrap: break-word;'>$  (AGAT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>13-18</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS458</td><td style='text-align: center; word-wrap: break-word;'>AC010902</td><td style='text-align: center; word-wrap: break-word;'>$  (GAAA)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>13-20</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS459 a/b</td><td style='text-align: center; word-wrap: break-word;'>AC010682</td><td style='text-align: center; word-wrap: break-word;'>$  (TAAA)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>7-10</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS460 (GATA A7.1)</td><td style='text-align: center; word-wrap: break-word;'>AC009235</td><td style='text-align: center; word-wrap: break-word;'>$  (ATAG)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>6-13</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS461 (GATA A7.2)</td><td style='text-align: center; word-wrap: break-word;'>AC009235</td><td style='text-align: center; word-wrap: break-word;'>$  (TAGA)_{n}(CAGA)  $</td><td style='text-align: center; word-wrap: break-word;'>8-15</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS462</td><td style='text-align: center; word-wrap: break-word;'>AC007244</td><td style='text-align: center; word-wrap: break-word;'>$  (TATG)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>8-14</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS463</td><td style='text-align: center; word-wrap: break-word;'>AC007275</td><td style='text-align: center; word-wrap: break-word;'>$  (AAAGG)_{n}(AAGGG)_{n}(AAGGA)_{2}  $</td><td style='text-align: center; word-wrap: break-word;'>18-27</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS464 a/b/c/d</td><td style='text-align: center; word-wrap: break-word;'>AC006338</td><td style='text-align: center; word-wrap: break-word;'>$  (CCTT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>9-20</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS481 (DYS690)</td><td style='text-align: center; word-wrap: break-word;'>AC_000156.1</td><td style='text-align: center; word-wrap: break-word;'>$  (CTT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>20-30</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS485</td><td style='text-align: center; word-wrap: break-word;'>AC009233</td><td style='text-align: center; word-wrap: break-word;'>$  (TTA)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>10-18</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS490</td><td style='text-align: center; word-wrap: break-word;'>AC019058</td><td style='text-align: center; word-wrap: break-word;'>$  (TTA)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>8-18</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS495</td><td style='text-align: center; word-wrap: break-word;'>AC004474</td><td style='text-align: center; word-wrap: break-word;'>$  (AAT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>12-18</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS504</td><td style='text-align: center; word-wrap: break-word;'>AC006157</td><td style='text-align: center; word-wrap: break-word;'>$  (TCCT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>11-19</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS505</td><td style='text-align: center; word-wrap: break-word;'>AC012078</td><td style='text-align: center; word-wrap: break-word;'>$  (TCCT)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>9-15</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS508</td><td style='text-align: center; word-wrap: break-word;'>AC006462</td><td style='text-align: center; word-wrap: break-word;'>$  (TATC)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>8-15</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DYS510</td><td style='text-align: center; word-wrap: break-word;'>11503838 (GDB)</td><td style='text-align: center; word-wrap: break-word;'>$  (TAGA)_{3}(TACA)(TAGA)(TACA)(TAGA)_{n}  $</td><td style='text-align: center; word-wrap: break-word;'>14-20</td></tr></table>
 
 ---
+<!-- PDF p105/295 -->
 
 续表
 
@@ -2755,6 +2860,7 @@ Y 染色体上有五类多态性遗传标记，包括卫星 DNA、小卫星 DNA�
 
 
 ---
+<!-- PDF p106/295 -->
 
 ## 二、 Y-STR 单倍型
 
@@ -2773,6 +2879,7 @@ Y 特异性区不与 X 染色体同源重组，所有 Y-STR 基因座均连锁�
 1. DYS19 基因座 DYS19 是最早发现的 Y-STR 基因座，位于 Y 染色体短臂 3.19Mb 处，可变重复序列为 [TAGA]_{10-19}，已观察到 10 个等位基因，片段长度范围 174～210bp。群体调查 DYS19 基因座 GD 值为 0.56～0.70。引物序列为：5'-CTA CTG AGT TTC TGT TAT AGT-3' 和 5'-ATG GCA TGT AGT GAG GAC A-3'。应注意的是，有报道该基因座有一个男性个体出现两个或三个等位基因的情况。
 
 ---
+<!-- PDF p107/295 -->
 
 2. DYS385 a/b 基因座 DYS385 a/b 基因座位于 Y 染色体 19.26Mb 处，为四核苷酸 STR 序列，重复单位结构为 [AAGG]_6-7[GAAA]_n，引物有 2 个结合部位，故该基因座存在 a 和 b 两个拷贝，产生相应两个片段长度不同的扩增产物，总片段长度范围 352～336bp。采用传统 PCR 分型方法，因无法区分某一等位基因是来自 a 座位还是 b 座位，故统一采用 DYS385 基因座来命名，观察的片段作为基因型处理，中间以连字符连接，如 DYS385 11-14。若采用特殊的分型方法（如巢式 PCR 技术），可以明确区分等位基因的座位来源，则应分别命名，如 DYS385a 11 和 DYS385b 14（图 7-3）。目前已经检测出 20 个等位基因，基因型数的理论值应是 210 种。引物序列为：5'-AGC ATG GGT GAC AGA GCT A-3' 和 5'-GGG ATG CTA GGT AAA GCT G-3'。群体调查资料显示，汉族群体 DYS385 基因座的单倍型 GD 值高达 0.95 左右。
 
@@ -2791,6 +2898,7 @@ Y 特异性区不与 X 染色体同源重组，所有 Y-STR 基因座均连锁�
 
 
 ---
+<!-- PDF p108/295 -->
 
 4. DYS390 基因座 DYS390 基因座位于 Y 染色体 15.78Mb 处，可变重复单位为 TCTG/TCTA，已经观察到 12 个等位基因，重复数 17～28，基因长度范围 187～231bp。引物序列为：5'-TAT ATT TTA CAC ATT TTT GGG CC-3' 和 5'-TGA CAG TAA AAT GAA CAC ATT GC-3'。汉族群体 GD 值 0.61～0.71。
 
@@ -2815,6 +2923,7 @@ Y 特异性区不与 X 染色体同源重组，所有 Y-STR 基因座均连锁�
 
 
 ---
+<!-- PDF p109/295 -->
 
 但多拷贝基因座可显示一个或多个产物峰。需要强调的是，在对 Y-STR 基因座分型时也存在以下问题应予以重视：
 
@@ -2849,6 +2958,7 @@ Y-STR 呈父系遗传特征，只能由父亲传递给儿子，同一父系的�
 其中 $ p_{i} $为第i个单倍型的频率，k为单倍型数量，N为总样本量。
 
 ---
+<!-- PDF p110/295 -->
 
 群体中随机抽取两个个体，两者拥有相同的 Y-STR 单倍型的概率，称为单倍型匹配概率（haplotype match probability，HMP），单倍型匹配概率为每个单倍型频率的平方之和，其计算公式为：
 
@@ -2881,6 +2991,7 @@ n 表示同一单倍型的数量
 其中 x 为该单倍型在数据库中观察到的次数，N 为数据库样本含量。在实际群体数据调查中，群体样本并不能完全涵盖所有男性个体，导致获得的单倍型频率难免存在偏差。因此，对 Y-STR 单倍型频率评估常结合 95% 置信区间值。95% 置信区间值一般采用 Clopper-Pearson 法计算。
 
 ---
+<!-- PDF p111/295 -->
 
 置信区间值下限值计算为：
 
@@ -2917,6 +3028,7 @@ n 表示同一单倍型的数量
 随着 Y-STR 分型广泛地应用于法医学实践，Y-STR 单倍型数据库将发挥越来越重要的意义。
 
 ---
+<!-- PDF p112/295 -->
 
 ## 第二节 X染色体 STR
 
@@ -2935,6 +3047,7 @@ X-STR 基因座均位于同一染色体上，当两个 X-STR 基因座的物理�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>基因座</td><td style='text-align: center; word-wrap: break-word;'>染色体定位</td><td style='text-align: center; word-wrap: break-word;'>重复单位</td><td style='text-align: center; word-wrap: break-word;'>等位基因</td><td style='text-align: center; word-wrap: break-word;'>连锁群</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS6807</td><td style='text-align: center; word-wrap: break-word;'>p22.33</td><td style='text-align: center; word-wrap: break-word;'>GATA</td><td style='text-align: center; word-wrap: break-word;'>11-17</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS9895</td><td style='text-align: center; word-wrap: break-word;'>p22.32</td><td style='text-align: center; word-wrap: break-word;'>AGAT</td><td style='text-align: center; word-wrap: break-word;'>11-18</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS10148</td><td style='text-align: center; word-wrap: break-word;'>p22.31</td><td style='text-align: center; word-wrap: break-word;'>AAGA</td><td style='text-align: center; word-wrap: break-word;'>13.3-38.1</td><td style='text-align: center; word-wrap: break-word;'>连锁群1</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS10135</td><td style='text-align: center; word-wrap: break-word;'>p22.31</td><td style='text-align: center; word-wrap: break-word;'>GAAA</td><td style='text-align: center; word-wrap: break-word;'>13-39.2</td><td style='text-align: center; word-wrap: break-word;'>连锁群1</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS8378</td><td style='text-align: center; word-wrap: break-word;'>p22.31</td><td style='text-align: center; word-wrap: break-word;'>CTAT</td><td style='text-align: center; word-wrap: break-word;'>7-17</td><td style='text-align: center; word-wrap: break-word;'>连锁群1</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS9902</td><td style='text-align: center; word-wrap: break-word;'>p22.2</td><td style='text-align: center; word-wrap: break-word;'>GATA</td><td style='text-align: center; word-wrap: break-word;'>7-16</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS6795</td><td style='text-align: center; word-wrap: break-word;'>p22.11</td><td style='text-align: center; word-wrap: break-word;'>ATT/ATC</td><td style='text-align: center; word-wrap: break-word;'>9-16</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS9907</td><td style='text-align: center; word-wrap: break-word;'>p21.1</td><td style='text-align: center; word-wrap: break-word;'>CTAT</td><td style='text-align: center; word-wrap: break-word;'>8-15</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>GATA144D04</td><td style='text-align: center; word-wrap: break-word;'>P11.23</td><td style='text-align: center; word-wrap: break-word;'>CTAT</td><td style='text-align: center; word-wrap: break-word;'>9-16</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS7132</td><td style='text-align: center; word-wrap: break-word;'>中心体</td><td style='text-align: center; word-wrap: break-word;'>TCTA</td><td style='text-align: center; word-wrap: break-word;'>6-20</td><td style='text-align: center; word-wrap: break-word;'>连锁群2</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS10079</td><td style='text-align: center; word-wrap: break-word;'>q12</td><td style='text-align: center; word-wrap: break-word;'>AGAR</td><td style='text-align: center; word-wrap: break-word;'>14-25</td><td style='text-align: center; word-wrap: break-word;'>连锁群2</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>HumARA</td><td style='text-align: center; word-wrap: break-word;'>q12</td><td style='text-align: center; word-wrap: break-word;'>CAG</td><td style='text-align: center; word-wrap: break-word;'>14-31</td><td style='text-align: center; word-wrap: break-word;'>连锁群2</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS10074</td><td style='text-align: center; word-wrap: break-word;'>q12</td><td style='text-align: center; word-wrap: break-word;'>AAGA</td><td style='text-align: center; word-wrap: break-word;'>4-21</td><td style='text-align: center; word-wrap: break-word;'>连锁群2</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS981(STRX1)</td><td style='text-align: center; word-wrap: break-word;'>q13.1</td><td style='text-align: center; word-wrap: break-word;'>TATC</td><td style='text-align: center; word-wrap: break-word;'>9.3-17</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS6800</td><td style='text-align: center; word-wrap: break-word;'>q13.3</td><td style='text-align: center; word-wrap: break-word;'>TAGA</td><td style='text-align: center; word-wrap: break-word;'>15-23</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS6803</td><td style='text-align: center; word-wrap: break-word;'>q21.2</td><td style='text-align: center; word-wrap: break-word;'>TCTA</td><td style='text-align: center; word-wrap: break-word;'>8-15</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS9898</td><td style='text-align: center; word-wrap: break-word;'>q21.31</td><td style='text-align: center; word-wrap: break-word;'>TATC</td><td style='text-align: center; word-wrap: break-word;'>7-16</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS6809</td><td style='text-align: center; word-wrap: break-word;'>q21.33</td><td style='text-align: center; word-wrap: break-word;'>ATCT</td><td style='text-align: center; word-wrap: break-word;'>27-40</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS6789</td><td style='text-align: center; word-wrap: break-word;'>q21.33</td><td style='text-align: center; word-wrap: break-word;'>TATS</td><td style='text-align: center; word-wrap: break-word;'>10-26</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS7424</td><td style='text-align: center; word-wrap: break-word;'>q22.1</td><td style='text-align: center; word-wrap: break-word;'>TAA</td><td style='text-align: center; word-wrap: break-word;'>7-20</td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>
 
 ---
+<!-- PDF p113/295 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>基因座</td><td style='text-align: center; word-wrap: break-word;'>染色体定位</td><td style='text-align: center; word-wrap: break-word;'>重复单位</td><td style='text-align: center; word-wrap: break-word;'>等位基因</td><td style='text-align: center; word-wrap: break-word;'>连锁群</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS101</td><td style='text-align: center; word-wrap: break-word;'>q22.1</td><td style='text-align: center; word-wrap: break-word;'>CTT/ATT</td><td style='text-align: center; word-wrap: break-word;'>14-32</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS7133</td><td style='text-align: center; word-wrap: break-word;'>q22.3</td><td style='text-align: center; word-wrap: break-word;'>ATAG</td><td style='text-align: center; word-wrap: break-word;'>6-14</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>GATA172D05</td><td style='text-align: center; word-wrap: break-word;'>q23</td><td style='text-align: center; word-wrap: break-word;'>TAGA</td><td style='text-align: center; word-wrap: break-word;'>5-17</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS7130</td><td style='text-align: center; word-wrap: break-word;'>q24</td><td style='text-align: center; word-wrap: break-word;'>TATC</td><td style='text-align: center; word-wrap: break-word;'>10-18.3</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>GATA165B12</td><td style='text-align: center; word-wrap: break-word;'>q25</td><td style='text-align: center; word-wrap: break-word;'>AGAT</td><td style='text-align: center; word-wrap: break-word;'>8-13</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS10103</td><td style='text-align: center; word-wrap: break-word;'>q26.2</td><td style='text-align: center; word-wrap: break-word;'>YAGA</td><td style='text-align: center; word-wrap: break-word;'>15-21</td><td style='text-align: center; word-wrap: break-word;'>连锁群3</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>HPRTB</td><td style='text-align: center; word-wrap: break-word;'>q26.2</td><td style='text-align: center; word-wrap: break-word;'>AGAT</td><td style='text-align: center; word-wrap: break-word;'>6-19</td><td style='text-align: center; word-wrap: break-word;'>连锁群3</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS10101</td><td style='text-align: center; word-wrap: break-word;'>q26.2</td><td style='text-align: center; word-wrap: break-word;'>AAAG</td><td style='text-align: center; word-wrap: break-word;'>24-38</td><td style='text-align: center; word-wrap: break-word;'>连锁群3</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>GATA31E08</td><td style='text-align: center; word-wrap: break-word;'>q27.1</td><td style='text-align: center; word-wrap: break-word;'>AGGG/AGAT</td><td style='text-align: center; word-wrap: break-word;'>7-16</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS8377</td><td style='text-align: center; word-wrap: break-word;'>q28</td><td style='text-align: center; word-wrap: break-word;'>AGA</td><td style='text-align: center; word-wrap: break-word;'>33-60</td><td style='text-align: center; word-wrap: break-word;'>连锁群4</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS10146</td><td style='text-align: center; word-wrap: break-word;'>q28</td><td style='text-align: center; word-wrap: break-word;'>TTCC/CTTT</td><td style='text-align: center; word-wrap: break-word;'>24-46.2</td><td style='text-align: center; word-wrap: break-word;'>连锁群4</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS10134</td><td style='text-align: center; word-wrap: break-word;'>q28</td><td style='text-align: center; word-wrap: break-word;'>GAAA</td><td style='text-align: center; word-wrap: break-word;'>28-46.1</td><td style='text-align: center; word-wrap: break-word;'>连锁群4</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS10147</td><td style='text-align: center; word-wrap: break-word;'>q28</td><td style='text-align: center; word-wrap: break-word;'>AAAC</td><td style='text-align: center; word-wrap: break-word;'>6-11</td><td style='text-align: center; word-wrap: break-word;'>连锁群4</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS7423</td><td style='text-align: center; word-wrap: break-word;'>q28</td><td style='text-align: center; word-wrap: break-word;'>TCCA</td><td style='text-align: center; word-wrap: break-word;'>8-19</td><td style='text-align: center; word-wrap: break-word;'>连锁群4</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>DXS10011</td><td style='text-align: center; word-wrap: break-word;'>q28</td><td style='text-align: center; word-wrap: break-word;'>GRAA</td><td style='text-align: center; word-wrap: break-word;'>18-50</td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>
@@ -2950,6 +3063,7 @@ X-STR 基因座均位于同一染色体上，当两个 X-STR 基因座的物理�
 单个 X-STR 基因座不能满足法医物证鉴定的要求，进行 X-STR 分型时通常联合使用多个 X-STR 基因座，目前已建立了数个复合分型系统，如 Argus X-12、X-Decaplex 等复合扩增系统。由于 X-STR 基因座数量众多，不同的复合分型体系使用的 X-STR 基因座不尽相同。与常染色体 STR 和 Y-STR 分型不同，X-STR 分型目前尚没有明确的核心基因座。
 
 ---
+<!-- PDF p114/295 -->
 
 ## （一） 常用X-STR基因座
 
@@ -2982,6 +3096,7 @@ X-STR 基因座均位于同一染色体上，当两个 X-STR 基因座的物理�
 在对 X-STR 基因座分型检测时，男性样本显现一个等位基因峰，女性杂合子样本则显示两个等位基因峰（图 7-7）。在 X-STR 分型过程中，除核苷酸突变或 InDel 等导致分型异常外，以下问题也应
 
 ---
+<!-- PDF p115/295 -->
 
 予以注意：
 
@@ -3008,6 +3123,7 @@ X-STR 基因座均位于同一染色体上，当两个 X-STR 基因座的物理�
 X-STR 分型能够应用于有女性参与的亲权鉴定。在父－女关系的亲权鉴定中，尤其是在母亲缺如的单亲案件中，如果争议父亲和女儿的 X-STR 分型结果不一致，在排除突变的情况下，则可否定他们的父女关系。在同父姐妹关系的亲权鉴定中，姐妹在每个 X-STR 基因座上均应有一个相同的等位基因，若姐妹的 X-STR 分型结果不符合该规律，在排除突变的情况下，可以否定两人为同父所生。在一些涉及乱伦的亲子鉴定中，如两个争议父亲为父子关系时，由于父子的 X-STR 之间没有关联，两个争议父亲可以视为两个无关个体，可直接进行分析；而在争议父亲疑为生母父亲的乱伦案件中，可以
 
 ---
+<!-- PDF p116/295 -->
 
 根据孩子（女）与生母父亲间是否有相同的X-STR等位基因进行排除与否的分析。
 
@@ -3050,6 +3166,7 @@ X 染色体特殊的遗传方式，决定了 X-STR 基因座与常染色体和 Y
 由于女性和男性的 X 染色体遗传方式不同，X-STR 基因座的个体识别概率需要根据女性或男性样本分别进行计算。女性 X-STR 基因座的个体识别概率计算方式与常染色体 STR 基因座计算方式相同。计算公式为：
 
 ---
+<!-- PDF p117/295 -->
 
  $$ \mathrm{PD}_{f}=1-2\times\left(\sum_{i}p_{i}^{2}\right)^{2}+\sum_{i}p_{i}^{4} $$ 
 
@@ -3088,6 +3205,7 @@ Y-STR (Y-chromosome STR)
 单倍型（haplotype）
 
 ---
+<!-- PDF p118/295 -->
 
 最小单倍型（minimal haplotype）
 
@@ -3114,6 +3232,7 @@ Hardy-Weinberg 平衡（Hardy-Weinberg equilibrium）
 5. 比较常染色体 STR 和 X-STR 群体遗传学分析异同。
 
 ---
+<!-- PDF p119/295 -->
 
 # 第八章 法医 DNA 测序
 
@@ -3138,6 +3257,7 @@ DNA 的复制有 4 个基本条件：DNA 聚合酶、单链 DNA 模板、寡核�
 如果在 DNA 合成反应体系中加入双脱氧核苷三磷酸（2',3'-ddNTP），DNA 的合成过程则有变化。
 
 ---
+<!-- PDF p120/295 -->
 
 2′,3′-ddNTP 与 dNTP 的区别在于脱氧核糖的 C₃ 位置缺少 -OH, ddNTP 可以在聚合酶作用下，与正在延伸的引物链 3′-OH 末端反应，形成 3′,5′-磷酸二酯键而掺入到 DNA 链中，但由于没有 3′-OH，不能同后续的 dNTP 形成磷酸二酯键，使正在延伸的引物链在此终止。在 DNA 测序系统中，除了加入正常反应所必需的 4 种 dNTP 外，还加入一定比例的 ddNTP，DNA 链合成反应过程中 ddNTP 与 dNTP 处于一种竞争状态，即新合成 DNA 链既可能掺入正常 dNTP，也可能掺入 ddNTP 并使新合成链终止延伸。结果 DNA 合成反应的产物是一系列长度不等的多核苷酸片段，这些片段具有相同的起点，即引物的 5′ 端，但有不同 ddNTP 终端。一般在一个模板 DNA 的测序反应中，设置一套四组反应体系：A、T、G 和 C。每组反应对应一种碱基，各组体系中除加入 dNTP 外，还分别加入相应的 ddATP、ddNTP、ddGTP 或 ddCTP，4 个体系的新生链都可随机地被相应 ddNTP 终止，则可形成各种长度的 DNA 新生链。然后通过变性聚丙烯酰胺凝胶电泳 4 个泳道，分别分离各组反应体系中不同长度的 DNA 片段，检测 DNA 片段终止末端位置的碱基种类，可以直接读出靶 DNA 片段的序列（图 8-1）。
 
@@ -3152,6 +3272,7 @@ DNA 的复制有 4 个基本条件：DNA 聚合酶、单链 DNA 模板、寡核�
 双脱氧链终止测序方法有三个步骤：准备 DNA 测序模板；进行链合成反应，即测序反应；通过聚丙烯酰胺凝胶电泳分离片段，显带并读出序列。
 
 ---
+<!-- PDF p121/295 -->
 
 1. 模板与引物单链 DNA 和碱变性的双链 DNA 都可以作为测序模板。常用技术是将靶 DNA 片段插入噬菌体 M13 或者质粒载体构建重组 DNA，再经过克隆增殖与纯化，获得含靶 DNA 片段的重组体。然后以靶 DNA 片段两侧翼的载体已知序列作为测序反应的引物引导测序反应。由于克隆载体的序列是已知的，所以可引导任何靶 DNA 片段的测序反应，故被称为“通用引物”。
 
@@ -3184,6 +3305,7 @@ PCR 技术能够快速、特异性地扩增靶 DNA，应用 PCR 技术测定 DNA
 2. 循环测序基本过程 ①测序引物用  $ \gamma^{-32} $P-dATP 标记，实用引物浓度 10～15pmol/L，dNTP 浓度
 
 ---
+<!-- PDF p122/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_image_box_136_110_883_559.jpg" alt="Image" width="71%" /></div>
 
@@ -3204,6 +3326,7 @@ DNA 自动测序技术是以 4 种荧光染料基团分别作为 4 种 ddNTP 终
 自动测序仪器无论是变性PAG平板凝胶电泳还是毛细管电泳，都配置有激光束激发系统和荧光信号收集检测系统。当DNA片段电泳通过检测窗口时，在激光束的激发下，片段的电泳时间和被激发荧光的波长、强度等信号都被记录，由计算机自动作数据处理，最后在屏幕上显示每一样品的各终
 
 ---
+<!-- PDF p123/295 -->
 
 止片段电泳分离的模拟图像。不同颜色的峰标示各自标记的碱基及其排列顺序（图8-3/文末彩色插图8-3）。
 
@@ -3234,6 +3357,7 @@ Illumina 的测序原理是可逆终止化学反应，DNA 片段加上接头之�
 2. 锚定桥接 Illumina 测序的反应在检测芯片（flow cell）中进行，flow cell 可分成 8 个 Lane，每个 Lane 的内表面有无数的被固定的单链接头。将上述步骤中得到的带接头的 DNA 片段变性成单链
 
 ---
+<!-- PDF p124/295 -->
 
 后与测序通道上的接头引物结合，形成桥状结构，以供后续的预扩增使用。
 
@@ -3258,6 +3382,7 @@ A. 连接了接头的目标 DNA 分子与固定在芯片上的单链互补接头
 Ion Torrent 测序的原理和方法不同于 Illumina 测序，技术核心是半导体芯片上的离子流测序，类似焦磷酸测序，核苷酸依次流过半导体芯片，通过对 DNA 复制过程中产生的离子流进行实时测定而反映 DNA 的延伸及性质，在化学和数字信息之间建立直接的联系。DNA 聚合酶以单链 DNA 为模板，按碱基互补原理，合成互补的 DNA 链。DNA 链每延伸一个碱基时，就会释放一个质子，导致局部 pH 的变化。Ion Torrent 半导体测序芯片的每个微孔里的微球表面含有大约 100 万个 DNA 分子拷贝。测序时一个个核苷酸分子连续流过芯片微孔。如果核苷酸与特定微孔中的模板 DNA 分子互补，
 
 ---
+<!-- PDF p125/295 -->
 
 则该核苷酸被合成到 DNA 分子中，并且释放氢离子，该孔溶液的 pH 发生变化。离子传感器检测到 pH 变化后，即刻便从化学信息转变为数字电子信息。如果碱基不匹配，则无氢离子释放，也就没有电压信号的变化。这种方法属于直接检测 DNA 的合成，因少了 CCD 扫描，荧光激发等环节，几秒钟就可检测合成插入的碱基，大大缩短了运行时间。半导体芯片采用大规模并行的半导体传感器阵列，直接将 DNA 信息转换成数字信息，实现了快速可扩展的测序。
 
@@ -3286,6 +3411,7 @@ Ion Torrent 测序的原理和方法不同于 Illumina 测序，技术核心是�
 DNA 测序最大的优点在于能够检测遗传标记的结构，使基于 PCR 技术的 DNA 片段长度多态性与 DNA 序列多态性相结合，大大提高了法医遗传标记的应用效能。NGS 技术由于具有高通量、成本低、速度快等优点，使一个测序反应能够同时检测大量遗传标记。新一代的单分子测序技术，还可以直接检测 DNA 甲基化，使表观遗传标记在法医学的应用变得更加便捷，NGS 具有广泛应用于法医学实践的前景。
 
 ---
+<!-- PDF p126/295 -->
 
 ## 一、 第一代测序技术在法医学中的应用
 
@@ -3312,6 +3438,7 @@ DNA 测序最大的优点在于能够检测遗传标记的结构，使基于 PCR
 DNA 测序可以检测 STR 基因座等位基因碱基序列的多样性，而经典的 PCR-CE 只是进行 STR 片段长度的比较。通过测序可以发现一些经 PCR-CE 分析是纯合基因型的 STR 基因座其实是杂合基因型。复杂的 STR 可能包含不同结构的重复序列亚型，如果重复序列亚型具有序列多态性，它的等位基因数量将比简单重复序列多得多。另外，序列的变化也可发生在 STR 基因座的两侧序列中。例如，D2S1338 侧翼存在 SNP 位点 rs6736691，由此 STR 基因座侧翼的 SNP 可产生两个 SNP-STR 单倍型，使 SNP-STR 等位基因的数量增加 1 倍。
 
 ---
+<!-- PDF p127/295 -->
 
 ## 知识拓展8-1
 
@@ -3346,6 +3473,7 @@ D12S391[21] AGAT[13]AGAC[8]
 从2012年起，英国国家DNA数据库委员会已经着手将第二代STR分型试剂盒引入到法医日常STR分型工作中，并更新国家DNA数据库。英国伦敦国王学院法医和分析科学系（King's College London, Department of Forensic and Analytical Science）实验室用第二代试剂盒（Promega PowerPlex $ ^{\circledR} $ ESI 16）对以往用第一代试剂盒（Life Technologies SGM Plus）检测过的所有罪犯DNA样本进行重检测，以测试新试剂盒的准确性。结果发现，其中的一例样品的STR分型结果不一致，D16S539基因座原来的检测结果是纯合基因型（9/9）；而第二代试剂盒检测结果是杂合基因型（9/13）。初步分析认为造成这种结果的原因，可能是罪犯基因组DNA中的对应于SGM Plus试剂盒的其中一条引物的结合位点发生了突变，引物结合位置突变的等位基因不被扩增，只扩增了引物结合位置没有突变的等位基因。接着，他们对D16S539基因座相关的序列进行了测序，验证了最初的猜想，发现SGM Plus试剂盒D16S539基因座的引物结合位点发生了一个碱基的变异，使分型结果发生错误，杂合基因型（9/13）变成了纯合基因型（9/9）。D16S539座位是一个简单的四碱基串联重复（[GATA]n），序列分析发现重复单位下游的第36个碱基发生了C/G突变，而这个突变在数据库里未见记录。由此可见，传统的基于PCR-毛细管电泳的STR分型技术存在着明显的缺陷，以DNA测序为基础的遗传标记分型技术将越来越多地应用于法医检验。
 
 ---
+<!-- PDF p128/295 -->
 
 2. 法医新一代测序试剂盒 2014 年面世了两个用于 Ion PGM™ System 的 SNP 分型检测试剂盒。其中的 HID-Ion AmpliSeq™ Identity Panel 用于人类识别，扩增 124 个常染色体 SNP，包括大多数的 SNP for ID（包含 52 个用于人类识别的 SNP）、Individual Identification SNPs（IISNPs，包含 92 个个人识别的 SNP）和 34 个 Y 染色体的 SNP；另一个为 HID-Ion AmpliSeq™ Panel，用于祖先推测，该试剂盒包含了 136 个（103 个常染色体 SNP 和 33 个 Y 染色体 SNP）祖先信息标记（Ancestry Informative Markers，AIMs）。此外，正在致力于研发一套法医学核心 STR 的检测试剂盒，一个试用包装（the Ion Torrent™ HID STR 10-plex，测定 10 个 STR 基因座）已在有关法医实验室测试。这个试剂盒使用 Ion AmpliSeq™ 技术，PCR 产物片段经乳液 PCR（emulsion PCR，emPCR）的克隆扩增后，使用半导体测序技术对其进行双向测序。NGS 试剂盒（如 Torrent™ HID STR 10-plex）对降解样品的 STR 检测可获得完整的 STR 谱，而 PCR-CE 从相同样品中只能得到部分 STR 结果，这很可能是由于前者的 PCR 产物较短，只有不到 170bp 的长度。Illumina 公司开发了 ForenSeq™ DNA Signature Prep Kit，一个多重 PCR 反应可同时扩增 27 个常染色体 STR、8 个 X 染色体 STR、25 个 Y 染色体 STR、95 个常染色体人类识别 SNP、56 个常染色体祖先信息标记（AIMs）和 24 个与色素性状相关的常染色体 SNP。这个多重 PCR 的 DNA 标记包括所有 CODIS 中的 STR 基因座和欧洲标准的 STR 组合、大部分 SNP for ID 和 IISNPs 位点以及所有的 HIrisPlex 位点（包含 24 个与眼睛和毛发颜色有关的位点）。
 
@@ -3362,6 +3490,7 @@ NGS产生的数据量大，涉及的遗传标记多。因此，开发准确、�
 混合 DNA（mixed DNA）指两名或两名以上个体的血液、精液、分泌物、排泄物及脱落上皮细胞等的同种或不同种类型附着在不同的犯罪现场载体上形成的 DNA 检材。混合 DNA 包含多名来源个体的 DNA 信息，如何对混合斑 DNA 进行正确分型检验并对其结果进行科学解释是法医 DNA 分析领域中亟待解决的理论技术难题。
 
 ---
+<!-- PDF p129/295 -->
 
 运用新一代测序技术对混合 DNA 进行 STR 基因座和 SNP 位点综合测序，揭示目的片段的长度多态性和序列多态性，并结合生物信息学对混合 DNA 不同来源个体的分型进行推断和分离并构建数学算法，以实现混合 DNA 分析从“被动排除”到“主动圈定”的技术提升。
 
@@ -3390,6 +3519,7 @@ DNA 测序（DNA sequencing）
 新一代测序（next generation sequencing，NGS）
 
 ---
+<!-- PDF p130/295 -->
 
 法医新一代测序试剂盒（forensic next generation sequencing kit）
 
@@ -3408,6 +3538,7 @@ DNA 测序（DNA sequencing）
 5. 试述第一代测序与新一代测序在法医检验的应用意义。
 
 ---
+<!-- PDF p131/295 -->
 
 # 第九章 线粒体 DNA 多态性
 
@@ -3428,6 +3559,7 @@ mtDNA 呈闭环双链结构，没有核基因组那样复杂的结构。两条�
 mtDNA 表现为母系遗传，与核基因组有较大差异。与线性的染色体 DNA 的双向对称复制方式不同，环形 mtDNA 是一种特殊的单向复制方式，称为置换环复制或 D- 环（D-loop）复制。mtDNA 的 H 链和 L 链的合成是不对称的，H 链和 L 链各自有复制起点，控制区内含有起始转录的启动子和一个紧密相连的重链 DNA 复制起点（OH）。在重链复制起点（OH）先以 L 链为模板合成一段重链，大约 520～700 核苷酸长度，碱基序列与 L 链互补，处于单链状态，它的 5' 端与 H 链上的 tRNAphe 相邻，
 
 ---
+<!-- PDF p132/295 -->
 
 3'端与tRNApro相邻。在控制区H链、L链和新合成链形成一个三链结构区域，这段新合成链形如大写字母D，故称D环或置换环（displacement loop）。PL主要转录L链，PH主要转录H链（图9-1）。
 
@@ -3454,6 +3586,7 @@ mtDNA 表现为母系遗传，与核基因组有较大差异。与线性的染�
 3. PhyloTremt 是基于编码区和控制区的突变，提供人类 mtDNA 变异的系统进化树及单倍型类群的命名等，该树定期更新，由荷兰科学家建立，可以为人类进化、医学遗传和法医遗传的研究提供参考。网站为：http://www.phylotree.org。
 
 ---
+<!-- PDF p133/295 -->
 
 <div style="text-align: center;">表9-1 人类核DNA和mtDNA的比较</div>
 
@@ -3488,6 +3621,7 @@ mtDNA 直接从母亲传递给她的孩子，这种模型被称为母系遗传�
 对于异质性的 mtDNA 突变，细胞可以承受正常 mtDNA 的减少直到达到一个阈值，然后将会发生细胞凋亡，或细胞的功能受到损坏。当一个组织中有足够多的细胞受到影响后，就会表现出临床
 
 ---
+<!-- PDF p134/295 -->
 
 症状。阈值取决于不同的突变，也取决于细胞的类型。神经元和肌细胞具有较高的能量需求，它们对高突变负荷的耐受能力较低。因此，这些细胞疾病发生的阈值比那些需能量较少的组织低很多。
 
@@ -3518,6 +3652,7 @@ mtDNA 的单核苷酸多态性是指在一个种族不同个体的基因组或�
 
 
 ---
+<!-- PDF p135/295 -->
 
 ## 二、 mtDNA 串联重复序列多态性
 
@@ -3548,6 +3683,7 @@ nt956～nt965 位点处的 C 重复位于 12S rRNA 编码基因内，nt5895～nt
 由于有这些多态性重复序列的存在，mtDNA的长度不总是16 569bp，可能会有10bp左右的增减。比如说接近控制区末端nt514～nt524位点处的二核苷酸重复，在大部分个体中都是CACACACACA或(CA)5，但是在人群中可能会从(CA)3到(CA)7不等；还有其他的一些插入和缺失也可能会造成
 
 ---
+<!-- PDF p136/295 -->
 
 mtDNA 的长度多态性，如 8272 位点处的 9bp CCCCCTCTA 重复在大部分个体中都出现了 2 次，但是在亚洲和太平洋群岛（单倍型 B）及非洲（单倍型 L）的部分个体中只出现了一次。
 
@@ -3570,6 +3706,7 @@ mtDNA 呈单倍型 (haplotype) 遗传，个体多个 SNP 的分型结果构成�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>单倍型类群(群体)</td><td style='text-align: center; word-wrap: break-word;'>编码区多态性</td><td style='text-align: center; word-wrap: break-word;'>控制区多态性(不包括263G, 315.1C)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A(亚洲)</td><td style='text-align: center; word-wrap: break-word;'>663G</td><td style='text-align: center; word-wrap: break-word;'>16233T, 16290T, 16319A, 235G</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B(亚洲)</td><td style='text-align: center; word-wrap: break-word;'>9bp 缺失, 16159C</td><td style='text-align: center; word-wrap: break-word;'>16217C, 16189C</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>C(亚洲)</td><td style='text-align: center; word-wrap: break-word;'>13263G</td><td style='text-align: center; word-wrap: break-word;'>16233T, 16298C, 16327T</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D(亚洲)</td><td style='text-align: center; word-wrap: break-word;'>2092T, 5178A, 8414T</td><td style='text-align: center; word-wrap: break-word;'>16362C</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>H(白人)</td><td style='text-align: center; word-wrap: break-word;'>7028C, 14766C</td><td style='text-align: center; word-wrap: break-word;'>73A 其序列与控制区相同</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>H1(白人)</td><td style='text-align: center; word-wrap: break-word;'>3010A</td><td style='text-align: center; word-wrap: break-word;'>73A 其序列与控制区相同</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>H2(白人)</td><td style='text-align: center; word-wrap: break-word;'>1438A, 4769A</td><td style='text-align: center; word-wrap: break-word;'>73A 其序列与控制区相同</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>H3(白人)</td><td style='text-align: center; word-wrap: break-word;'>6776C</td><td style='text-align: center; word-wrap: break-word;'>73A 其序列与控制区相同</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>H4(白人)</td><td style='text-align: center; word-wrap: break-word;'>3992T</td><td style='text-align: center; word-wrap: break-word;'>73A 其序列与控制区相同</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>H5(白人)</td><td style='text-align: center; word-wrap: break-word;'>4336C</td><td style='text-align: center; word-wrap: break-word;'>73A 其序列与控制区相同</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>H6(白人)</td><td style='text-align: center; word-wrap: break-word;'>3915A</td><td style='text-align: center; word-wrap: break-word;'>73A 其序列与控制区相同</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>H7(白人)</td><td style='text-align: center; word-wrap: break-word;'>4793G</td><td style='text-align: center; word-wrap: break-word;'>73A 其序列与控制区相同</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>I(白人)</td><td style='text-align: center; word-wrap: break-word;'>1719A, 8251A, 10238C</td><td style='text-align: center; word-wrap: break-word;'>16223T, 199C, 204C, 250C</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>J(白人)</td><td style='text-align: center; word-wrap: break-word;'>4216C, 12612G, 13708A</td><td style='text-align: center; word-wrap: break-word;'>16069T, 16126C, 295T</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>J1(白人)</td><td style='text-align: center; word-wrap: break-word;'>3010A</td><td style='text-align: center; word-wrap: break-word;'>462T</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>J2(白人)</td><td style='text-align: center; word-wrap: break-word;'>7476T, 15257A</td><td style='text-align: center; word-wrap: break-word;'>195C</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>K(白人)</td><td style='text-align: center; word-wrap: break-word;'>12372A, 14798C</td><td style='text-align: center; word-wrap: break-word;'>16224C, 16311C</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>L1(非洲)</td><td style='text-align: center; word-wrap: break-word;'>2758A, 3594T, 10810C</td><td style='text-align: center; word-wrap: break-word;'>16187T, 16189C, 16223T, 16278T, 16311C</td></tr></table>
 
 ---
+<!-- PDF p137/295 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>单倍型类群(群体)</td><td style='text-align: center; word-wrap: break-word;'>编码区多态性</td><td style='text-align: center; word-wrap: break-word;'>控制区多态性(不包括263G, 315.1C)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>L2(非洲)</td><td style='text-align: center; word-wrap: break-word;'>3594T</td><td style='text-align: center; word-wrap: break-word;'>16223T, 16278T</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>L3(非洲)</td><td style='text-align: center; word-wrap: break-word;'>3594C</td><td style='text-align: center; word-wrap: break-word;'>16223T</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>M(亚洲)</td><td style='text-align: center; word-wrap: break-word;'>10400T, 10873C</td><td style='text-align: center; word-wrap: break-word;'>16223T, 16298C</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>T(白人)</td><td style='text-align: center; word-wrap: break-word;'>709A, 1888A, 4917G, 10463C, 13368A,\n14905A, 15607G, 15928A, 8697A</td><td style='text-align: center; word-wrap: break-word;'>16126C, 16294T</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>U5(白人)</td><td style='text-align: center; word-wrap: break-word;'>3197C</td><td style='text-align: center; word-wrap: break-word;'>16270T</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>V(白人)</td><td style='text-align: center; word-wrap: break-word;'>4580A, 15904T</td><td style='text-align: center; word-wrap: break-word;'>16298C, 72C</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>W(白人)</td><td style='text-align: center; word-wrap: break-word;'>709A, 1243C, 8251A, 8697G, 8994A</td><td style='text-align: center; word-wrap: break-word;'>16223T, 189G, 195C, 204C, 207A</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>X(白人)</td><td style='text-align: center; word-wrap: break-word;'>1719A, 6221C, 8251G, 14470C</td><td style='text-align: center; word-wrap: break-word;'>16189C, 16223T, 16278T, 195C</td></tr></table>
@@ -3593,6 +3730,7 @@ mtDNA 序列插入时的命名，依据修订序列和样本比对进行分型�
 
 
 ---
+<!-- PDF p138/295 -->
 
 当 mtDNA 序列插入多个碱基时的命名。依据修订序列和样本比对进行分型命名，先确定插入位置，再记录插入碱基个数。例如图 9-8 样本序列在 315 位点后插入多个 C，它们的结果应书写为 315.1C、315.2C，依次类推。
 
@@ -3629,6 +3767,7 @@ mtDNA 命名的不确定会引起不同分析者对同一样本的命名不同�
 当待测样本与 rCRS 进行比对时，长度多态性的命名是需要面对的挑战。各实验室之间对插入和缺失处理不同，造成同一序列的命名不同。FBI 实验室的 Mark Wilson 及同事提出 3 个基本
 
 ---
+<!-- PDF p139/295 -->
 
 建议如下：①运用与参考序列最少数目的差异进行特征分型；②如果不同方法得到的差异数相同，应当优先考虑以下方式的差异(a)插入/缺失，(b)转换和(c)颠换；③插入和缺失应当放在的3'末端(即长度多态性的最末端)。这是分等级的建议，与②和③相比，应当优先考虑①。
 
@@ -3659,6 +3798,7 @@ mtDNA 命名的不确定会引起不同分析者对同一样本的命名不同�
 3. 遗骸 在白骨化的尸体或古尸中，可以用改良的硅珠法从骨骼中提取 mtDNA 来进行法医学鉴定（图9-13，图9-14）。
 
 ---
+<!-- PDF p140/295 -->
 
 <div style="text-align: center;">碱裂解法提取毛干中的mtDNA</div>
 
@@ -3676,6 +3816,7 @@ mtDNA 命名的不确定会引起不同分析者对同一样本的命名不同�
 1. HVR I 和 HVR II 测序模板的扩增 ① M13（-21）L-15997 和 H-16401 引物扩增产物 404bp，是 HVR I 区段 L 链测序模板。在 L-15997 引物的 5′ 端加有 21 个碱基（-TGT AAA ACG ACG ACG GCC AGT-），是测序反应的通用引物；② M13（-21）H-16401 和 L-15997 引物扩增产物 404bp，是 HVR I 区段 H 链测序模板。M13（-21）H-16401 引物带有测序反应需要的通用引物。双链 DNA 序列测定经过 L 和 H 链分别从两个方向的测序，比对两链相应碱基的互补性，可以获得更准确的序列资料；③ M13（-21）L-00029 和 H-00408 引物扩增产物 379bp，是 HVR II 区段 L 链测序模板；④ M13（-21）H-00408 和 L-00029 引物扩增产物 379bp，是 HVR II 区段 H 链测序模板。
 
 ---
+<!-- PDF p141/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_image_box_240_131_829_922.jpg" alt="Image" width="56%" /></div>
 
@@ -3693,6 +3834,7 @@ mtDNA 命名的不确定会引起不同分析者对同一样本的命名不同�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>引物</td><td style='text-align: center; word-wrap: break-word;'>序列</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>L-15926</td><td style='text-align: center; word-wrap: break-word;'>5&#x27;-TCA AAG CTT ACA CCA GTC TTG TCT TGT AAA CC-3&#x27;</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>H-00580</td><td style='text-align: center; word-wrap: break-word;'>5&#x27;-TTG AGG AGG TAA GCT ACA TA-3&#x27;</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>L-15997</td><td style='text-align: center; word-wrap: break-word;'>5&#x27;-CAC CAT TAG CAC CCA AAG CT-3&#x27;</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>H-16401</td><td style='text-align: center; word-wrap: break-word;'>5&#x27;-TGA TTT CAC GGA GGA TGG TG-3&#x27;</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>L-00029</td><td style='text-align: center; word-wrap: break-word;'>5&#x27;-GGT CTA TCA CCC TAT TAA CCA C-3&#x27;</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>H-00408</td><td style='text-align: center; word-wrap: break-word;'>5&#x27;-CTG TTA AAA GTG CAT ACC GCC A-3&#x27;</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>M13(-21)L-15997</td><td style='text-align: center; word-wrap: break-word;'>5&#x27;-TGT AAA ACG ACG ACG GCC AGT CAC CAT TAG CAC CCA AAG CT-3&#x27;</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>M13(-21)H-16401</td><td style='text-align: center; word-wrap: break-word;'>5&#x27;-TGT AAA ACG ACG ACG GCC AGT TGA TTT CAC GGA GGA TGG TG-3&#x27;</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>M13(-21)L-00029</td><td style='text-align: center; word-wrap: break-word;'>5&#x27;-TGT AAA ACG ACG ACG GCC AGT GGT CTA TCA CCC TAT TAA CCA C-3&#x27;</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>M13(-21)H-00408</td><td style='text-align: center; word-wrap: break-word;'>5&#x27;-TGT AAA ACG ACG ACG GCC AGT CTG TTA AAA GTG CAT ACC GCC A-3&#x27;</td></tr></table>
 
 ---
+<!-- PDF p142/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_image_box_347_102_665_1015.jpg" alt="Image" width="30%" /></div>
 
@@ -3709,6 +3851,7 @@ mtDNA 命名的不确定会引起不同分析者对同一样本的命名不同�
 
 
 ---
+<!-- PDF p143/295 -->
 
 3. mtDNA 的 PCR 循环测序 用制备好的测序模板，按上述 PCR 循环测序技术进行序列测定，通常序列分析用自动激光荧光测序仪完成。
 
@@ -3735,6 +3878,7 @@ mtDNA 多态性较好的 STR 位点只有一个，即位于 D 环中 nt514～nt5
 1918年，俄国十月革命期间，沙皇Nicholas二世和他的家人被处以极刑。行刑队击毙了他们以后，在尸体上泼洒硫酸，以致尸体无法辨认，并把他们掩埋在一条公路下的浅坑内。此后，他们的残骸一直去向不明。直到1991年7月，在俄国Ekaterinburg附近的一座浅墓穴内发现了9具骸骨，他们极有可能就是末代沙皇和他的家人以及仆从。但由于面颅破坏严重，计算机辅助颅像重合技术和齿科学分析等众多法医检验技术根本无法识别。俄国联邦首席法医师求助于英国法庭科学服务部（FSS）对骸骨进行DNA分析以识别骸骨身份，用5个STR遗传标记对9具骸骨进行分析提示，9具骸骨中包括Romanov家庭成员（沙皇、皇后及3个孩子）、3个佣人和家庭医生。STR等位基因分析建立了残骸间的家庭关系，但仍需要确证这些残骸是来自俄国的皇室家族成员。mtDNA分析解决了这个问题。从每具遗骸股骨中提取mtDNA进行测序，然后对Romanov家族的母系后代的血液样本进行了测序。爱丁堡公爵，即英国女王伊丽莎白的丈夫Philip亲王，是皇后Alexandra母系直系后裔的曾外甥，因此与他的血液样本测序结果的比较可以证实孩子间的同胞关系及与皇后家族的母系关系。在这次检测的mtDNA控制区740个碱基中，Philip亲王与疑为皇后的被鉴定样本和3个孩子的序列完全匹配。疑为沙皇的被鉴定样本的mtDNA序列与沙皇Nicholas二世外祖母的母系直系后裔的两个亲属比较后发现，只有nt16169碱基不同。在这个位置，疑为沙皇的被鉴定样本是两个碱基的混合（T和C），即异质性；而亲属的血液样本只有T碱基。为了进一步核实残骸的沙皇身份，他们又挖掘了Nicholas二世兄弟Georgij Romanov公爵的骸骨，并由军方DNA鉴定实验室检验，结果在mtDNA序列的同一碱基位置也发现有异质性。由于在两个无关个体间发生这种异质性的机会非常少，从而证实这些骸骨确是沙皇Nicholas二世和他的家庭成员，并以皇室家族葬礼安葬。
 
 ---
+<!-- PDF p144/295 -->
 
 ## 第五节 mtDNA 分型的特殊问题
 
@@ -3749,6 +3893,7 @@ mtDNA 的异质性是在实际案件材料分析中发现的。对样品 mtDNA �
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>测序结果</td><td style='text-align: center; word-wrap: break-word;'>观察报告</td><td style='text-align: center; word-wrap: break-word;'>解释方法</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A: CCACCCCTCAC\nB: CCACCCCTCAC</td><td style='text-align: center; word-wrap: break-word;'>两条序列的所有碱基都一致</td><td style='text-align: center; word-wrap: break-word;'>不排除两样本来自具有母系亲缘关系的两个体</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A: CCACTCCTCG\nB: CCACCCCTCAC</td><td style='text-align: center; word-wrap: break-word;'>两条序列在两个位点处存在碱基差异</td><td style='text-align: center; word-wrap: break-word;'>排除两样本来自具有母系亲缘关系的两个体</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A: CCACCCNTCAC\nB: CCACCCCTCAC</td><td style='text-align: center; word-wrap: break-word;'>一条序列中有一个碱基无法确定，其他位点相同</td><td style='text-align: center; word-wrap: break-word;'>一般不排除两样本来自具有母系亲缘关系的两个体或者不能得出结论</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A: CCACCCNTCAC\nB: CNACCCCTCAC</td><td style='text-align: center; word-wrap: break-word;'>两条序列在两个不同位点都有不确定的碱基，其他位点相同</td><td style='text-align: center; word-wrap: break-word;'>不能得出结论</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A: CCACCCCTCA/GC\nB: CCACCCCTCAC</td><td style='text-align: center; word-wrap: break-word;'>一条序列中的一个位点处存在异质性，另一序列没有，其他位点相同</td><td style='text-align: center; word-wrap: break-word;'>不排除两样本来自具有母系亲缘关系的两个体</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A: CCACCCCTCA/GC\nB: CCACCCCTCA/GC</td><td style='text-align: center; word-wrap: break-word;'>两条序列在同一位点处存在相同的异质性，其他位点相同</td><td style='text-align: center; word-wrap: break-word;'>不排除两样本来自具有母系亲缘关系的两个体</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A: CCACTCCTCAC\nB: CCACCCCTCAC</td><td style='text-align: center; word-wrap: break-word;'>两条序列只有一个位点处存在碱基差异且无异质性</td><td style='text-align: center; word-wrap: break-word;'>一般不排除两样本来自具有母系亲缘关系的两个体，或者不能得出结论</td></tr></table>
 
 ---
+<!-- PDF p145/295 -->
 
 mtDNA 结果的解释一般可以分为三类：排除、不能定论、或不能排除（表 9-7）。如果未知样本序列和已知的对照序列有两个或两个以上的核苷酸之间的差异（不包括长度异质性），就可以排除来自同一人或家系。如果未知样本序列和已知的对照序列有一个核苷酸之间的差异，无论二者在 HVRⅡ是否具有共同的长度变异，未知样本序列分析结果将是不能定论。如果未知样本序列和已知的对照序列仅在 HVRⅡ长度变异不同，其他位置碱基完全一致，未知样本序列分析结果将是不能定论。如果未知样本序列数据和已知的对照序列数据在每个位点上都有一致的碱基序列（包括具有共同的长度变异），未知样本就不能排除是来自同一人或同一家系。在遇到含糊不清的情况下例如组织异质性序列分析时，不同的样本会有共同碱基。在同一位点的组织异质的两种样本比对时，不能依据这一种序列数据做出排除的结论。尤其是在 HVRⅡ长度变异的多聚 C，不能用排除来解释结果。由于潜在突变，在母子之间发现了单位点碱基的突变时，也不能彼此排除。不同组织 mtDNA 异质性数据库也应建立，以确保正确的分型。
 
@@ -3793,6 +3938,7 @@ mtDNA 结果的解释一般可以分为三类：排除、不能定论、或不�
 5. mtDNA 在个体识别鉴定中真正的价值是什么？
 
 ---
+<!-- PDF p146/295 -->
 
 # 第十章 二等位基因 DNA 遗传标记
 
@@ -3821,6 +3967,7 @@ SNP 具有以下特点：
 4. SNP 遗传标记突变率较 STR 低，具有较高的稳定性。
 
 ---
+<!-- PDF p147/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/img_in_image_box_309_99_724_338.jpg" alt="Image" width="39%" /></div>
 
@@ -3847,6 +3994,7 @@ SNP 作为潜在的法医遗传标记最主要的原因是 SNP 的扩增片段�
 但是，由于 SNP 的二等位基因性质，比有多个等位基因 STR 的多态性程度大大降低，因此需要更多的 SNP 遗传标记，方能获得与多等位基因 STR 标记相当的识别率。研究认为 50 个 SNP 可以达到 12 个 STR 基因座的识别率。当每个 SNP 的等位基因频率为 0.1 和 0.9 时，62 个 SNP 的平均匹配概率为一百亿分之一。对于有母亲参加的三联体亲子鉴定，需要 31～81 个 SNP 才能达到 99.9% 的排除概率，而对于二联体亲子鉴定，这些 SNP 只能达到 80% 的排除率。由于 SNP 位点在不同人群中具有不同的等位基因频率，所以实际工作中 SNP 的需求量是不同的。大约需要 50～100 个 SNP 才能获得相当于 10～16 个 STR 基因座的识别能力。如何实现同时复合扩增足够的 SNP 标记，是 SNP 应用于法医 DNA 分型的一个巨大挑战。目前的研究已经能够做到在一个反应体系中同时复合扩增 50 个以上的 SNP。
 
 ---
+<!-- PDF p148/295 -->
 
 此外，二等位基因 SNP 在分析混合样本中也存在很大困难，因为对于只有两个等位基因的图谱，很难判断是一个杂合子的单一样本，还是两个纯合子的混合样本或一个杂合子和一个纯合子的混合样本，这就需要 SNP 等位基因的准确定量信息。再次，目前尚未建立核心 SNP 位点及统一的检测技术平台，且各国法庭科学 DNA 数据库中收录了大量的 STR 数据。所以未来很多年内 SNP 不太可能取代 STR 作为案件调查获取信息的主要手段。表 10-1 列出了 SNP 与 STR 遗传标记的对比。
 
@@ -3867,6 +4015,7 @@ SNP 作为潜在的法医遗传标记最主要的原因是 SNP 的扩增片段�
 对于 IISNPs，目前研究比较成熟的是欧洲 SNPforID 协会研制的 52 SNP-plex，包含 52 个处于连锁平衡状态的常染色体 SNP 基因座，用复合 PCR 及微测序法进行分型，在亚洲人群和欧洲人群的非父排除概率分别为 0.9991 和 0.9998，具体数据可登录 http://www.snpforid.org 网站查询。对 52 SNP-plex 系统在亲子鉴定中的应用价值进行系统评估，分析了 124 个真三联体家系，父权指数在  $ 10^5 \sim 10^6 $ 之间；父亲与孩子二联体的父权指数在  $ 10^3 \sim 10^4 $ 之间。与 15 个 STR 基因座的父权指数相比，该 SNP 体系的父权指数低 5～50 倍。但在这 124 个案例中，发现 STR 基因座有 6 个突变，SNP 基因座无突变，表明 52 SNP-plex 体系在亲权关系鉴定中是一个非常有效的系统。尤其对于涉及移民的亲权鉴定案件，往往缺乏父母一方的信息，或需要分别计算父亲和母亲的亲权指数，并且需要考虑排除叔侄关系或
 
 ---
+<!-- PDF p149/295 -->
 
 姨亲关系。对于这样的案件，常规STR检验往往不能提供足够的证据以得到满意的结论。因此，对于复杂的亲权鉴定案件，补充SNP基因座较STR基因座可能更有效。
 
@@ -3891,6 +4040,7 @@ Y 染色体 SNP（Y-SNP）的父系遗传特征使其能够有效评估不同人
 X 染色体 SNP（X-SNP）因其独特的遗传方式，即交叉遗传和伴性遗传，在一些特殊亲缘关系鉴定中具有独特优势，如缺乏双亲的同胞姐妹认亲、同父异母的半同胞姐妹认定，以及无其他参照样本的祖母与孙女的亲缘关系鉴定等。在推断至少包括一个女性的二联体亲缘关系鉴定中（如母女、
 
 ---
+<!-- PDF p150/295 -->
 
 母子、父女)，X染色体也可以提供很有价值的补充信息，且在一定程度上更具优势。目前已有一些X-SNP的群体遗传学数据及初步的法医学应用报道。
 
@@ -3917,6 +4067,7 @@ X 染色体 SNP（X-SNP）因其独特的遗传方式，即交叉遗传和伴性
 InDel 具有与 SNP 相近的突变率，即突变率明显低于 STR；扩增片段可小于 100bp，有助于降解样本的 DNA 分型；二态的分型结果易于分析和检测，InDel 的两个等位基因表现为片段长度多态性，可以采用目前 STR 分型常用的复合荧光多重 PCR 联合毛细管电泳技术进行检测，而且不会出现
 
 ---
+<!-- PDF p151/295 -->
 
 stutter 峰等人工伪峰，等位基因分型更为简便。因此，InDel 兼具 SNP 与 STR 的某些特征，是法医学理想的遗传标记。
 
@@ -3939,6 +4090,7 @@ InDel 遗传标记还被应用于复杂亲缘鉴定的案件，有研究对假�
 Alu 序列被认为是研究人类起源、进化、融合与多样性的重要遗传标记。Alu 家族是灵长类基因组特有的含量丰富的重复序列，是短散在重复元件（short interspersed elements，SINEs）中最大的一个家族，也是基因组中最活跃的遗传元件之一。Alu 序列因其可被限制性核酸内切酶 Alu I 切割而得名。Alu 序列长约 300bp，经过 6500 万年的进化，它在基因组中的拷贝数超过了 100 万，占基因组的 10%。Alu 序列的插入可改变 DNA 结构，主要表现为插入多态性。这种多态性不仅表现为插入位置不同，也表现为插入/缺失的多态性，Alu 插入多态性的二等位基因表现为 DNA 长度的差异，可用于法医学个体识别与亲子鉴定。已有研究报道 32 个 Alu 插入多态性遗传标记组成的系统在俄罗斯群体的平均匹配概率达到  $ 5.53 \times 10^{-14} $，非父排除概率达到了 99.784%。Alu 插入多态性可记录种族特征，因此在法医学种族推断方面，Alu 序列也具有较高应用价值。此外，Alu 序列还可用于种属鉴定、性别鉴定及 DNA 定量分析，是法医学应用价值较高的遗传标记。
 
 ---
+<!-- PDF p152/295 -->
 
 ## 第三节 分析技术
 
@@ -3963,6 +4115,7 @@ DNA 芯片技术主要包括四个主要步骤：芯片制备、样品制备、�
 2. 样品制备 生物样品往往是复杂的生物分子混合体，除少数特殊样品外，一般不能直接与芯片反应。有时样品量很小，所以，必须将样品进行提取、扩增，获取其中 DNA，然后用荧光标记，以提高检测的灵敏度和使用者的安全性。
 
 ---
+<!-- PDF p153/295 -->
 
 3. 杂交反应 杂交反应是荧光标记的样品与芯片上的探针进行的反应并产生一系列信息的过程。选择合适的反应条件能使生物分子间反应处于最佳状态，以减少生物分子之间的错配率。
 
@@ -3991,6 +4144,7 @@ DNA 芯片的优点在于：高通量、大规模、高度平行性、快速高�
 MALDI-TOF-MS 技术的基本原理是将样品分散在基质分子（尼古丁酸及其同系物）中并形成晶体。当用激光（337nm 的氮激光）照射晶体时，基质从激光中吸收能量，样品解吸附，基质 - 样品之间发生电荷转移使得样品分子电离，电离的样品在电场作用下加速飞过飞行管道，根据到达检测器的
 
 ---
+<!-- PDF p154/295 -->
 
 飞行时间不同而被检测，即测定离子的质量电荷之比(M/Z)与离子的飞行时间成正比来检测离子，并测得样品分子的分子量，见图10-4。例如，检测DNA样品时，DNA离子按其质量大小先后通过检测器，DNA片段越短，越早到达检测器。
 
@@ -4013,6 +4167,7 @@ MALDI-TOF-MS 技术的基本原理是将样品分散在基质分子（尼古丁�
 4. SNP 特异的 PEX 反应 apoE 的 334nt 特异 PEX 引物为 5′-GCGGACATGGAGGACGTG-3′。10μl 扩增体系：纯化后的 PCR 产物(模板) 1.5μl (约 150ng DNA)，热稳定测序酶(TS) 0.5μl (2U/μl)，TS 反应缓冲液 1μl，引物 1μl (20μmol/L)，ddCTP 0.3μl，ddGTP 0.3μl，dTTP 0.4μl (各 2μmol/L)。循环条件：95°C 5 分钟预变性后，95°C 10 秒变性，41°C 30 秒退火，72°C 10 秒延伸，循环 60 次，最后经 72°C 2 分钟延伸。
 
 ---
+<!-- PDF p155/295 -->
 
 5. PEX 产物纯化 用磁珠纯化试剂盒纯化。最后将纯化产物溶解于 5.0μl 溶解缓冲液中待测。
 
@@ -4045,6 +4200,7 @@ MALDI-TOF-MS 在 DNA 分型分析方面还存在不足，主要原因是：①�
 
 
 ---
+<!-- PDF p156/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/img_in_image_box_285_111_711_376.jpg" alt="Image" width="40%" /></div>
 
@@ -4077,6 +4233,7 @@ MALDI-TOF-MS 在 DNA 分型分析方面还存在不足，主要原因是：①�
 此外，利用焦磷酸测序技术产生的荧光信号没有碱基种类的差异，可以结合DNA样本混合（DNA
 
 ---
+<!-- PDF p157/295 -->
 
 Pooling）方法应用于等位基因频率的分析及相关性研究，具有准确灵敏、简便、快速、低耗的特点。该方法可以将众多样本 DNA 混合后进行扩增，然后进行一次焦磷酸测序反应，通过比较同一位点不同碱基的峰图的比例获得样品中该 SNP 位点估计等位基因频率。此方法可以大大减少样品、试剂消耗，同时提高建库的速度。因此是构建大规模群体基因频率数据库的良好选择。
 
@@ -4105,6 +4262,7 @@ Pooling）方法应用于等位基因频率的分析及相关性研究，具有�
 微测序技术主要步骤为（图10-10）：
 
 ---
+<!-- PDF p158/295 -->
 
 1. PCR 扩增包括 SNP 位点的区域，根据实验目的可选用单一 PCR 或复合 PCR 进行。
 
@@ -4139,6 +4297,7 @@ Pooling）方法应用于等位基因频率的分析及相关性研究，具有�
 TaqMan 技术目前已广泛地应用与 SNP 的基因型检测。该技术的基本原理就是设计一对具有特异荧光标记的寡核苷酸探针，即 TaqMan 探针。其中一种荧光基团被用来标记野生型，另一种荧光基团则标记突变型。每种探针带有 5′ 端特异荧光基团和 3′ 端荧光淬灭基团。PCR 反应中只有与 DNA 模板的碱基匹配的 TaqMan 探针可以与扩增片段杂交，此时 DNA 聚合酶的 5′→3′ 核酸外切酶功能将
 
 ---
+<!-- PDF p159/295 -->
 
 探针的 5' 端荧光报告基团切除，使其与荧光淬灭基团分离，从而发出特定波长的荧光信号。同时未杂交的探针，其荧光报告基团无法被切除，因此仍然被 3' 端的荧光淬灭基团所淬灭，无法发射任何荧光信号。因此，根据所检测到的荧光信号，可以判断模板 DNA 的基因型。如图 10-11 所示，若个体为等位基因 1 纯合子，则绿色荧光信号强而蓝色荧光信号弱；若个体为等位基因 2 纯合子，则蓝色荧光信号强而绿色荧光信号弱；若为杂合子则蓝色和绿色信号强度相当。一次实验所检测的碱基变化的数量取决于实验的设计和荧光定量 PCR 仪所支持的荧光基团检测种类。
 
@@ -4173,6 +4332,7 @@ TaqMan 技术目前已广泛地应用与 SNP 的基因型检测。该技术的�
 二等位基因多态性是指只有两个等位基因的遗传标记，目前法医学领域涉及的二等位基因 DNA 标记主要包括 SNP 和 InDel。SNP 是人类基因组中含量最丰富的 DNA 序列多态性，被认为是继 STR
 
 ---
+<!-- PDF p160/295 -->
 
 后的第三代遗传标记，具有突变率低、更能分析高度降解 DNA 样本、自动化程度高、能够提供 STR 不能提供的一些特殊信息等优势。SNP 在法医学的应用分为四类：个体识别 SNP、祖先信息 SNP、系谱信息 SNP、表型信息 SNP。InDel 即由于 DNA 片段的插入或缺失形成的 DNA 多态性，插入或缺失的 DNA 片段可以是 1 个到数百个核苷酸，其两个等位基因可以简单地分为短和长。InDel 具有突变率低、扩增片段短、易于分析和检测，兼具 SNP 与 STR 的某些特征，是法医学理想的遗传标记。SNP 的检测方法有很多种，目前常用的技术包括 SNaPShot 技术、焦磷酸测序技术、TaqMan 技术、MALDI-TOF-MS 技术和 DNA 芯片技术。
 
@@ -4215,6 +4375,7 @@ DNA 芯片（DNA chip）
 5. 二等位基因遗传标记的检测技术有哪些，各自的优缺点是什么？
 
 ---
+<!-- PDF p161/295 -->
 
 # 第十一章 表达产物水平遗传标记
 
@@ -4243,6 +4404,7 @@ DNA 芯片（DNA chip）
 红细胞血型命名没有统一规定，由发现者根据具体情况命名，如 ABO 系统是依据抗原的种类确定名称，Rh 系统是根据免疫动物命名，Lewis、Duffy 等是根据首次发现含有抗体的患者的姓氏命名的。国际输血学会（ISBT）建议对红细胞血型系统使用数字命名如下：
 
 ---
+<!-- PDF p162/295 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>编号</td><td style='text-align: center; word-wrap: break-word;'>系统名</td><td style='text-align: center; word-wrap: break-word;'>ISTB\n标记名</td><td style='text-align: center; word-wrap: break-word;'>基因名</td><td style='text-align: center; word-wrap: break-word;'>染色体定位</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>001</td><td style='text-align: center; word-wrap: break-word;'>ABO</td><td style='text-align: center; word-wrap: break-word;'>ABO</td><td style='text-align: center; word-wrap: break-word;'>ABO</td><td style='text-align: center; word-wrap: break-word;'>9q34.1-q34.2</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>002</td><td style='text-align: center; word-wrap: break-word;'>MNS</td><td style='text-align: center; word-wrap: break-word;'>MNS</td><td style='text-align: center; word-wrap: break-word;'>GYPA, GYPB, GYPE</td><td style='text-align: center; word-wrap: break-word;'>4q28-q31</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>003</td><td style='text-align: center; word-wrap: break-word;'>P</td><td style='text-align: center; word-wrap: break-word;'>P1</td><td style='text-align: center; word-wrap: break-word;'>P1</td><td style='text-align: center; word-wrap: break-word;'>22q11.2-qter</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>004</td><td style='text-align: center; word-wrap: break-word;'>Rh</td><td style='text-align: center; word-wrap: break-word;'>RH</td><td style='text-align: center; word-wrap: break-word;'>RHD, RHCE</td><td style='text-align: center; word-wrap: break-word;'>1p36.2-p34</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>005</td><td style='text-align: center; word-wrap: break-word;'>Lutheran</td><td style='text-align: center; word-wrap: break-word;'>LU</td><td style='text-align: center; word-wrap: break-word;'>LU</td><td style='text-align: center; word-wrap: break-word;'>19q13.2</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>006</td><td style='text-align: center; word-wrap: break-word;'>Kell</td><td style='text-align: center; word-wrap: break-word;'>KEL</td><td style='text-align: center; word-wrap: break-word;'>KEL</td><td style='text-align: center; word-wrap: break-word;'>7q33</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>007</td><td style='text-align: center; word-wrap: break-word;'>Lewis</td><td style='text-align: center; word-wrap: break-word;'>LE</td><td style='text-align: center; word-wrap: break-word;'>FUT3</td><td style='text-align: center; word-wrap: break-word;'>19p13.3</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>008</td><td style='text-align: center; word-wrap: break-word;'>Duffy</td><td style='text-align: center; word-wrap: break-word;'>FY</td><td style='text-align: center; word-wrap: break-word;'>FY</td><td style='text-align: center; word-wrap: break-word;'>1q22-q23</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>009</td><td style='text-align: center; word-wrap: break-word;'>Kidd</td><td style='text-align: center; word-wrap: break-word;'>JK</td><td style='text-align: center; word-wrap: break-word;'>SLC14A1</td><td style='text-align: center; word-wrap: break-word;'>18q11.1-q11.2</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>010</td><td style='text-align: center; word-wrap: break-word;'>Diego</td><td style='text-align: center; word-wrap: break-word;'>DI</td><td style='text-align: center; word-wrap: break-word;'>SLC4A1</td><td style='text-align: center; word-wrap: break-word;'>17q21-q22</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>011</td><td style='text-align: center; word-wrap: break-word;'>Yt</td><td style='text-align: center; word-wrap: break-word;'>YT</td><td style='text-align: center; word-wrap: break-word;'>ACHE</td><td style='text-align: center; word-wrap: break-word;'>7q22</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>012</td><td style='text-align: center; word-wrap: break-word;'>Xg</td><td style='text-align: center; word-wrap: break-word;'>XG</td><td style='text-align: center; word-wrap: break-word;'>XG, MIC2</td><td style='text-align: center; word-wrap: break-word;'>Xp22.32, Yp11.3</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>013</td><td style='text-align: center; word-wrap: break-word;'>Scianna</td><td style='text-align: center; word-wrap: break-word;'>SC</td><td style='text-align: center; word-wrap: break-word;'>ERMAP</td><td style='text-align: center; word-wrap: break-word;'>1p36.2-p22.1</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>014</td><td style='text-align: center; word-wrap: break-word;'>Dombrock</td><td style='text-align: center; word-wrap: break-word;'>DO</td><td style='text-align: center; word-wrap: break-word;'>DO</td><td style='text-align: center; word-wrap: break-word;'>12p13.2-p12.1</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>015</td><td style='text-align: center; word-wrap: break-word;'>Colton</td><td style='text-align: center; word-wrap: break-word;'>CO</td><td style='text-align: center; word-wrap: break-word;'>AQP1</td><td style='text-align: center; word-wrap: break-word;'>7p14</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>016</td><td style='text-align: center; word-wrap: break-word;'>Landsteiner-Wiener</td><td style='text-align: center; word-wrap: break-word;'>LW</td><td style='text-align: center; word-wrap: break-word;'>LW</td><td style='text-align: center; word-wrap: break-word;'>19p13.3</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>017</td><td style='text-align: center; word-wrap: break-word;'>ChidoHRodgers</td><td style='text-align: center; word-wrap: break-word;'>CHHRG</td><td style='text-align: center; word-wrap: break-word;'>C4A, C4B</td><td style='text-align: center; word-wrap: break-word;'>6p21.3</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>018</td><td style='text-align: center; word-wrap: break-word;'>Hh</td><td style='text-align: center; word-wrap: break-word;'>H</td><td style='text-align: center; word-wrap: break-word;'>FUT1</td><td style='text-align: center; word-wrap: break-word;'>19q13</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>...</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>029</td><td style='text-align: center; word-wrap: break-word;'>GIL</td><td style='text-align: center; word-wrap: break-word;'>GIL</td><td style='text-align: center; word-wrap: break-word;'>AQP3</td><td style='text-align: center; word-wrap: break-word;'>9p13</td></tr></table>
@@ -4264,6 +4426,7 @@ DNA 芯片（DNA chip）
 红细胞血型的检测通常应用凝集反应（agglutination），即在颗粒性抗原悬液中加入对应的抗体，抗体与抗原决定簇特异结合，使颗粒性抗原集聚成团块的现象。红细胞与对应的抗体发生的凝集反应称作红细胞凝集反应。
 
 ---
+<!-- PDF p163/295 -->
 
 1. 红细胞的凝集反应 红细胞的凝集反应过程可以分为两个步骤，即红细胞抗原与抗体的特异性结合（致敏）和结合了抗体的红细胞形成网状团块（凝集）。
 
@@ -4296,6 +4459,7 @@ ABO 抗原在红细胞上数量丰富且其抗原决定簇为糖脂的寡糖部�
 间接抗球蛋白试验的原理为待分型检测的红细胞与抗血清反应，相应血型抗体使红细胞致敏。然后加入抗人球蛋白血清，抗人球蛋白抗体与致敏红细胞上的血型抗体发生抗原抗体反应，如同在致敏红细胞间“搭桥”，使红细胞出现可见凝集，证明待测红细胞上具有与抗血型抗体相对应的抗原。阴性结果则证明待测红细胞上没有与血型抗体相对应的抗原，综合红细胞的反应结果，判断红细胞的血型。
 
 ---
+<!-- PDF p164/295 -->
 
 ## 二、 ABO 血型
 
@@ -4326,6 +4490,7 @@ ABO 皿型抗原均以 H 物质作为基础物质。H 物质是由 19 号染色�
 1. ABO 等位基因结构与命名 ABO 基因座位于人类第 9 号染色体 (9q34)，全长约 18Kb，有 7 个外显子（图 11-3），编码产生糖基转移酶。A 和 B 等位基因间存在 7 个单碱基差异，其中 3 个属于同义突变，4 个属于错义突变，导致编码的酶蛋白有 4 个氨基酸残基不同，是 A 和 B 基因产物特异性不同的分子基础。A 基因编码 α3-N-乙酰-D-氨基半乳糖转移酶，B 基因编码 α3-D-半乳糖转移酶。O 基因仅编码合成一条无酶活性的短肽，主要是因为基因中出现一个单碱基缺失所致。编码突变，使终止密码提前出现。极少数的 O 基因是由其他类型变异所致（图 11-4，图 11-5）。
 
 ---
+<!-- PDF p165/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/img_in_image_box_138_99_892_468.jpg" alt="Image" width="72%" /></div>
 
@@ -4352,6 +4517,7 @@ A 与 B 抗原特异性取决于半乳糖、氨基半乳糖和岩藻糖组成的
 序列以  $ A^{l} $ 为参照，黑线或黑框表示与  $ A^{l} $ 不同处。图中 * 表示 B 与  $ A^{l} $ 不同处位置为第 796 和第 803 位碱基。左边数字为等位基因的名称，右边数字为每一个等位基因的阅读框大小
 
 ---
+<!-- PDF p166/295 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>0-</td><td style='text-align: center; word-wrap: break-word;'>239</td><td colspan="2">261 Deletion 261</td><td style='text-align: center; word-wrap: break-word;'>467 C to T: Pro to Leu</td><td style='text-align: center; word-wrap: break-word;'>526 C to G: Arg to Gly</td><td style='text-align: center; word-wrap: break-word;'>646 T to A: Phe to Iso</td><td style='text-align: center; word-wrap: break-word;'>657</td><td style='text-align: center; word-wrap: break-word;'>681</td><td style='text-align: center; word-wrap: break-word;'>703 G to A: Gly to Ser</td><td style='text-align: center; word-wrap: break-word;'>771</td><td style='text-align: center; word-wrap: break-word;'>796 C to A: Leu to Met</td><td style='text-align: center; word-wrap: break-word;'>802 G to A: Gly to Arg</td><td style='text-align: center; word-wrap: break-word;'>803 G to C: Gly to Ala</td><td style='text-align: center; word-wrap: break-word;'>829</td><td style='text-align: center; word-wrap: break-word;'>871 G to A: Asp to Asn</td><td style='text-align: center; word-wrap: break-word;'>930</td><td style='text-align: center; word-wrap: break-word;'>1 054 C to T: Arg to Trp</td><td style='text-align: center; word-wrap: break-word;'>1 059 Deletion 1 059</td></tr><tr><td colspan="2">Exon 1-5</td><td style='text-align: center; word-wrap: break-word;'>240-</td><td style='text-align: center; word-wrap: break-word;'>297</td><td style='text-align: center; word-wrap: break-word;'>374</td><td style='text-align: center; word-wrap: break-word;'>375-</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>1 062</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td colspan="2">$ A^{1} $</td><td colspan="8">Exon6</td><td colspan="9">Exon7</td></tr><tr><td colspan="2">$ A^{2} $</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td></tr><tr><td colspan="2">$ A^{3} $</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>-</td></tr><tr><td colspan="2">$ A^{x} $</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td></tr><tr><td colspan="2">$ A^{Stronck} $</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td></tr><tr><td colspan="2">ABcis</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td></tr><tr><td colspan="2">$ B^{(A)} $</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td></tr><tr><td colspan="2">B</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td></tr><tr><td colspan="2">$ B^{3} $</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>C</td></tr><tr><td colspan="2">$ O^{1} $</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td></tr><tr><td colspan="2">$ O^{1}variant $</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td></tr><tr><td colspan="2">$ O^{2} $</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>T</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>G</td><td style='text-align: center; word-wrap: break-word;'>C</td><td style='text-align: center; word-wrap: break-word;'>C</td></tr></table>
@@ -4374,6 +4540,7 @@ A 与 B 抗原特异性取决于半乳糖、氨基半乳糖和岩藻糖组成的
 （2）异常的 ABO 型：Cis-AB 型（cis 是顺反子 cistron 的缩写）的血清学特点是：① A 抗原多为  $ A_{2} $；② B 抗原几乎为弱 B；③ 细胞上 H 抗原的量高于正常的  $ A_{2}B $ 型；④ 血清中含有弱抗 B 抗体，可识别自身缺乏的 B 抗原；⑤ 分泌型个体唾液中分泌正常量的 A、H 物质与少量的 B 物质。一般 Cis-AB 型常以弱亚型  $ A_{2}B $、 $ A_{2}B_{3} $， $ A_{x}B $， $ A_{m}B_{m} $ 等形式出现。
 
 ---
+<!-- PDF p167/295 -->
 
 产生 Cis-AB 型的原因有多种，在分子遗传学上主要分为两类：①由不等交换导致 A、B 基因连锁，即在一个染色体的一小段同时存在两个基因 A 和 B。在部分 Cis-AB 型人血清中可获得两种不同性质的 A 与 B 酶，一种类似于  $ A_{2} $ 酶，另一种类似于 B 酶；②由 ABO 基因座的单碱基错义突变导致变异基因的出现，Cis-AB 型变异基因与  $ A^{1} $ 等位基因相比，有 C467T 与 G803C 两处错义突变，使 Cis-AB 型变异基因碱基序列与  $ A^{2} $ 基因一致；与 B 基因相比，Cis-AB 型变异基因有 G297A、T657C 两处同义突变及 G526C、A703G、A796C 三处错义突变，使 Cis-AB 型变异基因与 B 基因碱基序列基本一致，编码合成的酶蛋白具有 A 酶和 B 酶双重活性，可同时催化 A、B 物质的合成。
 
@@ -4396,6 +4563,7 @@ ABO 血型在中国部分群体中的等位基因频率分布见表11-2。
 2. ABO 血型 DNA 分型方法 分子生物学技术将 ABO 血型分型由血清学水平深入到 DNA 水平。DNA 分型方法是针对核苷酸顺序差异而设计的。DNA 分型方法主要的优点是可以区分同一表型的不同基因型，如 A 型可区分 AA 和 AO。
 
 ---
+<!-- PDF p168/295 -->
 
 <div style="text-align: center;">表 11-3 ABO 血型分型的正反定型试验</div>
 
@@ -4428,6 +4596,7 @@ ABO 血型在中国部分群体中的等位基因频率分布见表11-2。
 1. 基因结构与功能 两个结构基因是指第19条染色体两个紧密连锁的基因座 FUT1（H）和 FUT2（Se）。两基因各自编码表达一种  $ \alpha_{2} $-岩藻糖转移酶。FUT1 基因座编码产物是 365 个氨基酸残基组成  $ \alpha_{2} $-L-岩藻糖转移酶，催化 L-岩藻糖转移至血型前体物质上形成 H 抗原。FUT2 基因座与 FUT1 基因座紧密连锁，相距约 40kb，大部分序列与 FUT1 同源，编码产物是 332 个氨基酸残基组成的  $ \alpha_{2} $-岩藻糖转移酶，比 FUT1 基因编码的酶在 N 端多出 11 个氨基酸残基，只作用于分泌腺细胞。
 
 ---
+<!-- PDF p169/295 -->
 
 FUT1（H）基因编码的 α2-岩藻糖转移酶作用的底物是Ⅱ型糖链，FUT2（Se）基因编码的 α2-岩藻糖转移酶的底物是Ⅰ型糖链。红细胞本身只产生Ⅱ型糖链的 H 抗原。分泌型人唾液腺细胞有 Se 和 H 基因，同时表达Ⅰ型和Ⅱ型 H 抗原，而非分泌型为 se 隐性基因，表达Ⅰ型糖链受阻。白色人种的非分泌基因（se）是 FUT2 基因座 G428A 单碱基无义突变，形成了终止密码，导致编码一条仅由 142 个氨基酸残基组成的无酶活性的短肽，称作 se1 基因。黄种人的非分泌基因是 A385T 单碱基错义突变，使酶蛋白 129 位的异亮氨酸被苯丙氨酸所置换，酶活性仅相当正常的 α2-FUT 的 2%～5%，称作 se2 基因，因此也称作弱分泌基因。这种突变的民族性差别说明了为什么黄种人非分泌型个体的人体液中也有少量的血型物质而白人非分泌型个体的分泌液中确实不分泌血型物质（表 11-4）。此外，FUT2 基因座也存在其他类型的突变。
 
@@ -4452,6 +4621,7 @@ FUT1（H）基因编码的 α2-岩藻糖转移酶作用的底物是Ⅱ型糖链�
 圆圈内为决定 ABH 抗原特异性的糖结构；方框内为血型前体物质的末端核心结构，分泌型个体体液与分泌液中的血型物质以Ⅰ型结构为主
 
 ---
+<!-- PDF p170/295 -->
 
 物质。其出现率约为4.0%～10.3%。称作矛盾分泌型（aberrant secretors）。矛盾分泌型的发生机理尚不十分明确，这一现象在法医学检验实践中应受到高度重视。
 
@@ -4484,6 +4654,7 @@ Walsh 与 Montgomery（1947）在研究一死胎病例时，在母亲的血清�
 MN 和 Ss 血型抗原决定簇分别由血型糖蛋白 A（glycophorin A，GPA）和血型糖蛋白 B（glycophorin B，GPB）携带，是位于人红细胞表面的唾液酸糖蛋白（sialogly-coprotein，SGP），为红细胞膜的构成成
 
 ---
+<!-- PDF p171/295 -->
 
 分。MNSs 物质没有水溶性形式。由于 M、N 决定簇都是唾液酸糖蛋白，因此经唾液酸酶或蛋白酶处理，即丧失 M 与 N 的抗原活性。
 
@@ -4514,6 +4685,7 @@ M 和 N 为共显性等位基因，S 和 s 也为共显性等位基因。MNSs �
 Levine 和 Steetson（1939）在一新生死产儿母亲体内发现了一种新的红细胞抗体。在输同样 O 型血时却发生了强烈的输血反应，推测是由于胎儿抗原刺激，在母体内产生的一种新抗体引起了输血反应。该抗体与 104 例 O 型人做凝集试验，有 80 人发生凝集反应。虽然 Levine 并没有命名，该抗
 
 ---
+<!-- PDF p172/295 -->
 
 体实际上是人类发现的第一例 Rh 抗体。为了弄清引起新生儿溶血症的抗体，1940 年 Landsteiner 与 Wiener 用猕猴血液免疫兔子与豚鼠，发现抗血清不仅能与猕猴红细胞发生反应，也能与纽约 85% 白人的红细胞发生反应，由于这类抗原存在于所有的猕猴（rhesus monkey）的红细胞上，故命名为 Rh 因子，将凡能与抗 rhesus 血清起反应的 85% 白人称为 Rh 阳性，而其余不起反应的 15% 白人称为 Rh 阴性。
 
@@ -4544,6 +4716,7 @@ Levine 和 Steetson（1939）在一新生死产儿母亲体内发现了一种新
 5. 现在已经摈弃了 RH 血型基因两个假说，即 Fiber-Race 等的 C, D, E 三个紧密连锁的基因位点学说和 Wiener 的 Rh-Hr 单一基因的多表位学说。
 
 ---
+<!-- PDF p173/295 -->
 
 所有 RhD(+) 人具有 RHD 基因，而 RhD(-) 人却有不同的遗传背景。白种人的 RhD(-) 个体缺乏 RHD 基因，极个别人具有 RHD 基因；黄种人的 RhD(-) 个体中有 30% 的人具有 RHD 基因；非洲黑人的 RhD(-) 是 RHD 基因第三内含子与第四外显子交界处插入了 37 个碱基，第五与第六外显子分别出现一处错义突变和无义突变所致。Cc 抗原多态性是由于 RHCE 基因第 1 外显子与 2 外显子发生了 6 个碱基替代，从而使 4 个氨基酸发生改变，导致产生 C 或 c 抗原。Ee 多态性与 RHCE 基因第 5 外显子上一个碱基替代有关。这个碱基替代使位于第 4 个细胞外多肽环上的一个氨基酸发生改变，表现为 E 或 e 特异性（表 11-6）。
 
@@ -4562,6 +4735,7 @@ Levine 和 Steetson（1939）在一新生死产儿母亲体内发现了一种新
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan="5">抗血清的反应</td><td rowspan="2">表型</td><td rowspan="2">基因型</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>抗C</td><td style='text-align: center; word-wrap: break-word;'>抗c</td><td style='text-align: center; word-wrap: break-word;'>抗D</td><td style='text-align: center; word-wrap: break-word;'>抗E</td><td style='text-align: center; word-wrap: break-word;'>抗e</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>ccdee</td><td style='text-align: center; word-wrap: break-word;'>dce/dce</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>Ccdee</td><td style='text-align: center; word-wrap: break-word;'>dCe/dce</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>ccdEE</td><td style='text-align: center; word-wrap: break-word;'>dcE/dCE</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>CcdEE</td><td style='text-align: center; word-wrap: break-word;'>dCE/dCE</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>CcdEe</td><td style='text-align: center; word-wrap: break-word;'>dceHdCE</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>Ccdee</td><td style='text-align: center; word-wrap: break-word;'>dCe/dCe</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>CcdEE</td><td style='text-align: center; word-wrap: break-word;'>dCE/dCE</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>CcdEe</td><td style='text-align: center; word-wrap: break-word;'>dCE/dCe</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>ccdEe</td><td style='text-align: center; word-wrap: break-word;'>dcE/dce</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>CcDee</td><td style='text-align: center; word-wrap: break-word;'>Dce/dCe</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>Dce/Dce</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>CCDee</td><td style='text-align: center; word-wrap: break-word;'>Dce/dCe</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>Dce/Dce</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>CcDEE</td><td style='text-align: center; word-wrap: break-word;'>DCE/dCE</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>DCE/DcE</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>+</td><td style='text-align: center; word-wrap: break-word;'>CcDEe</td><td style='text-align: center; word-wrap: break-word;'>DCE/dce</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>dCE/Dce</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>DCE/dCe</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>dCE/Dce</td></tr></table>
 
 ---
+<!-- PDF p174/295 -->
 
 续表
 
@@ -4585,6 +4759,7 @@ Levine 和 Steetson（1939）在一新生死产儿母亲体内发现了一种新
 HLA-Ⅰ类和HLA-Ⅱ类抗原存在于细胞表面，为跨膜蛋白质，均为异二聚体蛋白。HLAⅠ类和Ⅱ类抗原分子的三级结构有很多相似之处，其抗原结合部位均由8条反向平行的β折叠链和2条反向平行的α螺旋链组成，称为肽结合槽，具有多态性的氨基酸残基位于此槽的底部（图11-9）。
 
 ---
+<!-- PDF p175/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/img_in_image_box_186_105_874_540.jpg" alt="Image" width="65%" /></div>
 
@@ -4607,6 +4782,7 @@ HLA-Ⅰ类和HLA-Ⅱ类抗原存在于细胞表面，为跨膜蛋白质，均为
 1. 以大写字母 A、D、C …… 表示 HLA 遗传区域中的座位。
 
 ---
+<!-- PDF p176/295 -->
 
 2. HLA 抗原特异性用数字表示。由于历史原因，HLA-A、B 基因座上的抗原以发现先后次序排列。因此 HLA-A、B 座位上的抗原特异性编号不重叠，例如 A 座位上有 1、2、3、9、10、11 等，而 B 座位上有 5、7、8、11、13 等。其他座位上的抗原特异性编号从 1 开始。
 
@@ -4637,6 +4813,7 @@ HLA区主要有HLA-I、Ⅱ及Ⅲ类基因座（图11-10）。
 Ⅱ类基因位于 HLA-D 区，DNA 片段长 1000～1200kb。HLA-D 区至少编码Ⅱ类分子的 6 条 α 链和 10 条 β 链（图 9-3）。DR、DQ 和 DP 基因座编码Ⅱ类区域的主要表达产物，但也鉴定出了其他的基因。DR 家族包括一个单一的基因（DRA）以及含假基因在内的共 9 个 β 基因（DRB1～9）。此基因座中有几种不同的基因重排。每个 DQ 和 DP 家族都各有一个编码 α 和 β 链的基因，并包括一对假基因。在细胞内，DR、DQ 和 DP 的 α 链主要与它们相关基因座编码的 β 链相结合。例如，DPA1 和 DPB1 基因产物结合成为 HLA-DPⅡ类分子，后者可用特异细胞加以检测。同样，DQAl 和 DQB1 编码 HLA-DQ 抗原。DRB 区域的结构和长度在不同的单倍型中有所不同，并且 β 链表达的数目也不一样。Ⅱ类基因含有 6 个外显子和 5 个内含子，多态性主要由外显子 2 决定。
 
 ---
+<!-- PDF p177/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/img_in_chart_box_205_94_853_524.jpg" alt="Image" width="62%" /></div>
 
@@ -4659,6 +4836,7 @@ HLA区主要有HLA-I、Ⅱ及Ⅲ类基因座（图11-10）。
 3. 连锁不平衡 处于 Hardy-Weinberg 平衡时，不同基因座的基因组成一个单倍型的频率等于各基因频率的乘积。实际群体调查发现，HLA 各基因座的基因并非完全随机组成单倍型，有些单倍型
 
 ---
+<!-- PDF p178/295 -->
 
 观察频率高于期望频率或低于期望频率，这种现象称为连锁不平衡（linkage disequilibrium）。例如，群体中HLA-A1和HLA-B8频率分别为0.17和0.11。若随机组合，则单体型A1-B8的预期频率为0.019，但实际观察到的A1-B8单倍型频率是0.088，故A1-B8处于连锁不平衡。处于连锁不平衡状态说明HLA不同基因座的基因之间存在关联，具有一同遗传的趋向。因此，在法医数据分析中，HLA不同基因座的累积概率不能简单使用各基因频率的乘积，而应该用单倍型频率。否则会导致过高或过低估计HLA系统的鉴定能力。
 
@@ -4679,6 +4857,7 @@ HLA 分型已由抗原水平深入到基因水平。1991 年第十一届国际�
 人类某些血清蛋白具有遗传多态性，表型有个体差异，称为血清型（serum types）。在法医学鉴定中应用的血清型主要有：结合珠蛋白、维生素D结合蛋白、 $ \alpha1 $-抗胰蛋白酶、转铁蛋白、类粘蛋白、 $ \alpha_{2} $-HS糖蛋白、纤维蛋白溶酶原、间- $ \alpha $-胰蛋白酶抑制因子、抗凝血酶Ⅲ、同种异型遗传标记以及部分补体蛋白等。
 
 ---
+<!-- PDF p179/295 -->
 
 ## 一、 概述
 
@@ -4701,6 +4880,7 @@ HLA 分型已由抗原水平深入到基因水平。1991 年第十一届国际�
 Polonovski 和 Jayle（1939）在研究血清蛋白时，观察到血清蛋白质的  $ \alpha $-2 球蛋白组分中的蛋白质可以和血红蛋白（Hb）结合并使后者的过氧化物酶样活性显著提高，将其命名为结合珠蛋白（Haptoglobin，Hp）。
 
 ---
+<!-- PDF p180/295 -->
 
 ## （一） Hp的生化性质及生物学功能
 
@@ -4729,6 +4909,7 @@ Hp 蛋白由两条  $ \alpha $ 链和两条  $ \beta $ 组成。Hp1 型与 Hp2 �
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>等位基因</td><td style='text-align: center; word-wrap: break-word;'>52 密码子</td><td style='text-align: center; word-wrap: break-word;'>53 密码子</td><td style='text-align: center; word-wrap: break-word;'>111 密码子</td><td style='text-align: center; word-wrap: break-word;'>112 密码子</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Hp*1F</td><td style='text-align: center; word-wrap: break-word;'>GAT (Asp)</td><td style='text-align: center; word-wrap: break-word;'>AAG (Lys)</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Hp*1S</td><td style='text-align: center; word-wrap: break-word;'>AAT (Asn)</td><td style='text-align: center; word-wrap: break-word;'>GAG (Glu)</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Hp*2FF</td><td style='text-align: center; word-wrap: break-word;'>GAT (Asp)</td><td style='text-align: center; word-wrap: break-word;'>AAG (Lys)</td><td style='text-align: center; word-wrap: break-word;'>GAT (Asp)</td><td style='text-align: center; word-wrap: break-word;'>AAG (Lys)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Hp*2FS</td><td style='text-align: center; word-wrap: break-word;'>GAT (Asp)</td><td style='text-align: center; word-wrap: break-word;'>AAG (Lys)</td><td style='text-align: center; word-wrap: break-word;'>AAT (Asn)</td><td style='text-align: center; word-wrap: break-word;'>GAG (Glu)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Hp*2SS</td><td style='text-align: center; word-wrap: break-word;'>AAT (Asn)</td><td style='text-align: center; word-wrap: break-word;'>GAG (Glu)</td><td style='text-align: center; word-wrap: break-word;'>AAT (Asn)</td><td style='text-align: center; word-wrap: break-word;'>GAG (Glu)</td></tr></table>
 
 ---
+<!-- PDF p181/295 -->
 
 2. Hp 表型 Smithies（1955）采用淀粉凝胶电泳技术将不同个体的 Hp 分为 3 型：Hp1-1、Hp2-1 及 Hp2-2 型。Hp1-1 型的电泳谱带呈现单一成分，泳动最快靠近正极侧。Hp2-2 型和 Hp2-1 型由多个成分组成，电泳迁移率较小，其谱带浓度向负极侧呈逐渐递减趋势。Hp2-1 型含有一条位于 Hp1-1 及 Hp2-2 区带之间的带可作为辨别 Hp2-1 的标志之一（图 11-13）。Hp2-2 型和 Hp2-1 型的多个成分是因为蛋白单体形成了多聚体（图 11-14）。
 
@@ -4764,6 +4945,7 @@ Hp 蛋白由两条  $ \alpha $ 链和两条  $ \beta $ 组成。Hp1 型与 Hp2 �
 Hp 型分析可采用淀粉凝胶或醋酸纤维膜电泳方法，但聚丙烯酰胺凝胶电泳的分辨率较高，常用聚丙烯酰胺凝胶圆盘电泳方法。
 
 ---
+<!-- PDF p182/295 -->
 
 <div style="text-align: center;">表 11-9 Hp 表型与基因型</div>
 
@@ -4790,6 +4972,7 @@ Hp 在血痕中较为稳定，室温中保存 18 个月的血痕可检出 Hp 型
 Gc 由肝脏合成，正常人血清 Gc 含量为  $ 36.4 \pm 6.0 mg\% $，10～13 周胎儿就有合成 Gc 蛋白的能力，
 
 ---
+<!-- PDF p183/295 -->
 
 对早产及新生儿的调查结果表明，33～36周的胎儿已能查出。Gc分子量为52 000～58 000。Gc是糖蛋白。唾液酸含量：Gc1c 1.16%，Gc1a 0.17%，Gc2 0.57%。等电点4.8～5.1，其中Gc-VitD复合物为4.8，Gc1F（1a）为4.95，Gc1S（1a）为4.96，Gc1F（1c）为5.03，Gc1S（1c）为5.04，Gc2为5.10。
 
@@ -4820,6 +5003,7 @@ Gc*1S 基因 DNA 序列在 416 位密码子可被内切酶 HaeⅢ 所识别（GG
 通过大量群体调查相继发现了许多变异型。1978年确定了一套统一的命名方法。用等电聚焦电泳技术检测 Gc 变异型时，凡双带变异属 Gc1 变异，单带变异属 Gc2 变异。Gc1 变异带出现在 Gc1S 正极侧的为 Gc1A 带，出现在 Gc1S 负极侧的为 Gc1c 带。同理，Gc2 变异带出现在 Gc2 正极侧的为 Gc2A 带，负极侧者为 Gc2C 带。每类变异按发现时间先后顺序用阿拉伯数字编号（图 11-17）。目前 Gc 位点的突变基因数已达 120 多个。
 
 ---
+<!-- PDF p184/295 -->
 
 <div style="text-align: center;">表 11-11 Gc 表型与基因型</div>
 
@@ -4852,6 +5036,7 @@ Gc 普通型可用聚丙烯酰胺凝胶圆盘电泳分型，亚型则需用等�
 在同工酶中，那些由遗传所致的，在不同个体之间表现出酶分子蛋白质一级结构差异，并可将人群分为若干类型的同工酶被称为多态性同工酶（polymorphic enzyme）。
 
 ---
+<!-- PDF p185/295 -->
 
 ## （一） 同工酶分类及命名
 
@@ -4874,6 +5059,7 @@ Gc 普通型可用聚丙烯酰胺凝胶圆盘电泳分型，亚型则需用等�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>酶编号</td><td style='text-align: center; word-wrap: break-word;'>名称</td><td style='text-align: center; word-wrap: break-word;'>染色体定位</td></tr><tr><td rowspan="2">1.1.1.27</td><td style='text-align: center; word-wrap: break-word;'>乳酸脱氢酶 A</td><td rowspan="2">11</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>lactate dehydrogenase  $ LDH_{A} $</td></tr><tr><td rowspan="2">1.1.1.44</td><td style='text-align: center; word-wrap: break-word;'>磷酸葡糖脱氢酶</td><td rowspan="2">1</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>phosphogluconate dehydrogenase (PGD)</td></tr><tr><td rowspan="2">1.1.1.49</td><td style='text-align: center; word-wrap: break-word;'>葡萄糖 -6- 磷酸脱氢酶</td><td rowspan="2">X</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>glucose-6-phosphate dehydrogenase (G-6-PD)</td></tr><tr><td rowspan="2">1.6.4.2</td><td style='text-align: center; word-wrap: break-word;'>谷胱甘肽还原酶</td><td rowspan="2">8</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>glutathione reductase (GSR)</td></tr><tr><td rowspan="2">2.6.1.1</td><td style='text-align: center; word-wrap: break-word;'>谷氨酸草酰乙酸转氨酶</td><td rowspan="2">10</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>glutamate oxaloacetate transaminase (GOTs)</td></tr><tr><td rowspan="2">2.6.1.2</td><td style='text-align: center; word-wrap: break-word;'>谷氨酸 - 丙酮酸转氨酶</td><td rowspan="2">5/16</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>glutamate pyruvate transaminase (GPT)</td></tr><tr><td rowspan="2">2.7.1.1</td><td style='text-align: center; word-wrap: break-word;'>己糖激酶</td><td rowspan="2">—</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>hexokinase (HK)</td></tr><tr><td rowspan="2">2.7.4. $ ^{*} $</td><td style='text-align: center; word-wrap: break-word;'>尿苷 - 磷酸激酶</td><td rowspan="2">1</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>uridine monophosphate kinase (UMPK)</td></tr><tr><td rowspan="2">2.7.4.3</td><td style='text-align: center; word-wrap: break-word;'>腺苷酸激酶</td><td rowspan="2">9</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>adenylate kinase (AK)</td></tr><tr><td rowspan="2">2.7.5.1</td><td style='text-align: center; word-wrap: break-word;'>葡糖磷酸变位酶</td><td rowspan="2">1</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Phosphoglucomutase (PGM $ _{1} $)</td></tr></table>
 
 ---
+<!-- PDF p186/295 -->
 
 续表
 
@@ -4901,6 +5087,7 @@ Gc 普通型可用聚丙烯酰胺凝胶圆盘电泳分型，亚型则需用等�
 磷酸葡萄糖变位酶（phosphoglucomutase，PGM，EC2.7.5.1）广泛地存在于人体和动物体内各种组织中。Spencer（1964）等使用淀粉凝胶电泳法对PGM活力做特异性染色时，首次发现了PGM的多态现象。
 
 ---
+<!-- PDF p187/295 -->
 
 ## （一） 生物化学性质与生物学功能
 
@@ -4939,6 +5126,7 @@ PGM $ _{1} $ 同工酶的活性很高，占组织中 PGM 活性的 80%，心、�
 应用 pH 5～7 梯度范围的聚丙烯酰胺凝胶等电聚焦技术，可将 PGM₁ 分为 10 种亚型，受控于 PGM₁ 基因座上的 4 个共显性等位基因 PGM₁*1+、PGM₁*1-、PGM₁*2+、PGM₁*2-。组成的表现型
 
 ---
+<!-- PDF p188/295 -->
 
 分别命名为：PGM₁1+、PGM₁1-、PGM₁2+、PGM₁2-、PGM₁1+2+、PGM₁1-2-、PGM₁1-2+、PGM₁1+2-、PGM₁1+1-、PGM₁2+2-。其中1-带最靠近阴极，1+、2-、2+带向阳极方向依次排列（图11-20）。
 
@@ -4971,6 +5159,7 @@ PGM $ _{1} $ 同工酶普通型的分型多采用淀粉凝胶电泳或琼脂糖�
 酶谱显现：称取 35mg 葡萄糖 -1- 磷酸盐（含 1% 葡萄糖 -1,6- 二磷酸盐），2.5mg 辅酶Ⅱ（NADP $ ^{+} $）
 
 ---
+<!-- PDF p189/295 -->
 
 2.0mg 噻唑蓝 (MTT), 2.0mg 酚嗪甲酯硫酸盐 (PMS), 20μl 葡萄糖 -6- 磷酸脱氢酶 (1.7U), 溶于 10ml 0.1mol/L Tris-HCl 反应缓冲液 (pH 8.0) 中，于已溶化并降温至 56～60℃ 的 10ml 2% 琼脂糖液混合，迅速铺在电泳胶板上原点起向阳极约 8cm 范围内，胶板置保湿盒中，37℃ 孵育至蓝色谱带显现。
 
@@ -5007,6 +5196,7 @@ EsD 能水解羧酸酯键（图 11-22），与 4-甲基伞型酮醋酸盐（4-MU
 绝大部分群体中 EsD*1 基因频率高于 EsD*2。蒙古人种与白人及黑人群体之间存在明显差异。在中国各地区及各民族群体中，EsD*2 基因频率南方高于北方。云南畲族 EsD*2 达 0.5120。EsD 在我国具有很好的基因频率分布。
 
 ---
+<!-- PDF p190/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/img_in_image_box_138_114_892_612.jpg" alt="Image" width="72%" /></div>
 
@@ -5043,6 +5233,7 @@ EsD同工酶的分型方法有淀粉凝胶电泳法、琼脂糖凝胶电泳法�
 （2）丙烯酰胺凝胶等电聚焦法：阳极液为1mol/L磷酸。阴极液为1mol/L氢氧化钠。凝胶储存液为29.1%丙烯酰胺，0.9%甲叉双丙烯酰胺，4℃保存。凝胶规格为T 5%，C 3%，两性电解质pH 5～7，
 
 ---
+<!-- PDF p191/295 -->
 
 5%（V/V）。聚焦条件为预聚焦电压500～1000V，最大电流10mA，最大功率10W，预聚30分钟后加样，加样后聚焦30分钟，去除加样纸，加大电压至1800V，继续聚焦2小时。酶谱显现同淀粉凝胶电泳法。
 
@@ -5097,6 +5288,7 @@ Rh 血型（Rh blood group）
 5. 举例说明同工酶的分型原理。
 
 ---
+<!-- PDF p192/295 -->
 
 ## 第十二章 亲子鉴定
 
@@ -5115,6 +5307,7 @@ Rh 血型（Rh blood group）
 亲子鉴定的基本原理有以下两点：①如果明确孩子的某些等位基因应来自生父，而 AF 并不带有这些等位基因，这就不符合亲子遗传规律。检查多个遗传标记，如果观察到不符合亲子遗传规律的现象很多，就可以排除他是孩子的生父。显然，检查的遗传标记越多，非生物学父亲被排除的概率就
 
 ---
+<!-- PDF p193/295 -->
 
 越大；②如果明确孩子的某些等位基因应来自生父，而 AF 也带有这些基因的情况下，不能排除他是孩子的生父（图 12-1）。这时可以计算如果判断他是孩子生父，理论上把握度有多大。
 
@@ -5141,6 +5334,7 @@ Rh 血型（Rh blood group）
 在图12-2的右侧例，母提供等位基因11给孩子，孩子的等位基因8必来自生父，AF无，不符合遗传规律。在左侧例，母提供等位基因7给孩子，孩子的等位基因5必来自生父，AF有，符合遗传规律
 
 ---
+<!-- PDF p194/295 -->
 
 ## 第二节 否定父权
 
@@ -5165,6 +5359,7 @@ Rh 血型（Rh blood group）
 排除概率的大小取决于遗传方式和群体基因频率。现以 MN 血型为例说明排除概率的计算原理。设 M 和 N 基因频率分别为 p 和 q，在 Hardy-Weinberg 平衡状态下，群体中基因频率和基因型频率保持世代不变，下列表表达式反映了群体中基因频率和基因型频率的数学关系。
 
 ---
+<!-- PDF p195/295 -->
 
  $$ (p+q)^{2}=p^{2}+2pq+q^{2} $$ 
 
@@ -5209,6 +5404,7 @@ Rh 血型（Rh blood group）
 若用 Kell 血型系统中的 K 及 k 两个基因排除父权。中国汉族群体 K 与 k 的基因频率分别是 K=0.002, k=0.998，即 PE=0.002×0.998 (1-0.002×0.998)=0.002。说明理论上 1000 个非父中，可以排除 2 个。
 
 ---
+<!-- PDF p196/295 -->
 
 以上两个血型系统 PE 值如此不一样，主要是它们的等位基因频率不同之故。Fy $ ^{a} $ 与 Fy $ ^{b} $ 一对等位基因频率相差不远，PE 值高，而 K 与 k 一对等位基因频率相差甚远，PE 值很低。由此可见，Duffy 血型系统用于否定父权远比 Kell 血型系统好。
 
@@ -5241,6 +5437,7 @@ Rh 血型（Rh blood group）
 由表12-5可见，理论上如果随机抽取100个由母亲、孩子及非生物学父亲构成的三联体，TPOX将排除30.2%的非父；D3S1358将排除51.0%的非父；而FGA可排除63.5%的非父。基因座多态性
 
 ---
+<!-- PDF p197/295 -->
 
 程度越高，非父排除概率越高，排除非生物学父亲的能力就越强。
 
@@ -5263,6 +5460,7 @@ TPOX，D3S1358，FGA三个STR系统否定父权累积机会的计算方法：设
 测试的遗传标记增多，遇到遗传变异的可能性也增加。遗传变异使亲子之间的遗传关系呈现为不符合遗传规律。如果缺乏这方面的知识，容易错误否定父权。遗传变异主要有：基因突变、沉默基
 
 ---
+<!-- PDF p198/295 -->
 
 因、替代等位基因、基因缺失、血型变异、基因互换、弱抗原、嵌合体、镶嵌抗原、生理与病理性变异等。尽管遇到遗传变异的概率很低，但为了避免潜在遗传变异的影响，排除父权至少应根据两个以上遗传标记。
 
@@ -5285,6 +5483,7 @@ STR 基因座是目前最常用的亲子鉴定遗传标记。STR 突变使亲子
 STR 基因座的突变率与等位基因中基序的碱基结构和重复次数有一定的关系。基序碱基结构均一的基因座容易发生突变，而等位基因中含有不完全基序的基因座突变发生率反而较低，例如 D21S11
 
 ---
+<!-- PDF p199/295 -->
 
 基因座中基因30容易突变，而基因30.2含有TA碱基插入，却不易发生突变。等位基因中简单序列基序重复次数越多，基因的突变率越高。一般规律是重复次数低于10的基因座突变比较少见，大于10个基序的基因突变较多。
 
@@ -5307,6 +5506,7 @@ STR 基因座的突变率是通过家系调查确定的，孩子 DNA 图谱中�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>系统</td><td style='text-align: center; word-wrap: break-word;'>表型</td><td style='text-align: center; word-wrap: break-word;'>系统</td><td style='text-align: center; word-wrap: break-word;'>表型</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>ABO</td><td style='text-align: center; word-wrap: break-word;'>A-B-H+ (O)\nA-B-H- (Bombay, O $ ^{{a}} $h, O $ ^{{b}} $h)</td><td style='text-align: center; word-wrap: break-word;'>Kell</td><td style='text-align: center; word-wrap: break-word;'>K 0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>MNS</td><td style='text-align: center; word-wrap: break-word;'>M-N- (En (a-))\nS-s- (S $ ^{{u}} $)\nM-N-S-s- (M $ ^{{k}} $)</td><td style='text-align: center; word-wrap: break-word;'>Glutamic pyruvic Transaminase</td><td style='text-align: center; word-wrap: break-word;'>GPT 0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Rh</td><td style='text-align: center; word-wrap: break-word;'>E-e- (D--, DC $ ^{{w}} $-, Dc-)</td><td style='text-align: center; word-wrap: break-word;'>Adenylate kinase</td><td style='text-align: center; word-wrap: break-word;'>AK 0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Duffy</td><td style='text-align: center; word-wrap: break-word;'>Fy (a-b-)</td><td style='text-align: center; word-wrap: break-word;'>Acid phosphatase</td><td style='text-align: center; word-wrap: break-word;'>Acp 0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Kidd</td><td style='text-align: center; word-wrap: break-word;'>JK (a-b-)</td><td style='text-align: center; word-wrap: break-word;'>Haptoglobin</td><td style='text-align: center; word-wrap: break-word;'>Hp 0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Lutheran</td><td style='text-align: center; word-wrap: break-word;'>Lu (a-b-)</td><td style='text-align: center; word-wrap: break-word;'>Complement</td><td style='text-align: center; word-wrap: break-word;'>C3 0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Lewis</td><td style='text-align: center; word-wrap: break-word;'>Le (a-b-)</td><td style='text-align: center; word-wrap: break-word;'>Group specific component</td><td style='text-align: center; word-wrap: break-word;'>Gc 0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>P</td><td style='text-align: center; word-wrap: break-word;'>p</td><td style='text-align: center; word-wrap: break-word;'>Transferrin</td><td style='text-align: center; word-wrap: break-word;'>Tf 0</td></tr></table>
 
 ---
+<!-- PDF p200/295 -->
 
 Null 表型的产生有下列两种假设：
 
@@ -5335,6 +5535,7 @@ Null 表型的产生有下列两种假设：
 由以上所述可知，作亲子鉴定需要血液遗传学、免疫血液学及分子生物学的知识，需要掌握不同
 
 ---
+<!-- PDF p201/295 -->
 
 群体或不同民族血型的基因与单倍型频率，能解决操作方法所引起的一系列问题，这个工作应由有经验的医师和技术人员承担。有些试验方法是很精致的，操作及阅读结果均需十分小心。
 
@@ -5375,6 +5576,7 @@ Null 表型的产生有下列两种假设：
 似然比由两个条件概率构成，其条件是两个对立的统计假设。条件概率的统计假设决定了计算参数和方法。在父权指数计算中，以频率计算概率。亲代涉及基因型频率，在HW平衡条件下，可由等位基因频率求得。子代与亲代的关系涉及传递概率，该概率与孟德尔遗传及其影响因素（如突变率）有关。
 
 ---
+<!-- PDF p202/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/img_in_image_box_201_127_809_322.jpg" alt="Image" width="58%" /></div>
 
@@ -5412,6 +5614,7 @@ ab 代表母亲基因型， $ 2p_{d}p_{b} $ 代表其基因型频率；cd 代表
 此例中母亲与随机男子的基因配合有两种或两种以上的方式，则Y值应是几个独立结合概率的数学和。同样道理，如果母亲与AF的基因配合有两种或两种以上的方式，则X值应是几种独立结合概率的数学和。表12-9给出了包括STR在内的共显性遗传标记计算父权指数的方法。
 
 ---
+<!-- PDF p203/295 -->
 
 <div style="text-align: center;">表 12-9 共显性遗传标记计算父权指数</div>
 
@@ -5440,6 +5643,7 @@ ab 代表母亲基因型， $ 2p_{d}p_{b} $ 代表其基因型频率；cd 代表
 偶尔会遇到不能区分 STR 不符合遗传规律的现象是源自母亲或是源自被检测男子。此时父权指数的计算应考虑男女突变率不相同。例如：D13S317 基因座，母亲为 7-8，孩子为 7-9，被检测男子为 7-8。父权指数计算方法为：
 
 ---
+<!-- PDF p204/295 -->
 
  $$ \mathrm{PI}=\frac{(mut_{f8->9})+(mut_{m8->9})}{p_{9}}=\frac{\mu_{f}+\mu_{m}}{4p_{9}} $$ 
 
@@ -5467,6 +5671,7 @@ ab 代表母亲基因型， $ 2p_{d}p_{b} $ 代表其基因型频率；cd 代表
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>孩子</td><td style='text-align: center; word-wrap: break-word;'>母亲</td><td style='text-align: center; word-wrap: break-word;'>AF</td><td style='text-align: center; word-wrap: break-word;'>PI</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>$ (r+p)(3r+p)/(2r+p)[(p+r)^2+pr] $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>$ r(r+p)/(2r+q)[(p+r)^2+rp] $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>$ (r+p)/[(p+r)^2+rp] $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>$ (r+p)/2[(p+r)^2+pr] $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>$ (r+q)/q(2r+q) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>1/2q</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>1/(2r+p)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>1/(2r+q)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>1/r</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>$ (r+q)/q(2r+q) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>1/2q</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>$ (r+p)/p(2r+p) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>1/2p</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>$ (r+q)/[(q+r)^2+rq] $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>$ (r+q)/2[(q+r)^2+qr] $</td></tr></table>
 
 ---
+<!-- PDF p205/295 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>孩子</td><td style='text-align: center; word-wrap: break-word;'>母亲</td><td style='text-align: center; word-wrap: break-word;'>AF</td><td style='text-align: center; word-wrap: break-word;'>PI</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>$ (r+q)(3r+q)/(2r+q)[(q+r)^2+qr] $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>$ r(r+q)/(2r+p)[(q+r)^2+qr] $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>$ 1/(2r+q) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>$ 1/(2r+p) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>$ 1/r $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>$ (r+p)/p(2r+p) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>$ 1/2p $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>$ (r+p)/p(2r+p) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>$ 1/2p $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>$ (r+p)/q(2r+q) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>$ 1/2q $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>$ 1/(2r+p) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>$ 1/(2r+q) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>$ 1/r $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>$ 1/(p+r) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>$ r/(p+r)(2r+q) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>$ 1/(p+r) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>$ 1/2(p+r) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>$ r/(q+r)(2r+p) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>$ 1/(q+r) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>O</td><td style='text-align: center; word-wrap: break-word;'>$ 1/(q+r) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>$ 1/2(q+r) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>$ (r+p)/p(2r+p) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>$ (r+q)/q(2r+q) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>AB</td><td style='text-align: center; word-wrap: break-word;'>$ 1/(p+q) $</td></tr></table>
@@ -5486,6 +5691,7 @@ Hd: AF 不是孩子的生父。Hd 又称被告假设。
 设  $ E=\{C, M, A\} $，代表母、子，AF 三人的遗传标记检测结果。其中 C= 孩子的基因型，M= 母亲的基因型，A= AF 的基因型。用 A= F 表示 AF 确是孩子的生父。所以有：
 
 ---
+<!-- PDF p206/295 -->
 
  $$ \begin{aligned}LR=&Pr\left(E\mid Hp\right)/Pr\left(E\mid Hd\right)\\=&P\left(C,M,A\mid AF 是孩子的生父 \right)/P\left(C,M,A\mid AF 不是孩子的生父 \right)\end{aligned} $$ 
 
@@ -5522,6 +5728,7 @@ PI 回答了面对母、子，AF 三人的遗传标记检测结果，如果一�
  $$ \begin{aligned}CPI=&PI_{1}\times PI_{2}\times PI_{3}\times\cdots\times PI_{n}\\ RCP=&CPI/(CPI+1)\end{aligned} $$ 
 
 ---
+<!-- PDF p207/295 -->
 
 <div style="text-align: center;">表 12-13 累计父权指数与 RCP 计算</div>
 
@@ -5548,6 +5755,7 @@ PI 回答了面对母、子，AF 三人的遗传标记检测结果，如果一�
 被检测男子的累计父权指数小于0.0001时，支持被检测男子不是孩子生物学父亲的假设。鉴定意见可表述为：被检测男子不是孩子的生物学父亲，从遗传学角度已经得到科学合理的确信。被检测男子的累计父权指数大于10000时，支持被检测男子是孩子生物学父亲的假设。鉴定意见可表述为：被检测男子是孩子的生物学父亲，从遗传学角度已经得到科学合理的确信。累计父权指数大于0.0001而小于10000时，应当通过增加检测的遗传标记来达到要求。
 
 ---
+<!-- PDF p208/295 -->
 
 ## 第五节 其他亲缘关系鉴定
 
@@ -5584,6 +5792,7 @@ STR 逐步突变模型（stepwise mutation model）
 5. 三联体亲子鉴定与两联体亲子鉴定有何区别？
 
 ---
+<!-- PDF p209/295 -->
 
 # 第十三章 法医物证检材的提取、包装和送检
 
@@ -5604,6 +5813,7 @@ STR 逐步突变模型（stepwise mutation model）
 在现场勘查过程中，全面仔细搜寻检材非常重要，发现检材，第一时间原位拍照或拍摄录像资料，结合测量、绘图等手段详细记录现场原始状态，并有相应的提取记录，包括：案（事）件名称、提取地点、提取时间、提取方法、检材名称、检材数量、检材外观描述（如颜色、形状等）、保存方法、见证人（签字）和提取人（签字）。在进行详细记录后，方可移动和提取检材。有的检材有特定颜色、形状，量多时，很容易发现，如大片的血痕、肢体等。一些检材没有明显的特征或微量、细小，不易发现，例如细小的喷溅状血痕、精斑等。为了不遗漏有价值的检材，在对案发现场进行勘查和对犯罪嫌疑人住所、活动场所、物品进行搜查过程中，应力求做到全面、充分和仔细。不同类型的检材分布总会与案件的发生过程有密切关系，有一定的规律可循。在发现检材过程中，要注意改善照明条件，仔细观察拐角、缝隙等隐蔽部位。
 
 ---
+<!-- PDF p210/295 -->
 
 ## （一） 血痕
 
@@ -5638,6 +5848,7 @@ STR 逐步突变模型（stepwise mutation model）
 根据不同法医物证检材的特性和附着物的差异，提取（extraction）检材以不损失、不污染、不破坏检材的可检测性为基本原则。提取检材时，应穿着洁净的工作服、戴帽子、口罩、一次性手套。帽子应包裹住头发，手套应戴过袖口，提取不同检材时，应更换手套。提取者须持洁净器具，如刀、剪、镊子或竹木类工具等提取，禁止裸手直接触摸检材。斑迹类检材附着于小件易携带物品（如树叶、草
 
 ---
+<!-- PDF p211/295 -->
 
 秆、衣裤、鞋帽、刀、斧、卫生巾、烟蒂等），应整件提取，附着于大件不易携带物品，提取附着检材的部位。根据检材附着载体特性，应用剪切、刮削、擦拭、吸敷、浸泡、锯凿、挖取等方法提取。不同部位的检材应分别提取。凡是从各种载体上提取检材，均应提取检材附近材料作空白对照。提取的新鲜体液应取部分尽快检验，其余部分应制成纱布斑痕。人体组织应干燥或冷冻保存或浸泡于75%乙醇中。各种体液性检材应在阴凉通风、可防止污染处自然干燥成斑痕，切勿加热烘干或晒干。对提取的检材均应逐个做好详细记录和标签。
 
@@ -5656,6 +5867,7 @@ STR 逐步突变模型（stepwise mutation model）
 疑被性侵犯或死因不明的女尸，常规提取受害人内裤和阴道分泌物。性侵犯活体受害人衣裤、现场床单、被套、枕套、枕巾、卫生纸、蚊帐、毛巾等小件物品上的可疑精斑应整件提取。提取肛门、会阴、腹壁、大腿内侧可疑斑痕时，用蒸馏水稍稍浸湿的洁净纱布反复擦拭提取。被害人阴道内外的可疑精斑，用纱布块或棉球提取，阴道内由外向内直至后穹隆部位分三段用纱布吸敷。必要时通过解剖，在输卵管壶腹部提取精斑。可用刮板或玻片刮取流出的精液。室外现场的精斑常遗留在树枝、草、禾杆等植物或土地上，在植物上的取整件或取精斑遗留处的枝段，遗留在土地上的按提取土地上血痕的方法提取。遗留在较硬载体上的精斑采用擦拭或刮取方法提取。可疑口交或鸡奸案件的活体和尸体均用纱布块擦拭口腔或直肠提取。留有精斑的衣物已浸泡在水中，尚未用肥皂洗衣粉清洗，亦应提取晾干。涉嫌性侵犯的案件在送检精斑时需提取嫌疑人、被害人以及与被害人可能有性关系的人员（被害人丈夫、男友等）的血液或口腔拭子作为比对样本（reference sample）。
 
 ---
+<!-- PDF p212/295 -->
 
 对于轮奸案件，检材往往只能检出混合精斑的基因型，不利于案件的侦破、诉讼。取材前先用紫外灯检查提取的检材，尤其是受害人的衣物，尽可能找出不在裆部的斑迹，此斑迹有可能为单一精斑。在提取受害人阴道擦拭物时，要分段进行提取。遇到受害人未及时报案，且衣物已清洗的，除了提取受害人的阴道擦拭物外，可对受害人后换上的内裤进行检测，往往亦能检出阳性结果。对于疑有混合斑的检材，则需提取几个不同的部位分别检验，量不宜大，否则易出现混合斑分型结果。可对检材浸泡，取上清液用中和吸收法进行常规筛选，对筛选出单一血型物质的斑迹沉渣进行多个STR基因座的DNA检测，此方法应用在轮奸案件中往往能取得较好的效果。
 
@@ -5680,6 +5892,7 @@ STR 逐步突变模型（stepwise mutation model）
 易携带的可能附有人体脱落细胞的物品（如牙刷、剃须刀、褪毛器、牙签、饰物、内衣、手套、袜子等）可以整件提取；不易携带的可能附有人体细胞的物品（如棉衣、棉被等），可根据物质地的不同，对重点部位采取吸附、黏附等方法提取后，置于透气的纸质物证袋中低温、干燥保存。对现场遗留的
 
 ---
+<!-- PDF p213/295 -->
 
 指纹、掌纹或案（事）件相关人员可能接触并留有脱落细胞的部位，在提取指纹、掌纹后，可用适当的载体转移提取。
 
@@ -5706,6 +5919,7 @@ STR 逐步突变模型（stepwise mutation model）
 低温存放各种检材，以冷冻效果为佳。检材提取后应有专人负责保存，物证检材袋应加密封口。保存区间应有必要的防火防盗措施，以确保检材安全。疑似有传染性疾病等危险性的检材应按相关规定保存。检材应在原办案单位保存到案件审理终结后1～2年。
 
 ---
+<!-- PDF p214/295 -->
 
 ## 二、 检材送检
 
@@ -5722,6 +5936,7 @@ STR 逐步突变模型（stepwise mutation model）
 承担检验鉴定的实验室应有完善的鉴定质量控制保障体系，包括人员、条件、设备、试剂的质量保证，严格的操作规范与标准化的实验流程等。以保证检验鉴定结果准确客观。实验室在接受检材后应及时完成检验鉴定工作；获得检验鉴定结果后出具鉴定文书，鉴定文书的形式包括鉴定意见书和检验报告。鉴定意见书指鉴定人对所委托的专门性问题进行分析、鉴别和判断后出具的记录和反映鉴定过程和鉴定意见的书面载体。出具鉴定意见书的基本条件是：提供的资料系统完整，送检材料齐全，实验条件（技术方法和设备）完备，能得出鉴定意见（认定或否定）。检验报告指鉴定人对所委托的检验对象进行检验后出具的报告书。出具检验报告书的基本条件是：通过检验特定检验对象后，不加任何分析说明，直接客观反映检查、测试所见或实验结果。实验室应根据科学的方法，对检验结果进行论证，并出具鉴定意见。当实验室采用群体遗传学计算作为检验结果的依据时，实验室所用的群体遗传学基础数据与突变频率应是公开发表，并会正确应用，能够保证这些数据的有效性并确定其符合实验室的技术需求。鉴定文书一般包括以下要素：标题，鉴定文书的唯一性编号和每一页的标志，委托鉴定单位名称，送检人姓名，鉴定机构受理鉴定委托的日期，与鉴定有关的案（事）件情况摘要，检材和样本的描述，鉴定要求，鉴定开始日期，必要时应包括实施鉴定的地点，鉴定过程和检验方法，必要的论证，鉴定意见，鉴定人的姓名、技术职务或者技术资格、签名，鉴定单位公章，完成鉴定文书的日期，必要的附件，鉴定机构必要的声明。每例鉴定的鉴定报告书须有2名或2名以上
 
 ---
+<!-- PDF p215/295 -->
 
 上鉴定人及其亲笔签名。送检检材应及时退还送检单位，由送检单位妥善保存。
 
@@ -5764,6 +5979,7 @@ STR 逐步突变模型（stepwise mutation model）
 5. 物证检材基本要求是什么？
 
 ---
+<!-- PDF p216/295 -->
 
 ## 第十四章 血痕检验
 
@@ -5788,6 +6004,7 @@ STR 逐步突变模型（stepwise mutation model）
 血痕检验的基本程序为：①肉眼检查；②预试验；③确证试验；④种属鉴定；⑤遗传标记测定；⑥其他检验等（图14-1）。
 
 ---
+<!-- PDF p217/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/img_in_image_box_153_85_891_840.jpg" alt="Image" width="70%" /></div>
 
@@ -5804,6 +6021,7 @@ STR 逐步突变模型（stepwise mutation model）
 现场勘察主要是观察血痕分布的位置、数量以及血痕存在的部位。在室内要仔细检查地面、墙面、门窗、家具、蚊帐、被单、枕套、席子、床板以及其他物品，注意在砖缝、锁扣、门栓等处隐藏部位寻找，应检查水龙头、水勺、面盆、水缸、毛巾上的可疑血痕。尤其在动过的人及物品现场，注意冲洗后遗留下的微量血迹或血印痕。在室外，血痕可沾附在树叶、草叶上，呈有光泽的暗红色斑，易辨认。若血液渗入泥土中，则难以辨别，此时应将可疑斑痕连同周边无斑痕处的泥土整块取出送检。检查伤者、死者或犯罪嫌疑人时应注意观察不易发觉或难以清除的部位，如毛巾上、指甲缝里、衣服皱褶、衣袋袖口、钮扣孔、鞋边等。
 
 ---
+<!-- PDF p218/295 -->
 
 ## 二、 血痕的颜色
 
@@ -5824,6 +6042,7 @@ STR 逐步突变模型（stepwise mutation model）
 血痕的范围一般取决于出血量，但有时因混有尿液、唾液等使血痕范围扩大。由于雨雪天气、清洗衣物和现场等造成血液的稀释。根据血痕的大小可估计出血量。出血量常与死亡及受伤后存活时间等有关。详细的肉眼检查可发现许多重要的线索。在实验室对送检血痕还要进行仔细的肉眼检
 
 ---
+<!-- PDF p219/295 -->
 
 查，因为有良好的光线和附加设备，可能找到在现场未发现的新斑痕，获得新线索。
 
@@ -5850,6 +6069,7 @@ STR 逐步突变模型（stepwise mutation model）
 联苯胺试验最大的特点是灵敏度高，血液经过稀释50万倍，试验仍可能呈阳性结果。所以联苯胺试验阴性结果可以否定是血痕检材。联苯胺试验有两类干扰物质，一是氧化剂，例如高锰酸钾、重铬酸钾、铁锈和镍盐等，能直接将联苯胺氧化为联苯胺蓝，呈现蓝色反应。但氧化剂造成的蓝色反应出现在未加过氧化氢之前，所以要求实验时必须按上述次序滴加试剂。例如铁锈的痕迹，按照 $ H_{2}O_{2} $和联苯胺的顺序加入就可以立即呈现翠蓝色，结果看似阳性，但是按照冰醋酸、联苯胺和 $ H_{2}O_{2} $的顺序加入，则见不到蓝色反应。另一类干扰物质是生物源性物质如某些植物、蔬菜、水果等，本身含有过氧化酶使试验出现阳性反应。人体液如脓液、鼻涕或有些组织浸液，细菌如大肠杆菌等也含有过氧化物酶或具有过氧化酶活性的物质，亦能使联苯胺试验呈阳性。例如土豆，洋葱等，即可呈现阳性结果，只是出现时间较迟。因此阳性结果只能说明检材可能是血痕，不能肯定为血痕。所以，联苯胺试验的意义在于阴性结果，阴性可以否定血痕，除非血痕中的血红蛋白或其衍生物已经彻底被破坏。如果真是血痕，联苯胺试验阴性，说明血痕已经彻底破坏，后续的所有检测已经失去检测条件。
 
 ---
+<!-- PDF p220/295 -->
 
 联苯胺能够破坏血痕，不能再进行后面的检测，因此试验时不要将试剂直接滴在衣服或其他检材的斑痕上。联苯胺是致癌物，检测时应加强自我防护。
 
@@ -5888,6 +6108,7 @@ STR 逐步突变模型（stepwise mutation model）
 血色原结晶试验最大的特点是特异性好，目前未发现任何其他物质，经过同样处理，能形成该樱桃红色结晶。凡试验阳性可以肯定是血痕，所以血色原结晶试验的意义在阳性结果。试验的缺陷是灵敏度低，血液经过稀释200倍就难以得到典型的血色原结晶，阴性结果没有意义。经过水洗，雨淋
 
 ---
+<!-- PDF p221/295 -->
 
 或变性、腐败、陈旧的血痕阳性率低。
 
@@ -5922,6 +6143,7 @@ STR 逐步突变模型（stepwise mutation model）
 当可疑斑痕确定为血痕后，应确定其种属来源，明确血痕是人血还是动物血，必要时还需确定是哪种动物血。血痕的种属试验是血痕鉴定的一个关键，因为动物血中含有某些与人血液遗传标记类
 
 ---
+<!-- PDF p222/295 -->
 
 似的物质，如 A 及 B 抗原，若不进行种属鉴定，直接测定血痕的 ABO 血型，可误将动物血判断为人血，造成错案。即使采用 DNA 分析作个人识别，仍必须确定血痕是人血后才能做 DNA 分型检测。
 
@@ -5952,6 +6174,7 @@ STR 逐步突变模型（stepwise mutation model）
 2. 为避免抗原过剩，应稀释血痕浸出液，要求浸出液中的蛋白含量在0.1%以下。浸出液中的蛋
 
 ---
+<!-- PDF p223/295 -->
 
 白含量可粗略测定：①观察浸出液的颜色，如呈淡稻草黄色相当于1/1000；②猛烈震荡试管内的浸出液，若产生的气泡能维持数10秒，蛋白浓度约为1/1000。
 
@@ -6005,6 +6228,7 @@ STR 逐步突变模型（stepwise mutation model）
 方法：取少量血痕样本用蒸馏水浸泡，使浸泡液微带黄色。取出试纸条，在加样区（S）加3～5滴浸出液或将试纸条的加样区（S）浸于待检样本的浸泡液中5～10秒，静置3～5分钟观察结果：反应
 
 ---
+<!-- PDF p224/295 -->
 
 区中的检测线和质控线出现两条红色区带为阳性结果。只有质控线显现红色区带为阴性结果，无带出现表明可能操作失误或试纸条失效，应重复测试（图14-5）。
 
@@ -6047,6 +6271,7 @@ STR 逐步突变模型（stepwise mutation model）
 PCR 扩增产物经琼脂糖凝胶检测，可见一条 981bp 长的 DNA 片段。扩增产物用两种限制酶切割（Alu I、Nco I），酶解产物用 6% 变性聚丙烯酰胺凝胶电泳分离，用银染色方法显现酶解片段。人类与动物酶切片段大小不同。
 
 ---
+<!-- PDF p225/295 -->
 
 ## 第六节 血痕的个人识别
 
@@ -6079,6 +6304,7 @@ ABO 血型抗原对高温、腐败有相当的耐受性，而且抗原性很强�
 吸收试验是测定血痕 ABO 血型抗原的经典方法，结果稳定可靠，但是要求检材量较多。检材太少，易出现假阴性结果。吸收试验的抗血清效价宜用 16～32，若检材量少和陈旧血痕，抗血清效价宜用 8～16。抗血清效价太高，可能被抗原吸收不全，导致假阴性。有些血痕基质对抗血清试剂有非特异性吸收作用，试验时必须取无血痕部位基质作对照。
 
 ---
+<!-- PDF p226/295 -->
 
 <div style="text-align: center;">表 14-2 吸收试验测定血痕的 ABO 血型</div>
 
@@ -6103,6 +6329,7 @@ ABO 血型抗原对高温、腐败有相当的耐受性，而且抗原性很强�
 解离试验的特点是：①实验灵敏度高，检材用量少，适用微量血痕的血型测定；②实验所需时间较短，实验所需设备简单；③实验操作技术和经验要求较高，其中洗涤步骤是关键，洗多容易出假阴
 
 ---
+<!-- PDF p227/295 -->
 
 性；洗少容易出假阳性结果；④抗体效价应高于64；⑤必须设置已知A和B型血痕对照。选择对照血痕时应注意与检材血痕浓度相当、时间相近、基质相同。
 
@@ -6131,6 +6358,7 @@ ABO 血型抗原对高温、腐败有相当的耐受性，而且抗原性很强�
 血痕也是 DNA 检材较好的储存形式之一。在实验室条件下，将新鲜血滴于带有计算机识别条码（barcode）的 FTA 卡上（一种可以结合并保护核酸免于降解的滤纸），以便于存放和管理。使用时用特制打孔器截取直径约 1.2mm 的血痕置于塑料试管中，用 FTA 纯化缓冲液洗涤三次，TE 漂洗两次，每次 5 分钟；然后加入 PCR 试剂扩增。由于该方法操作简便，无需进行 DNA 定量操作，因此适于实验室大规模自动化 DNA 样品检验。
 
 ---
+<!-- PDF p228/295 -->
 
 血痕个人识别主要用 STR 基因座分型，其次为序列多态性如 mtDNA 的检测。
 
@@ -6181,6 +6409,7 @@ ZFY 基因位于 Y 染色体短臂，它编码一种锌指状蛋白；ZFX 基因
 血痕检验中，判定出血部位有重要意义。但单纯血痕难以判断出血部位，只有血痕中混有组织
 
 ---
+<!-- PDF p229/295 -->
 
 细胞时，根据细胞形态特征判断是何种组织细胞，借以推测出血部位。检验时，可利用种属试验中盐水浸液的残渣，涂片染色镜检。鼻出血时可见纤毛柱状上皮细胞，偶见鼻毛；口腔出血可见扁平上皮细胞，有时可见食物残渣；肺出血可见纤毛柱状上皮细胞及口腔扁平上皮细胞；胃出血可见食物残渣、胃黏膜及口腔上皮细胞；内脏损伤出血含有脏器及组织碎片，镜检时可见脏器特有的细胞；阴道出血可见阴道上皮细胞，偶见阴道滴虫、包皮垢干菌；月经血可见子宫内膜细胞、阴道或宫颈鳞状上皮细胞。因女性生殖器出血也可见这些细胞，故判断是否月经血常需用其他方法证明，如检验纤维蛋白降解产物及纤溶酶活性等。mRNA、DNA的甲基化修饰等具有组织特异性和发育时间的特异性，也可以用来判断血痕的出血部位。
 
@@ -6203,6 +6432,7 @@ MicroRNA（miRNA）是一类18～25个碱基的非编码单链小分子RNA，广
 2. 分光光度计测定法 将一定大小的干血痕溶于定量蒸馏水内，陈旧血痕可用1～5mol/L氢氧化钾溶解。取1ml血痕浸液于吸收管底部，加入砒啶-氢氧化钠溶液（砒啶100ml，10%氢氧化钠30ml，蒸馏水加至300ml）3ml，用小玻璃棒搅匀，便形成氧化砒啶-血色原，这是较稳定的化合物。再加过量固体硫代硫酸钠，便形成还原血色原，该物质不稳定，只存在5～10分钟，在波长557.5nm或540nm测定光密度，根据预先制好的结晶血红素标准曲线查得结晶血红素克数。用系数25.2乘以结晶血红素克数便得1ml斑痕浸液的血红蛋白克数。再乘浸液总量（ml）便是斑痕浸液的血红蛋白量。假设
 
 ---
+<!-- PDF p230/295 -->
 
 100ml 血中含 14g 血红蛋白，则血液量 = 斑痕浸液血红蛋白量 × 100/14。而全部斑痕血液量 = 已测斑痕血液量 × 全部斑痕面积 / 已测斑痕面积。
 
@@ -6235,6 +6465,7 @@ MicroRNA（miRNA）是一类18～25个碱基的非编码单链小分子RNA，广
 联苯胺试验（benzidine test）
 
 ---
+<!-- PDF p231/295 -->
 
 鲁米诺试验（luminol test）
 
@@ -6263,6 +6494,7 @@ MicroRNA（miRNA）是一类18～25个碱基的非编码单链小分子RNA，广
 5. DNA 种属试验与免疫反应为主的种属试验相比有何优缺点？
 
 ---
+<!-- PDF p232/295 -->
 
 ## 第十五章 精液斑检验
 
@@ -6291,6 +6523,7 @@ MicroRNA（miRNA）是一类18～25个碱基的非编码单链小分子RNA，广
 人的精子是从睾丸的曲细精管中产生的。它由精原细胞开始，不断地分裂、分化，经过初级精母细胞、次级精母细胞、精子细胞的过程，最后经过变态成熟过程成为精子。成熟的精子形似蝌蚪，分头、尾两部（图15-1）。精子头的形状呈扁平椭圆形，长3～5μm，宽2～3μm，厚1～2μm，正面观呈卵圆形，侧面观呈梨形。头内有一个高度浓缩的细胞核，核的前2/3有顶体（acrosome）覆盖，顶体内含多种
 
 ---
+<!-- PDF p233/295 -->
 
 与受精相关的重要酶，如顶体蛋白酶、透明质酸酶、酸性磷酸酶等。精子尾部又称鞭毛（flagellum），长达40～60μm，是精子的运动装置。尾部可分为颈段、中段、主段和末段四部分。颈段很短，其内有两个相互垂直的中心粒，其他3段内的主要结构是由中心粒发出的轴丝。中段短，在轴丝外包有线粒体鞘，为鞭毛的运动提供能量。主段长，没有线粒体鞘，代之以纤维鞘。末段短，仅有轴丝。
 
@@ -6321,6 +6554,7 @@ MicroRNA（miRNA）是一类18～25个碱基的非编码单链小分子RNA，广
 预试验的目的是筛选可疑精液斑，要求方法简单，灵敏度高。精液斑预试验方法很多，常用的方法如下。
 
 ---
+<!-- PDF p234/295 -->
 
 ## 一、 酸性磷酸酶检验
 
@@ -6357,6 +6591,7 @@ MicroRNA（miRNA）是一类18～25个碱基的非编码单链小分子RNA，广
  $ \alpha $-磷酸萘酚-固蓝B试验的灵敏度较高，1:32稀释新鲜精液，保存15个月的精液斑均呈阳性反应。但阴道液斑及粪便有时亦呈阳性反应。
 
 ---
+<!-- PDF p235/295 -->
 
 ## 二、 其他预试验
 
@@ -6399,6 +6634,7 @@ MicroRNA（miRNA）是一类18～25个碱基的非编码单链小分子RNA，广
 取可疑精液斑检材约 1cm × 1cm，剪碎，置试管内，滴加生理盐水 0.5ml（如拟对检材的浸出液做抗人精液环状沉淀实验及 ABO 血型测定，则应控制浸泡检材的生理盐水量，以免稀释 ABH 抗原），室温浸泡 2 小时或置 4℃ 过夜，其间可用玻棒搅拌和压挤检材。吸出全部浸液置另一试管内，2500r/min
 
 ---
+<!-- PDF p236/295 -->
 
 离心5分钟，吸取沉淀物涂片，干燥后甲醇固定5分钟，染色，检验精子。
 
@@ -6429,6 +6665,7 @@ MicroRNA（miRNA）是一类18～25个碱基的非编码单链小分子RNA，广
 在性犯罪调查中，取阴道拭子的时间越早越好，如果在24小时后取材阴道拭子，精子检测阳性率下降50%；48小时取材，阳性率仅10%。活体阴道拭子，精子检出期限一般为1.5～2天。若被害人死亡，尸体处于仰卧位，则检出期限较长，阴道拭子中精子不仅数目多、而且形态基本完整，最长的检出期限可达3周。而冰冻2个半月的尸体，宫颈涂片偶能检出精子。精子检出率也与阴道拭子提取方法与部位有关，例如宫颈刮片和阴道后穹窿部擦拭物精子的检出率较高。
 
 ---
+<!-- PDF p237/295 -->
 
 知识拓展15-1
 
@@ -6461,6 +6698,7 @@ MicroRNA（miRNA）是一类18～25个碱基的非编码单链小分子RNA，广
 从精液中分离纯化 PSA 抗原，免疫动物，获得抗 PSA 血清。抗 -PSA 血清具有高度的种属特异性
 
 ---
+<!-- PDF p238/295 -->
 
 和前列腺器官特异性，与其他人体液、分泌液、组织器官浸液及各种动物精液和血清不发生交叉反应。抗-PSA血清确证精液斑，灵敏度和准确性均高于精子检出法，不受精液中有无精子的影响，也不受阴道液和唾液的干扰，能正确区别人类精液斑与动物精液斑，是目前确证人类精液斑的常用试剂。
 
@@ -6491,6 +6729,7 @@ ABH 血型物质以水溶性形式存在于人的体液、分泌液中，属糖�
 精液斑中 ABH 物质量必须与相应抗血清中所含的抗体量相当，才能完全中和抗体，获得准确的
 
 ---
+<!-- PDF p239/295 -->
 
 结果。因此传统的中和法是一种半定量检测，需要将精液斑浸液作一系列的稀释度，各稀释液含有不同量的 ABH 抗原，能充分中和标化抗血清中的抗体，再加指示红细胞。精液斑检材分别与抗 -A、抗 -B 抗体及抗 -H 试剂作中和试验，综合三者反应结果，判定分泌型精液斑的 ABO 血型及分泌能力的强弱。
 
@@ -6517,6 +6756,7 @@ ABH 血型物质以水溶性形式存在于人的体液、分泌液中，属糖�
 精子细胞核膜是富含二硫基的交联蛋白组成的网状结构，能抵抗各种类型的去污剂作用，对外
 
 ---
+<!-- PDF p240/295 -->
 
 源性蛋白酶水解也有相当强的抵抗作用。为了裂解精子细胞，必须要切断二硫键以消化蛋白。二硫苏糖醇（dithiothreitol，DTT）作为还原剂可使二硫基断裂，还原成-SH（图15-2）。因此在进行精液斑DNA提取时，除了常规的SDS、蛋白酶K以外，还需加入一定量的DTT。利用精子细胞的这种特性，可用差异提取法（differential extraction）从精液与阴道液的混合斑中提取精子DNA。
 
@@ -6559,6 +6799,7 @@ DTT 打开胱氨酸中的二硫键
 5. 试述 Y-STR 分型在精液班个人识别中的优缺点。
 
 ---
+<!-- PDF p241/295 -->
 
 # 第十六章 唾液及唾液斑检验
 
@@ -6587,6 +6828,7 @@ DTT 打开胱氨酸中的二硫键
 唾液斑检验首先确定检材是否为唾液斑，确证唾液斑后再作个人识别。由于含唾液斑的检材通常出现在人们日常生活用品或物品上，例如口杯，烟头，果核等，故确证唾液斑后，可直接进行个人识别，不必进行种属鉴定。但在鉴定咬痕的唾液斑时，需确定是人咬痕还是动物咬痕。
 
 ---
+<!-- PDF p242/295 -->
 
 ## 第二节 唾液斑的证明
 
@@ -6623,6 +6865,7 @@ DTT 打开胱氨酸中的二硫键
 不同组织因生理功能不同，其基因表达模式亦存在差异，不同组织均有其特异表达的mRNA基因。基于这一特征，近年来唾液特异性mRNA标记开始用于唾液斑的确证。采用反转录PCR
 
 ---
+<!-- PDF p243/295 -->
 
 （reverse transcription-PCR，RT-PCR）结合毛细管电泳技术，建立了多重mRNA标记复合分析方法用于唾液斑的检验。目前已陆续证实唾液特异性mRNA标记物包括富酪蛋白（statherin，STATH）、富组蛋白3（histatin3，HTN3）、粘蛋白7（mucin7，MUC7）、富脯氨酸蛋白1（Proline-rich protein1，PRB1）、富脯氨酸蛋白2（Proline-rich protein2，PRB2）和富脯氨酸蛋白3（Proline-rich protein3，PRB3）等。已有研究发现，某些唾液特异性mRNA标记在唾液中高表达，在其他的体液中也存在低表达。如HTN3基因的mRNA在唾液中高表达，在部分阴道拭子中也出现低表达。此类体液斑标记研究正在探讨中。
 
@@ -6655,6 +6898,7 @@ DTT 打开胱氨酸中的二硫键
 口腔黏膜上皮细胞提取 DNA 时，取适量检材（如烟蒂剪取 0.3～0.5cm 的过滤嘴；单根拭子头部
 
 ---
+<!-- PDF p244/295 -->
 
 的 1/3～1/4；纱布检材 0.1～0.2cm²）剪碎后放入微量离心管中，加入适当的 DNA 提取缓冲液，按常规的方法进行 DNA 提取。
 
@@ -6699,6 +6943,7 @@ DTT 打开胱氨酸中的二硫键
 5. 确证唾液斑的新进展有哪些？
 
 ---
+<!-- PDF p245/295 -->
 
 ## 第十七章 混合斑检验
 
@@ -6721,6 +6966,7 @@ DTT 打开胱氨酸中的二硫键
 精液阴道液混合斑是法医物证检验中最常见的混合斑类型，常见于性侵犯案件。检验目的主要是检测出男性精液成分的遗传标记，确定嫌疑人。也有少数案件要求确定女性阴道液的遗传标记，认定受害者。
 
 ---
+<!-- PDF p246/295 -->
 
 ## 一、 混合斑的确证
 
@@ -6759,6 +7005,7 @@ Vp 可采用淀粉凝胶电泳检测。阴道拭子中 Vp 检测阳性率约 64%
 用中和试验测定混合斑和受害人唾液的 ABH 物质及分泌状态，进行对比分析，可推测混合斑中精液的 ABO 血型（表 17-1）。若混合斑中精液血型与犯罪嫌疑人血型不同，则可否定犯罪嫌疑人；如相同，则不能否定。若受害者为非分泌型，则很容易从混合斑中判断犯罪嫌疑人的血型。能否检测
 
 ---
+<!-- PDF p247/295 -->
 
 出混合斑各个体的血型物质，受混合比例等因素影响。在检测中要注意多处取材，分析所有的检测结果，结合相关案情，才有可能准确推定精液的血型。
 
@@ -6783,6 +7030,7 @@ Vp 可采用淀粉凝胶电泳检测。阴道拭子中 Vp 检测阳性率约 64%
 差异提取法能够获得混合斑中的精子 DNA，原则上只要能够提取到精子 DNA，分型就不再受阴道上皮细胞成分的干扰，就可以确定犯罪嫌疑人的 DNA 型别，达到认定犯罪嫌疑人的目的。混合斑
 
 ---
+<!-- PDF p248/295 -->
 
 DNA 差异提取法的关键是消除阴道细胞的干扰，得到纯净的精子 DNA，但在实际操作中并非每次都能保证理想地分离精子和阴道上皮细胞。如果现场混合斑中阴道上皮细胞数量远大于精子时，常会造成消化不良，分离到的精子细胞 DNA 仍然是混合物；有时过度消化又可能消化掉一部分精子，导致精子 DNA 的损失和减少。因此在进行混合斑 DNA 差异提取前，应先进行涂片检查，确定精子和阴道上皮细胞的大致比例，根据情况和经验对第一步消化的时间、温度、试剂浓度等作适当的调整；如果检材数量足够，还可以对第一步消化进行几个消化时间梯度的尝试，从中选择最合适的分离时间。
 
@@ -6807,6 +7055,7 @@ LCM 技术需要相应的仪器设备，成本高，对操作人员要求也高�
 免疫磁珠法分离精子细胞具有以下优点：简便、快速、安全，所需仪器设备简单，对精子细胞无破坏，在分离同时能进行纯化和富集，具有自动化的前景。但在实际案件中，如果检材较陈旧，精子细胞膜表面抗原已降解，则无法进行分离，此时应结合其他技术辅助完成精子细胞的分离。
 
 ---
+<!-- PDF p249/295 -->
 
 ## （三） 检测精液特有的遗传标记
 
@@ -6835,6 +7084,7 @@ Y-STR 分型还有一个优势是可以确定犯罪嫌疑人的人数。对于�
 该案例中，警方从被害人阴道拭子、短裤等常规检材中均未检见精子，通过检测疑犯阴茎上的斑迹发现了线索。这一做法主要是基于以下几点：（1）对案情的充分了解。通过详细了解案发过程，知道了犯罪嫌疑人作案时的行为动作，这对于获取有价值的检材十分重要。（2）从案件发生到检材提取的时间间隔较短。本案间隔在3小时以内，检材可信。（3）检材提取得当。本案例中的检材是从人的皮肤组织上擦拭后取得，要求在提取过程中掌握好湿棉签擦拭的力量大小。由于摩擦会黏附部分皮肤的脱落上皮细胞，因此此类检材的检验结果往往大多呈混合DNA分型。
 
 ---
+<!-- PDF p250/295 -->
 
 ## 四、 轮奸案混合斑检验
 
@@ -6869,6 +7119,7 @@ Y-STR 在确定轮奸案中犯罪嫌疑人数、排除或指控犯罪嫌疑人�
 匹配概率（match probability）是法医物证学中常用于个人识别个案效能评估的指标。在案件中，
 
 ---
+<!-- PDF p251/295 -->
 
 由于同时进行了受害人和（或）嫌疑人的参考样本 DNA 分型，结合各等位基因峰高（peak height）和峰面积（peak area）差异，可以将混合检材来源个体的 DNA 分型准确地推断出来，然后按照单一来源的样本进行匹配概率的计算（详见第十九章）。
 
@@ -6909,6 +7160,7 @@ Y-STR 在确定轮奸案中犯罪嫌疑人数、排除或指控犯罪嫌疑人�
 1. 无限制组合的似然率法（the likelihood ratio method using the unrestricted combinatorial approach）这种方法不考虑峰高和峰面积，仅列出能够产生给定混合 STR 分型图谱的所有组合，计算各种组合相应的  $ \Pr(E|Hp) $ 和  $ \Pr(E|Hd) $。
 
 ---
+<!-- PDF p252/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/img_in_chart_box_162_114_833_331.jpg" alt="Image" width="64%" /></div>
 
@@ -6951,6 +7203,7 @@ Hd: 受害人(V)和未知个体(U)构成混合斑。
  $$  LR=\frac{1}{2p_{c}p_{d}} $$ 
 
 ---
+<!-- PDF p253/295 -->
 
 例2 对一个由两个个体组成的包含3个等位基因的STR分型图谱（图17-4），已明确其中一组分为受害人（V），进行混合班分型结果分析时，似然率的两个假设分别为：
 
@@ -6989,6 +7242,7 @@ Hd: 受害人(V)和未知个体(U)构成混合斑。
 此外，目前常用的 STR 复合扩增体系中包括的性别基因（Amelogenin 基因座）和 Y-STR 基因座
 
 ---
+<!-- PDF p254/295 -->
 
 在混合斑检验中也有独特的作用。Amelogenin 基因座出现 Y 峰说明检材含有男性成分；X 峰面积明显大于 Y 峰，可以认为是男女混合血痕；X 和 Y 峰面积信息可用于判断是否混合斑以及混合斑中的男女成分比例。二根据 Y-STR 基因座的数目则可推断混合斑的最少男性组分数目。
 
@@ -7033,6 +7287,7 @@ ISFG 网址为：http://www.isfg.org
 5. Y-STR 分型对混合斑的优势有哪些？
 
 ---
+<!-- PDF p255/295 -->
 
 ## 第十八章 人体组织检验
 
@@ -7055,6 +7310,7 @@ ISFG 网址为：http://www.isfg.org
 某县发生一起交通事故，罗某驾驶二轮摩托车与李某驾驶的大中型轮式拖拉机相撞，导致二轮摩托车上的乘车人俸某受伤。由于李某不愿意承担相关责任，以不知道发生过事故为由进行推脱，导致事故无法处理。提取大中型轮式拖拉机右侧后尾部可疑人体组织碎屑，同时采集伤者俸某的血样送检。种属实验确定该可疑组织为人体组织，经 Chelex-100 法提取 DNA，常染色体 STR 基因座分析，确定送检人体组织碎屑与伤者俸某的常染色体 STR 基因分型一致，似然率计算，支持送检人体组织碎屑与伤者俸某血样系来自同一个个体，从而为这起交通事故的认定提供了科学依据。
 
 ---
+<!-- PDF p256/295 -->
 
 本案的启示是在交通事故中，由于车辆和人体的瞬间接触，在车辆接触人体的相应部位会留下人体的生物成分，可以通过在车辆上寻找人体生物成分与伤者或死者的生物成分进行DNA的比对，进行同一认定，确定肇事车辆。
 
@@ -7091,6 +7347,7 @@ ISFG 网址为：http://www.isfg.org
 1毛根：2毛囊：3毛球：↑毛乳头
 
 ---
+<!-- PDF p257/295 -->
 
 毛母基内有散在的黑色素细胞，产生黑色素由细胞突起传递到毛发的角质细胞内。
 
@@ -7133,6 +7390,7 @@ ISFG 网址为：http://www.isfg.org
 3. 燃烧法 纤维易燃，燃烧后一般无特殊臭味，人毛或动物毛燃烧后会发出特殊的臭味。
 
 ---
+<!-- PDF p258/295 -->
 
 ## 四、 人毛与动物毛的鉴别
 
@@ -7179,6 +7437,7 @@ ISFG 网址为：http://www.isfg.org
 毛发被钝器作用的部位变宽扁平，皮质纤维分裂，部分断裂或完全断裂（图18-2）。完全断裂的毛发，断端膨大，不整齐，有时呈扇形或阶梯状。未断离的毛发，断端常呈纺锤形膨大，在皮质中出现
 
 ---
+<!-- PDF p259/295 -->
 
 长形或横形裂纹，皮质细胞断离，伴有毛小皮剥脱。
 
@@ -7215,6 +7474,7 @@ ISFG 网址为：http://www.isfg.org
 （1）毛囊的 DNA 提取：取带毛囊的毛发数根，用 Chelex-100 法提取 DNA。从案件现场获得带毛根的毛发是极为有限的，用 Chelex-100 法提取 DNA 适用于这类微量法医物证检材。提取过程中检材不需反复转移，避免 DNA 的丢失，因此该法是提取毛囊中 DNA 的首选方法。也可以采取直接 PCR 扩增的方法，获得被检测个体的 STR 分型。
 
 ---
+<!-- PDF p260/295 -->
 
 （2）STR 分型（STR typing）：提取毛囊的 DNA，经 PCR 扩增、毛细管电泳检测扩增产物，获得样本的 STR 分型。理论上用 1 根带毛囊的毛发就可以获得个体 STR 分型，以进行个人识别。带毛囊的毛发的 STR 分析可选择与血痕、精斑等分析相同的 STR 基因座。
 
@@ -7249,6 +7509,7 @@ ISFG 网址为：http://www.isfg.org
 组织作为重要的法医物证之一，检验的主要目的是进行个人识别，通过对案件现场组织的检验
 
 ---
+<!-- PDF p261/295 -->
 
 以解决个体的身份认定。同其他法医生物检材的检验一样，组织检验要解决的问题是，被检物是否为组织？是人体组织还是动物组织？如果是人体组织，还需要进行个人识别。
 
@@ -7281,6 +7542,7 @@ ISFG 网址为：http://www.isfg.org
 1. 组织的 DNA 提取 新鲜组织或冷冻组织，常规用有机法抽提 DNA，检材量少时，可直接用 Chelex-100 提取，同时提取液中需加入适量蛋白酶 K，以保证组织被完全消化。腐败组织一般情况都丧失了 DNA 分型检测的条件，在检测时尽可能地选择腐败较轻的组织，先用有机法抽提，待 DNA 干燥后，再用 Chelex-100 提取一次，以消除那些干扰 PCR 扩增的物质。组织切片或蜡块，需用辛烷或二甲苯、无水乙醇经过一定时间脱蜡后再按新鲜组织的提取方法提取 DNA。甲醛固定的组织块，蛋白质凝固变性，提取 DNA 比较困难，消化时需增加蛋白酶 K 的用量并延长消化时间。甲醛抑制
 
 ---
+<!-- PDF p262/295 -->
 
 DNA 聚合酶的活性，用有机法抽提 DNA 后，再用 chelex-100 法或磁珠法提取一次，这样可以提高检出率。
 
@@ -7305,6 +7567,7 @@ DNA 聚合酶的活性，用有机法抽提 DNA 后，再用 chelex-100 法或�
 埃德蒙·罗卡（Edmond Locard）创建的罗卡定律指出：凡两个物体接触，必会产生转移现象。这个理论被广泛应用于侦破犯罪案件。理论上认为在犯罪现场、行为人（通常针对犯罪嫌疑人）必然会带走一些东西，亦会留下一些东西。通过对这些“带走的东西”和“留下的东西”进行提取、检测、比对，从而将案件的线索联系起来，对整个案件现场进行重塑，达到侦破案件的目的。基于这样一个理论基础，犯罪嫌疑人在犯罪现场活动，必然留下相应的蛛丝马迹。随着人类DNA分析技术水平的不断提高，对人体微量DNA分析成为了可能。人们甚至能够从一个被某人所接触过的物体上提取到他的脱落细胞进行DNA分析，并成功获得STR分型，从而锁定一个个体。对于手拿的物品、武器或者其他用来犯罪的工具、接触人体的表面、穿过的衣服等等，在与人体有足够时间接触的情况下，都能够被成功分析出人体脱落细胞和DNA痕迹。在接触过的地方留下了少量的细胞和DNA，能通过DNA分析来描绘犯罪嫌疑人的轮廓，在解决案件侦破和为法庭提供证据方面具有巨大的潜力和证据价值。
 
 ---
+<!-- PDF p263/295 -->
 
 ## 第四节 骨检验
 
@@ -7335,6 +7598,7 @@ DNA 聚合酶的活性，用有机法抽提 DNA 后，再用 chelex-100 法或�
 骨的个体识别与其他生物检材类似，主要通过 DNA 分型进行个人身份的认定。由于骨有外层骨密质的保护而使骨细胞的破坏相对缓慢，在不同的环境条件下比较组织具有更高的耐腐蚀性，更易保存，因此骨 DNA 分析是法医物证检验的重要组成部分。骨骼 DNA 主要来源于骨细胞、成骨细胞和破骨细胞等有核细胞，但是骨的 DNA 提取方法与其他生物检材有所不同。
 
 ---
+<!-- PDF p264/295 -->
 
 ## （一） 骨DNA提取
 
@@ -7361,6 +7625,7 @@ PTB、胍盐、尿素等是 DNA 自然和人工交联强有力的剥脱剂，能
 4. 增加线粒体测序技术作为补充 陈旧骨组织的有核细胞数量少，干扰因素多，有时不能有效获得到 STR 分型结果，但细胞中线粒体的数量远远大于细胞核的数量，所以可采用线粒体测序技术，通过线粒体高变区的碱基变异进行个体识别或母系亲缘鉴定。
 
 ---
+<!-- PDF p265/295 -->
 
 ## 知识链接18-1
 
@@ -7391,6 +7656,7 @@ PTB、胍盐、尿素等是 DNA 自然和人工交联强有力的剥脱剂，能
 指甲与趾甲中含有较多的 ABH 血型物，指甲与趾甲中的 ABH 物质不受分泌状态的影响。成人
 
 ---
+<!-- PDF p266/295 -->
 
 和新生儿指甲与趾甲中的 ABH 物质含量无明显差异。
 
@@ -7435,6 +7701,7 @@ STR 分型（STR typing）
 （许冰莹）
 
 ---
+<!-- PDF p267/295 -->
 
 ## 思考题
 
@@ -7449,6 +7716,7 @@ STR 分型（STR typing）
 5. 为什么骨及牙是个人识别的重要的检材？
 
 ---
+<!-- PDF p268/295 -->
 
 # 第十九章 个人识别的证据意义评估
 
@@ -7467,6 +7735,7 @@ STR 分型（STR typing）
 式中 n 为一个遗传标记的表型数目，Pi 为群体中第 i 个表型的频率。 $ \sum Pi^{2} $ 为人群中随机抽取的两个样本，纯粹由于机会而一致的概率 (Q)。以 STR 遗传标记 TH01 在中国成都汉族群体的个人识别能力计算为例。表 19-1 给出了计算数据。
 
 ---
+<!-- PDF p269/295 -->
 
 <div style="text-align: center;">表 19-1 遗传标记 TH01 的个人识别能力计算数据</div>
 
@@ -7491,6 +7760,7 @@ STR 分型（STR typing）
 遗传标记的个人识别能力主要用于评估遗传标记。对于具体个案鉴定，法医学专家通过使样本的一系列表型组成一个稀有现象的策略来提供科学证据。
 
 ---
+<!-- PDF p270/295 -->
 
 ## 一、 匹配概率
 
@@ -7515,6 +7785,7 @@ STR 分型（STR typing）
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>遗传标记</td><td style='text-align: center; word-wrap: break-word;'>现场血痕 STR 表型</td><td style='text-align: center; word-wrap: break-word;'>嫌疑人 STR 表型</td><td style='text-align: center; word-wrap: break-word;'>表型频率 P</td><td style='text-align: center; word-wrap: break-word;'>群体中存在该表型组合的概率 (ΠP)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TPOX</td><td style='text-align: center; word-wrap: break-word;'>8-11</td><td style='text-align: center; word-wrap: break-word;'>8-11</td><td style='text-align: center; word-wrap: break-word;'>0.323</td><td style='text-align: center; word-wrap: break-word;'>0.323</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D3S1358</td><td style='text-align: center; word-wrap: break-word;'>15-16</td><td style='text-align: center; word-wrap: break-word;'>15-16</td><td style='text-align: center; word-wrap: break-word;'>0.242</td><td style='text-align: center; word-wrap: break-word;'>0.078</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>FGA</td><td style='text-align: center; word-wrap: break-word;'>22-23</td><td style='text-align: center; word-wrap: break-word;'>22-23</td><td style='text-align: center; word-wrap: break-word;'>0.103</td><td style='text-align: center; word-wrap: break-word;'>0.008</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D5S818</td><td style='text-align: center; word-wrap: break-word;'>11-12</td><td style='text-align: center; word-wrap: break-word;'>11-12</td><td style='text-align: center; word-wrap: break-word;'>0.154</td><td style='text-align: center; word-wrap: break-word;'>0.0012</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>CSF1PO</td><td style='text-align: center; word-wrap: break-word;'>11-12</td><td style='text-align: center; word-wrap: break-word;'>11-12</td><td style='text-align: center; word-wrap: break-word;'>0.190</td><td style='text-align: center; word-wrap: break-word;'>0.00023</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D7S820</td><td style='text-align: center; word-wrap: break-word;'>11-12</td><td style='text-align: center; word-wrap: break-word;'>11-12</td><td style='text-align: center; word-wrap: break-word;'>0.143</td><td style='text-align: center; word-wrap: break-word;'>0.000033</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D8S1179</td><td style='text-align: center; word-wrap: break-word;'>13-14</td><td style='text-align: center; word-wrap: break-word;'>13-14</td><td style='text-align: center; word-wrap: break-word;'>0.075</td><td style='text-align: center; word-wrap: break-word;'>0.0000025</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>TH01</td><td style='text-align: center; word-wrap: break-word;'>7-9</td><td style='text-align: center; word-wrap: break-word;'>7-9</td><td style='text-align: center; word-wrap: break-word;'>0.294</td><td style='text-align: center; word-wrap: break-word;'>0.000000074</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>VWA</td><td style='text-align: center; word-wrap: break-word;'>14-17</td><td style='text-align: center; word-wrap: break-word;'>14-17</td><td style='text-align: center; word-wrap: break-word;'>0.131</td><td style='text-align: center; word-wrap: break-word;'>0.0000000097</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D13S317</td><td style='text-align: center; word-wrap: break-word;'>8-11</td><td style='text-align: center; word-wrap: break-word;'>8-11</td><td style='text-align: center; word-wrap: break-word;'>0.105</td><td style='text-align: center; word-wrap: break-word;'>0.0000000010</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D16S539</td><td style='text-align: center; word-wrap: break-word;'>9-11</td><td style='text-align: center; word-wrap: break-word;'>9-11</td><td style='text-align: center; word-wrap: break-word;'>0.144</td><td style='text-align: center; word-wrap: break-word;'>0.0000000001</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D18S51</td><td style='text-align: center; word-wrap: break-word;'>14-15</td><td style='text-align: center; word-wrap: break-word;'>14-15</td><td style='text-align: center; word-wrap: break-word;'>0.086</td><td style='text-align: center; word-wrap: break-word;'>0.0000000001</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>D21S11</td><td style='text-align: center; word-wrap: break-word;'>29-31</td><td style='text-align: center; word-wrap: break-word;'>29-31</td><td style='text-align: center; word-wrap: break-word;'>0.092</td><td style='text-align: center; word-wrap: break-word;'>0.000000000001</td></tr></table>
 
 ---
+<!-- PDF p271/295 -->
 
 ## 知识链接19-1
 
@@ -7541,6 +7812,7 @@ STR 分型（STR typing）
 综上所述，对法医个人识别科学证据的评估，至少需要考虑遗传标记的系统效能和具体案件的鉴定结果，给法庭提供量化的科学证据。不同术语表达的概念与数值意义不同，在使用时需要特别注意（表19-3）。
 
 ---
+<!-- PDF p272/295 -->
 
 <div style="text-align: center;">表 19-3 不同术语表达的概念与数值意义</div>
 
@@ -7561,6 +7833,7 @@ STR 分型（STR typing）
 法医物证学通过遗传标记分析为案件侦查提供线索，为审判提供科学证据。通过使样本的一系列表型组成一个稀有现象，一个嫌疑人和现场检材具有同一种稀有表型，支持现场检材是他留下的论点。这种统计学理论是遗传标记分析作为科学证据的基础。法医个人识别时，包括DNA在内的任
 
 ---
+<!-- PDF p273/295 -->
 
 何遗传标记分析都是基于这种统计学理论。个人识别能力是遗传标记区别群体中随机抽样的两名个体的能力，通常用于评估系统效能。对于具体个案鉴定，个人识别的实质是通过比较现场检材与嫌疑人的遗传标记，判断是否为同一个体。用于个案分析的匹配概率，是指一名随机个体的表型碰巧与检材表型匹配的概率。法医统计学用似然率（likelihood，LR）方法来评估个案中遗传分析提供的证据强度。
 
@@ -7587,6 +7860,7 @@ STR 分型（STR typing）
 5. 具体案件中应当怎样评估 DNA 证据？
 
 ---
+<!-- PDF p274/295 -->
 
 # 第二十章 DNA 数据库
 
@@ -7611,6 +7885,7 @@ DNA 数据库也称为 DNA 犯罪调查数据库（DNA criminal investigative da
 1. 由美国国家标准和技术学会建立的STR数据库，数据库包括STR数据库的基本信息、法医学领域中相关STR的信息、其他DNA标记信息和非人类DNA资源、实验室资源和工具以及STR
 
 ---
+<!-- PDF p275/295 -->
 
 在人类个人识别及相关 DNA 诊断方面的应用等，是一个非常系统和全面介绍 STR 信息的数据库。网站为：http://www.cstl.nist.gov/biotech/strbase/。
 
@@ -7639,6 +7914,7 @@ DNA 数据库的意义主要在于使法医 DNA 检验由被动发现犯罪嫌�
 DNA 技术在此案破获中起了重要的作用：一是通过及时检验，最先将几个不同地点发生的案件进行并案，为侦破提供了科学依据；二是为侦查部门排查和确定罪犯提供了强有力的参考。
 
 ---
+<!-- PDF p276/295 -->
 
 DNA 数据库建立的理论依据包括：①现代刑事犯罪理论，即有接触就会遗留有痕迹。现场遗留痕迹包括血痕、精斑、唾液斑和毛发等往往是与案件事实有联系，通过比较案发现场收集到的生物检材与受审查个体的 DNA，判断是否为同一个个体。可以为侦查提供线索。②暴力罪犯存在再次或多次犯罪的倾向。暴力性犯罪人员当第一次被指控的罪名成立时，采样分析其 DNA 数据。假如其再次犯罪，只要在现场遗留有生物检材，就可对该生物检材进行 DNA 分析，经数据库内检索比较结果，可以为侦察提供线索。
 
@@ -7663,6 +7939,7 @@ DNA 联合索引系统（Combined DNA Index System，CODIS）指现行的美国�
 作为以计算机网络和相应运行软件为主体的 DNA 数据库具备跨越时间及空间的 DNA 分型等信息的存储、查询等功能。
 
 ---
+<!-- PDF p277/295 -->
 
 ## 一、 DNA数据库的组成
 
@@ -7693,6 +7970,7 @@ DNA 数据库包括两个基本的数据库，即犯罪人员 DNA 数据库和�
 此外，构建国际数据交换库以实现国家间 DNA 数据交换的设想可能会在不远的将来实现。2002年国际刑警组织要求其成员国家开展 DNA 数据库建设，建议各国家数据库之间互联，以实现信息共享。目前已有近百个国家建立了国家 DNA 数据库，而且众多的国家越来越支持信息共享的倡议。
 
 ---
+<!-- PDF p278/295 -->
 
 ## 二、 DNA数据库的功能
 
@@ -7725,6 +8003,7 @@ DNA数据库通过其数据自动对比最终完成其同一性鉴定和亲缘�
 2. DNA 数据库亲缘关系鉴定 ①可以利用 DNA 信息进行单亲或双亲比对查询，亦可对性染色体 STR 进行家系关系比对；②现场库中的 DNA 分型数据还可以对一些碎尸、空难、交通事故、爆炸和火灾中等受害者进行身源认定。
 
 ---
+<!-- PDF p279/295 -->
 
 DNA 分型信息自动比对后通常显示几种可能的结果：①是现场物证检材或人员的 STR 基因分型或 mtDNA 序列测定结果一致，可以发布信息，由各检验方取原检材复核确定相关性；②若两样品相差一个等位基因时，需要复核或换试剂盒，必要时需采取进一步的分析方法；③若两样品相差两个或以上等位基因时系统默认不同，不显示结果。
 
@@ -7751,6 +8030,7 @@ DNA 分型信息自动比对后通常显示几种可能的结果：①是现场�
 3. 市级 DNA 数据库 ①定期把市级库的 DNA 分型数据及信息代码传送给省级 DNA 数据库；
 
 ---
+<!-- PDF p280/295 -->
 
 ②按公安部发布的法庭科学 DNA 技术领域的行业管理指导性文件中的技术方法收集本地违法犯罪人员的 DNA 分型数据，以及未破案件现场生物物证的 DNA 分型数据，并输入市级 DNA 数据库。
 
@@ -7771,6 +8051,7 @@ DNA 数据库的质量控制（quality control，QC）是其准确实施的前�
 为了使 DNA 数据库顺利无误地运行，DNA 技术标准化是建库的基础和保障。21 世纪开始，我
 
 ---
+<!-- PDF p281/295 -->
 
 国陆续发布了法庭科学 DNA 技术领域的行业标准和管理指导性文件，如《DNA 数据库选用的基因座及其数据结构》《法庭科学 DNA 实验室规范》及《法庭科学 DNA 实验室检验规范》等，为解决 DNA 数据库质量控制的问题提供了整套完善的可行性方案，也成为今后 DNA 技术发展的指导性行业标准。
 
@@ -7817,6 +8098,7 @@ DNA 识别检索系统（combined DNA index system，CODIS）
 5. 对 DNA 数据库建设和运行中的质量控制有何要求？
 
 ---
+<!-- PDF p282/295 -->
 
 ## 主要参考文献
 
@@ -7839,6 +8121,7 @@ DNA 识别检索系统（combined DNA index system，CODIS）
 9. Carracedo A. Forensic DNA Typing Protocols. Totowa: Humana Press, 2005.
 
 ---
+<!-- PDF p283/295 -->
 
 ## 中英文名对照索引
 
@@ -7949,6 +8232,7 @@ probability of inclusion, PI 234
 packaging 196
 
 ---
+<!-- PDF p284/295 -->
 
 保存
 
@@ -8127,6 +8411,7 @@ diploid
 dithiothreitol, DTT
 
 ---
+<!-- PDF p285/295 -->
 
 ## F
 
@@ -9061,6 +9346,7 @@ dithiothreitol, DTT
 非
 
 ---
+<!-- PDF p286/295 -->
 
 可变数目串联重复序列
 
@@ -9151,6 +9437,7 @@ hair tip 240
 hair cortex 239
 
 ---
+<!-- PDF p287/295 -->
 
 ## 中英文名词对照索引
 
@@ -9267,6 +9554,7 @@ random man not excluded, RMNE 234
 随机个体不被排除
 
 ---
+<!-- PDF p288/295 -->
 
 探针
 
@@ -9398,6 +9686,7 @@ genetic marker, GM 4, 9, 144
 genetic diversity, GD 92
 
 ---
+<!-- PDF p289/295 -->
 
 遗传多态性 polymorphism 12  
 异染色质区 heterochromatin 85  
@@ -9430,6 +9719,7 @@ genetic diversity, GD 92
 最小单倍型 minimal haplotype 89
 
 ---
+<!-- PDF p290/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/img_in_image_box_180_169_839_783.jpg" alt="Image" width="63%" /></div>
 
@@ -9444,6 +9734,7 @@ genetic diversity, GD 92
 
 
 ---
+<!-- PDF p291/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/img_in_chart_box_85_134_946_433.jpg" alt="Image" width="82%" /></div>
 
@@ -9466,6 +9757,7 @@ genetic diversity, GD 92
 上第1张图为分离前，其下4张图为分离后，由上至下分别为蓝、绿、黑、红色
 
 ---
+<!-- PDF p292/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/img_in_image_box_124_178_916_444.jpg" alt="Image" width="75%" /></div>
 
@@ -9488,6 +9780,7 @@ SNP位点如图中蓝色框所示，个体1为杂合子，个体2与个体3为�
 
 
 ---
+<!-- PDF p293/295 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/img_in_image_box_144_162_900_670.jpg" alt="Image" width="72%" /></div>
 
@@ -9496,6 +9789,7 @@ SNP位点如图中蓝色框所示，个体1为杂合子，个体2与个体3为�
 
 
 ---
+<!-- PDF p294/295 -->
 
 ## 供法医学类专业用
 
@@ -9556,6 +9850,7 @@ SNP位点如图中蓝色框所示，个体1为杂合子，个体2与个体3为�
 定 价：48.00 元
 
 ---
+<!-- PDF p295/295 -->
 
 [General Information]
 

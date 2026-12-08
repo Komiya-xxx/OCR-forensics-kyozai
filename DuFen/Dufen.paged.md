@@ -1,3 +1,4 @@
+<!-- PDF p1/365 -->
 ## 图书在版编目(CIP)数据
 
 法医毒物分析 / 廖林川主编. —5 版. —北京：人民卫生出版社，2016
@@ -48,6 +49,7 @@ E - mail: pmph@pmph.com
 打击盗版举报电话：010-59787491 E-mail：WQ@pmph.com （凡属印装质量问题请与本社市场营销中心联系退换）
 
 ---
+<!-- PDF p2/365 -->
 
 ## 全国高等医学院校法医学专业第五轮 规划教材修订说明
 
@@ -58,6 +60,7 @@ E - mail: pmph@pmph.com
 全套教材 16 种，其中主教材 11 种，配套教材 5 种，于 2016 年全部出版。所有教材均为国家卫生和计划生育委员会“十三五”规划教材。
 
 ---
+<!-- PDF p3/365 -->
 
 ## 第5轮法医学专业教材目录
 
@@ -65,6 +68,7 @@ E - mail: pmph@pmph.com
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>1. 法医学概论</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>丁梅</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2. 法医病理学</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>丛斌</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>官大威</td><td style='text-align: center; word-wrap: break-word;'>王振原</td><td style='text-align: center; word-wrap: break-word;'>高彩荣</td><td style='text-align: center; word-wrap: break-word;'>刘敏</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3. 法医物证学</td><td style='text-align: center; word-wrap: break-word;'>第4版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>侯一平</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>丛斌</td><td style='text-align: center; word-wrap: break-word;'>王保捷</td><td style='text-align: center; word-wrap: break-word;'>郭大玮</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>4. 法医毒理学</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>刘良</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>张国华</td><td style='text-align: center; word-wrap: break-word;'>李利华</td><td style='text-align: center; word-wrap: break-word;'>负克明</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>5. 法医毒物分析</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>廖林川</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>王玉瑾</td><td style='text-align: center; word-wrap: break-word;'>刘俊亭</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>6. 法医临床学</td><td style='text-align: center; word-wrap: break-word;'>第5版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>刘技辉</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>邓振华</td><td style='text-align: center; word-wrap: break-word;'>邓世雄</td><td style='text-align: center; word-wrap: break-word;'>陈腾</td><td style='text-align: center; word-wrap: break-word;'>沈忆文</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>7. 法医精神病学</td><td style='text-align: center; word-wrap: break-word;'>第4版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>胡泽卿</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>赵虎</td><td style='text-align: center; word-wrap: break-word;'>谢斌</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>8. 法医人类学</td><td style='text-align: center; word-wrap: break-word;'>第3版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>张继宗</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>蔡继峰</td><td style='text-align: center; word-wrap: break-word;'>赖江华</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>9. 刑事科学技术</td><td style='text-align: center; word-wrap: break-word;'>第4版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>李生斌</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>张幼芳</td><td style='text-align: center; word-wrap: break-word;'>李剑波</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>10. 法医法学</td><td style='text-align: center; word-wrap: break-word;'>第3版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>常林</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>邓虹</td><td style='text-align: center; word-wrap: break-word;'>马春玲</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11. 法医现场学</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>万立华</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>阎春霞</td><td style='text-align: center; word-wrap: break-word;'>陈新山</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>12. 法医病理学实验指导</td><td style='text-align: center; word-wrap: break-word;'>第2版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>成建定</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>周韧</td><td style='text-align: center; word-wrap: break-word;'>王慧君</td><td style='text-align: center; word-wrap: break-word;'>周亦武</td><td style='text-align: center; word-wrap: break-word;'>莫耀南</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>13. 法医物证学实验指导</td><td style='text-align: center; word-wrap: break-word;'>第2版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>张林</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>黄代新</td><td style='text-align: center; word-wrap: break-word;'>庞灏</td><td style='text-align: center; word-wrap: break-word;'>孙宏钰</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>14. 法医毒理学实验指导</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>朱少华</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>黄飞骏</td><td style='text-align: center; word-wrap: break-word;'>李凡</td><td style='text-align: center; word-wrap: break-word;'>喻林升</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>15. 法医毒物分析实验指导</td><td style='text-align: center; word-wrap: break-word;'>第2版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>沈敏</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>金鸣</td><td style='text-align: center; word-wrap: break-word;'>周海梅</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>16. 法医临床学实验指导</td><td style='text-align: center; word-wrap: break-word;'>第2版</td><td style='text-align: center; word-wrap: break-word;'>主编</td><td style='text-align: center; word-wrap: break-word;'>刘兴本</td><td style='text-align: center; word-wrap: break-word;'>副主编</td><td style='text-align: center; word-wrap: break-word;'>顾珊智</td><td style='text-align: center; word-wrap: break-word;'>樊爱英</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>
 
 ---
+<!-- PDF p4/365 -->
 
 # 全国高等学校法医学专业第五轮 规划教材编审委员会
 
@@ -83,10 +87,12 @@ E - mail: pmph@pmph.com
 廖林川 潘 丽
 
 ---
+<!-- PDF p5/365 -->
 
 
 
 ---
+<!-- PDF p6/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/page_000006/img_in_image_box_186_318_392_583.jpg" alt="Image" width="17%" /></div>
 
@@ -98,6 +104,7 @@ E - mail: pmph@pmph.com
 从事毒药物分析领域的教学、科研及鉴定工作30年。国家精品课程和国家级精品资源共享课程《法医毒物分析》负责人。“十五”国家规划教材《法医毒物分析》主编、“十一五”国家级规划教材《法医毒物分析实验指导》主编、原卫生部“十一五”规划教材《法医毒物分析》（第4版）主编、规划教材《法医毒物分析》（第3版）副主编；《实用法医学》（毒物分析篇）主编、《法医毒物司法鉴定实务》副主编；《法医学辞典》《法医学数字化教材》《法医学》等教材及书籍编委。曾荣获“成都市优秀青年教师”称号，获国家级教学成果二等奖2项。主持国家自然科学基金项目、教育部博士点基金、国家“十一五”支撑课题6项，参与十余项国家、省部级科研课题。培养硕（博）士研究生50余名，发表论文100余篇。《法医学杂志》《中国法医学杂志》、Journal of forensic Science and Medicine等杂志编委。
 
 ---
+<!-- PDF p7/365 -->
 
 # 副主编简介
 
@@ -116,6 +123,7 @@ E - mail: pmph@pmph.com
 从事法医毒物分析和药物分析教学二十余年。研究领域为体内毒物药物分析和样品前处理技术开发，曾承担国家自然科学基金和省市自然科学基金多项，获得教育部提名国家自然科学二等奖。获得省市多项科研奖励。多次获得国内外留学基金资助。
 
 ---
+<!-- PDF p8/365 -->
 
 法医毒物分析是法医学专业的必修课。在原国家教委和法医学专业教学指导委员会的规划下，江焘教授主持编写《法医毒物分析》，于1988年由人民卫生出版社出版。在此基础上，先后修订出版第2版（1998年，江焘教授主编）、第3版（2004年，贺浪冲教授主编）和第4版（2009年，廖林川教授主编）。前四版教材作为全国高等医药院校法医学类专业课程的教材使用，受到各校师生和法医工作者广泛好评。
 
@@ -128,6 +136,7 @@ E - mail: pmph@pmph.com
 另外书末附有参考文献、中英文索引及《麻醉药品品种目录》（附录一）、《精神药品品种目录》（附录二）和《毒性中药品种与西药毒药品种》（附录三），以供学生在学习过程中以及今后的工作中参考。
 
 ---
+<!-- PDF p9/365 -->
 
 在本版教材编写过程中，得到了法医学专业教材编审委员会、人民卫生出版社、四川大学华西基础医学与法医学院、司法部司法鉴定科学技术研究所、南方医科大学法医学系及各参编院校的大力支持，谨此致以诚挚谢意。
 
@@ -136,6 +145,7 @@ E - mail: pmph@pmph.com
 廖林川
 
 ---
+<!-- PDF p10/365 -->
 
 ## 目录
 
@@ -178,6 +188,7 @@ E - mail: pmph@pmph.com
 五、分离效率和验证
 
 ---
+<!-- PDF p11/365 -->
 
 第三章 分析方法概述 ..... 45  
 第一节 定性分析与定量分析 ..... 45  
@@ -220,6 +231,7 @@ E - mail: pmph@pmph.com
 二、法医毒物分析常用网络资源 ..... 107
 
 ---
+<!-- PDF p12/365 -->
 
 三、法医毒物分析相关数据库 …… 108    
 四、法医毒物分析相关机构 …… 111    
@@ -264,6 +276,7 @@ E - mail: pmph@pmph.com
 四、检测方法 …… 138
 
 ---
+<!-- PDF p13/365 -->
 
 第三节 液化石油气 …… 139  
 一、一般介绍 …… 139  
@@ -308,6 +321,7 @@ E - mail: pmph@pmph.com
 三、检材采取和处理 …… 187
 
 ---
+<!-- PDF p14/365 -->
 
 四、检测方法 ..... 187  
 第五节 秋水仙..... 188  
@@ -352,6 +366,7 @@ E - mail: pmph@pmph.com
 一、苯丙胺类 ..... 222
 
 ---
+<!-- PDF p15/365 -->
 
 二、氯胺酮 ..... 224    
 三、曲马多 ..... 225    
@@ -396,6 +411,7 @@ E - mail: pmph@pmph.com
 第三节 草甘膦 ..... 267
 
 ---
+<!-- PDF p16/365 -->
 
 一、一般介绍 …… 267  
 二、毒性与体内过程 …… 267  
@@ -440,6 +456,7 @@ E - mail: pmph@pmph.com
 一、原子吸收光谱法 …… 298
 
 ---
+<!-- PDF p17/365 -->
 
 二、原子发射光谱法 …… 299  
 三、电感耦合等离子体质谱法 …… 300  
@@ -483,6 +500,7 @@ E - mail: pmph@pmph.com
 三、检测方法 …… 324
 
 ---
+<!-- PDF p18/365 -->
 
 附录一 麻醉药品品种目录（2013年版） ..... 327  
 附录二 精神药品品种目录（2013年版） ..... 331  
@@ -491,10 +509,12 @@ E - mail: pmph@pmph.com
 中英文名词对照索引 ..... 338
 
 ---
+<!-- PDF p19/365 -->
 
 
 
 ---
+<!-- PDF p20/365 -->
 
 ## 第一章 绪论
 
@@ -519,6 +539,7 @@ E - mail: pmph@pmph.com
 从传说中的神农氏尝百草一直到18世纪，人类对毒物最初的认识仅仅只从就形态学范畴识别那
 
 ---
+<!-- PDF p21/365 -->
 
 些能引起急性中毒甚至造成死亡的动植物和矿物。后来随着长期的生产和生活实践的积累，医学和化学的不断进步，认识水平的不断提高，人类对毒物的认识以及毒物的概念才逐渐深入发展到通过化学组成和有毒成分认知毒物，并进一步从用量、生物体摄入方式以及个体的情况等更为准确和清楚地认识和区别药物和毒物。比如说到用量，原本用于治疗疾病的药物在过量的情况下也可能对人体产生一定伤害，甚至导致中毒死亡；反之有些剧毒物质在使用恰当时也可以是治疗一些顽疾重症的良药。由于药物与毒物之间的辩证关系，所以常常把药物和毒物统称为“药毒物”，而且食物、药物和毒物之间没有明确界限。
 
@@ -543,6 +564,7 @@ E - mail: pmph@pmph.com
 2. 起作用的剂量 剂量是影响毒性作用的主要因素。毒性物质须达到一定剂量才会产生毒性作用。许多有毒性的化学物质在规定的安全剂量下是用于治疗疾病的药物，而超过安全剂量或治疗剂量就有可能引起中毒，超过安全剂量的使用量越大所产生的毒性作用越强。剂量特别大时，即便
 
 ---
+<!-- PDF p22/365 -->
 
 是人体所必需的物质，如每日食用的食盐，亦可能造成中毒致死。毒物引起个体中毒出现了中毒症状的剂量称为中毒量（toxic dose）；造成死亡的剂量称为致死量（lethal dose，LD）。各种物质有其相应的中毒量和致死量，其值越小，毒物的毒性作用越强。另外，毒性作用的强弱从病情上分为轻度中毒、重度中毒和中毒死亡。从病程上有急性中毒、亚急性中毒以及重复多次小剂量使用造成的慢性中毒。动物的中毒量、致死量通常是基于实验而得出的统计数据。通常采用小群体的动物急性毒性实验方法，求得某一毒物能引起某种动物的群体全部死亡的最小剂量，称为全数致死量（LD_{100}）；引起半数动物死亡的剂量称为半数致死量（LD_{50}）。毒物对人的中毒量和致死量多是从一些实际案例中得到的参考值或推理得到的数据，不能将中毒量和致死量简单地用于判断或推算个体是否死于中毒。有人认为物质导致中毒的剂量是一个固定值，超过就会造成中毒甚至致死。这种机械的看法是错误的。
 
@@ -557,6 +579,7 @@ E - mail: pmph@pmph.com
 由此可见，对毒物的定义是有条件的和相对的。毒物是在特定条件下，以一定量和特定方式作用于特定个体而产生毒害作用的物质。
 
 ---
+<!-- PDF p23/365 -->
 
 随着科学技术的进步和社会的发展，天然的、化学合成的和生物技术生产的化合物日益增多，可用于防治疾病的药物和有毒性的物质也愈来愈繁多。本书只能列举其中少数有一定代表性的药毒物。
 
@@ -579,6 +602,7 @@ E - mail: pmph@pmph.com
 （3）戒毒药品：1999年6月，原国家药品监督管理局修订并发布了《戒毒药品管理办法》，其中对戒毒药品的定义为：“指控制并消除滥用阿片类药物成瘾者的急剧戒断症状与体征的戒毒治疗药品，
 
 ---
+<!-- PDF p24/365 -->
 
 和能减轻消除稽延性症状的戒毒治疗辅助药品。”如麻醉性戒毒药品美沙酮等的研制、生产、使用均作了具体规定和要求。违反《戒毒药品管理办法》的规定，县级以上药品监督管理部门依照《药品管理法》给予处罚。构成犯罪的将依法追究刑事责任。另外，全国人民代表大会常务委员会于1990年12月公布了《关于禁毒的决定》，1997年3月修订了《中华人民共和国刑法》，其中专列一节包含十一条条款的《走私、贩卖、运输、制造毒品罪》，进一步加强了对毒品犯罪的法制措施。2006年6月，《中华人民共和国刑法》修正案中同样列有专节和相应的条款规定。2014年12月31日，国家卫生计生委、公安部、国家食品药品监督管理总局共同制定了《戒毒药物维持治疗工作管理办法》，其中规定了维持治疗使用的药品的种类和管理办法，已于2015年2月1日起施行。
 
@@ -607,6 +631,7 @@ E - mail: pmph@pmph.com
 5. 杀虫剂如有机磷、氨基甲酸酯类、拟除虫菊酯类等。
 
 ---
+<!-- PDF p25/365 -->
 
 6. 除草剂如百草枯、五氯酚钠、草甘膦等。
 
@@ -641,6 +666,7 @@ E - mail: pmph@pmph.com
 毒物进入机体后，经细胞和组织内酶的作用，会发生氧化、还原、水解或结合等生物转化过程，也即毒物在体内的代谢。毒物在体内的代谢可分为两个步骤：第一步骤包括氧化、还原或水解。几种代谢方式中，氧化是最普遍的一种，如乙醇氧化成乙醛并进一步氧化成为乙酸，乙酸最后氧化成为二氧化碳和水；而带有硝基和羰基的毒物易发生还原反应，如含硝基的农药对硫磷还原成氨基对硫磷；具有酯键或酰胺键的毒物在体内酯酶等的作用下发生水解，如有机磷农药1605水解后生成对硝基酚，氟乙酰胺水解为氟乙酸，乌头碱水解生成乌头原碱、苯甲酸及乙酸。第二步骤为结合过程。有些毒物与体内的葡萄糖醛酸、甘氨酸、硫酸等结合生成相应的酯、醚及酰胺等化合物，如吗啡可与葡萄糖醛酸结合成吗啡-葡萄糖醛酸苷，砷或汞离子与酶蛋白分子上的巯基结合等。毒物经过代谢转化成的产物即通常所称的代谢物。大多数毒物经过生物转化后，毒性随之降低，也有经过这个过程后，毒性反而增加。毒物的体内代谢过程各不相同，有的仅经历第一步骤或第二步骤，有的则有多种代
 
 ---
+<!-- PDF p26/365 -->
 
 谢过程，也有的不经过生物转化而直接被排出体外。如果由于各种原因导致原药检测困难，也可检测其代谢物。毒物特征代谢物的检出可作为其原体进入体内的证据。
 
@@ -659,6 +685,7 @@ E - mail: pmph@pmph.com
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>毒物</td><td style='text-align: center; word-wrap: break-word;'>中毒症状</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>氰化物、一氧化碳</td><td style='text-align: center; word-wrap: break-word;'>颜面樱红</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>阿托品、河豚</td><td style='text-align: center; word-wrap: break-word;'>颜面潮红</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>亚硝酸盐、苯胺、硝基苯、安眠镇静药</td><td style='text-align: center; word-wrap: break-word;'>颜面口唇青紫</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>抗凝血杀鼠剂</td><td style='text-align: center; word-wrap: break-word;'>血液正常，不凝固</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>氰化物、一氧化碳</td><td style='text-align: center; word-wrap: break-word;'>血液鲜红，不凝固</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>亚硝酸盐、苯胺、硝基苯</td><td style='text-align: center; word-wrap: break-word;'>血呈酱色，不凝固</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>安眠镇静药、吗啡、阿片、一氧化碳</td><td style='text-align: center; word-wrap: break-word;'>呼吸浅慢</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>有机磷、百草枯、刺激性气体</td><td style='text-align: center; word-wrap: break-word;'>肺水肿</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>强心苷类、氨茶碱、蟾蜍、苯丙胺、氟乙酰胺</td><td style='text-align: center; word-wrap: break-word;'>心跳加剧、心律失常</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>有机磷、有机氟、拟除虫菊酯、乌头、氨基甲酸酯</td><td style='text-align: center; word-wrap: break-word;'>流涎、口鼻冒白沫</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>砷、汞、强酸、强碱、钩吻、磷化锌、巴豆、斑蝥、河豚</td><td style='text-align: center; word-wrap: break-word;'>剧烈腹痛</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>磷化锌、砷</td><td style='text-align: center; word-wrap: break-word;'>口渴</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>砷、汞、巴豆、桐油、蓖麻</td><td style='text-align: center; word-wrap: break-word;'>剧烈呕吐与腹泻</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>汞、斑蝥、蓖麻、抗凝血杀鼠剂、百草枯</td><td style='text-align: center; word-wrap: break-word;'>血尿、尿闭</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>氰化物、烟碱</td><td style='text-align: center; word-wrap: break-word;'>闪电样昏倒迅速死亡</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>安眠镇静药类、麻醉药、一氧化碳</td><td style='text-align: center; word-wrap: break-word;'>昏睡</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>氰化物、有机磷、氟乙酰胺、士的宁、毒鼠强</td><td style='text-align: center; word-wrap: break-word;'>痉挛、强直性痉挛</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>颠茄、曼陀罗、大麻、麦角酰二乙胺(LSD)、抗抑郁药</td><td style='text-align: center; word-wrap: break-word;'>幻觉</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>乌头、河豚、蟾蜍、大麻</td><td style='text-align: center; word-wrap: break-word;'>口唇、四肢发麻</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>甲醇、钩吻</td><td style='text-align: center; word-wrap: break-word;'>视觉障碍、复视、失明</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>有机磷、吗啡、阿片、颠茄类、麦角酰二乙胺(LSD)、可卡因、大麻、奎宁</td><td style='text-align: center; word-wrap: break-word;'>瞳孔改变</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>有机磷、氨基甲酸酯</td><td style='text-align: center; word-wrap: break-word;'>大量出汗</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>有机磷、阿托品、五氯酚钠</td><td style='text-align: center; word-wrap: break-word;'>体温升高</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>斑蝥、巴豆、强酸</td><td style='text-align: center; word-wrap: break-word;'>皮肤发红、起疱</td></tr></table>
 
 ---
+<!-- PDF p27/365 -->
 
 这些症状能为中毒鉴定提供有用信息，同时也能给检验工作提供可能的毒物范围，使检验工作更有目的性和针对性。由于有些症状是多种毒物所共有的，而且有些症状与疾病发作时所产生的症状相类似，这就给临床诊断增添了许多困难。只有少数情况下能够单凭中毒症状判断受检人是否中毒以及何种毒物中毒，大多数情况下除了注意上述特征外，还应进行毒物分析，并结合各方面情况得出结论。
 
@@ -681,6 +708,7 @@ E - mail: pmph@pmph.com
 与事件有关的毒物类别和事件发生的情由常常与各地区的自然环境和社会环境因素有很大关系。天然的有毒动、植物或矿物可因地区不同而有很大差别。工农业生产、商品流通等各领域中可能得到的毒物，各地区也不一样。社会的政治经济和文化状况、民间习俗、风土人情、生活习惯等都可与事件发生的因由有着密切关系。
 
 ---
+<!-- PDF p28/365 -->
 
 发生这类事件时，大多有侦查员和法医工作者参与处理。法医工作者应在了解事件发生的情节和对现场的勘查等过程中细致观察分析，据此提出所有可能的疑点并搜集所有可疑的物品物件；应在尸体解剖和病理检查的过程中根据所见现象提出可能与毒物有关的依据和对检验工作的意见，并采取提供毒物检验的材料。在某些情况下，只要有条件，法医工作者还应尽可能及时地进行一些毒物检验工作。例如，对现场的可疑物、饮食物、呕吐物、胃内容、血或尿等，根据事件中的疑点，及时地做一些无需设备的简单预试。这样的初步检验，有时可立刻使事件明朗化，有时可为进一步分析检验提出依据或线索。所以，法医工作者不但应熟悉过去和现在当地的物产和社会情况，熟悉有关毒物各方面的知识，还应掌握一些力所能及的毒物检验方法和技术。
 
@@ -699,6 +727,7 @@ E - mail: pmph@pmph.com
 由毒物引起的中毒或死亡，虽然有时可见到一些中毒症状或尸体变化，可作为考虑分析目标的参考。但由于毒物的种类繁多，许多毒物没有特殊的症状与组织改变，还有些中毒症状难以与疾病区分，所以也很难据此提出确切的分析目的。急救医生、法医或侦查人员等可能根据各人所见提出
 
 ---
+<!-- PDF p29/365 -->
 
 分析要求，而在进行法医毒物分析时还应该具体了解事件全部情节，进行周密分析，摒除假象，发掘疑点，全面考虑对案件可能涉及的所有毒物进行检验，才能不至于疏漏毒物，并根据需要和可能考虑是否必须进行含量测定。因此，法医毒物分析具有探索性质和研究性质，其分析目的常不是事先能明确肯定的。往往最后揭露出案件真相才能验证分析目的是否正确。
 
@@ -719,6 +748,7 @@ E - mail: pmph@pmph.com
 要求检验的单位应依据有关法规考虑事件有无涉及违法犯罪行为的可能，注意保存与事件有关
 
 ---
+<!-- PDF p30/365 -->
 
 的物件和事实记录等证物，以防止犯罪嫌疑人逃避责任，也可避免以后侦查或审理时失掉线索或证据。如中毒被误认为急病而送医院救治，医生怀疑中毒并因此而委托检验毒物时，医生和检验者都应该详细记录救治者与护送人的诉述、医学检查和检验中的发现，并保存可能取得的物证。
 
@@ -745,6 +775,7 @@ E - mail: pmph@pmph.com
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>器官系统</td><td style='text-align: center; word-wrap: break-word;'>改变要点</td><td style='text-align: center; word-wrap: break-word;'>需要查验的毒物</td></tr><tr><td rowspan="2">胃肠</td><td style='text-align: center; word-wrap: break-word;'>胃黏膜及内容物附有灰黑色颗粒</td><td style='text-align: center; word-wrap: break-word;'>磷化锌</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>胃黏膜腐蚀坏死</td><td style='text-align: center; word-wrap: break-word;'>强酸、强碱、酚等腐蚀性毒物</td></tr><tr><td rowspan="3">肝脏</td><td style='text-align: center; word-wrap: break-word;'>肝细胞变性甚至中毒性肝坏死；</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>肝小叶中央区肝细胞变性坏死</td><td style='text-align: center; word-wrap: break-word;'>砷化物、四氯化碳等</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>肝小叶外围带出血坏死</td><td style='text-align: center; word-wrap: break-word;'>磷化锌</td></tr><tr><td rowspan="5">肾脏</td><td style='text-align: center; word-wrap: break-word;'>中毒性肾病（不同毒物引起的损伤部位不同）</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>近端肾小管的损伤</td><td style='text-align: center; word-wrap: break-word;'>汞</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>肾小管上皮明显脂肪变性</td><td style='text-align: center; word-wrap: break-word;'>四氯化碳</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>近曲肾小管上皮细胞出现核内嗜酸性包涵体</td><td style='text-align: center; word-wrap: break-word;'>铅</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>血红蛋白尿性肾病</td><td style='text-align: center; word-wrap: break-word;'>砷化氢</td></tr></table>
 
 ---
+<!-- PDF p31/365 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>器官系统</td><td style='text-align: center; word-wrap: break-word;'>改变要点</td><td style='text-align: center; word-wrap: break-word;'>需要查验的毒物</td></tr><tr><td rowspan="4">心脏及血液</td><td style='text-align: center; word-wrap: break-word;'>心肌细胞浊肿及脂肪变性、心肌炎</td><td style='text-align: center; word-wrap: break-word;'>砷化物、磷化锌、有机汞、酒精</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>血液颜色</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>血液呈樱红色</td><td style='text-align: center; word-wrap: break-word;'>一氧化碳中毒</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>血液呈暗褐色</td><td style='text-align: center; word-wrap: break-word;'>亚硝酸盐、氯酸钾</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>肺脏</td><td style='text-align: center; word-wrap: break-word;'>肺水肿、肺炎</td><td style='text-align: center; word-wrap: break-word;'>刺激性气体如二氧化硫、汞蒸气、百草枯</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>中枢神经系统</td><td style='text-align: center; word-wrap: break-word;'>蛛网膜下腔及脑内小血管充血、脑水肿、中毒性脑病</td><td style='text-align: center; word-wrap: break-word;'>铅、汞、酒精、巴比妥类药物</td></tr></table>
@@ -774,6 +805,7 @@ E - mail: pmph@pmph.com
 2. 血液 血液是毒物分析的主要检材。根据需要可采用全血、血浆和血清。采取血样要考虑正确部位。体腔内的血液易被肠内溢出物、尿液等污染，取样时要谨慎。从心脏及胸腔大血管采集血
 
 ---
+<!-- PDF p32/365 -->
 
 液要考虑死后从胃渗透出的药物会对其造成污染。比如生前饮用的酒精在死后会弥散至心脏和大血管，所以该部位取血的分析结果将得到不准确的血醇浓度。通常可采集外周静脉血。为了检验及留样要求，应采集足够数量的血液，为防止发生凝血，可根据情况加入肝素、乙二胺四乙酸二钠等抗凝剂。
 
@@ -812,6 +844,7 @@ E - mail: pmph@pmph.com
 1. 确认检验方向 在了解和分析事件的全部情节后，应观察检材的性状，审辨检材中是否有可能提示与毒物相关的迹象。如检材形状、色泽、气味、酸碱性等是否存在可疑的夹杂物等，提出相应的检验方向。在此过程中，还应根据事件的情况和检材中的发现，与送检者作进一步的讨论和了解；对于不合理或不可能实施的检验要求，应负责进行科学的解释，商议出合理的检验方向。若一时不
 
 ---
+<!-- PDF p33/365 -->
 
 能提出明确的检验方向，可要求补充搜集可能被遗漏的材料后再议。对所有疑及的毒物，应分别根据各种毒物的性状及其在活体与尸体中的分布与代谢情况考虑检测的可能性。
 
@@ -840,6 +873,7 @@ E - mail: pmph@pmph.com
 根据分析目的的明确程度、检材性状、毒物性质、含量高低、检验要求、可用的仪器设备和方法、
 
 ---
+<!-- PDF p34/365 -->
 
 方法的应变性等制订检验方案。检验方案包括取哪些检材、取多少检材、如何分离提取、如何预试和筛选、用何种方法定性和定量等。
 
@@ -871,6 +905,7 @@ E - mail: pmph@pmph.com
 2. 案情记录 记录与案件有关的全部情况。如前面提到的全部案情描述。包括案件的发生和发展、侦查和现场勘验所得、疑点，抢救经过、尸体解剖和病理检验所得，当事人、干系人、旁证人等有关情况。
 
 ---
+<!-- PDF p35/365 -->
 
 3. 实验记录 记录与实验工作有关的全部过程。包括分析方案的拟订和实施、所用检验方法、仪器型号、标准品（对照品）的来源、溶剂的厂家和规格、操作步骤、现象和结果；工作中的失误、新的发现、检验人的思维活动等。
 
@@ -884,6 +919,7 @@ E - mail: pmph@pmph.com
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan="2">检验报告</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>委托单位：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>委托日期：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>委托目的：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>送检人：</td><td style='text-align: center; word-wrap: break-word;'>日期：</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>送检检材：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>一、基本案情：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>二、检验方法：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>三、检验结果：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>四、说明事项：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td colspan="2">检验人：（签名、鉴定资格证号）\n复核人：（签名、鉴定资格证号）\n签发人：（签名、鉴定资格证号）\n检验日期：</td></tr><tr><td colspan="2">鉴定书</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>委托单位：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>委托日期：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>委托目的：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>送检人：</td><td style='text-align: center; word-wrap: break-word;'>日期：</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>送检检材：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>一、基本案情：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>二、鉴定方法：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>三、鉴定结果：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>四、鉴定结论：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>五、说明事项：</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td colspan="2">鉴定人：（签名、鉴定资格证号）\n复核人：（签名、鉴定资格证号）\n签发人：（签名、鉴定资格证号）\n鉴定日期：</td></tr></table>
 
 ---
+<!-- PDF p36/365 -->
 
 检验报告和鉴定书的内容基本相同，均以检验记录所记载的事实为根据，不能有偏离事实的疏漏或延伸。对检验结果或鉴定结论的判断，不允许超越签发人或鉴定人的能力和职责范围。出具的检验报告和鉴定书只是对送验检材的客观分析结果和结论。
 
@@ -912,6 +948,7 @@ E - mail: pmph@pmph.com
 20世纪80年代开始，法庭科学实验室的认可在发达国家逐步普及，同时由于国际互认机制的发展，司法鉴定/法庭科学机构认可逐渐成为各国诉讼证据采信的基本条件。1982年美国伊利诺州警方8个法庭科学实验室通过认可，随后澳大利亚、加拿大、欧洲等国的实验室认可机构也相继开展了法庭科学实验室认可工作。
 
 ---
+<!-- PDF p37/365 -->
 
 我国司法鉴定/法庭科学领域实验室认可工作始于2003年。2005年2月28日，全国人民代表大会常务委员会颁布了《关于司法鉴定管理问题的决定》（以下简称《决定》）。该决定第5条明确规定从事法医类鉴定、物证类鉴定和声像资料鉴定（简称“三大类”）的司法鉴定机构应当“有在业务范围内进行司法鉴定所必需的依法通过计量认证或者实验室认可的检测实验室”。人大《决定》颁布后，司法部于2005年9月29日颁布了95号部长令《司法鉴定机构管理办法》，公安部于2005年11月7日颁布了83号部长令《公安机关鉴定机构登记管理办法》，最高人民检察院于2006年11月30日颁布了《人民检察院鉴定机构登记管理办法》，三个办法中均提出相同要求。2005年人大“2.28”决定使司法鉴定/法庭科学机构走认证认可之路成为法律法规的基本要求。
 
@@ -930,6 +967,7 @@ E - mail: pmph@pmph.com
 毒物分析的产生和发展与法医学及其他自然科学的历史和发展密切相关，同时又为中毒的法医学鉴定提供越来越有效的技术手段。国内外毒物分析的历史和发展过程经历了从开始粗浅地识别毒
 
 ---
+<!-- PDF p38/365 -->
 
 物，逐步发展到今天理论知识日趋丰富，定性鉴别和含量测定的技术手段也极大提高。
 
@@ -956,6 +994,7 @@ E - mail: pmph@pmph.com
 首先，毒物的提取分离方法不断改进。Stas-Otto法已较少使用。而是针对各种毒物性质，结合
 
 ---
+<!-- PDF p39/365 -->
 
 检材特点和分析方法要求进行分离净化。比如对于组织及体液中挥发性毒物采用微量扩散法或顶空气相色谱法分离；非挥发性有机毒物，根据药物的酸碱性调整pH，再选用有机溶剂提取分离。20世纪70年代开始采用固相萃取分离技术，是毒物分离提取史上的一次突破性革命。同时，为了进一步纯化样品，采用缓冲液洗涤、薄层层析和柱层析等方法进行净化。90年代后，采用超临界萃取、固相微萃取及微波萃取等技术，并结合使用一些自动化提取方案，分离提取净化效率不断提高。
 
@@ -972,6 +1011,7 @@ E - mail: pmph@pmph.com
 2. 我国近代毒物分析 辛亥革命以后，欧美等先进国家的现代法医学传入我国。1915年，浙江公立医药专门学校在药科开设了裁判化学课程，专门讲授毒物分析。随后，全国不少高等院校先后设置有关法医学或法医毒物分析的课程，很多院校还接受司法部门委托的检验和鉴定工作，当时的
 
 ---
+<!-- PDF p40/365 -->
 
 食品、药品检验所和卫生防疫站等也根据实际工作需要开展了此项工作。
 
@@ -992,6 +1032,7 @@ E - mail: pmph@pmph.com
 目前，毒物分析在检材用量控制、提取净化方法选择和检验手段的检出限等方面均已达到国际水平。相当多的实验室使用了高效液相色谱、气相色谱、色谱-质谱联用、毛细管电泳等现代化的分析技术。少数实验室还配备了液相色谱-质谱/质谱联用仪、傅立叶变换红外光谱仪、电感耦合等离子体质谱仪等。建立了一系列毒物分析标准化方法。对毒物代谢物研究也取得了飞速发展。
 
 ---
+<!-- PDF p41/365 -->
 
 ## 三、 新世纪法医毒物学的发展动态和面临的挑战
 
@@ -1014,6 +1055,7 @@ E - mail: pmph@pmph.com
 不同的检材可提供不同的信息，多种生物检材的毒物分析结果往往可解决单一检材分析不能解决的复杂问题。①血液中毒物浓度可以有效地反映毒物作用强度、对行为能力的影响程度或中毒程
 
 ---
+<!-- PDF p42/365 -->
 
 度，因此采集心血和外周血进行检测的结果，有利于解释中毒或死亡。国际法医毒物学家协会（The International Association of Forensic Toxicologists, TIAFT）公布过血液中八百多种药毒物的治疗浓度和中毒浓度参考资料。②尿液中药物原体和代谢物浓度较高，药物原体及代谢物的浓度以及浓度比对于摄药时间、摄药量、摄药方式的判断具有一定的参考价值。③毛发具有其中毒物稳定、检出时限长、能反映摄毒史或用药史的特征，其提供的独特信息在某些情况下成为提供证据的唯一手段。同时，高灵敏的分析技术为单次用药的毛发分析提供了可能性，使毛发分析在单次用药的摄毒案件、性犯罪案件、临床医学、兴奋剂检测等领域具有广阔的应用前景。④唾液中毒物浓度与血液毒物浓度存在一定的相关性，作为一种简便的、无损害的方式用于酒后（药后）驾车的道路交通监测。⑤玻璃体液受环境因素影响小，污染机会少，且玻璃体液中乙醇浓度与血液乙醇浓度有很好的相关性，已逐渐成为酒精检测的常规检材。此外，也有使用胎粪、指甲、脐带、指纹等生物检材进行研究和应用的情况。
 
@@ -1032,6 +1074,7 @@ E - mail: pmph@pmph.com
 毛细管电泳 - 质谱联用仪（CE-MS）具有分析速度快、分离效率高、所需样品量少、操作简便等优点。随着 CE 接口技术的日趋成熟，CE-MS 在法医毒物分析领域有独特的应用价值，特别适用于生物检材中离子型化合物和苯丙胺类兴奋剂等手性化合物的分离分析。
 
 ---
+<!-- PDF p43/365 -->
 
 电感耦合等离子体质谱（ICP-MS）具有灵敏度高、动态线性范围宽、所需样品量少、分析速度快、可进行多元素同时测定以及可提供精确的同位素信息等分析特性。ICP-MS已广泛用于分析血液、尿液、头发和指甲等生物检材中金属元素如砷、钙、锑、碲、铊、铅、铋等。将HPLC作为分离手段与ICP-MS联用，还可有效地分离、测定各种价态砷化合物。
 
@@ -1052,6 +1095,7 @@ E - mail: pmph@pmph.com
 法医毒物分析结果解释的核心问题之一是生物检材中毒物浓度的真实性以及毒物对中毒或死亡的作用程度。生物检材中毒物浓度将受到以下因素的影响：①检材采集。合理采集检材是正确进行结果解释的前提。如外周血受降解、腐败和死后再分布等因素影响小，其定量结果可以较准确地反映死亡时的毒物浓度；而心血则由于距离胃部近可能表现出较高的药毒物浓度。影响两者浓度的因素主要有药毒物的种类、分布体积、浓度、蛋白结合率、pKa值、pKb值和死亡距解剖的时间间隔等。②稳定性。分析结果仅反映检测时检材中毒物浓度，结果解释时应考虑目标物在检材中的稳定性。
 
 ---
+<!-- PDF p44/365 -->
 
 如降解、挥发等引起毒物浓度下降，死后生成或腐败等造成药毒物浓度升高等。③死后再分布。死后再分布是死后药毒物在尸体内运动，造成的重新分布，死后再分布与毒物的物理化学性质有关，也与部位有关。此外，在使用文献资料中毒量、致死量解释判断时，还需要结合不同个体的代谢能力、主导代谢酶的基因多态性更精准合理地考虑药毒物的相互作用、个体差异、耐受性等因素。另外，结果解释要为确定药毒物进入机体的时间、途径及方式提供信息。法医毒物学工作者正试图通过多种生物检材、原体与代谢物的分析结果，通过相关专业和学科的研究等，使毒物分析的结果解释更为科学、严谨、准确。
 
@@ -1098,6 +1142,7 @@ E - mail: pmph@pmph.com
 2. 了解事（案）件发生前后的情况对诊断及判定中毒的意义何在？
 
 ---
+<!-- PDF p45/365 -->
 
 3. 中毒症状在中毒法医学鉴定有何意义？
 
@@ -1114,6 +1159,7 @@ E - mail: pmph@pmph.com
 （廖林川）
 
 ---
+<!-- PDF p46/365 -->
 
 ## 第二章 检材及检材处理
 
@@ -1136,6 +1182,7 @@ E - mail: pmph@pmph.com
 法医毒物分析工作所涉及的检验材料是多种多样的，大致可分为体外检材和体内检材两大类。不同的检材，其来源、性状和组成都有许多不同，所以采用的检材处理方式及检测方法也有所差别，用不同性质的检材进行检验所得到的分析结果在法医鉴定中的意义亦不完全相同。
 
 ---
+<!-- PDF p47/365 -->
 
 ## 一、 体外检材
 
@@ -1160,6 +1207,7 @@ E - mail: pmph@pmph.com
 评价体内检材所得到的检验结果时应考虑到该结果是否能反映真实情况，不能因为检材中未检
 
 ---
+<!-- PDF p48/365 -->
 
 出某些毒物就排除有中毒的可能性，因为若待检毒物在体内极易变化分解或检验材料腐败变质或检测方法不够灵敏，检材中的毒物浓度无法达到方法的检测限，可能有检测不到的情况。另一方面，不能因为检材中检测出了某些化合物而肯定认为是中毒，要考虑到该种化合物是否有来源于正常的药物治疗或因食用某些食物等情况。因而有必要从含量的角度加以论证。在考虑到这样一些因素的基础上，从体内检材得出的检验结果可供作法医鉴定的直接依据。
 
@@ -1184,6 +1232,7 @@ E - mail: pmph@pmph.com
 1. 根据形态不同 主要利用外观形态的差别，采用挑选或筛分方式进行检材的分离。例如在可疑粉末中混存有类似药片光整边缘的碎颗粒（图2-1）；混存于茶叶中的中草药或药渣碎块（图2-2），可借助放大镜等工具，根据不同形态区分开并逐一挑选出来。
 
 ---
+<!-- PDF p49/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/page_000049/img_in_image_box_107_224_539_570.jpg" alt="Image" width="36%" /></div>
 
@@ -1222,6 +1271,7 @@ E - mail: pmph@pmph.com
 对于某些毒物含量较高的体外检材，不需要对检材进行太复杂的处理；而对于大多数的体内检材，由于检材中除含有待测组分，还有大量的蛋白质、脂肪、色素等内源性杂质，因此在选择方法时应考虑如何除去内源性杂质，使得待测毒物与内源性的物质分离开，这时选择的方法相对比较复杂，步骤也较多。比如血液检材，需要考虑如何去除蛋白，如果药毒物与蛋白质结合率高，要设法使药毒物
 
 ---
+<!-- PDF p50/365 -->
 
 从蛋白结合物中释放出；如果是尿液检材，需要考虑采用酸或酶水解使待测药毒物从结合物中释出；对于食物检材，如果其中含有的油脂成分较多，常常需要进行除油脂的处理。
 
@@ -1252,6 +1302,7 @@ E - mail: pmph@pmph.com
 法医毒物分析中的检材处理方法很多，主要包括预处理及进一步根据毒物的类别不同进行毒物的分离方法。按图2-3中所列毒物的类别，主要有分离挥发性毒物的蒸馏法、分离非挥发性毒物的
 
 ---
+<!-- PDF p51/365 -->
 
 液-液萃取、液-固萃取等方法、分离金属毒物的有机质破坏法、分离水溶性无机毒物的透析法等。此处主要介绍预处理以及适用于多数非挥发性毒物的液-液萃取、液-固萃取等分离方法，对蒸馏法、有机质破坏法和透析法进行简要概述，详细内容将在各论中相应部分阐述。其他的检材处理技术如衍生化技术和柱切换技术也将在第四章色谱法中阐述。
 
@@ -1276,6 +1327,7 @@ E - mail: pmph@pmph.com
 进行去除蛋白质处理时，需要考虑如何选择合适的沉淀剂，使毒物在所选的酸性或碱性条件下
 
 ---
+<!-- PDF p52/365 -->
 
 的稳定，亦需要考虑如何选择用量，既要有较高的沉淀效率，又不因沉淀剂的用量太大，使毒物在检材中的浓度被稀释。表2-1给出了一些常用的蛋白质沉淀剂的用量及溶液的pH。
 
@@ -1304,6 +1356,7 @@ E - mail: pmph@pmph.com
 碱性毒物（alkalinous toxicant）：这类毒物大多呈弱碱性，在弱碱性条件下呈游离状态，易溶于有机溶剂而不易溶于水。如吩噻嗪类、苯肼二氮䓬类等安眠镇静药物及生物碱等。它们可以和酸成盐。故在酸性条件下易溶于水不易溶于有机溶剂。
 
 ---
+<!-- PDF p53/365 -->
 
 中性毒物（neutral toxicant）：如苯乙哌啶酮和强心苷等。这类毒物因为呈中性，不与酸或碱成盐，因此不管在酸性或是碱性条件下，一般都不易溶于水，而易溶于有机溶剂。
 
@@ -1350,6 +1403,7 @@ E - mail: pmph@pmph.com
  $$ \mathbf{W}_{\mathrm{n}}=\mathbf{W}_{0}\times\left(\frac{\mathbf{V}_{\mathrm{A}}}{\mathbf{V}_{\mathrm{A}}+\mathrm{DV}_{0}}\right)^{\mathrm{n}} $$ 
 
 ---
+<!-- PDF p54/365 -->
 
 此时，有机溶剂的萃取率见式(2-5):
 
@@ -1389,6 +1443,7 @@ A: 轻质有机溶剂萃取装置 B: 重质有机溶剂萃取装置
 1. 被萃取检液；2. 有机溶剂萃取液；3. 冷凝器；4. 加热器
 
 ---
+<!-- PDF p55/365 -->
 
 采用液-液萃取法应注意的问题：①避免使用毒性大的溶剂；②减少乳化；③萃取完成后，有机提取液中多少含有一些水分，一般需要用少量无水硫酸钠等脱水剂脱水；④避免毒物与溶剂发生反应（如氯仿与胺类毒物）；⑤萃取后的溶剂在加热挥干浓缩时应防止毒物损失及燃烧事故。
 
@@ -1409,6 +1464,7 @@ Stas-Otto 法是系统分离难挥发有机毒物的经典方法，尽管已使�
 （2）反相固相萃取：反相固相萃取系统中，固定相的极性小于洗脱液的极性，即采用非极性的固定相和中等极性或极性洗脱液。该系统适用于分离非极性毒物。生物检材中内源性物质的极性往往
 
 ---
+<!-- PDF p56/365 -->
 
 比较大，利用反相萃取系统能够很好地将待检物与杂质分离开。反相固相柱内的填料也多为硅胶键合相，但其键合的官能团是非极性的，如十八烷基、辛烷基、苯基、二甲基丁烷、甲基、乙基、丁基等。在反相条件下，分析物在固相柱上的保留行为取决于化合物与硅胶表面官能团之间的相互作用。
 
@@ -1439,6 +1495,7 @@ Stas-Otto 法是系统分离难挥发有机毒物的经典方法，尽管已使�
 
 
 ---
+<!-- PDF p57/365 -->
 
 一般固相萃取所用检材量较液-液萃取少，相对于液-液萃取而言具有很多优势，可以避免液-液萃取所带来的许多麻烦，比如相与相之间分离不完全甚至出现乳化、较低的回收率及产生大量的有机废液等，而且固相萃取技术操作简单，处理样品速度快，但应用该方法时，为了获得尽量高的萃取回收率和尽量减免杂质的干扰，需要根据分离对象的不同通过实验筛选合适的固定相材料、洗脱条件（包括洗脱所用溶剂、洗脱时间等）。
 
@@ -1462,6 +1519,7 @@ SPME 装置，如图 2-8 所示。其主要由萃取纤维头和手柄两部分�
 固相微萃取技术的操作过程如下，参见图2-9：将欲分离检测的样品置于具塞检瓶中，将钢管穿透瓶盖垫插入瓶中，推动手柄杆使萃取头伸出钢管，浸入检材溶液或留在检材液面以上的空间持续一段时间，让纤维头吸附待测毒物至平衡，抽回纤维头，将针管退出样品瓶，再进行GC分析或HPLC
 
 ---
+<!-- PDF p58/365 -->
 
 分析。供 GC 分析时，将 SPME 针管直接插入 GC 仪的进样口，推动手柄杆，伸出纤维头，待检物通过热解吸附脱离纤维头进入色谱柱；而进行 HPLC 分析时，将针管插入 SPME-HPLC 接口的解吸池内。将进样阀置于准备状态（“Load”位置），推动手柄杆伸出纤维头，关闭密封头；再将进样阀置于进样状态（“Inject”位置），流动相进到解吸小池子内将纤维头上的样品洗脱下来，冲至色谱柱上。冲洗完成后将阀回置到准备状态，抽回纤维头，移走针管。
 
@@ -1494,6 +1552,7 @@ W：涂层上所吸附的待检物的量
 5. 液相微萃取（liquid phase micro extraction, LPME）液相微萃取又称为溶剂微萃取（solvent
 
 ---
+<!-- PDF p59/365 -->
 
 micro extraction, SME)，是近年来发展起来的一种新型的、有效的、省溶剂的小型自动化样品前处理技术。LPME由Jeannot和Cantwell最初提出，是一种结合了LLE和SPME优点的新型水样预处理技术，集采样、萃取和浓缩等功能于一体，具有灵敏度高、操作简单、成本低等优点。同时，与SPME和LLE相比，LPME可以提供较好的灵敏度和富集效果，而且所需要的有机溶剂少（一般为几至几十微升），是一项污染极小的样品前处理新技术，适于痕量目标物的检测。
 
@@ -1524,6 +1583,7 @@ LPME 有多种操作模式，可以根据萃取溶剂的状态、萃取装置的
 液-液-液微萃取又称为液相微萃取-后萃取（liquid phase micro extraction with back extraction，
 
 ---
+<!-- PDF p60/365 -->
 
 LPME-BE）。整个过程中，待测物首先被萃取到有机溶剂中，接着又被后萃取到接收相里。如萃取酚类化合物时，通过调节样品的pH使酚类以中性形式存在，减少其在样品中的溶解度，通过搅拌将酚类化合物萃取到有机溶剂中；然后调节接收相pH到强碱性，又将酚类从有机溶剂中进一步提取到富集能力更强的强碱性接收相里。因此LLLME仅适用于可离子化的酸碱性样品、可形成络合物的目标分子以及在有机溶剂中富集效率不高的待测物。图2-12所示的装置也能用于LLLME，若接收相是水溶液，即为LLLME。
 
@@ -1570,6 +1630,7 @@ LPME 的萃取效果受多种因素的影响，如有机溶剂种类、液滴大
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>影响因素</td><td style='text-align: center; word-wrap: break-word;'>原理</td><td style='text-align: center; word-wrap: break-word;'>处理原则</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>有机溶剂</td><td style='text-align: center; word-wrap: break-word;'>依据“相似相溶”原理。需注意：①有机萃取溶剂在样品中的溶解度要小且挥发性要小；②如使用中空纤维，有机萃取溶剂需易于充满纤维壁上的孔穴，且能在较短的时间内固定在纤维上；③后序仪器分析时溶剂必须易于与目标分子分离</td><td style='text-align: center; word-wrap: break-word;'>选择合适的有机溶剂是提高分析物灵敏度的关键。常用的有苯、甲苯、氯仿、四氯化碳、正己烷等</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>液滴大小</td><td style='text-align: center; word-wrap: break-word;'>液滴体积越大，目标分子的萃取量越大，有利于提高方法的灵敏度。但由于分析物进入液滴是扩散过程，液滴体积越大，萃取速率越小，达到平衡所需的时间也越长</td><td style='text-align: center; word-wrap: break-word;'>GC 分析时，一般 1～5μl；HPLC 分析时，一般 10～25μl</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>温度</td><td style='text-align: center; word-wrap: break-word;'>温度升高，目标分子向有机相的扩散系数增大，对流过程加强，利于缩短达到平衡的时间；但升温会使目标分子的分配系数减小，导致其在溶剂中的萃取量减少</td><td style='text-align: center; word-wrap: break-word;'>兼顾萃取时间和萃取效果，选取最佳工作温度</td></tr></table>
 
 ---
+<!-- PDF p61/365 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>影响因素</td><td style='text-align: center; word-wrap: break-word;'>原理</td><td style='text-align: center; word-wrap: break-word;'>处理原则</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>萃取时间</td><td style='text-align: center; word-wrap: break-word;'>选择萃取时间一般在平衡之前，为保证较好的重复性，萃取时间必须严格控制。同时萃取时间也会对有机液滴大小产生影响</td><td style='text-align: center; word-wrap: break-word;'>常在萃取溶剂中加入内标</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>搅拌速率</td><td style='text-align: center; word-wrap: break-word;'>搅拌破坏可降低样品本体溶液与有机液滴之间的扩散层厚度，增加了目标分子在液相中的扩散系数，缩短了萃取时间，提高萃取效率</td><td style='text-align: center; word-wrap: break-word;'>搅拌速率过快可能破坏萃取液滴，也会产生气泡黏附在中空纤维上阻碍传质，因此速率应适中</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>盐效应</td><td style='text-align: center; word-wrap: break-word;'>利用盐析作用向样品中加入一些无机盐类（如  $ \text{NaCl} $、 $ \text{Na}_2\text{SO}_4 $ 等），可以增加溶液的离子强度，增大目标分子在有机相中的分配系数</td><td style='text-align: center; word-wrap: break-word;'>盐析作用与目标分子的性质有关，对有的目标分子不起正作用</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>pH</td><td style='text-align: center; word-wrap: break-word;'>调节溶液 pH 使目标分子非离子化，减少在水中的溶解度，增加在有机相中的分配</td><td style='text-align: center; word-wrap: break-word;'>调节 pH 也利于去除样品中的杂质</td></tr></table>
@@ -1597,6 +1658,7 @@ LPME 的优点：①与 HPLC 兼容性好，自动化潜力大；②可用的溶
 水浸法是将检材剪碎与捣碎，用蒸馏水浸泡或轻微加热使得待测毒物溶解于水中，然后进行过滤或离心，取上清液进行分析。
 
 ---
+<!-- PDF p62/365 -->
 
 透析法（dialysis）的原理是溶液的渗透现象。物质的渗透压只与溶液中溶质粒子多少有关，而与溶质的化学性质无关。溶质粒子越多，渗透压越大。若将半透膜置于纯水和溶液之间，因为溶液的渗透压大，水就会向溶液中渗透，溶液的体积增大，浓度降低。与此同时，溶液中的小粒子溶质也可通过半透膜进入纯水。根据Donnan平衡原理，半透膜两边压力相等时才达到渗透压平衡。透析法的优点是可以将一些水溶性的小分子或离子化合物从组成复杂的检材中分离出来，并且不会改变这些小分子物质和离子化合物的化学性质。
 
@@ -1649,6 +1711,7 @@ LPME 的优点：①与 HPLC 兼容性好，自动化潜力大；②可用的溶
 2. 现场发现与毒案有关的棕色液体少许，有人怀疑为酱油，对此，你是怎么考虑的？如果作为检材收集回来，需要进行检验，请整理出如何处理检材的思路。
 
 ---
+<!-- PDF p63/365 -->
 
 3. 法官提出要对覆盖有树林的某山区久埋的尸体进行开棺检验，请思考需要了解哪些情况，携带哪些器材，如何提取检材，保存和运输应注意些什么问题。
 
@@ -1663,6 +1726,7 @@ LPME 的优点：①与 HPLC 兼容性好，自动化潜力大；②可用的溶
 （廖林川 王玉瑾）
 
 ---
+<!-- PDF p64/365 -->
 
 ## 第三章 分析方法概述
 
@@ -1689,6 +1753,7 @@ LPME 的优点：①与 HPLC 兼容性好，自动化潜力大；②可用的溶
 法医毒物分析大多数时候是未知物的分析，事先并不知道检材中是否含有毒物以及毒物的种类是什么。但定性分析也并非盲目分析，而是在详细考察案（事）件各方面情况的基础上，通过正确分
 
 ---
+<!-- PDF p65/365 -->
 
 析，推测出可能的毒物种类，然后采用相应的分析方法进行定性鉴别和确证。
 
@@ -1711,6 +1776,7 @@ LPME 的优点：①与 HPLC 兼容性好，自动化潜力大；②可用的溶
 并非所有情况下都必须进行定量分析。某些剧毒物中毒剂量非常小且绝不可能为人体正常成分或正常饮食、服药会摄入的物质，则不一定要进行定量分析，也有些检材不适用于含量测定。多数情况下是为了考证待检物是毒物还是药物，是饮食物还是人体的正常成分，或其他需要以含量进行参
 
 ---
+<!-- PDF p66/365 -->
 
 比对照时，才需进行含量测定。亦有一些须用含量来区分违法犯罪行为的性质、当事人的法律责任或罪名归属时，需要做含量测定。
 
@@ -1737,6 +1803,7 @@ LPME 的优点：①与 HPLC 兼容性好，自动化潜力大；②可用的溶
 在法医毒物分析的实际工作中，一些动植物毒物中毒案（事）件的检验往往会运用到形态学方法。动植物毒物检材，有许多未经加工或只经过简单加工，比如中草药材、剩余药渣、粗制毒品。由于所含成分十分复杂，而且随种属、产地、时令、采集加工方式不同而不同，另外还有化学成分及结构本来就不清楚或多种天然毒物混合等情况存在，即使用化学方法或仪器分析的手段，有时也难以达到分析检测的目的，此时通过显微镜观察检材的组织构造、细胞以及后含物的种类等显微形态特征，并与已知对照品的形态特征进行核对鉴定，往往可以达到筛选和鉴别的目的。这方面内容将在第九章中详细介绍。
 
 ---
+<!-- PDF p67/365 -->
 
 ## 二、 动物试验方法
 
@@ -1771,6 +1838,7 @@ LPME 的优点：①与 HPLC 兼容性好，自动化潜力大；②可用的溶
 免疫分析法（immunoassay）是利用抗原抗体竞争性结合的原理，以毒物和标记毒物与特异抗体竞争结合反应为基础的一类分析方法。免疫法具有灵敏度高（一般可达 $ 10^{-9} $以上）、选择性强、操作简便、检材无需特殊处理、省时及耗材少等优点，然而由于每一类毒物的鉴定都需专用试剂，且试剂往往具有一定时效性，故该方法的推广、运用受到一定的限制。总的说来，免疫分析法由于优点突出、可供药毒物分析的试剂盒不断增加，在毒物分析领域中的应用越来越多。
 
 ---
+<!-- PDF p68/365 -->
 
 ## （一） 基本概念
 
@@ -1803,6 +1871,7 @@ LPME 的优点：①与 HPLC 兼容性好，自动化潜力大；②可用的溶
 实例 3-3：应用尿检板检测尿样中吗啡（图 3-2）。在 S 孔内滴入尿样，尿样在毛细效应作用下向前迁移。尿样中无吗啡或吗啡浓度低于阈值浓度时，因胶体金抗体全部或部分与被固定在板上的吗啡偶联物结合，使测试区（T）内出现一条紫红色的条带；当吗啡高于阈值浓度时，胶体金抗体全部与样
 
 ---
+<!-- PDF p69/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/page_000069/img_in_image_box_275_226_834_511.jpg" alt="Image" width="46%" /></div>
 
@@ -1838,6 +1907,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 1. 微量显色反应（trace color reaction）能改变颜色的反应主要有酸碱反应、氧化还原反应、络合反应和一些至今原理未明的反应。加入试剂通过观察颜色变化来判断是否存在被检物或根据颜色
 
 ---
+<!-- PDF p70/365 -->
 
 的深浅程度来确定被检物的量。所用试剂常称作显色剂。显色剂可以是一种试剂，也可以是几种试剂按一定方式加入。微量显色反应常在白瓷反应板上进行；也可在微量试管中进行，在白色衬底上观察；还可以将试液和显色剂先后滴加在滤纸上，观察滤纸上斑点的颜色变化。在滤纸上进行反应的方法又称斑点试验。滤纸上的斑点便于挥干，有利于用溶剂浸取，也可用于以气体试剂熏蒸的反应。被检毒物是气体时，可用染有试剂的滤纸进行试验。
 
@@ -1858,6 +1928,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 上述各类方法都有其优缺点及适用范围，在实际工作中应根据情况和分析目的选用合适的方法，并配合使用，对实验结果应反复验证。下面将几种方法简要列表比较如下（表3-1）。
 
 ---
+<!-- PDF p71/365 -->
 
 <div style="text-align: center;">表3-1 分析方法比较</div>
 
@@ -1884,6 +1955,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 （1）认证准确性：指检材中确实存在的，而且是应该检识的毒物，必须得到认定，并且能证实确实为该物质而不是其他物质的属性。被认定的物质必须是检材中原来就存在的，并非来自别处。
 
 ---
+<!-- PDF p72/365 -->
 
 在分析过程中，试剂、器皿或仪器中的杂质可能会对分析结果产生一定干扰，这种干扰分为阳性干扰和阴性干扰两种。阳性干扰是指干扰物质能产生与待检物相似的检测结果或增高测量值。阴性干扰是指由于干扰物的存在而使本应得到的阳性结果无法显现或使测量值降低。
 
@@ -1914,6 +1986,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 5. 线性与检测范围 线性（linear）系指在设计的测定范围内，测试的响应值与试样中待检物浓度直接成正比关系的程度。检测范围（detection range）指能达到一定精密度、准确度和线性，测试方法适用的高低浓度或量的区间。线性和检测范围的确定通过作图法（响应值 Y/浓度 X）或计算回归方程（Y = aX + b）来建立。最常用的回归方法为最小二乘法或加权最小二乘法。一般以回归方程的
 
 ---
+<!-- PDF p73/365 -->
 
 相关系数(r)来评价线性的好坏。用所选方法进行检测时，试样中待检物的浓度应该在线性范围内。
 
@@ -1950,6 +2023,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 已知对照试验，又称为阳性对照试验，是在上述空白试验中预先加入一定量欲检测物的已知品
 
 ---
+<!-- PDF p74/365 -->
 
 实行验证的试验。目的是验证所用方法的可行性和可靠性，排除阴性干扰。与上述空白试验有同样重要的意义，并常与之同时实行。
 
@@ -1974,6 +2048,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 由于觅得适用的参比物有相当难度，而且毒物品种繁多，案情和检材复杂多变等因素，随行标准参比法的应用具有较大局限性。但仍然是实际工作中验证检验结果可靠性的一种好办法。
 
 ---
+<!-- PDF p75/365 -->
 
 ## 知识拓展
 
@@ -2024,6 +2099,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 仪器分析法（instrumental analysis）
 
 ---
+<!-- PDF p76/365 -->
 
 回收率（recovery）
 
@@ -2056,6 +2132,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 （廖林川）
 
 ---
+<!-- PDF p77/365 -->
 
 ## 第四章 仪器分析
 
@@ -2082,6 +2159,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 光谱分析法（spectral analysis）是利用物质对电磁辐射的吸收或发射现象的原理和实验方法确定
 
 ---
+<!-- PDF p78/365 -->
 
 物质的结构和化学成分的分析方法。
 
@@ -2106,6 +2184,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 以光的波长或波数为横坐标，以物质粒子对光的吸收或发射强度为纵坐标所绘制的谱图称为吸收光谱（absorption spectrum）或发射光谱（emission spectrum）。反映分子能级跃迁的光谱称为分子光谱，由此建立的分析方法称为分子光谱法，如紫外－可见吸收光谱法、荧光发射光谱法和红外吸收光谱法等。反映原子能级跃迁的光谱称为原子光谱，由此建立的分析方法称为原子光谱法，如原子吸收光谱法、原子发射光谱法等。由于不同物质的原子、离子和分子的能级分布是特征的，则吸收光子和发射光子的能量也是特征的。因此，利用不同光谱分析法的特征光谱以及整个光谱的形状可以进行定性分析，利用光谱强度可以进行定量分析。
 
 ---
+<!-- PDF p79/365 -->
 
 ## 二、 紫外-可见分光光度法
 
@@ -2146,6 +2225,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 4. 吸收光谱是以波长  $ \lambda $ (nm) 为横坐标，以吸收度 A 为纵坐标所描绘的曲线。吸收曲线上比左右相邻都高的一处称为吸收峰 (absorption peak)，其所在波长称为最大吸收波长 ( $ \lambda_{max} $)；曲线上谷对应的波长为最小吸收波长 ( $ \lambda_{min} $)；形状如肩的平坦吸收峰，称为肩峰 (shoulder peak)；在吸收曲线短波长
 
 ---
+<!-- PDF p80/365 -->
 
 端呈现的不成峰形的较强吸收，称为末端吸收（end absorption）。吸收光谱参数值以及整个吸收光谱图的形状是化合物定性鉴别的重要依据。
 
@@ -2172,6 +2252,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 紫外-可见吸收光谱除了与分子结构有关以外，溶剂种类对其紫外吸收光谱也有明显影响。溶剂种类的影响被称为溶剂效应。紫外-可见分光光度法最常使用的溶剂有水、0.1mol/L 的酸液、碱液、乙醇、己烷等，溶剂的极性能影响一些化合物的紫外吸收光谱，而且溶剂不同时，吸收光谱的形状和峰位都可能有变化。一般而论，溶剂极性强可使  $ \pi \rightarrow \pi^{*} $ 的吸收峰长移，使  $ n \rightarrow \pi^{*} $ 的吸收峰短移。另外，许多有机分子的共轭体系中有强弱不同的酸碱基团，溶液酸碱性对其紫外吸收光谱也有明显影响。利用这些影响因素，将有助于对有机分子的定性鉴别。
 
 ---
+<!-- PDF p81/365 -->
 
 ## （三） 紫外-可见分光光度计
 
@@ -2206,6 +2287,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 另外，当待测组分在紫外-可见光区无吸收时，可选择合适的显色剂，将其转化为能吸收可见光
 
 ---
+<!-- PDF p82/365 -->
 
 的物质，用可见分光光度法进行间接测定。但必须控制好显色反应的条件，如显色剂用量、酸度、溶剂、温度、时间等。例如，亚硝酸盐在紫外-可见光区无吸收，将亚硝酸与 Griess 试剂反应，生成红色至红紫色化合物，选用 510nm 作为测定波长，1～10μg/ml 范围内测定并计算检液中亚硝酸盐含量。
 
@@ -2242,6 +2324,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 冷原子吸收测汞仪是应用 Beer-Lambert 定律，在室温下于量筒式的吹气（或抽气）结构的汞蒸气发生器（翻泡瓶）中加入经湿法有机质破坏后的氧化型试样溶液，插入管芯，在管芯上部入口处加入还原剂氯化亚锡或盐酸羟胺，氯化亚锡或盐酸羟胺将试样溶液中的化合态汞还原为原子汞，然后通入空气将汞蒸气带到两端装有石英窗的长吸收管中，接收器接收光信号，根据光强的变化测定汞蒸气的浓度（图4-3）。此法测汞灵敏度很高，可达ng级，操作简便，广泛用于测定土壤和生物样品中的
 
 ---
+<!-- PDF p83/365 -->
 
 总汞，并作为测汞的标准方法来使用。冷原子吸收法测汞要求试剂和器皿必须十分洁净，所用蒸馏水必须是无汞离子水。
 
@@ -2280,6 +2363,7 @@ T：测试区（内含吗啡偶联物和被胶体金标记的抗吗啡单克隆�
 2. 干涉仪一般采用快扫描型的迈克尔逊干涉仪分光。
 
 ---
+<!-- PDF p84/365 -->
 
 3. 样品池一般为氯化钠插入式盐窗。
 
@@ -2320,6 +2404,7 @@ F：滤光器；A/D：模数转换器；D/A：数模转换器
 2. 未知物结构的确定 主要是对红外图谱进行解析，在解析图谱前，必须收集试样的有关资料和数据，如试样的纯度、外观、来源、试样的元素分析结果及其他物理性质（相对分子质量、沸点、熔点等）。在此基础上，根据特征吸收峰进行分析、作出判断。如海洛因的红外光谱特征（图4-5）。
 
 ---
+<!-- PDF p85/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/page_000085/img_in_chart_box_203_219_919_455.jpg" alt="Image" width="60%" /></div>
 
@@ -2352,6 +2437,7 @@ F：滤光器；A/D：模数转换器；D/A：数模转换器
  $$  F=\boldsymbol{\varphi}\left(I_{0}-I\right) $$ 
 
 ---
+<!-- PDF p86/365 -->
 
 根据 Beer-Lambert 定律，荧光强度可以表示为（4-9）：
 
@@ -2390,6 +2476,7 @@ F：滤光器；A/D：模数转换器；D/A：数模转换器
 3. 法医学应用 毒物中有许多能发生荧光的，如吩噻嗪类药物在稀硫酸的酸性条件下，在紫外线灯下显示各种不同颜色荧光；用过氧化氢氧化后也可产生具有荧光的物质。荧光试剂荧胺可与含伯氨基的毒物生成荧光衍生物，用于检测普鲁卡因、苯丙胺等。当被测物浓度在  $ 1 \sim 10\mu g/ml $ 范围内，荧光强度与浓度呈线性关系，可做定量分析。
 
 ---
+<!-- PDF p87/365 -->
 
 生物材料中含有很多有荧光的物质，人体分泌物如汗液、唾液等也有荧光，试剂的杂质也可有荧光，所以荧光法容易受到很多干扰。用荧光法测定时还需注意散射光对测定的影响，如瑞利（Reyleigh）散射光波长与激发光波长相同，拉曼（Raman）散射还与溶剂有关。
 
@@ -2418,6 +2505,7 @@ ICP-AES 应用于生物材料分析方面的实例较多，如尿样中铬、镍
 色谱法创始于20世纪初，1903年，俄国植物学家M.S.Tswett将碳酸钙装填在竖立的玻璃管中，从顶端注入植物色素的石油醚浸提液，然后用石油醚由上而下冲洗。结果在管的不同部位形成不同颜色的色带，1906年Tswett发表的论文中将其命名为色谱。其后，色谱法不仅用于 $ \underline{\text{有色}} $物质的分离，而且大量用于 $ \uwave{\text{无色}} $物质的分离，但色谱法的名称仍在应用。在此基础上，1956年Van Deemter等提出的色谱速率理论，以及色谱仪器与色谱固定相的发展使高效液相色谱应运而生。1948年瑞典科学家Tiselins因电泳和吸附分析的研究而获奖，1952年英国的Martin和Synge因发明分配色谱而共同获诺贝尔化学奖。此外，色谱分析方法还在12项获得诺贝尔化学奖的研究工作中起到关键作用。1980年以后，现代色谱分析的理论和技术日趋成熟，已成为对复杂体系中组分进行分离分析的主要手段，应用领域十分广泛。
 
 ---
+<!-- PDF p88/365 -->
 
 ## 一、 色谱与色谱分析
 
@@ -2481,6 +2569,7 @@ phase
 
 
 ---
+<!-- PDF p89/365 -->
 
 气、甲烷等），从进样开始到柱后出现峰值浓度时所需的时间。
 
@@ -2531,6 +2620,7 @@ phase
  $$ R_{s}=\frac{2\left(\mathbf{t}_{\mathrm{R}2}-\mathbf{t}_{\mathrm{R}1}\right)}{\mathbf{W}_{\mathrm{b}1}+\mathbf{W}_{\mathrm{b}2}} $$ 
 
 ---
+<!-- PDF p90/365 -->
 
 式中： $ t_{R1} $， $ t_{R2} $， $ W_{b1} $ 和  $ W_{b2} $ 分别表示第一个和第二个色谱峰保留时间和峰底宽度。一般 Rs>1.5，认为两峰完全基线分离。
 
@@ -2567,6 +2657,7 @@ phase
 
 
 ---
+<!-- PDF p91/365 -->
 
 1. 涡流扩散项 A (eddy diffusion) A 与固定相的粒度大小和均匀度有关，与流动相的性质无关。气相色谱中使用空心毛细管柱（又称空心柱）时，由于无填充颗粒，A 项为零。
 
@@ -2599,6 +2690,7 @@ phase
 （1）展开剂的极性：绝大多数展开剂或被分离的物质都具有强弱不等的极性（polarity）。吸附薄层色谱中常用一种或多种溶剂按比例混合后作为展开剂。常用溶剂极性由小到大的顺序为：石油醚、
 
 ---
+<!-- PDF p92/365 -->
 
 环己烷、甲苯、苯、氯仿、乙醚、醋酸乙酯、正丁醇、正丙醇、丙酮、异丙醇、乙醇、醋酸、甲醇、甲酸、水。而混合展开剂的极性应介于各单一溶剂的极性之间，并随混合比例不同而有差异。
 
@@ -2629,6 +2721,7 @@ phase
 
 
 ---
+<!-- PDF p93/365 -->
 
 （2）利用原位光密度扫描图鉴别：薄层上的有色斑点、或能吸收紫外线、或能产生荧光的组分，都可用 $ \underline{\text{双波长薄层光}} $密度扫描仪直接在薄层板上进行扫描测定。固定光束照射在斑点上，改变波长依次扫描，可得斑点中吸光物质的反射吸收曲线。将斑点中被测物质与相应标准品的反射吸收曲线比对进行鉴别。由于单色光不够纯，光密度扫描图的形状一般较圆钝，如图4-12所示。
 
@@ -2659,6 +2752,7 @@ phase
 2. 分离原理 气-液色谱法分离药毒物，流动相为化学惰性的气体，被测样品组分在气液两相之间通过多次分配，利用各组分之间 $ \underline{\text{沸点、极性和吸附性能等物理、化学性质上}} $的差异实现分离。一般填充柱的理论 $ \underline{\text{塔板数}} $达数千， $ \underline{\text{毛细管柱可达一百多万}} $，这样可以使一些分配系数很接近的以及极为复杂、难以分离的物质获得满意的分离。气-液色谱法中根据化合物分离模式不同，又可分为一维气相色谱和全二维气相色谱。
 
 ---
+<!-- PDF p94/365 -->
 
 全二维气相色谱（comprehensive two-dimensional gas chromatography, GC×GC）是将分离机制不同且互相独立的两根色谱柱，以串联方式连接，试样从进样口导入第一柱（一般为较长的或液膜较厚的非极性柱）后，各化合物根据沸点不同进行第一维分离，然后经调制器聚焦，以脉冲升温方式（区带转移）进入第二柱（一般为较短的或液膜较薄的极性柱或中等极性柱），第一柱中因沸点相近而未分离的化合物再根据极性大小不同进行第二维分离，检测器检测到的响应信号经数据采集软件处理后，得到三维色谱图（两个横坐标分别代表第一柱和第二柱的保留时间，纵坐标则表示检测器的信号强度）或二维轮廓图。根据三维色谱图或二维轮廓图中色谱峰的位置和峰体积，得到各组分的定性和定量信息。
 
@@ -2691,6 +2785,7 @@ phase
 1. 填充柱 在气/液色谱法中，应用的是填装了固定相的色谱柱。通常柱长1～3m，内径3～6mm，一般短柱用玻璃管，长柱用不锈钢管，形状为U形或螺旋形。固定相为液体称为固定液，支撑固定液的惰性多孔固体称为载体。
 
 ---
+<!-- PDF p95/365 -->
 
 （1）载体：是具有较高的化学惰性和热稳定性、一定的机械强度和比表面积的固体颗粒。常用的是硅藻土载体，颗粒大小一般在60～120目，其负载的固定液量通常以百分比来表示。
 
@@ -2717,6 +2812,7 @@ phase
 （3）毛细管柱特点：①柱效高，理论塔板数可达 $ 10^{4} $～ $ 10^{6} $；②分析速度快，由于“空心”，柱阻力小，可在高载气流速下进行分析；③柱使用寿命长，固定液经交联聚合处理，不易流失；④易实现GC-MS联用，由于载气流量小，易维持质谱离子源的高真空；⑤柱容量小以及定量重复性不如填充柱。
 
 ---
+<!-- PDF p96/365 -->
 
 ## （四） 检测器
 
@@ -2743,6 +2839,7 @@ phase
 1. 试样前处理 供毒物分析的检材一般比较复杂，需经过分离富集处理，以除去大量杂质同时
 
 ---
+<!-- PDF p97/365 -->
 
 浓集被测组分，并制备成适当浓度的供试溶液，然后进行气相色谱分析。 $ \uwave{\text{常用的试样前处理技术有衍生化法、顶空法、吸附管法等}} $。
 
@@ -2766,6 +2863,7 @@ phase
 2）用已知物增加峰高法定性：如果试样较复杂，峰间的距离太近，或操作条件不易控制稳定，要
 
 ---
+<!-- PDF p98/365 -->
 
 准确确定保留值有一定困难。这时最好将已知物加到未知试样中混合进样，若待定组分峰比不加已知物时的峰高相对增大了，则表示原试样中可能含有该已知物的成分。该法可避免载气流速的微小变化对保留时间的影响而影响定性分析的结果，又可避免色谱图图形复杂时准确测定保留时间的困难。适于确认某一复杂样品中是否含有某一组分。
 
@@ -2806,6 +2904,7 @@ A
 2. 液-液分配色谱法 固定相和流动相为两种互不相溶的液体构成的分离体系，不同组分在两
 
 ---
+<!-- PDF p99/365 -->
 
 相同的分配作用大小是其分离的基础。目前，使用的固定相是通过化学键合反应合成的、表面键合有不同有机基团的刚性颗粒，称为化学键合固定相。根据化学键合固定相和流动相的极性，将液-液分配色谱法分为正相色谱法和反相色谱法两类，而反相色谱法是最常用的高效液相色谱方法。
 
@@ -2834,6 +2933,7 @@ A
 4. 检测器 常用的有紫外检测器、荧光检测器、示差折光检测器和电化学检测器等。由于要求在线检测，检测池的体积（1～8μl）很小，并能耐一定压强。
 
 ---
+<!-- PDF p100/365 -->
 
 5. 色谱工作站 将放大处理后的电信号输入工作站，同步记录组分信号强度与保留时间的色谱流出曲线（色谱图）。另外，色谱工作站还有其他强大的色谱数据储存、处理和运算等功能。
 
@@ -2876,6 +2976,7 @@ A
 4. 柱切换技术（column switching）运用高效液相色谱法进行体内毒物分析时，往往组分与内源性杂质间不易分离；进样后，杂质组分会不可逆地吸附在分析柱上，堵塞色谱柱。另外，当检材中待检物含量很低时，经过复杂前处理后样品中的毒物浓度往往达不到检测灵敏度的要求。采用柱切换
 
 ---
+<!-- PDF p101/365 -->
 
 技术，可以在一定程度上克服上述困难，提高色谱分析的分辨率和灵敏度，同时柱切换技术还能使在线衍生化容易实现。
 
@@ -2906,6 +3007,7 @@ A
 带电粒子在一定介质中因电场作用而发生定向运动，因粒子所带的电荷数、形状、离解度等不同，有不同的迁移速度而分离。通过改变操作条件和缓冲溶液的成分，可以对性质不同的各种分离对象进行有效的分离。组分的电泳迁移率与其所带电荷成正比，与其在体系中的摩擦阻力系数成反比。所以，两种组分被分离的条件是：带有不同的电荷或通过缓冲溶液移动引起不同的摩擦力。一般组分离子的摩擦力取决于离子的大小、形状、迁移时介质的黏度等因素。显然中性组分不能被分离。
 
 ---
+<!-- PDF p102/365 -->
 
 在毛细管区带电泳系统中，将一根长 40～1000cm，内径 10～100μm 的毛细管柱中充入适当的缓冲溶液，柱的两端置于两个缓冲液池中。在两个缓冲液池之间接有两个铂电极，并由直流高压电源提供 1000～30 000V 的高电压，构成一个导电回路。该电压使得样品溶液从进样端缓冲液池沿毛细管迁移，分离样品通过检测器时，在检测端缓冲液池检测，检测器有紫外检测器和高频电导检测器等。
 
@@ -2935,6 +3037,7 @@ Joseph John Thomson
 有机质谱法（organic mass spectrometry，OMS）通常采用高能电子束使气化的有机分子生成带正电荷的阳离子，进一步使带电荷的离子裂解成一系列的碎片离子，加速后导入质量分析器，在磁场作用下以离子的质荷比（mass charge ratio，m/z）大小顺序进行收集并被检测器测定，以质荷比的大小与
 
 ---
+<!-- PDF p103/365 -->
 
 强度排列成谱，即为质谱图。以此质谱图确定有机化合物的分子量、分子式及结构的方法，称为有机质谱法。
 
@@ -2959,6 +3062,7 @@ Joseph John Thomson
 （1）电子轰击源（electron impact ionization，EI）：具有一定能量的电子与由进样系统进入离子化室的样品蒸气相碰撞，导致样品分子电离，分子受电子束轰击失去一个电子形成分子离子（M⁺）。当电子能量较小（如7～14eV）时，电离盒内产生的离子主要是分子离子，当加大电子能量（如50～100eV，常用70eV），产生的分子离子由于带有多余的能量，分子离子的化学键会进一步断裂，形成各种质荷
 
 ---
+<!-- PDF p104/365 -->
 
 比的碎片离子和游离基。质谱仪标准谱库 EI 谱图是用 70eV 电子能量得到的。EI 不适合于高分子量和热不稳定的化合物。
 
@@ -2989,6 +3093,7 @@ ESI 和 APCI 均有正离子（positive ion）电离模式和负离子（negativ
 3. 质量分析器（mass analyzer）是质谱仪的核心，是将离子源产生的离子按其质荷比（m/z）大小
 
 ---
+<!-- PDF p105/365 -->
 
 的不同，在空间的位置、时间的先后或轨道的稳定与否进行分离，以便得到按质荷比大小顺序排列而成的。常用的有单四极杆（quadrupole）或三重四极杆（trip quadrupole）、离子阱（ion trap）和飞行时间（time of flight，TOF）等质量分析器。离子阱和三重四极杆质量分析器可产生多级 MS（MS $ ^{n} $），进行多级质谱分析，对于物质结构的鉴定非常有用，四极杆在定量分析方面有优势，飞行时间质谱主要应用在生物质谱领域，适于对生物大分子和高分子聚合物的分析。
 
@@ -3012,6 +3117,7 @@ ESI 和 APCI 均有正离子（positive ion）电离模式和负离子（negativ
 
 
 ---
+<!-- PDF p106/365 -->
 
 个作用，一是碰撞“冷却”降低初进入离子的动能，有效地捕获注入的离子；二是作为碰撞气体，从而产生多级MS（MS $ ^{a} $）。离子阱质谱可以很方便地进行多级质谱分析，对于物质结构的鉴定非常有用。
 
@@ -3042,6 +3148,7 @@ ESI 和 APCI 均有正离子（positive ion）电离模式和负离子（negativ
 判断分子离子是要特别注意所谓的“氮规则”：即一个化合物含有偶数个氮原子，其分子离子的质量一定是偶数；一个化合物含有奇数个氮原子，其分子离子的质量一定是奇数。如哌替啶含一个氮原子，其分子离子的质量是247，图4-21中m/z 247是哌替啶的分子离子峰。
 
 ---
+<!-- PDF p107/365 -->
 
 （2）碎片离子峰（fragment ions peak）：当离子源提供的能量超过分子的电离能时，处于激发状态的分子离子，其原子间的化学键断裂，生成各种质量数低于分子离子的碎片离子，由此产生的质谱峰称为碎片离子峰。在质谱图上，有机化合物的碎片离子峰应位于分子离子峰的左侧。分子的碎裂过程与其结构有密切的关系。所以，碎片离子峰能提供被分析化合物更多的结构信息。图4-21中m/z57、105、172、218等是哌替啶的碎片离子峰。
 
@@ -3074,6 +3181,7 @@ ICP-MS 仪器的基本结构主要有 ICP 焰炬（离子源）、接口装置�
 1. 离子源 ICP-MS 离子化过程主要依靠电感耦合等离子体（ICP）对待测样本进行电离，与原子发射光谱仪所用的 ICP 相同。溶液样品通过雾化器等设备进入等离子体，气体样品直接导入等离子
 
 ---
+<!-- PDF p108/365 -->
 
 体，高温的等离子体使大多数样品中的元素都电离出一个电子而形成了一价正离子。
 
@@ -3106,6 +3214,7 @@ ICP-MS 仪器实验条件选择主要包括 ICP 功率，载气、辅助气和�
 串联质谱(MS/MS)是将一个质量选择的操作接到另一个质量选择的后面，在单板质谱给出化合物相对分子量的信息后，对准分子离子进行多级裂解，进而获得丰富的化合物碎片信息，确认目标化合物，对目标化合物定量等。串联质谱与单级质谱相比，能明显改善信号的信噪比，具有更高的灵敏度及选择性，其检测水平可以达到pg级。
 
 ---
+<!-- PDF p109/365 -->
 
 ## （二） 质谱/质谱联用仪
 
@@ -3130,6 +3239,7 @@ GC-MS 仪主要由色谱系统、接口、质谱系统和色谱工作站组成�
 1. 接口（interface）是在气相色谱仪和质谱仪的连接处设计的一个过渡装置。通常色谱柱的出口端为大气压力，而质谱仪中样品组分的电离、分离、分析都需在高真空条件下进行。因此，接口技术重要解决的问题是气相色谱的大气压的工作条件和质谱仪的真空工作条件的联接和匹配。接口要把气相色谱柱流出物中的载气尽可能多的除去，保留或浓缩待测物，使近似于大气压的气流转变成适合离子化装置的粗真空，并协调色谱仪和质谱仪的工作流量（因增加了接口的气路）。接口的形式很多，一般接口分为直接导入型、分流型和浓缩型。目前一般商品仪器多用毛细管柱直接导入型。
 
 ---
+<!-- PDF p110/365 -->
 
 毛细管柱直接导入型接口是将内径为 0.25～0.32mm 的毛细管色谱柱的末端直接插入质谱仪的离子源内，在载气流速为 1.0～2.0ml/min 情况下，载气携带组分一起从气相色谱柱流出，并立即进入离子源的作用场。由于载气氨气是惰性气体而不发生电离，而待测组分却会形成带电荷离子，在电场作用下加速向质量分析器运动，而载气却由于不受电场影响，被真空抽走。接口的实际作用是支撑插入端毛细管，使其准确定位；另一个作用是保持温度，使色谱柱流出物始终不产生冷凝。接口的最高工作温度和色谱仪的最高柱温相近。这种接口结构简单，容易维护，试样传输率达 100%，但无浓缩作用。
 
@@ -3158,6 +3268,7 @@ GC-MS 提供的信息有：总离子流色谱图、质量色谱图、质谱图�
 2. 质量色谱图 (mass chromatograph, MC) 当组分离子流进入质量分析器时，只允许选定的一个或几个特征质荷比（基峰或分子离子峰处）的离子进入检测器，可以给出特征离子的质量色谱图。在进行 GC-MS 分析时，有时会出现色谱峰分离不完全或重叠的现象，利用 SIM 方式可以消除大量未选定离子的影响，提高了分析方法的选择性和灵敏度，一般最小检测量低于纳克 (ng) 数量级。图 4-25 显示 TIC 图和氯胺酮的质量色谱图 (m/z 为 237) 的关系。
 
 ---
+<!-- PDF p111/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/page_000111/img_in_chart_box_301_222_817_552.jpg" alt="Image" width="43%" /></div>
 
@@ -3182,6 +3293,7 @@ GC-MS 联用是分析复杂有机化合物和生物化学混合物的最有力�
 （2）GC-MS/MS-MRM 定性分析：质谱的多反应监测技术（multiple reaction monitoring，MRM）是一种基于已知信息或假定信息有针对性地获取数据，进行质谱信号采集的技术，可以进行两次离子选择作用。生物样品成分复杂，内源性杂质干扰较大，若用单级质谱 GC-MS 分析难以达到分析目的，可采用三重四极杆串联质谱的 MRM 技术测定。GC-MS/MS-MRM 基本步骤：①进行一级质谱全谱扫描，使其产生碎片离子；②自碎片中筛选并储存母离子（或称前体离子）；③母离子进入诱导碰撞室，激化母离子使其产生子离子（或称产物离子）；④收集子离子质谱。
 
 ---
+<!-- PDF p112/365 -->
 
 <div style="text-align: center;">表4-5 GC-MS 定性分析类型及相关分析技术</div>
 
@@ -3208,6 +3320,7 @@ GC-MS/MS-MRM 定量分析时，每个化合物选取两个离子对，采用丰�
 对一些含有羟基、氨基、羧基、巯基等官能团的毒物，其总离子流色谱图峰形不好，有些分子离子峰不易观察到，若对其进行硅烷化、酰化或酯化等衍生化技术处理后用GC-MS法分析，则大大提高其检测灵敏度。例如，苯丙胺类毒品由于其分子中含有氨基，总离子流色谱图中为拖尾峰，用三氟乙酸酐酰化试剂微波衍生后峰形改善，检测灵敏度提高两个数量级。
 
 ---
+<!-- PDF p113/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/page_000113/img_in_chart_box_151_217_987_826.jpg" alt="Image" width="70%" /></div>
 
@@ -3227,6 +3340,7 @@ GC-MS/MS-MRM 定量分析时，每个化合物选取两个离子对，采用丰�
 LC-MS 联用仪器的组成包括：LC、接口及离子化技术和质谱仪三部分，如下图所示。
 
 ---
+<!-- PDF p114/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/page_000114/img_in_image_box_310_206_966_312.jpg" alt="Image" width="55%" /></div>
 
@@ -3252,6 +3366,7 @@ LC-MS 联用的优点是分析范围广，适于分析强极性、热不稳定�
 HPLC-MS/MS-MRM 定性确认与 GC-MS/MS-MRM 相似，包含保留时间、特征离子或离子对选取和相对丰度三个要素。LC-MS/MS-MRM 定性分析的基本准则：与标准对照品的保留时间比率误差应在  $ \pm 2.5\% $ 或  $ \pm 0.4 $ 分钟以内；分析需选取两个母离子 > 子离子对；目标物的两个母离子 > 子离子对峰面积的比率与标准对照品的两个母离子 > 子离子对峰面积的比率相对误差小于  $ \pm 15\% $。相对丰度容许度参见表 4-6。
 
 ---
+<!-- PDF p115/365 -->
 
 定量分析时，每个化合物选取两个离子对，采用第一个离子对扫描的质量色谱图定量分析，以第二个离子对峰强度信噪比（S/N）大于3确定最低检测限（LOD），增加了分析的准确性和特异性。可采用外标法或内标法，原理与方法同GC。图4-27是氯胺酮MRM分析中两个母离子＞子离子对的选择示例。选择氯胺酮的准分子离子 $ [M+H]^{+} $（m/z238.2）作为母体离子，进入碰撞室进行碰撞诱导解离，室内充有靶子反应气体（碰撞气体： $ N_{2} $、He、Ar、Xe、 $ CH_{4} $等），发生离子-分子碰撞反应，从而产生“子离子”（m/z125.9、m/z207.2、m/z200.2和m/z179.2），再经MS2的分析器及接受器得到子离子质谱（production spectrum），一般称作CID谱，或者称为MS/MS谱。选择m/z238.2＞125.9和m/z238.2＞179.2两对母离子＞子离子对。然后与相同实验条件下建立的相应标准对照品的LC-MS/MS-MRM一级、二级质谱图和总离子流图进行比较。
 
@@ -3276,6 +3391,7 @@ LC-MS 分析中，由于生物样品中内源性组分或样品前处理过程�
 CE-MS 已广泛用于生物样品中药毒物的分析，特别是对于那些没有紫外吸收或吸收度很低的毒物，虽然可以采用间接的紫外方法进行测定，但是 CE/ESI-MS 却能给出确定无误的结果。如用
 
 ---
+<!-- PDF p116/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/page_000116/img_in_image_box_429_209_851_448.jpg" alt="Image" width="35%" /></div>
 
@@ -3308,6 +3424,7 @@ CE/ ESI-MS 所使用的缓冲液最好是易挥发、低浓度，可获得较好
 吸收光谱（absorption spectrum）
 
 ---
+<!-- PDF p117/365 -->
 
 发射光谱（emission spectrum）
 
@@ -3394,6 +3511,7 @@ CE/ ESI-MS 所使用的缓冲液最好是易挥发、低浓度，可获得较好
 衍生化（derivatization）
 
 ---
+<!-- PDF p118/365 -->
 
 顶空气相色谱法（head space gas chromatography，HS/GC）
 
@@ -3476,6 +3594,7 @@ CE/ ESI-MS 所使用的缓冲液最好是易挥发、低浓度，可获得较好
 4. 如何选择气相色谱分离条件？影响分离度的主要因素有哪些？
 
 ---
+<!-- PDF p119/365 -->
 
 5. 从分离原理、仪器构造及应用范围上比较气相色谱和液相色谱的异同点。
 
@@ -3486,6 +3605,7 @@ CE/ ESI-MS 所使用的缓冲液最好是易挥发、低浓度，可获得较好
 （王玉瑾 廖林川）
 
 ---
+<!-- PDF p120/365 -->
 
 ## 第五章 法医毒物分析信息资源
 
@@ -3510,6 +3630,7 @@ CE/ ESI-MS 所使用的缓冲液最好是易挥发、低浓度，可获得较好
 所谓信息资源，是指经过人类开发与组织的信息的集合。信息资源与其他资源相同，具有多样的存在形式。本节以各种信息资源为主体，按照收录的内容、资源加工的程度，对法医毒物分析领域常用的信息资源进行分类和介绍。
 
 ---
+<!-- PDF p121/365 -->
 
 ## 一、 法医毒物分析常用文献资源
 
@@ -3536,6 +3657,7 @@ CE/ ESI-MS 所使用的缓冲液最好是易挥发、低浓度，可获得较好
 （7）药典（pharmacopoeia）是国家对所编纂制定的药品标准的统一集成，是一个国家药品生产、供应、使用、检验和监管部门必须遵守执行的技术性标准。《中华人民共和国药典》（简称《中国药典》），由国家药典委员会编辑出版。《中国药典》目前最新版为2015年版，共分为四部。内容分别包
 
 ---
+<!-- PDF p122/365 -->
 
 括凡例、正文和通则，记载了各类药品和制剂的性状、鉴别、检查及含量测定方法等内容。第一部收载药材和饮片、植物油脂和提取物、中药成方制剂和单味制剂等；第二部收载化学药品、抗生素、生化药品、放射性药品等；第三部收载生物制品；第四部收载通则，包括：制剂通则、检定方法、指导原则、标准物质、试剂试药相关通则和药用辅料等。
 
@@ -3572,6 +3694,7 @@ CE/ ESI-MS 所使用的缓冲液最好是易挥发、低浓度，可获得较好
 3. 教材教材主要是供教学用的资料。主要介绍基本概念、基本理论和基础知识。通常教材必须体现思想性、科学性、创新性、启发性、先进性。许多法医学专业、医学专业、药学专业、卫生检验专业以及化学专业等的教材都可供学习参阅，此处不再列举。
 
 ---
+<!-- PDF p123/365 -->
 
 ## （二） 专业期刊
 
@@ -3612,6 +3735,7 @@ CE/ ESI-MS 所使用的缓冲液最好是易挥发、低浓度，可获得较好
 （1）Forensic Science International（国际法庭科学杂志），每年12期，ISSN：0379-0738。本杂志上主要发表与法医学、毒理学、分析化学、调查学、痕迹学等学领域相关的学术论文、案例报道和书评等。
 
 ---
+<!-- PDF p124/365 -->
 
 <div style="text-align: center;">表5-4 法医毒物分析其他常用药学领域相关期刊</div>
 
@@ -3646,6 +3770,7 @@ CE/ ESI-MS 所使用的缓冲液最好是易挥发、低浓度，可获得较好
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>期刊名</td><td style='text-align: center; word-wrap: break-word;'>发行周期</td><td style='text-align: center; word-wrap: break-word;'>ISSN</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Analytical Biochemistry(分析生物化学)</td><td style='text-align: center; word-wrap: break-word;'>半月刊</td><td style='text-align: center; word-wrap: break-word;'>0003-2697</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Analytical Letters(分析通讯)</td><td style='text-align: center; word-wrap: break-word;'>月刊</td><td style='text-align: center; word-wrap: break-word;'>0003-2719</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Analytical Science(分析科学)</td><td style='text-align: center; word-wrap: break-word;'>双月刊</td><td style='text-align: center; word-wrap: break-word;'>0910-6340</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Journal of Chromatographic Science(色谱科学杂志)</td><td style='text-align: center; word-wrap: break-word;'>月刊</td><td style='text-align: center; word-wrap: break-word;'>0021-9665</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Critical Review in Analytical Chemistry(分析化学评论)</td><td style='text-align: center; word-wrap: break-word;'>季刊</td><td style='text-align: center; word-wrap: break-word;'>1040-8347</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Fresenius Journal of Analytical Chemistry(Fresenius 分析化学杂志)</td><td style='text-align: center; word-wrap: break-word;'>半月刊</td><td style='text-align: center; word-wrap: break-word;'>0937-0633</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>《分析化学》杂志</td><td style='text-align: center; word-wrap: break-word;'>月刊</td><td style='text-align: center; word-wrap: break-word;'>0253-3820</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>《分析科学学报》</td><td style='text-align: center; word-wrap: break-word;'>双月刊</td><td style='text-align: center; word-wrap: break-word;'>1006-6144</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>《分析测试学报》</td><td style='text-align: center; word-wrap: break-word;'>月刊</td><td style='text-align: center; word-wrap: break-word;'>1004-4957</td></tr></table>
 
 ---
+<!-- PDF p125/365 -->
 
 ## （三） 目录、索引和文摘
 
@@ -3676,6 +3801,7 @@ EM 以专科分册的形式出版，一个分册代表一个学科。目前 EM �
 另外，还可以通过相关的专业技术会议论文、科技报告和相关专业博、硕士学位论文，获得毒物分析专业方面的信息资源。
 
 ---
+<!-- PDF p126/365 -->
 
 <div style="text-align: center;">表5-6 法医毒物分析工作涉及的部分标准举例</div>
 
@@ -3710,6 +3836,7 @@ EM 以专科分册的形式出版，一个分册代表一个学科。目前 EM �
 通过互联网上的网站可以获取所需的毒物分析相关信息资源。当登录进入某网站的主页后，通过点击主页上的分类检索窗口，就可以查找所需的信息。同时许多网站上都设有其他相关网站的检
 
 ---
+<!-- PDF p127/365 -->
 
 索窗口，如：Related Web Sites，Other Resources 等，或者通过下拉菜单与其他网站链接。在网上设有站点的机构，通常会在其主页上发布很多有关毒物学实验室建设、标准化建设、分析质量控制和有关药毒物研究的信息资料。毒物分析工作者可通过在线论坛，对有关主体发表意见、开展讨论和进行学术交流。互联网上与毒物相关的主要网站列于表 5-8 中。
 
@@ -3738,6 +3865,7 @@ EM 以专科分册的形式出版，一个分册代表一个学科。目前 EM �
 氯胺酮的理化性质可以在“化学物质毒性数据库”的子数据库——“化学品安全特性数据库”中进行查询。登录网站 http://www.drugfuture.com/toxic/(图 5-1)。在查询栏中输入氯胺酮英文名“Ketamine”，点击“查询”按键，即可获得氯胺酮检索结果的首页内容（图 5-2）。在氯胺酮查询结果界面上点击查询结果“Ketamine”，可以显示出氯胺酮 CAS 号、分子量、分子式及急性毒理数据（图 5-3）。
 
 ---
+<!-- PDF p128/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/page_000128/img_in_image_box_236_201_1035_482.jpg" alt="Image" width="67%" /></div>
 
@@ -3758,6 +3886,7 @@ EM 以专科分册的形式出版，一个分册代表一个学科。目前 EM �
 
 
 ---
+<!-- PDF p129/365 -->
 
 ## （二） 分析谱图数据库
 
@@ -3778,6 +3907,7 @@ EM 以专科分册的形式出版，一个分册代表一个学科。目前 EM �
 TOXNET（Toxicology Data Network）是当前应用最广泛、数据资料最全而且最具权威性的毒理学数据库。TOXNET 是美国国立医学图书馆建成的一系列有关毒理学、有毒化学品及相关领域的文
 
 ---
+<!-- PDF p130/365 -->
 
 献数据库。其中 TOXLINE、DART 为文献型数据库，HSDB、IRIS、ITER、GENETOX、CCRIS、TRI、LactMED 等数据库均为事实与数据型数据库。
 
@@ -3808,6 +3938,7 @@ TOXNET（Toxicology Data Network）是当前应用最广泛、数据资料最全
 （三）国家中毒控制中心（National Poison Control Center，NPCC）隶属于中国疾病预防控制中心职业卫生与中毒控制所的国家级中毒控制机构。主要承担中毒信息服务、公共卫生事件现场救援、毒物鉴定与检验；化学品安全卫生管理及毒物控制策略研究；职业病（中毒）信息收集、汇总与分析；为政府决策提供支持；促进中国中毒控制体系的建立和完善等任务。
 
 ---
+<!-- PDF p131/365 -->
 
 （四）军事医学科学院（The Academy of military Medical science，AMMS）是中国人民解放军的最高医学研究机构。其下属的药理毒理研究所主要承担化学损伤医学防护研究，开展部队特需药和民用药物的研究与开发。
 
@@ -3834,6 +3965,7 @@ TOXNET（Toxicology Data Network）是当前应用最广泛、数据资料最全
 目前国外已经建立了法庭医学相关的专业数据库，其中较为有名的有万维虚拟图书馆—法医毒理学（The World Virtual Library: Forensic Toxicology）以及TOXENT数据库。在这些数据库中，可以方便地查阅到多种毒物的分析方法信息。现今我国尚无一个系统的适合于我国国情以及毒物分析专业发展现状的分析方法数据库。为了缩短我国毒物分析鉴定水平与国际水平之间的差距，应该尽早
 
 ---
+<!-- PDF p132/365 -->
 
 建立毒物分析方法的专业数据库。毒物分析实验室内部也应该建立自己的毒物分析方法数据库，方便实验室工作人员查询和交流。
 
@@ -3870,6 +4002,7 @@ TOXNET（Toxicology Data Network）是当前应用最广泛、数据资料最全
 （3）密码盘法：操作者欲运行或者登录计算机信息系统时必须使用特定的密码盘，否则系统将拒
 
 ---
+<!-- PDF p133/365 -->
 
 绝访问，以此来限制非法操作者的登录。
 
@@ -3920,6 +4053,7 @@ TOXNET（Toxicology Data Network）是当前应用最广泛、数据资料最全
 数据库（database）
 
 ---
+<!-- PDF p134/365 -->
 
 ## 思考题
 
@@ -3932,6 +4066,7 @@ TOXNET（Toxicology Data Network）是当前应用最广泛、数据资料最全
 （廖林川）
 
 ---
+<!-- PDF p135/365 -->
 
 ## 第六章 挥发性毒物
 
@@ -3960,6 +4095,7 @@ TOXNET（Toxicology Data Network）是当前应用最广泛、数据资料最全
 含挥发性毒物的检材如血液、尿液、胃内容物、脏器组织等的提取及保存如第二章所述。其分离
 
 ---
+<!-- PDF p136/365 -->
 
 机制主要是根据气-液平衡原理、Roult定律。一定温度下，不同的挥发性物质都有各自的饱和蒸气压；在相对密闭的体系中可以保持其气液两相之间的平衡。物质的蒸气压越大越容易挥发，其分子越易扩散成为气体。挥发性物质的蒸气压随温度升高而增大。物质在气液两相中的含量分布只与其在两相中的总含量和蒸气压有关，与其他挥发性物质的存在无关。当一个体系中的挥发性物质在气液两相共存时，若设法不断移去（降低）其在气相中的组分，气液平衡就会被打破，该物质在液相中的组分就会不断挥发成气态，直至挥发完全。不断收集其在气相中的挥发性组分即可达到将该物质从检材中分离的目的。挥发性物质的各种分离方法大多都是依据这一规律来进行设计的。现代分析技术的应用，也可使检材的处理和测定在线完成，如顶空气相色谱法等使检测工作更加便捷、结果更加准确可靠。依据检材情况，常选用以下几种挥发性毒物分离方法。
 
@@ -3984,6 +4120,7 @@ TOXNET（Toxicology Data Network）是当前应用最广泛、数据资料最全
 取一定量的检材置于圆底烧瓶中，加少量水使呈粥状。检材溶液总体积不超过容器的1/3。加酒石酸或氢氧化钠试液调节酸碱度后密闭蒸馏装置，加热通水蒸气蒸馏。保持蒸馏瓶中始终有饱和的水蒸气，同时控制温度以维持检材溶液的体积基本不变。分段收集蒸馏液待测。氢氰酸、甲醇、乙醇、乙醚、氯仿等挥发性较大的毒物在最初的馏液中浓度较大，应取初期收集的馏液检验。苯酚、苯胺、硝基苯等挥发性相对较小的毒物在馏液中的浓度较低，需多收集一些馏液以供检验。
 
 ---
+<!-- PDF p137/365 -->
 
 水蒸气蒸馏的优点是蒸馏瓶中始终保持有饱和的水蒸气，勿需加大量的水稀释检材，蒸馏液中毒物浓度相对较高。检材受热均匀，不会焦糊。蒸馏后的残渣还可进行其他毒物检验。缺点是操作繁琐，室温低时蒸馏速度较慢（图6-1b）。
 
@@ -4020,6 +4157,7 @@ TOXNET（Toxicology Data Network）是当前应用最广泛、数据资料最全
 A. 洗气管；B. 检材管；C. 收集管
 
 ---
+<!-- PDF p138/365 -->
 
 ## 四、 顶空气相色谱法
 
@@ -4056,6 +4194,7 @@ A. 洗气管；B. 检材管；C. 收集管
 可取现场的可疑物品、剩余食物、呕吐物和胃内容物，其次为血液、肝、脾、肺、脑等。怀疑为吸
 
 ---
+<!-- PDF p139/365 -->
 
 入性中毒者应取血液为主要检材。对于严重腐败或存放较长时间的检材，氰化物均有可能因生成氢氰酸逸失而不能检出。因此，含氰化物的检材应及时采取、密封，尽早检验。
 
@@ -4094,6 +4233,7 @@ A. 洗气管；B. 检材管；C. 收集管
 铁氰化钾为深红色晶体，水溶液呈黄色。能溶于水、丙酮，微溶于乙醇，不溶于醋酸甲酯与液氨。其水溶液在存放过程中逐渐分解。遇阳光或溶于水都不稳定，能被酸分解。遇亚铁盐生成深蓝色沉淀（滕氏蓝）。亚铁氰化钾为浅黄色单斜体结晶或粉末，无臭，略有咸味。溶于水，不溶于乙醇、乙醚、乙酸甲酯和液氨。其水溶液遇光分解为氢氧化铁，与过量  $ Fe^{3+} $ 反应，生成普鲁士蓝颜料。硫氰酸钾为无色单斜晶系结晶。化学性质不稳定，在空气中易潮解而溶于水，并因大量吸热而降温。可溶于酒精和丙酮。
 
 ---
+<!-- PDF p140/365 -->
 
 ## （二） 毒性
 
@@ -4130,6 +4270,7 @@ A. 洗气管；B. 检材管；C. 收集管
 苦杏仁等引起的中毒，有时可从胃内容物中找到破碎的果核。毒物化验可以检出氢氰酸与苯甲醛。检验果核等植物检材时，可将其在试管中与稀硫酸共同煮沸水解，同时在试管口用碱性硫酸亚铁试纸做普鲁士蓝快速检验。也可经蒸馏分离后，用有机溶剂提取蒸馏液中的苯甲醛。利用苯甲醛和苯甲酸在紫外光区都有吸收的性质作紫外分光光度法检验，或用气相色谱法检验。
 
 ---
+<!-- PDF p141/365 -->
 
 ## 第三节 乙醇与甲醇
 
@@ -4154,6 +4295,7 @@ A. 洗气管；B. 检材管；C. 收集管
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>乙醇浓度(mg/100ml)</td><td style='text-align: center; word-wrap: break-word;'>症状</td><td style='text-align: center; word-wrap: break-word;'>酩酊度</td><td style='text-align: center; word-wrap: break-word;'>军事可能性</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>50</td><td style='text-align: center; word-wrap: break-word;'>精神愉快，飘然感</td><td style='text-align: center; word-wrap: break-word;'>无影响</td><td style='text-align: center; word-wrap: break-word;'>有可能</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>100</td><td style='text-align: center; word-wrap: break-word;'>兴奋、脸红、语无伦次，笑怒无常</td><td style='text-align: center; word-wrap: break-word;'>无明显影响</td><td style='text-align: center; word-wrap: break-word;'>增加</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>150</td><td style='text-align: center; word-wrap: break-word;'>激动，吵闹</td><td style='text-align: center; word-wrap: break-word;'>高度受影响</td><td style='text-align: center; word-wrap: break-word;'>很容易</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>200</td><td style='text-align: center; word-wrap: break-word;'>动作不协调，意识紊乱，舌重口吃</td><td style='text-align: center; word-wrap: break-word;'>酩酊</td><td style='text-align: center; word-wrap: break-word;'>一定发生</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>300</td><td style='text-align: center; word-wrap: break-word;'>麻醉状态，进入昏迷</td><td style='text-align: center; word-wrap: break-word;'>重度酩酊</td><td style='text-align: center; word-wrap: break-word;'>一定发生</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>400</td><td style='text-align: center; word-wrap: break-word;'>昏迷，呼吸有鼾音，体温下降</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>500</td><td style='text-align: center; word-wrap: break-word;'>深度昏迷，死亡</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>
 
 ---
+<!-- PDF p142/365 -->
 
 ## 知识链接
 
@@ -4188,6 +4330,7 @@ A. 洗气管；B. 检材管；C. 收集管
 2. Conway 法（微量扩散法） 反应在微量扩散槽中进行。液体检材中加适量饱和碳酸钠溶液作为乙醇释放剂，促使检材中的乙醇挥发。用重铬酸钾—硫酸溶液吸收气相中的乙醇蒸气，并把乙醇氧化成乙酸。当检材中的乙醇全部逸出并氧化时，吸收剂自身被还原成三价铬而使溶液呈绿色，通过观察吸收剂颜色的改变来判定检材中是否有乙醇存在。凡检材中能被  $ K_{2}Cr_{2}O_{7}-H_{2}SO_{4} $ 氧化的挥发性组分都有干扰，所以该反应只作为乙醇的筛选试验。乙醇与重铬酸钾的氧化—还原反应如下：
 
 ---
+<!-- PDF p143/365 -->
 
  $$ \mathrm{3C_{2}H_{5}OH +2Cr_{2}O_{7}^{2-}}+\mathrm{16H^{+}}\longrightarrow\mathrm{3CH_{3}COOH}+4\mathrm{Cr^{3+}}+11\mathrm{H_{2}O} $$ 
 
@@ -4216,6 +4359,7 @@ A. 洗气管；B. 检材管；C. 收集管
 质谱条件 离子源 (EI 源) 温度 220℃，接口温度 300℃，碰撞气为氩气。正离子多反应监测模式检测，MRM 定性离子对：EtG 为 261>143 (CE=5)，261>73 (CE=20)；EtG-d<sub>5</sub> 为 266>143 (CE=5)，266>73 (CE=20)；以 261>143 (EtG) 和 266>143 (EtG-d<sub>5</sub>) 作为定量离子对。血液中 EtG GC-MS/MS 多反应监测色谱图见图 6-7。
 
 ---
+<!-- PDF p144/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_001/page_000144/img_in_chart_box_294_206_963_433.jpg" alt="Image" width="56%" /></div>
 
@@ -4245,6 +4389,7 @@ A. 洗气管；B. 检材管；C. 收集管
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>时间/min</td><td style='text-align: center; word-wrap: break-word;'>A</td><td style='text-align: center; word-wrap: break-word;'>B</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>0～2.2</td><td style='text-align: center; word-wrap: break-word;'>81.5</td><td style='text-align: center; word-wrap: break-word;'>18.5</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2.2～2.4</td><td style='text-align: center; word-wrap: break-word;'>81.5～100.0</td><td style='text-align: center; word-wrap: break-word;'>18.5～0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2.4～2.6</td><td style='text-align: center; word-wrap: break-word;'>100.0</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2.6～2.8</td><td style='text-align: center; word-wrap: break-word;'>100.0～0</td><td style='text-align: center; word-wrap: break-word;'>0～100.0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2.8～3.0</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>100.0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3.0～3.2</td><td style='text-align: center; word-wrap: break-word;'>0～81.5</td><td style='text-align: center; word-wrap: break-word;'>100～18.5</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3.2～5.0</td><td style='text-align: center; word-wrap: break-word;'>81.5</td><td style='text-align: center; word-wrap: break-word;'>18.5</td></tr></table>
 
 ---
+<!-- PDF p145/365 -->
 
 质谱条件 离子源：电喷雾离子源（ESI）；扫描方式：负离子扫描（ESI）；检测方式：多反应监测（MRM）；气帘气：103.4kPa；喷雾电压：-4500V；离子传输通道温度：450℃；去簇电压：-45V；碰撞能量：-24V；以 m/z 221>75（EtG）和 m/z 226>75（EtG-d<sub>5</sub>）检测。空白血液添加 0.5μg/ml EtG 和 EtG-d5 多反应监测色谱图见图 6-8。
 
@@ -4282,6 +4427,7 @@ A. 洗气管；B. 检材管；C. 收集管
 经氧化后得到的甲醛可按甲醛的检测方法鉴别。甲醛有比较专属的化学反应，可与其他醇类相
 
 ---
+<!-- PDF p146/365 -->
 
 区别。为了区分试样中甲醛与甲醇是否同时存在，可在对甲醇氧化之前先行检验，确证甲醛。检验甲醛的常用反应有变色酸反应和苯肼-铁氰化钾反应。
 
@@ -4310,6 +4456,7 @@ A. 洗气管；B. 检材管；C. 收集管
 苯酚中毒检验应取尿液为检材。中毒死亡者可取血、胃内容物、胃、肾、肝等检材进行检验。检材经酸化后用蒸馏法分离，收集蒸馏液进行检验。如用薄层色谱法或气相色谱法进行检验，需用少量乙醚等低沸点的有机溶剂对蒸馏液进行萃取；低温挥干有机溶剂后，再用适当的溶剂定容后测定。
 
 ---
+<!-- PDF p147/365 -->
 
 ### 1. 化学法
 
@@ -4344,6 +4491,7 @@ A. 洗气管；B. 检材管；C. 收集管
 苯主要通过呼吸道吸入(47%～80%)和经胃肠及皮肤吸收的方式进入人体。一部分苯可通过尿液排出，未排出的苯则首先在肝中细胞色素P450单加氧酶作用下被氧分子氧化为环氧苯[7-氧杂双环(4.1.0)庚-2,4-二烯]。环氧苯与它的重排产物氧杂环庚三烯存在平衡，是苯代谢过程中产生的有
 
 ---
+<!-- PDF p148/365 -->
 
 毒中间体。接下来有三种代谢途径：与谷胱甘肽结合生成苯巯基尿酸；继续代谢为苯酚、邻苯二酚、对苯二酚、偏苯三酚、邻苯醌、对苯醌等，以葡萄糖苷酸或硫酸盐结合物形式排出；以及被氧化为己二烯二酸。国际癌症研究中心（IARC）已经确认苯为致癌物。
 
@@ -4378,6 +4526,7 @@ A. 洗气管；B. 检材管；C. 收集管
 5. 气相色谱法 尤其是顶空气相色谱法广泛应用于各领域中甲醛的检测。
 
 ---
+<!-- PDF p149/365 -->
 
 6. 其它方法 如示波极谱法、电位法、荧光法、流动注射发光法等在甲醛检测中也有应用。
 
@@ -4418,6 +4567,7 @@ A. 洗气管；B. 检材管；C. 收集管
 氯仿可经吸入或经皮肤吸收引起中毒。氯仿主要作用于中枢神经系统，具有麻醉作用，对心、肝、肾有损害。急性中毒较为少见；误服中毒时，胃有烧灼感，伴恶心、呕吐、腹痛、腹泻。以后出现麻醉症状。慢性中毒，主要引起肝脏损害，并有消化不良、乏力、头痛、失眠等症状，少数有肾损害及嗜氯仿癖。氯仿经体内代谢主要产物是三氯乙酸，可随尿液排出。检材可取尿液，呕吐物，胃内容物，血液或肝脏等。
 
 ---
+<!-- PDF p150/365 -->
 
 藤原试验（Fujiwara test）可快速检测尿中氯仿及其代谢物。取新鲜配制 20%（w/v）氢氧化钠水溶液 2ml 和 1ml 吡啶混合，然后加入 1ml 尿样；移至通风橱中，在沸腾水浴中边摇边加热 2 分钟。观察吡啶层（上层）的颜色，若其变为强烈的红色－桃红色则表明样品中含多氯烃或类似物。该反应检测三氯乙酸的灵敏度可达 1mg/L。须注意的是藤原试验对二氯乙酸、氯醛比林、氯霉素、三氯叔丁醇、三氯乙烯等均呈阳性反应；而对四氯化碳及杀虫剂滴滴涕（DDT）则不显色。为避免干扰应做空白对照试验；该试验务必在通风橱中进行。提取检材时应注意涉案或患者有无服用、摄入上述药物及相关物质。采用气相色谱，以电子捕获检测器（ECD）检测，或 GC-MS 对样品中微量氯仿及其代谢物进行定性、定量分析，结果更加准确、可靠。
 
@@ -4450,6 +4600,7 @@ A. 洗气管；B. 检材管；C. 收集管
 氯仿（chloroform）
 
 ---
+<!-- PDF p151/365 -->
 
 ## 思考题
 
@@ -4468,6 +4619,7 @@ A. 洗气管；B. 检材管；C. 收集管
 （靳红卫）
 
 ---
+<!-- PDF p152/365 -->
 
 # 第七章 气体毒物
 
@@ -4486,6 +4638,7 @@ A. 洗气管；B. 检材管；C. 收集管
 气体毒物（gas poison）是指在常温常压下呈气态的毒物，也称有毒气体。气体毒物主要通过呼吸道进入体内，当吸入一定量的有毒气体时，人可在较短的时间内引起呼吸功能障碍、皮肤及黏膜化学灼伤甚至死亡。气体毒物种类很多，包括工业生产中产生的一氧化碳、氯气、光气、二氧化硫等，军事化学武器中的芥子气、沙林毒气等，日常生活中使用的天然气、液化石油气及生活环境中产生的硫化氢、沼气等。由于使用不当或防护疏忽大意，常容易发生有毒气体中毒的意外事件，也有犯罪分子利用气体毒物的特性进行犯罪活动。此外，因年轻人滥用液化石油气等烃类物质造成意外死亡的案件也多有报道。因此，气体毒物鉴定是毒物分析实验室的常规检测项目，气体毒物中毒的法医学鉴定是法医学工作者所应掌握的重要内容之一。本章选取有代表性的常见气体毒物一氧化碳、硫化氢和液化石油气进行介绍。
 
 ---
+<!-- PDF p153/365 -->
 
 ## 知识拓展
 
@@ -4514,6 +4667,7 @@ A. 洗气管；B. 检材管；C. 收集管
 当空气中 CO 分压与  $ O_{2} $ 的分压（或摩尔分数）相等时，即  $ \mathrm{P}_{\mathrm{CO}}=\mathrm{P}_{\mathrm{O}_{2}} $ 或  $ [\mathrm{CO}]=[\mathrm{O}_{2}] $ 时，血液中  $ [\mathrm{HbCO}] $ 是  $ [\mathrm{HbO}_{2}] $ 的 200～300 倍。这表明一氧化碳与血红蛋白的亲和力比氧大的多。血液中 HbCO 饱和度
 
 ---
+<!-- PDF p154/365 -->
 
 是指血液中 HbCO 占血红蛋白总量的百分比（式 7-2）。它是判断一氧化碳中毒的法医学鉴定或临床检查判断的指标。
 
@@ -4534,6 +4688,7 @@ A. 洗气管；B. 检材管；C. 收集管
 一氧化碳中毒者血液呈樱红色，具有流动性，不易腐败。对于疑似CO中毒者，血液是测定HbCO饱和度的首选检材，尸体一般抽取心血，中毒抢救者则抽取外周静脉血。盛放血液样品的容器应装满，密闭冷藏，及时送检。被检血液无需特殊提取步骤，仅根据检测方法做相应的简单前处理即可。
 
 ---
+<!-- PDF p155/365 -->
 
 特殊情况下若无法抽取血液，可取胸部肌肉组织作为检材。遇失火现场中炭化尸体，则可取骨髓作为检材。腐败尸体受细菌作用，体腔液可含较高浓度的CO，因而不能取体腔液作为检材。
 
@@ -4566,6 +4721,7 @@ A. 洗气管；B. 检材管；C. 收集管
 单波长法操作简单，对仪器条件要求低。由于检血被稀释1000倍，稀释过程中容易造成HbCO的解离，使HbCO饱和度偏低。因而，此方法若用于临床检查检验，在较低饱和度的情况下可能影响判断，但对于法医学鉴定的结果判断一般不会造成明显影响。此外，血液腐败对单波长法检测干扰很大，容易导致假阳性结果，不适于腐败血液的HbCO饱和度检测。
 
 ---
+<!-- PDF p156/365 -->
 
 单波长法参考条件：吸取检材血样 30μl，新沸放冷的蒸馏水稀释至 30ml，摇匀，等分为三。一份通入 CO 气体 5 分钟达 HbCO 饱和，一份通入空气 12 分钟除去 CO，另一份直接测定。以新沸放冷的蒸馏水为参比，分别测定上述溶液在波长 419nm 处的吸收值  $ A_{100} $、 $ A_{0} $ 和  $ A_{X} $，代入 7-3 式求得检材血样的 HbCO 饱和度。
 
@@ -4590,6 +4746,7 @@ A. 洗气管；B. 检材管；C. 收集管
 硫化氢入体后主要抑制细胞色素氧化酶，引起细胞内窒息，导致中枢神经系统、肺、心脏等多脏器损害及上呼吸道黏膜刺激。当空气中硫化氢的浓度达200ppm时可引起呼吸道及眼黏膜的局
 
 ---
+<!-- PDF p157/365 -->
 
 部刺激作用；浓度升高则全身性作用增强，主要表现为中枢神经系统症状和窒息症状。当浓度达1000～2000ppm时可发生“电击样”中毒，在数秒钟内突然昏迷、呼吸骤停，继而心搏骤停，发生闪电型死亡。
 
@@ -4621,6 +4778,7 @@ A. 洗气管；B. 检材管；C. 收集管
 生物检材中的硫化物及其代谢产物硫代硫酸盐可用 GC-MS 法检测。用五氟苄基溴（pentafluorobenzyl bromide，PFBBr）衍生化，硫化物被衍生化为双五氟苄硫醚（bis-pentafluorobenzyl sulfide， $ C_{6}F_{5}CH_{2}SCH_{2}C_{6}F_{5} $），硫代硫酸盐被衍生化为双五氟苄二硫醚（bis-pentafluorobenzyl disulfide，
 
 ---
+<!-- PDF p158/365 -->
 
  $ C_{6}F_{5}CH_{2}SSCH_{2}C_{6}F_{5} $，以1,3,5-三溴苯（1,3,5-tribromobenzene，TBB）为内标，SIM模式检测。MS特征离子：双五氟苄硫醚m/z 394，双五氟苄二硫醚m/z 426，内标m/z 314。
 
@@ -4651,6 +4809,7 @@ A. 洗气管；B. 检材管；C. 收集管
 丙烷及丁烷具有亲脂性，吸入液化石油气中毒者的血液、脑、肝、脂肪组织中丙烷及丁烷浓度较高。表7-2、表7-3中各为一例吸入液化石油气中毒致死者体液及组织毒化检测结果。在这两个案例中，各种烃类氢化合物在各种检材中的气体成分比例各不相同，表7-2案例中异丁烷所占比例高，表7-3案例中丙烷所占比例高，这与所吸入的LPG成分比例相关。两案例中各种烃类化合物在脑、肝、脂肪中的含量都明显高于其他检材。
 
 ---
+<!-- PDF p159/365 -->
 
 <div style="text-align: center;">表7-2 一例吸入LPG中毒致死者体液及组织中丙烷、正丁烷和异丁烷的含量</div>
 
@@ -4689,6 +4848,7 @@ A. 洗气管；B. 检材管；C. 收集管
 以 MS 为检测器，采用毛细管色谱柱，以三氯三氟代乙烷为内标，可以获得比较满意的分离及定量效果。MS 特征离子：丙烷 m/z 29，异丁烷和正丁烷 m/z 43，内标 m/z 101。
 
 ---
+<!-- PDF p160/365 -->
 
 顶空气相色谱-质谱联用法参考条件：
 
@@ -4723,6 +4883,7 @@ A. 洗气管；B. 检材管；C. 收集管
 （马栋）
 
 ---
+<!-- PDF p161/365 -->
 
 ## 第八章 合成药毒物
 
@@ -4745,6 +4906,7 @@ A. 洗气管；B. 检材管；C. 收集管
 合成药毒物中有的是常用复方感冒药的有效成分，如苯巴比妥，有的是濒临死亡时的抢救用药，如尼可刹米。本类药物多数为处方药，个别品种被政府严格管控，如三唑仑。本类药物的很多品种具有成瘾性。
 
 ---
+<!-- PDF p162/365 -->
 
 ## 第一节 安眠镇静药
 
@@ -4784,6 +4946,7 @@ A. 洗气管；B. 检材管；C. 收集管
 临床常用巴比妥（barbital）、苯巴比妥（phenobarbital）、异戊巴比妥（amobarbital）、司可巴比妥
 
 ---
+<!-- PDF p163/365 -->
 
 （secobarbital）。药效和毒性差异较大，一般治疗量的10倍以上可致中毒。常用药物的致死量为：巴比妥5～10g，苯巴比妥4～9g，异戊巴比妥2～5g，司可巴比妥1～5g。
 
@@ -4824,6 +4987,7 @@ A. 洗气管；B. 检材管；C. 收集管
 （2）铜－吡啶试验：巴比妥类分子中含有—CONHCONH—基团，可发生类似肽键的缩二脲反应。此反应可在吡啶碱性溶液中进行，巴比妥类药物与铜盐作用生成紫红色配合物，含硫巴比妥显绿色，
 
 ---
+<!-- PDF p164/365 -->
 
 检出限 100～200μg。可区分含硫与不含硫巴比妥。取少许检样，加 1～2 滴 1% 硫酸铜 - 吡啶试液，如有巴比妥类药物则显色。
 
@@ -4852,6 +5016,7 @@ A. 洗气管；B. 检材管；C. 收集管
 1,5,5-三取代的巴比妥类药物（如海索巴比妥，hexobarbital）（图8-6）分子中仅有一个活泼氢，不能形成二级电离，吸收峰仍在240nm附近，而硫喷妥仅305nm有吸收峰，255nm的吸收峰消失。与巴比妥类药物不同，格鲁米特醇液中紫外吸收光谱吸收峰在251nm、257nm和263nm是较弱的吸收，碱液中可因电离而在235nm处出现一强吸收峰，但由于不断水解，其吸收值随时间推移不断降低。
 
 ---
+<!-- PDF p165/365 -->
 
 可根据这些光谱特性区别不同类型的巴比妥类及格鲁米特药物。
 
@@ -4876,6 +5041,7 @@ A. 洗气管；B. 检材管；C. 收集管
 （3）气相色谱 - 质谱联用法：固定相可用中等极性的键合 50% 苯基 -50% 甲基聚硅氧烷，检材经提取净化后用氯仿溶解后进样。以烯丙异丙巴比妥（aprobarbital）为内标物。巴比妥类药物极性较小，色谱峰具有较好的对称性。巴比妥类药物气相色谱 - 质谱联用操作条件举例：键合 5% 二苯基 -95% 二甲基聚硅氧烷色谱柱（30m × 0.25mm，0.25μm）；载气：He；流速：1ml/min；柱温：程序升温 50°C 20°C/min 90°C 5°C/min 250°C；进样口温度：250°C；分流模式进样，分流比 40:1，辅助线温度：280°C。离子源：230°C；四极杆：150°C；电离方式：EI；采集方式：全扫描；质量范围：35～500amu。各巴比妥类药物的出峰次序依次为：巴比妥、烯丙异丙巴比妥、异戊巴比妥、戊巴比妥、司可巴比妥、硫喷妥、苯巴比妥，其中巴比妥和苯巴比妥的 EI 源质谱图见图 8-7。
 
 ---
+<!-- PDF p166/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000017/img_in_chart_box_281_208_990_748.jpg" alt="Image" width="59%" /></div>
 
@@ -4896,6 +5062,7 @@ A. 洗气管；B. 检材管；C. 收集管
 本类药物母核为吩噻嗪环，又称苯骈噻嗪或硫氮杂蒽。母体结构见图8-8。 $ R_{1} $ 为碱性含N脂肪族侧链，结构多样，共同特点是和母核相隔两个碳。 $ R_{2} $ 为电负性基团，集中在以卤素为主的元素周期表的副族。碱性脂肪族侧链使本类药物具有较强碱性。多数游离碱为油状液体或熔点较低的固体，通常制成盐酸盐。游离碱难溶于水，可溶于乙醇和氯仿；盐酸盐多为白色至微黄色粉末，易溶于水、
 
 ---
+<!-- PDF p167/365 -->
 
 乙醇和氯仿，不溶于乙醚。此类药物极易氧化，暴露在空气中或光照下可变色并颜色渐深，结构上主要体现在母核的 S 形成亚砜和砜。因此，此类药物均要求避光密闭保存，并加入维生素 C 或亚硫酸氢钠等抗氧化剂。氯普噻吨（chlorprothixene）等噻吨类药物母核上无 N，作用与吩噻嗪类药物类似，也归于此类。常见的吩噻嗪类药物结构见表 8-2。
 
@@ -4930,6 +5097,7 @@ FPN 试剂的配方：5ml 5%（W/V）FeCl₃ 溶液加 45ml 20%（W/W）HClO₄�
 （1）紫外分光光度法：吩噻嗪类药物的紫外吸收特征相似，氧化产物及体内代谢产物也有紫外吸收，亚砜、砜类的吸收峰发生红移，可出现4个吸收峰。因此，检材经处理后直接测得的紫外吸收光谱通常是各种混合物的光谱。可将原药和代谢物全部氧化为亚砜，按亚砜的紫外吸收光谱进行对照鉴别。氯丙嗪亚砜产物在0.1mol/L的 $ H_{2}SO_{4} $溶液中，有240nm、275nm、300nm和345nm四个吸收
 
 ---
+<!-- PDF p168/365 -->
 
 峰，其中240nm的吸收最大；异丙嗪亚砜产物在0.1mol/L  $ H_{2}SO_{4} $ 溶液中有235nm、270nm、295nm和340nm四个吸收峰，以235nm的吸收最大。
 
@@ -4958,6 +5126,7 @@ FPN 试剂的配方：5ml 5%（W/V）FeCl₃ 溶液加 45ml 20%（W/W）HClO₄�
 1. 三氟丙嗪（triflupromazine）；2. 异西喷地（isothipendyl）；3. 异丙嗪（promethazine）；4. 异丁嗪（trimeprazine）；5. 普马嗪（promazine）；6. 普罗吩胺（profenamine）；7. 氯丙嗪（chlorpromazine）；8. 甲氧异丙嗪（levomepromazine）；9. 三氟拉嗪（trifluoperazine）；10. 甲哌丙嗪（perazine）；11. 丙氯拉嗪（prochlorperazine）；12. 硫利达嗪（thioridazine）；13. 硫乙拉嗪（thiethylpperazine）
 
 ---
+<!-- PDF p169/365 -->
 
 （3）气相色谱-质谱联用法：吩噻嗪类药物分子离子峰很弱，往往是脱去侧链后所形成的碎片离子具有很强丰度。如氯丙嗪（chlorpromazine）的 m/z 233 和异丙嗪（promethazine）m/z 199。氯丙嗪和异丙嗪质谱图见图 8-10。
 
@@ -4987,6 +5156,7 @@ FPN 试剂的配方：5ml 5%（W/V）FeCl₃ 溶液加 45ml 20%（W/W）HClO₄�
 
 
 ---
+<!-- PDF p170/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000021/img_in_image_box_378_209_888_448.jpg" alt="Image" width="42%" /></div>
 
@@ -5016,6 +5186,7 @@ FPN 试剂的配方：5ml 5%（W/V）FeCl₃ 溶液加 45ml 20%（W/W）HClO₄�
 注意收集剩余食物、饮料、剩余药物等体外检材以及静脉血、尿、洗胃液等活体检材；对死亡者，可取心血、肝、脑等组织。根据本类药物的溶解性能，可选择不同的处理方法。药片、药粉、饮料沉渣等可用甲醇等溶剂直接浸取；生物检材可调节合适的pH后用有机溶剂萃取。氟西泮游离碱水溶性较大，不宜用液-液萃取法分离，应采用固相萃取等方法处理。多数苯肼二氮杂草类药物的游离碱
 
 ---
+<!-- PDF p171/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000022/img_in_image_box_252_230_871_663.jpg" alt="Image" width="51%" /></div>
 
@@ -5038,6 +5209,7 @@ FPN 试剂的配方：5ml 5%（W/V）FeCl₃ 溶液加 45ml 20%（W/W）HClO₄�
 （3）碘化铋钾沉淀显色：氯氮草和阿普唑仑的盐酸溶液遇碘化铋钾试液，生成橙红色沉淀。盐酸
 
 ---
+<!-- PDF p172/365 -->
 
 氟西洋的水溶液和氯硝西泮的稀盐酸溶液遇碘化铋钾试液也生成红色沉淀，而后者放置后沉淀颜色变深，可以相互区别。
 
@@ -5066,6 +5238,7 @@ FPN 试剂的配方：5ml 5%（W/V）FeCl₃ 溶液加 45ml 20%（W/W）HClO₄�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>药物名称</td><td style='text-align: center; word-wrap: break-word;'>英文名称</td><td style='text-align: center; word-wrap: break-word;'>离子对</td><td style='text-align: center; word-wrap: break-word;'>碰撞电压</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>地西泮</td><td style='text-align: center; word-wrap: break-word;'>diazepam</td><td style='text-align: center; word-wrap: break-word;'>285.0 &gt; 154.1; 285.0 &gt; 193.2</td><td style='text-align: center; word-wrap: break-word;'>36; 42</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>去甲西泮</td><td style='text-align: center; word-wrap: break-word;'>nordiazepam</td><td style='text-align: center; word-wrap: break-word;'>271.0 &gt; 140.1; 271.0 &gt; 165.1</td><td style='text-align: center; word-wrap: break-word;'>40; 37</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>硝西泮</td><td style='text-align: center; word-wrap: break-word;'>nitrazepam</td><td style='text-align: center; word-wrap: break-word;'>282.1 &gt; 236.2; 282.1 &gt; 108.2</td><td style='text-align: center; word-wrap: break-word;'>33; 47</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>奥沙西泮</td><td style='text-align: center; word-wrap: break-word;'>oxazepam</td><td style='text-align: center; word-wrap: break-word;'>287.1 &gt; 241.1; 287.1 &gt; 269.1</td><td style='text-align: center; word-wrap: break-word;'>30; 20</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>三唑仑</td><td style='text-align: center; word-wrap: break-word;'>triazolam</td><td style='text-align: center; word-wrap: break-word;'>343.2 &gt; 315.1; 343.2 &gt; 239.1</td><td style='text-align: center; word-wrap: break-word;'>41; 55</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>阿普唑仑</td><td style='text-align: center; word-wrap: break-word;'>alprazolam</td><td style='text-align: center; word-wrap: break-word;'>309.4 &gt; 281.1; 309.4 &gt; 205.2</td><td style='text-align: center; word-wrap: break-word;'>37; 59</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>艾司唑仑</td><td style='text-align: center; word-wrap: break-word;'>estazolam</td><td style='text-align: center; word-wrap: break-word;'>294.9 &gt; 205.2; 294.9 &gt; 267.2</td><td style='text-align: center; word-wrap: break-word;'>54; 33</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>咪达唑仑</td><td style='text-align: center; word-wrap: break-word;'>midazolam</td><td style='text-align: center; word-wrap: break-word;'>326.1 &gt; 291.3; 326.1 &gt; 222.2</td><td style='text-align: center; word-wrap: break-word;'>37; 63</td></tr></table>
 
 ---
+<!-- PDF p173/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000024/img_in_chart_box_311_226_820_610.jpg" alt="Image" width="42%" /></div>
 
@@ -5091,6 +5264,7 @@ FPN 试剂的配方：5ml 5%（W/V）FeCl₃ 溶液加 45ml 20%（W/W）HClO₄�
 1. 一般介绍 佐匹克隆（zopiclone）为环吡咯酮类新型催眠药（图8-16），与苯肼二氮杂草类药物相比，具有高效、低毒、成瘾性小的特点。该药通过激动BZ受体，增强 $ \gamma $-氨基丁酸（GABA）抑制作用，缩短入睡潜伏期，延长睡眠时间，提高睡眠质量，对记忆功能几乎无影响。有抗焦虑、抗惊厥和肌肉松弛作用。近年来，关于利用佐匹克隆实施麻醉抢劫、强奸及凶杀的刑事案件、误服或口服佐匹
 
 ---
+<!-- PDF p174/365 -->
 
 克隆自杀等相关事件日益增多。佐匹克隆纯品为白色至淡黄色结晶性粉末。无臭、味苦，易溶于二甲亚砜或氯仿，较易溶于冰醋酸，难溶于甲醇、乙腈、丙酮或乙醇，极难溶于乙醚或异丙醇，几乎不溶于水。
 
@@ -5123,6 +5297,7 @@ FPN 试剂的配方：5ml 5%（W/V）FeCl₃ 溶液加 45ml 20%（W/W）HClO₄�
 LC-MS/MS 法应用实例：样品处理方法：0.5ml 血浆混合 0.5ml 0.05% 甲酸水溶液备用。用 1ml 甲醇和 1ml 0.05% 甲酸水溶液活化小柱。样品上柱后，用 1ml 0.05% 甲酸水溶液和 1ml 10% 甲醇洗柱。然后用 1ml 10% 甲酸的乙腈溶液洗脱。洗脱液在 40℃下吹干，残渣用 300μl 的流动相溶解，5μl 的样品进样分析。
 
 ---
+<!-- PDF p175/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000026/img_in_chart_box_313_219_818_594.jpg" alt="Image" width="42%" /></div>
 
@@ -5157,6 +5332,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 芳环上的烃基（甲基）容易氧化成羧酸。在人体内生物氧化过程中，唑吡坦可以生成苯基-4-羧基唑吡坦和6-羧基唑吡坦（图8-21）。
 
 ---
+<!-- PDF p176/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000027/img_in_image_box_366_195_906_393.jpg" alt="Image" width="45%" /></div>
 
@@ -5185,6 +5361,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 （3）液相色谱－质谱联用法：HPLC-MS应用举例：电喷雾离子源正离子检测模式ESI+，喷雾电压；4.5kV，毛细管温度27℃，碰撞池碰撞能量60V，用乙腈：甲醇=5:1沉淀血和尿样品中的蛋白，微
 
 ---
+<!-- PDF p177/365 -->
 
 膜过滤，收集滤液于氮吹仪下吹干，残留物用少量缓冲溶液复溶 200μl 进样分析。唑吡坦的分子离子为 m/z 308.17。此法对于血或尿 LOD 可达 0.01ng/ml。
 
@@ -5221,6 +5398,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 1. 气相色谱-质谱联用法 生物样品中丙泊酚的提取分析操作条件举例：色谱柱为 35% 苯基键合甲基聚硅氧烷毛细管色谱柱 (30m × 0.25mm, 0.25μm)，载气为高纯氦气 (99.999%)，流量为 1.0ml，进样口温度 250℃，辅助加热器温度 230℃；柱温条件 60℃ (2 分钟) 280℃ (3 分钟)；离子源温度 230℃，不分流模式，EI 电离方式；取血液 0.5ml 于 10ml 玻璃离心管中，加内标液 (麝香草酚) 100μl。混匀后加 0.1mol/L 磷酸二氢钾溶液 0.5ml，再加环己烷 4ml 涡旋混合 5 分钟，3500r/min 离心 5 分钟，取上层有机相于 40℃氮气流下挥干溶剂，残渣用 100μl 甲醇溶解，再离心后取上清液 1μl 进样分析，其中丙泊酚和内标麝香草酚的 EI 源质谱图见图 8-26。
 
 ---
+<!-- PDF p178/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000029/img_in_image_box_178_186_1013_317.jpg" alt="Image" width="70%" /></div>
 
@@ -5280,6 +5458,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 
 
 ---
+<!-- PDF p179/365 -->
 
 2. 液相色谱法 生物样品中丙泊酚的提取分析操作条件举例：通常采用 C₁₈ 等反相色谱柱，流动相采用甲醇、乙腈等极性大的有机溶剂。200μl 全血加入内标麝香草酚，高速（10 000 转）离心 5 分钟，取上清液，再次高速离心 5 分钟，取上清液 50μl 进样。色谱条件：C₁₈ 柱（150mm × 4.6mm，5μm），流动相：乙腈：0.1% 三氟乙酸（60：40，v/v），流速 1.2ml/min；荧光检测器，激发波长：276nm，发射波长：310nm。丙泊酚的保留时间在 5 分钟左右。
 
@@ -5304,6 +5483,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 肌注后 5～15 分钟起效，一次肌注 200mg 后 15～20 分钟达治疗浓度，持续 60～90 分钟；静注后立即起效（45～90 秒），持续 10～20 分钟。治疗血药浓度为 1.5～5μg/ml，中毒血药浓度为 5μg/ml 以上。持续静滴 3～4 小时达稳态血药浓度，90% 经肝脏代谢，代谢物单乙基甘氨酰二甲苯胺（MEGX）及甘氨酰二甲苯胺（GX）具有药理活性，由肾脏排泄，10% 为原药，58% 为代谢物（GX），不能被血液透析清除。
 
 ---
+<!-- PDF p180/365 -->
 
 中毒后产生视神经炎、头昏、眩晕、恶心、呕吐、倦怠、语言不清、感觉异常及肌肉颤抖、惊厥、神志不清及呼吸抑制等症状。
 
@@ -5330,6 +5510,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 
 
 ---
+<!-- PDF p181/365 -->
 
 ## 三、 尼可刹米
 
@@ -5364,6 +5545,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 2. 气相色谱-质谱联用法 生物样品可采用 GC-MS 法检测，血、尿样品经有机溶剂提取后，N₂吹干，乙酸乙酯溶解后进样分析。色谱柱：聚二甲基硅氧烷毛细管柱（30m×0.32mm，0.25μm）；柱温程序：初始温度为60℃，保持1分钟后以15℃/min速度升至270℃，保持8分钟；载气为氦气（99.999%），柱前压为76.5kPa。质谱条件：EI离子源，离子源温度为200℃，不分流进样，进样口温度为250℃，接口温度270℃，检测器温度为200℃，质量扫描范围40～650amu。如图8-30分别为尼可刹米原体和两个代谢物。
 
 ---
+<!-- PDF p182/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000033/img_in_chart_box_251_218_997_405.jpg" alt="Image" width="62%" /></div>
 
@@ -5398,6 +5580,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 中毒时可产生严重室性心律失常甚至心脏停搏；呼吸肌松软乏力引起呼吸麻痹而导致窒息死亡。氯化琥珀胆碱肌注致死量0.02g，静注致死量0.01g。氯化琥珀胆碱中毒时表现肌肉松软，尸僵不明
 
 ---
+<!-- PDF p183/365 -->
 
 显，具有窒息征象；心腔内血液呈暗红色流动性，肺胸膜、心外膜有点状出血，各器官显著淤血。
 
@@ -5432,6 +5615,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 与法医毒物分析密切相关的抗生素主要是  $ \beta $-内酰胺类抗生素。其中包括青霉素类与头孢类，青霉素类与头孢类都有一个游离羧基和酰胺的侧链。氢化噻唑环或氢化噻嗪环与  $ \beta $-内酰胺合并的杂环，分别构成两者的母核（图 8-32）。青霉素族的母核称为 6-氨基青霉烷酸（6-aminopenicillanic acid，6-APA）；头孢菌素族的母核称为 7-氨基青霉烷酸（7-aminocephalosporanic acid，7-ACA）；这两大类都是由不同的酰基侧链构成的，规律性很强。
 
 ---
+<!-- PDF p184/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000035/img_in_image_box_384_209_896_411.jpg" alt="Image" width="42%" /></div>
 
@@ -5468,6 +5652,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 地塞米松（dexamethasone）为肾上腺皮质激素（简称皮质激素）的代表物，在临床上应用广泛。醋酸地塞米松是地塞米松的醋酸酯，是地塞米松药品的存在形式之一，此外还有地塞米松磷酸钠等。
 
 ---
+<!-- PDF p185/365 -->
 
 本类药物的母核共有21个碳原子；有共轭的酮基，具有紫外吸收的特征；有卤素取代和多个部位的羟基取代（图8-33）。本品在甲醇、乙醇、丙酮或二氧六环中略溶，在三氯甲烷中微溶，在乙醚中极微溶解，在水中几乎不溶。
 
@@ -5504,6 +5689,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 取血浆 10ml 并加入内标贮备液泼尼松（40mg/L），固相萃取小柱处理，甲醇洗脱，吹干，浓缩，取 5μl 进样。地塞米松峰保留时间在前，内标峰在后。m/z 393.5（地塞米松）和 m/z 359.2（内标泼尼松）分别为两者的 M+1 峰。
 
 ---
+<!-- PDF p186/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000037/img_in_image_box_467_212_814_625.jpg" alt="Image" width="29%" /></div>
 
@@ -5546,6 +5732,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 艾司唑仑（estazolam）
 
 ---
+<!-- PDF p187/365 -->
 
 三唑仑（triazolam）
 
@@ -5588,6 +5775,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 （刘俊亭 高利娜）
 
 ---
+<!-- PDF p188/365 -->
 
 ## 第九章 植物毒物
 
@@ -5608,6 +5796,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 有毒植物及其中草药的种类有很多，如毛茛科的乌头，马钱科的马钱子、钩吻，茄科的颠茄、曼陀罗、茛菪，卫矛科的雷公藤，豆科的鱼藤，百合科的秋水仙、藜芦，马兜铃科的马兜铃，夹竹桃科的长春花、夹竹桃、羊角拗，天南星科的半夏、天南星，伞形科的毒芹，马桑科的马桑，桑科的见血封喉，小檗科的八角莲，大戟科的一叶秋、京大戟、巴豆，银杏科的白果，玄参科的洋地黄等，毒性成分所涉及的化合物结构种类也很广，包括生物碱类、毒蛋白类、苷类、内酯类、萜类等，其中以生物碱类化合物最为多见。因篇幅有限，本章仅选司法鉴定案件中涉及较多的几种进行介绍。
 
 ---
+<!-- PDF p189/365 -->
 
 ## 第一节 乌 头
 
@@ -5634,6 +5823,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 乌头碱在甲醇或乙醇溶剂中久置或加热，C8位的酯键也可发生醇解，生成8-甲氧基乌头碱或8-乙氧基乌头碱。在水和醇中，均可生成焦乌头碱，即在C8位和C7位脱去一分子 $ H_{2}O $或 $ CH_{3}OH $形
 
 ---
+<!-- PDF p190/365 -->
 
 成双键，推测主要为热解所致，与溶剂关系不大。新乌头碱和次乌头碱等其他双酯型二萜生物碱以及三酯型和脂类生物碱，水解和醇解规律与乌头碱相同。
 
@@ -5664,6 +5854,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 经过水煮、盐水浸泡、硫磺熏等中药炮制过的乌头，毒性降低，主要原因为大部分双酯型乌头生物碱C8位上的酯键水解，生成相应的单酯型生物碱，毒性仅为原双酯型生物碱的 $ 1/50\sim1/500 $；C14位上的酯键也可进一步水解，生成毒性更低的氨基醇类乌头原碱，毒性仅为原双酯型生物碱的
 
 ---
+<!-- PDF p191/365 -->
 
 1/2000～1/4000。双酯型生物碱的小鼠 LD $ _{50} $ 一般在 0.055～5mg/kg，单酯型的通常大于 6mg/kg。近年来研究发现，炮制过程中，C8 位酯键除水解外，乙酰基还可与棕榈酰基、亚油酸酰基、油酰基等脂肪酰基发生脂交换，生成新的脂型二萜生物碱。
 
@@ -5688,6 +5879,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 
 
 ---
+<!-- PDF p192/365 -->
 
 乌头生物碱主要通过尿排泄。有研究报道，兔尿中代谢产物16-O-去甲基乌头碱的浓度与乌头碱原药相当，甚至更高，因其仍保留有乌头碱的基本天然结构——双酯型二萜乌头烷骨架，提示此代谢物可能是除乌头碱原药以外同时具有药效和毒性的物质，可在法医学鉴定中用来逆证和指示毒性乌头碱进入机体，作为乌头碱中毒的指示物之一。而乌头次碱和乌头原碱的毒性远低于乌头碱原药，且无法区别究竟是体内代谢的产物，还是炮制或检材处理过程中水解所产生的，故不宜用来逆证曾服用过剧毒的生乌头类药物。
 
@@ -5718,6 +5910,7 @@ LC-MS/MS 条件：分析柱 C₈（150mm×4.6mm, i.d.，填料粒径大小为 3.
 大部分生乌头药材的块根长1.5～15cm，直径0.5～3cm；表面黄棕色、棕褐色或灰褐色，多数有皱纹及支根和须根痕；质坚硬，不易折断；横断面呈灰白色或浅灰黄色，粉质，有时可见多角形或近圆形的环状纹（形成层）；气微，味辛辣而麻舌。干燥根的外观形态大致可分为两类：一类呈纺锤形或圆锥形，中部多向一侧膨大，有的稍弯曲，其子根体积较小，顶端有凹陷的芽痕，侧边常留有自母根摘离
 
 ---
+<!-- PDF p193/365 -->
 
 的痕迹，被称作乌头（如川乌）或草乌（如北乌头）的中药多属于此类型；另一类乌头中药为长圆锥形或长圆柱形，直径较小，质坚硬，较脆，如被称为雪上一枝蒿的短柄乌头；也有个别品种是由数个根呈链状连生的，如多根乌头。常见三种生乌头药材的形态如图9-3。乌头类药材用于内服时，一般需经过炮制和切片后使用，表面多为棕黑色或棕黄色；生附子可经过不同的炮制加工方式可制成盐附子、黑顺片、黄附片、白附片、炒附片等品种，颜色形态也各异。乌头中药的显微形态鉴定专业性较强，必要时可请教中药材鉴定专家。
 
@@ -5742,6 +5935,7 @@ TLC 万法操作简单且无需特殊贵重的仪器，但灵敏度、专属性�
 双酯型马头生物碱的紫外吸收主要来自结构中的苯甲酰基或大茴香酰基，吸收光谱相似，一般在230nm和270～300nm处有吸收峰，检测波长通常选在吸收相对较强的230nm附近；C8位酯键水解或代谢的产物，因仍保留有C14位苯甲酰基或大茴香酰基结构，吸收光谱与原双酯型生物碱的相似，故可在相同波长下同时进行检测。如果进一步C14位酯键也水解或代谢生成乌头胺类化合物，因已失去苯甲酰基或大茴香酰基结构，无明显的紫外吸收，一般情况下，不宜用HPLC-UV法与双酯
 
 ---
+<!-- PDF p194/365 -->
 
 型乌头生物碱同时进行检测。
 
@@ -5762,6 +5956,7 @@ TLC 万法操作简单且无需特殊贵重的仪器，但灵敏度、专属性�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>化合物</td><td style='text-align: center; word-wrap: break-word;'>[M+H] $ ^{+} $</td><td style='text-align: center; word-wrap: break-word;'>特征碎片离子</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>乌头碱</td><td style='text-align: center; word-wrap: break-word;'>646</td><td style='text-align: center; word-wrap: break-word;'>$ 586(-CH_{3}COOH) $, $ 568(-CH_{3}COOH,-H_{2}O) $, $ 554(-CH_{3}COOH,-CH_{3}OH) $\n $ 526(-CH_{3}COOH,-CH_{3}OH,-CO) $, $ 368(-CH_{3}COOH,-3CH_{3}OH,-C_{6}H_{5}COOH) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>16-O- 去甲基乌头碱</td><td style='text-align: center; word-wrap: break-word;'>632</td><td style='text-align: center; word-wrap: break-word;'>$ 572(-CH_{3}COOH) $, $ 540(-CH_{3}COOH,-CH_{3}OH) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>10-羟基乌头碱</td><td style='text-align: center; word-wrap: break-word;'>662</td><td style='text-align: center; word-wrap: break-word;'>$ 602(-CH_{3}COOH) $, $ 542(-CH_{3}COOH,-CH_{3}OH,-CO) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>去氧乌头碱</td><td style='text-align: center; word-wrap: break-word;'>630</td><td style='text-align: center; word-wrap: break-word;'>$ 570(-CH_{3}COOH) $, $ 510(-CH_{3}COOH,-CH_{3}OH,-CO) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>乌头次碱</td><td style='text-align: center; word-wrap: break-word;'>604</td><td style='text-align: center; word-wrap: break-word;'>$ 554(-CH_{3}OH,-H_{2}O) $, $ 522(-CH_{3}OH,-H_{2}O,-CH_{3}OH) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>乌头原碱</td><td style='text-align: center; word-wrap: break-word;'>500</td><td style='text-align: center; word-wrap: break-word;'>$ 450(-CH_{3}OH,-H_{2}O) $, $ 418(-CH_{3}OH,-H_{2}O,-CH_{3}OH) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>焦乌头碱</td><td style='text-align: center; word-wrap: break-word;'>586</td><td style='text-align: center; word-wrap: break-word;'>$ 568(-H_{2}O) $, $ 554(-CH_{3}OH) $, $ 536(-CH_{3}OH,-H_{2}O,-CH_{3}OH) $, $ 522(-CH_{3}OH,-CH_{3}OH) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>新乌头碱</td><td style='text-align: center; word-wrap: break-word;'>632</td><td style='text-align: center; word-wrap: break-word;'>$ 572(-CH_{3}COOH) $, $ 540(-CH_{3}COOH,-CH_{3}OH) $, $ 512(-CH_{3}COOH,-CH_{3}OH,-CO) $\n $ 354(-CH_{3}COOH,-CH_{3}OH \times 3,-C_{6}H_{5}COOH) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>新乌头次碱</td><td style='text-align: center; word-wrap: break-word;'>590</td><td style='text-align: center; word-wrap: break-word;'>$ 540(-CH_{3}OH,-H_{2}O) $, $ 508(-CH_{3}OH,-H_{2}O,-CH_{3}OH) $</td></tr></table>
 
 ---
+<!-- PDF p195/365 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>化合物</td><td style='text-align: center; word-wrap: break-word;'>$ [M+H]^{+} $</td><td style='text-align: center; word-wrap: break-word;'>特征碎片离子</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>16-O- 去甲基新乌头碱</td><td style='text-align: center; word-wrap: break-word;'>618</td><td style='text-align: center; word-wrap: break-word;'>$ 558(-CH_{3}COOH) $, 526 $ (-CH_{3}COOH, -CH_{3}OH) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>10- 羟基新乌头碱</td><td style='text-align: center; word-wrap: break-word;'>648</td><td style='text-align: center; word-wrap: break-word;'>$ 588(-CH_{3}COOH) $, 570 $ (-CH_{3}COOH, -H_{2}O) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>次乌头碱</td><td style='text-align: center; word-wrap: break-word;'>616</td><td style='text-align: center; word-wrap: break-word;'>$ 556(-CH_{3}COOH) $, 524 $ (-CH_{3}COOH, -CH_{3}OH) $, 496 $ (-CH_{3}COOH, -CH_{3}OH, -CO) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>次乌头次碱</td><td style='text-align: center; word-wrap: break-word;'>574</td><td style='text-align: center; word-wrap: break-word;'>$ 542(-CH_{3}OH) $</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>次乌头原碱</td><td style='text-align: center; word-wrap: break-word;'>470</td><td style='text-align: center; word-wrap: break-word;'>$ 438(-CH_{3}OH) $</td></tr></table>
@@ -5785,6 +5980,7 @@ TLC 万法操作简单且无需特殊贵重的仪器，但灵敏度、专属性�
 A. 乌头碱；B. 新乌头碱；C. 次乌头碱
 
 ---
+<!-- PDF p196/365 -->
 
 ## 第二节 颠 茄 类
 
@@ -5828,6 +6024,7 @@ A. 乌头碱；B. 新乌头碱；C. 次乌头碱
 四种生物碱的药用效果不完全相同，毒性也有差异。一次口服硫酸阿托品 5～10mg 可导致中毒，50～130mg 可导致死亡，正常治疗血浓度为 0.035～0.2μg/ml；氢溴酸东莨菪碱一次和日口服极量分别为 0.6mg 和 2mg，一次和日皮下注射极量分别为 0.5mg 和 1.5mg，治疗血浓度为 0.0003～0.019μg/ml；山莨菪碱和樟柳碱的毒性相对较低。植物和中草药的毒性因品种和药用部位不同而异，蔓陀罗果实毒
 
 ---
+<!-- PDF p197/365 -->
 
 性较大，一次摄入5～8枚即可中毒。中毒多因误食有毒植物、饮用药酒过量、农药中毒抢救用药过量等意外所致，也有利用此类植物饮料进行麻醉抢劫或投毒的。
 
@@ -5850,6 +6047,7 @@ A. 乌头碱；B. 新乌头碱；C. 次乌头碱
 颠茄生物碱可能涉及的体外检材种类较多，且性状差异较大，包括植物、中草药、西药制剂、食
 
 ---
+<!-- PDF p198/365 -->
 
 物、饮料、迷幻剂以及剩余药物、输液、注射器、输液器等。成分简单且含量高的西药制剂、输液、注射器、输液器等体外检材，可直接或经简单有机溶剂提取后进行快速预试或筛查；植物、剩余中草药渣等检材，可从中将疑似药物分拣出来，进行形态学鉴定或单独提取生物碱后检测；有机溶剂提取时，一般需先将检材调至pH为11左右；成分复杂的可通过酸水液反萃取净化，或先用酸水液浸提，滤去水不溶性杂质后，再碱化后用有机溶剂萃取。尿液等水性基质检材，也可用 $ C_{18} $和阳离子交换混合型的固相萃取柱处理。颠茄生物碱均含有酯碱结构，检材保存和处理过程中需注意防止水解，避免使用强碱调节pH或所调碱性过强，尽可能缩短碱性条件下放置或加热的时间。
 
@@ -5880,6 +6078,7 @@ A. 乌头碱；B. 新乌头碱；C. 次乌头碱
 洋金花干品多皱缩成条状，完整者花萼筒状，长9～15cm，灰绿色或灰黄色。观察外观形态和色泽后可用水湿润，软化后观察花萼、花冠、花蕊等的形状（图9-8），花冠喇叭状，北洋金花的花冠裂片间有三角形突起，花表面有短柔毛。有的地区将闹羊花称作洋金花，闹羊花是杜鹃科植物羊踯躅（Rhodoendron molle G.Don）的干燥花，其形态、药效和毒性均与洋金花不同，应注意区别。
 
 ---
+<!-- PDF p199/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000050/img_in_image_box_379_221_759_453.jpg" alt="Image" width="31%" /></div>
 
@@ -5918,6 +6117,7 @@ A. 乌头碱；B. 新乌头碱；C. 次乌头碱
 阿托品和东莨菪碱对热不稳定，高温下可分解或部分去水化，生成脱水阿托品和脱水东莨菪碱，直接用 GC 或 GC-MS 分析效果不甚理想，可通过衍生化处理，改善其挥发性和热稳定性。参考方法：
 
 ---
+<!-- PDF p200/365 -->
 
 于提取物残渣中，加入 20μl N,O- 双-（三甲基硅）-三氟乙酰胺（BSTFA）-三甲基-氯硅烷（TMCS）（99:1，v/v）试剂，于 80℃加热 15 分钟。经甲基化的阿托品和东莨菪碱，极性降低，可采用弱极性的苯甲基硅毛细管色谱柱（30m×0.25mm，i.d.，0.25μm）；程序升温：50℃（1分钟）→20℃/min→300℃（保持 5 分钟），进样口温度 250℃，检测器温度 280℃；离子源：EI，电子能 70eV；载气为氦气，流速 0.8ml/min；选择离子监测模式（SIM），监测离子：阿托品 -TMS m/z 124、140 和 361，东莨菪碱 -TMS m/z 138、154 和 375。
 
@@ -5938,6 +6138,7 @@ A. 乌头碱；B. 新乌头碱；C. 次乌头碱
 m/z 124.1 和 93 为阿托品分子的特征碎片子离子，在 m/z 272 和 260 离子的三级质谱及托品 (m/z 142)、脱水阿托品 (m/z 272) 和羟基阿托品 (m/z 306) 等代谢产物的二级质谱中均可出现。与阿托品的  $ [M+H]^{+} $相比，其代谢产物 N-去甲基阿托品的  $ [M+H]^{+} $ m/z 276 少 14Da，故其二级质谱中的离子 m/z 258、246、110 均比阿托品的相应子离子 m/z 272、260、124 少 14Da。166Da 和 31Da 则是阿托品的特征中性碎片丢失。在缺少对照品的情况下，这些特征子离子和特征中性碎片丢失可用于解析阿托品及其代谢物图谱时参考。检测时可选择 m/z 290 > 124 和 m/z 290 > 93 作为多反应监测离子对，以
 
 ---
+<!-- PDF p201/365 -->
 
 m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山莨菪碱及其代谢产物的质谱裂解规律与阿托品基本相同。
 
@@ -5970,6 +6171,7 @@ m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山�
 士的宁纯品为无色或白色结晶性粉末，熔点  $ 268^{\circ} $C，味极苦； $ 25^{\circ} $C时难溶于水（1:6400），易溶于氯仿（1:6），溶于乙醇（1:150），微溶于乙醚（1:5500）；碱性较强，pKa 2.3（ $ 25^{\circ} $C），可与酸成盐，化学性质稳定。马钱子碱纯品为白色晶体，熔点  $ 178^{\circ} $C；微溶于水（1:3200），易溶于乙醇（1:1.3）和氯仿，溶于乙醚（1:134）。硝酸士的宁和硫酸马钱子碱均溶于水、乙醇、氯仿，不溶于乙醚。士的宁和马钱子碱结构相似，但紫外吸收光谱有较大差异，酸性条件下，士的宁的最大吸收波长为  $ 254~nm $， $ 278~nm $ 和  $ 285~nm $ 附近有两个肩峰，马钱子碱的最大吸收波长为  $ 265~nm $ 和  $ 300~nm $；碱性条件下，最大吸收波长和吸收强度稍有变化。
 
 ---
+<!-- PDF p202/365 -->
 
 ## 二、 中毒症状和体内过程
 
@@ -5996,6 +6198,7 @@ m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山�
 体外检材中如有疑似马钱子的中药，可分拣出来进行形态鉴定。生马钱子为扁圆钮扣状，直径1～3cm，厚3～6mm；表面呈灰绿色或灰黄色，密生匍匐银色丝状茸毛，从中央向四周散射；一面微凹，另一面稍隆起，中央有一稍突起的点状种脐，边缘有微尖突的珠孔，种脐与珠孔间隐约可见一条隆起线；质地坚硬；种子剖面有淡黄色胚乳，肥厚；近珠孔处有明显的腔，内有菲薄的心形子叶二枚，子叶下胚根约4mm，如图9-12上。云南马钱子为扁椭圆或扁圆形，直径1.2～3.5cm，厚3～10mm，边
 
 ---
+<!-- PDF p203/365 -->
 
 缘较中部稍薄而上翘；表面密被灰黄色或浅棕色的绢状茸毛，较疏松粗糙，如图9-12下。刮取种子被毛置显微镜下观察，种子表皮细胞分化向一侧斜伸，单细胞毛，基部膨大，似石细胞，壁极厚，强烈木化，有纵向扭曲的纹孔，毛体有数条脊状增厚，胞腔断面类圆形；马钱子与云南马钱子的主要区别为前者表皮细胞毛茸平直不扭曲，毛肋不分散；后者平直或多扭曲，毛肋常分散。用间苯三酚-盐酸试剂封片，可使木化的表皮细胞壁染成红色，便于观察（图9-13）。
 
@@ -6032,6 +6235,7 @@ m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山�
 马钱子碱初显红色，后呈棕色。灵敏度约 0.05μg。其他一些含氮的有机碱性药物也可反应显色，颜色与士的宁或马钱子碱相似，如土霉素、四环素，由紫色变为橙色；阿米替林、安乃近、多塞平、氯丙嗪等显棕色；先锋霉素等显紫色。Mandelin 试剂：称取 0.5g 钒酸铵溶于 1.5ml 水中，加 100ml 硫酸稀释，通过玻璃毛过滤。
 
 ---
+<!-- PDF p204/365 -->
 
 2. 重铬酸钾 - 硫酸反应 于瓷蒸发皿中，用 1～2 滴硫酸溶解提取物残渣，加入一小粒重铬酸钾晶体，若含士的宁，则重铬酸钾周围立即出现带紫蓝色的线状条纹并逐渐延伸，放置片刻后溶液转为紫红色，最终呈橙黄色，加水则迅速变黄。灵敏度约  $ 5\mu g $，具有一定的专属性。
 
@@ -6058,6 +6262,7 @@ m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山�
 马钱子毒性大，中毒浓度低，且大多涉及复杂的中草药制剂，成分复杂，采用 LC-MS/MS 多反应离子监测模式，可降低背景，减少杂质干扰，提高中毒检材的检出率和准确度。参考条件： $ C_{18} $ 柱（150mm × 2.1mm，5μm），流动相：甲醇 - 缓冲液（10mmol/L 甲酸铵，甲酸调 pH=3.0）（26:74），流速 0.2ml/min，柱温 25℃，士的宁和马钱子碱保留时间分别为 5.29min 和 6.06min。离子源：ESI（+），毛细管电压：3.0kV，锥孔电压：55V，射频透镜电压：0.3V，离子源温度：120℃；监测模式：MRM，监测离子：士的宁（m/z 335.2>184.2，335.2>156.2，30.35eV），马钱子碱（m/z 395.2>324.2，395.2>244.3，30.35eV）。LC-MS/MS 也可同时对马钱子炮制产物以及代谢产物进行检测。士的宁的代谢产物葡萄糖
 
 ---
+<!-- PDF p205/365 -->
 
 糖醛酸结合物（m/z 511）在二级质谱中，可脱去葡萄糖醛酸（-176u）中性碎片，生成士的宁的所有碎片离子。
 
@@ -6103,6 +6308,7 @@ m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山�
 钩吻中毒常因名称混乱或外观形态相似，误作大血藤、鸡血藤、椿根藤、金锁匙等中草药而被用来泡药酒或煲汤。也有将钩吻叶混入凉茶、中药中投毒的。钩吻中毒以农村为多。钩吻中毒的潜伏期短，发病快，一般在10～30分钟出现中毒症状，病情发展迅猛，死亡多发生在摄入后4～7小时，摄
 
 ---
+<!-- PDF p206/365 -->
 
 入量大时，1小时内可死亡。由于不同结构钩吻生物碱的毒理作用不尽相同，中毒症状比较复杂。钩吻为极强的神经毒，但对中枢神经的作用更为强烈，可抑制延髓呼吸中枢，并抑制脑和脊髓的运动中枢，使呼吸肌麻痹，出现呼吸衰竭，还可作用于迷走神经，直接刺激心肌引起心律失常和心律改变。主要临床症状有口腔咽喉灼痛、恶心、呕吐、腹痛、腹泻、腹胀等消化道症状；眩晕、语言含糊、吞咽困难、四肢无力以及复视、眼睑下垂、视力减退、瞳孔散大等类似阿托品中毒的神经症状；心率先慢后快，血压下降；呼吸先快后慢，呼吸困难、有类似破伤风样痉挛；最后因呼吸中枢麻痹窒息而死，死时大部分意识清醒，呼吸停止后，心跳仍存。尸检可见各脏器充血，心肌断裂，心室血深红流动等。
 
@@ -6145,6 +6351,7 @@ m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山�
 适用于含量较高的体外检材。一般采用硅胶G板，展开剂常用氯仿-无水乙醇（8:2）、丙酮-甲醇-二乙胺（4:2:0.2）、苯-环己烷-二乙胺（7:3:1）等；显色可用碘-碘化铋钾等生物碱沉淀试剂。
 
 ---
+<!-- PDF p207/365 -->
 
 钩吻的成分复杂，薄层板上的斑点数目和位置可因品种差异而不同，最好能以当地植物品种同时对照。同一样品所得到的斑点数也可因展开剂种类不同而异。
 
@@ -6171,6 +6378,7 @@ m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山�
 秋水仙碱为革酚酮类生物碱（环庚三烯醇的衍生物），结构式如图9-17。其他秋水仙类生物碱，母体结构与秋水仙碱相似，主要差别为取代基不同和C环发生异构化。这些化合物可分为天然型、降解型、光化型和其他型四类。天然型化合物是原始存在于植物中的，主要代表为秋水仙碱和脱羰秋
 
 ---
+<!-- PDF p208/365 -->
 
 水仙碱（demecolcine）。降解型化合物是天然型化合物在微生物和酶作用下发生生物降解产生的化合物，生物降解常发生在C2和C3位去甲基以及C16位脱羰，这类生物碱包括去甲秋水仙碱类似物、N-去乙酰秋水仙碱类似物和脱羰秋水仙碱类似物等，一般在新鲜植物中含量极少，但在缓慢干燥的植物中含量相对较高。光化型化合物是秋水仙碱的C环（即葶酚酮环）在紫外光或日光照射下发生扩环或缩环光化学反应所形成的。
 
@@ -6203,6 +6411,7 @@ m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山�
 口服秋水仙碱，在胃肠道迅速被吸收。据文献报道，6名健康男性，口服1mg秋水仙碱，1小时左
 
 ---
+<!-- PDF p209/365 -->
 
 石达到血药浓度高峰，平均血浆峰浓度为（4.0～7.6ng/ml），24小时后平均血浆浓度下降至0.4ng/ml，平均消除半衰期30小时（23～41小时）；每天口服1mg，连续服用15天，平均稳态血浆浓度为0.8ng/ml，最后一次给药，平均消除半衰期58小时，比一次性给药明显延长。16名患者静脉给2mg后，15分钟时平均血浆浓度为11.4ng/ml（4.4～33ng/ml），最初30分钟内，浓度迅速下降，平均分布半衰期为19分钟。
 
@@ -6227,6 +6436,7 @@ m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山�
 3. 黄花菜 黄花菜(Hemerocallis citrina Baroni)，又名金针菜、柠檬萱草，为百合科多年生草本植物。植株一般较高大；根茎肉质，中下部常有纺锤状膨大。叶7～20枚，长50～130cm，宽6～25mm。花葶长短不一，一般稍长于叶，基部三棱形，上部多圆柱形，有分枝；苞片披针形，下面的长可达3～10cm，自下向上渐短，宽3～6mm；花梗较短，通常长不到1cm；花多朵，最多可达100朵以上；花被淡黄色，有些花蕾顶端带黑紫色；花被管长3～5cm，花被裂片长6～12cm，内三片宽2～3cm。蒴果钝三棱状椭圆形，长3～5cm。种子约20多个，黑色，有棱，从开花到种子成熟约40～60天。花果期5～9月。
 
 ---
+<!-- PDF p210/365 -->
 
 ## （二） 化学反应
 
@@ -6261,6 +6471,7 @@ m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山�
 鱼藤酮类均属于异黄酮类化合物，结构变化主要在E环和6a、12a位上。三种主要鱼藤酮类化合物结构式如图9-18。
 
 ---
+<!-- PDF p211/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000062/img_in_image_box_120_225_1015_459.jpg" alt="Image" width="75%" /></div>
 
@@ -6295,6 +6506,7 @@ m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山�
 鱼藤酮类为中性非极性化合物，成分较简单的检材，如鱼塘水、血清等，可直接用非水溶性有机溶剂萃取，浓缩后用于分析。浓度低微的水样，也可直接过 $ C_{18} $固相萃取小柱富集和净化。胃内容物、肝、死鱼等含油脂较多的检材，处理时可采取ODS或Florisil柱与液-液萃取法联合使用，或极性与非极性有机提取溶剂联合使用，以减少脂溶性杂质对检测的干扰。参考方法：含脂肪较多的鱼肉组织匀浆，提取时容易结块包裹被提取的成分，可先加入无水硫酸钠或乙酸铵缓冲液（pH7）使样品
 
 ---
+<!-- PDF p212/365 -->
 
 分散，用三倍体积的乙腈提取，再加适量无机盐如氯化钠，使水层与乙腈层分离，弃去水层。乙腈层用少量（相当于提取液1/3体积用乙腈饱和的正己烷）脱脂，弃去正己烷相。置乙腈液于40℃浓缩近干，甲醇或流动相溶解过微孔滤膜后检测。鱼藤酮对光不稳定，检材和对照品溶液应避光保存，检材处理和检测过程也应避光操作。
 
@@ -6335,6 +6547,7 @@ m/z 290>124 为定量离子对。阿托品的代谢产物和东莨菪碱、山�
 LC-MS/MS 法分析的选择性强、灵敏度高，用于分析生物样品中的鱼藤酮类化合物，可简化样品处理过程，缩短分析时间，减少见光降解，提高复杂检材中鱼藤酮类化合物的检出率和测定结果准确性。正离子扫描模式下，全扫描一级质谱中，鱼藤酮的基峰即  $ [M+H]^{+} $（395）；二级质谱中，属于 V 字形态分子结构的鱼藤酮，因分子拉紧易从 6 位和 12 位断开，生成 m/z 192 和 203 碎片，可选择 395 > 192 和 395 > 203 离子对监测。鱼藤素和鱼藤酮的分子量相同，且有相同的空间结构和裂解方式，主要碎片离子也相同，需通过保留时间区别。鱼藤酮的代谢产物鱼藤醇酮（ $ MV=410 $），因 12 位上多一个羟基，裂解规律与鱼藤酮和鱼藤素不同，全扫描图谱中的基峰不是  $ [M+H]^{+} $ m/z 410，而是脱
 
 ---
+<!-- PDF p213/365 -->
 
 去一份子水的 m/z 393 离子，二级质谱中的强峰也是由 m/z 393 裂解得到 m/z 365、336 和 334 等碎片，可选择 393 > 365、393 > 336、393 > 394 作为检测离子对。参考条件：色谱柱：C₈ 柱（150mm × 4.6mm，5μm），流动相：甲醇 - 水（75:25，V/V），流速 0.4ml/min；离子源（ESI+），毛细管电压 3500V，碰撞氮气：49mTorr，多反应离子监测模式（MRM）。
 
@@ -6369,6 +6582,7 @@ LC-MS/MS 法分析的选择性强、灵敏度高，用于分析生物样品中�
 本章介绍了植物毒物中毒检验的特点，常见植物毒物及其中草药的来源、毒性成分和毒性，植物毒物检验中常用的检材处理和检测方法。植物毒物的成分复杂，结构性质差异大，中毒检材中浓度低微，鉴定过程中应注重案情调查和体外检材的收集。根据检材性状特点，可用化学反应、形态学鉴
 
 ---
+<!-- PDF p214/365 -->
 
 定方法、动物试验、免疫学和各种色谱学方法进行预试和检测，尽可能用色-质联用法进行确证。生物检材宜直接采用高灵敏度、高选择性的色-质联用法检测。
 
@@ -6405,6 +6619,7 @@ LC-MS/MS 法分析的选择性强、灵敏度高，用于分析生物样品中�
 （颜有仪）
 
 ---
+<!-- PDF p215/365 -->
 
 ## 第十章 动物毒物
 
@@ -6429,6 +6644,7 @@ LC-MS/MS 法分析的选择性强、灵敏度高，用于分析生物样品中�
 某男，因左小腿患慢性溃疡久治不愈，至一游医处治疗，口服含斑蝥虫体的中药汤剂一剂，15分钟后出现恶心、呕吐、吞咽困难、腹泻等症状，6小时后死亡。经毒物分析检验，在死者的胃组织、心血及服用剩余的中药残渣中均检出斑蝥素。
 
 ---
+<!-- PDF p216/365 -->
 
 ## 一、 一般介绍
 
@@ -6476,6 +6692,7 @@ LC-MS/MS 法分析的选择性强、灵敏度高，用于分析生物样品中�
 斑蝥和绿芫青性味辛，热，有大毒，属于国家规定的有毒中草药管制品种。斑蝥口服前需经炮制且应控制用量。斑蝥粉成人正常口服用量30～60mg，0.6g可引起中毒，1.5g可致死。斑蝥素对人的致死量为30～60mg。
 
 ---
+<!-- PDF p217/365 -->
 
 斑蝥素是很强的发泡剂，对皮肤、黏膜及胃肠道均有较强的刺激作用。皮肤接触后局部有烧灼感，继而形成红斑、水疱及溃疡；若进入眼内，可致流泪、剧烈灼痛，眼睑水肿、结膜炎、虹膜炎、角膜溃疡等。口服斑蝥或斑蝥素中毒，在10分钟至2小时内引起剧烈的消化道症状，口腔、咽喉、食管有烧灼感，口腔黏膜发生水疱、溃疡，吞咽困难，并伴有流涎，恶心，呕吐，腹痛、腹泻、便血等临床表现；2～4小时后可发生泌尿系统症状，表现为尿道有烧灼感、排尿困难、尿内出现红细胞和蛋白甚至血尿，引起肾炎、膀胱炎甚至因急性肾衰竭而死亡；严重者可发生高热、心律失常、血压下降、昏迷、休克等，在1～15小时内死于周围循环衰竭。斑蝥中毒也可引起阴茎勃起、子宫收缩出血等生殖器官兴奋现象。中毒症状与解剖所见可为毒物检验提供线索。
 
@@ -6508,6 +6725,7 @@ LC-MS/MS 法分析的选择性强、灵敏度高，用于分析生物样品中�
 吸附剂为硅胶 G。展开剂可用苯-丙酮-乙酸（4:1:1）或苯-丙酮（4:1）。薄层板展开后，喷以0.04%溴甲酚绿-乙醇试液，置110℃加热10分钟，斑蝥素显黄色斑点。
 
 ---
+<!-- PDF p218/365 -->
 
 ## （三） 气相色谱法和气相色谱-质谱联用法
 
@@ -6536,6 +6754,7 @@ LC-MS/MS 法分析的选择性强、灵敏度高，用于分析生物样品中�
 河豚有主补虚、去湿气、理腰脚、去痔疾、杀虫之功效，河豚子、河豚目、河豚鱼肝油也可作药用。河豚的毒性成分河豚毒素具有镇痛，镇静，解痉，局部麻醉，降压，抗心律失常的作用，对男性阳痿及妇女性欲缺乏症等也有一定的疗效。但由于毒性较大，使其在临床中的应用受到限制。
 
 ---
+<!-- PDF p219/365 -->
 
 河豚中毒多因不了解河豚毒性、贪其美味，误食其内脏、卵、不新鲜的鱼肉引起，利用河豚自杀或他杀的案件极为罕见。
 
@@ -6570,6 +6789,7 @@ LC-MS/MS 法分析的选择性强、灵敏度高，用于分析生物样品中�
 生物检材中河豚毒素的浓度一般很低微，加上化学背景较高，影响质谱仪的分辨率，可通过串联
 
 ---
+<!-- PDF p220/365 -->
 
 质谱改善检测结果的信噪比，降低检测限，提高检出率。
 
@@ -6594,6 +6814,7 @@ LC-MS/MS 条件：分析柱为 PC HILIC 色谱柱（100mm × 2mm, 5μm），前�
 蟾蜍毒素主要来源于蟾蜍的皮肤、肢爪、肝、卵巢、卵以及耳后腺和皮肤腺分泌的白色浆液。蟾蜍（bufo），也称蛤蟆、癞蛤蟆、虾蟆、癞虾蟆、石蚌、蚧蛤蟆、蚧巴子等，是两栖纲、无尾目、蟾蜍科动物。蟾蜍科约有31属360余种，分布广泛，我国常见的有中华大蟾蜍（bufo bufo gargarizans Cantor）、黑眶蟾蜍（bufo melanostictus Schneider）、花背蟾蜍（bufo raddei Strauch）等。蟾蜍头宽口阔，头顶部两侧各有大而长的耳后腺，眼大而凸出，后方有圆形鼓膜，鼻孔近吻端；吻端圆，吻棱显著，无犁骨齿，上下颌亦无齿；体表布满大小不同的圆形瘰疣，内有毒腺；前肢长而粗壮，指趾略扁，无蹼，指关节下瘰疣多成对；后肢短而粗壮，趾侧有缘膜，蹼尚发达。中华大蟾蜍体长在10cm以上，生殖季节雄性背面多为黑绿色，体侧有浅色的斑纹；雌性背面色较浅，瘰疣乳黄色，有时自眼后沿体侧有斜行之黑色纵斑，腹面乳黄色，有棕色或黑色细花纹。雄性个体较小，内侧三指有黑色婚垫，无声囊。黑眶蟾蜍体长7～10cm，头顶部无瘰疣，眼眶上缘、鼓膜前缘及上下颌缘有十分明显的黑色骨质棱或黑色线，
 
 ---
+<!-- PDF p221/365 -->
 
 背部有黄棕色略具棕红色斑纹，胸腹部具有不规则而较显著的灰色斑纹，瘰疣粒上有黑点或刺；雄性指基部内侧有黑色婚垫，有单咽下内声囊（图10-6）。
 
@@ -6620,6 +6841,7 @@ LC-MS/MS 条件：分析柱为 PC HILIC 色谱柱（100mm × 2mm, 5μm），前�
 
 
 ---
+<!-- PDF p222/365 -->
 
 ## 二、 中毒症状和体内过程
 
@@ -6652,6 +6874,7 @@ LC-MS/MS 条件：分析柱为 PC HILIC 色谱柱（100mm × 2mm, 5μm），前�
 取检材的氯仿溶液，华蟾酥毒基氯仿标准溶液、空白对照检材氯仿溶液点在同一硅胶  $ GF_{254} $ 薄层
 
 ---
+<!-- PDF p223/365 -->
 
 板上，以环己烷 - 氯仿 - 丙酮（4:3:3）展开，双波长反射法锯齿形扫描， $ \lambda_S = 295\text{nm} $， $ \lambda_R = 370\text{nm} $，狭缝为  $ 1.2\text{mm} \times 1.2\text{mm} $，SX = 3，外标两点法定量，华蟾酥毒基的线性范围为  $ 1.204 \sim 6.020\mu\text{g} $。
 
@@ -6685,6 +6908,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 1. 毒物来源 蛇毒（snake venom）源自有毒蛇的毒腺分泌的毒液。蛇属脊索动物门，脊椎动物亚门，爬行纲，有鳞亚纲，蛇目，有虺、螣、蚺、蜧、长虫等别称，根据品种也会有蝮、蚺、蟒、蝰等近义称呼。我国蛇类资源丰富，主要分布在热带及亚热带。蛇身型细长，呈长筒状，体长依种类长短不一，全身被鳞片遮盖，分头、躯干及尾三部分，头与躯干之间为颈部，界限不甚明显，躯干与尾部以泄殖肛孔为界，四肢退化。蛇按有无毒器分为有毒蛇和无毒蛇。无毒蛇头部一般呈圆锥状，前端细而后端粗；有毒蛇头部呈三角形状。有毒蛇的毒器由高度特异的呈管状或沟状的长而尖的牙齿、毒腺
 
 ---
+<!-- PDF p224/365 -->
 
 和连接两者的毒腺导管三部分组成。当毒蛇噬咬人或动物时，毒腺受到挤压，其分泌的毒液迅速通过毒牙导管或牙沟在破口处注入人体或动物体内（图10-9）。
 
@@ -6725,6 +6949,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 咬伤处和注射部位肌肉组织可剪碎后用少量水冷浸或涡旋振荡，离心，分取水液，重复用水提取
 
 ---
+<!-- PDF p225/365 -->
 
 2 次，合并提取液，用适量乙醚萃取 2～3 次除去脂溶性杂质，水相在室温下以氮气流适当浓缩，滤过，滤液备检。注射液可适当稀释，注射器以少量水洗涤，稀释液、洗涤液备检。
 
@@ -6759,6 +6984,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 蜜蜂蜂毒的多肽类物质主要有蜂毒肽（蜂毒溶血肽，melittin）、蜂毒明肽（蜂毒神经肽，apamin）、肥大细胞脱粒肽（mast cell degranulating peptide）、镇静肽（secapin）、四品肽（tertiapin）、安度拉平（adolapin）等。其中蜂毒肽由26个氨基酸残基组成的碱性多肽，相对分子质量为2849，是蜂毒的主要成分及主要生物活性物质，占蜂毒干重的40%～50%，具有引起红细胞溶血、从肥大细胞释放组胺的作用；蜂毒明肽由18个氨基酸残基组成的碱性多肽，相对分子质量为2035，是蜂毒中另一种主要的多肽，占蜂毒干量的3%，可以通过血脑屏障直接作用于中枢神经系统，阻断钙离子激活的钾离子通道的神经毒素作用；肥大细胞脱粒肽由22个氨基酸残基组成的碱性多肽，相对分子质量为2593，是蜂毒中第三种主要多肽物质，占蜂毒干重2%～3%，能促使肥大细胞脱粒，引起炎症反应，阻断电压依赖性钾通道，具有诱发癫痫发作和脑组织损伤的神经毒素作用。
 
 ---
+<!-- PDF p226/365 -->
 
 蜜蜂蜂毒中的酶主要有透明质酸酶（hyaluronidase）、酸性磷酸单脂酶（acid phosphomonoesterase）、磷酸酯酶  $ A_{2} $（phospholipas  $ A_{2} $）、磷脂酶 B（phosphatidase B）等。其中，透明质酸酶、磷酸酯酶  $ A_{2} $ 是蜂毒中主要的过敏原，且磷酸酯酶  $ A_{2} $ 具有很强的溶血活性。
 
@@ -6801,6 +7027,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 蜂毒（bee venom）
 
 ---
+<!-- PDF p227/365 -->
 
 ## 思考题
 
@@ -6813,6 +7040,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 （刘清）
 
 ---
+<!-- PDF p228/365 -->
 
 ## 第十一章 毒品
 
@@ -6837,6 +7065,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 毒品一般有三种分类方式，根据来源可分为天然毒品、半合成毒品和合成毒品三大类；根据药理或毒理作用可分为中枢神经抑制剂、中枢神经兴奋剂和致幻剂三大类；而国际公约中则将毒品分别归入麻醉药品或精神药品两大类。此外，随着世界各国对麻醉药品和精神药品的管制及对涉毒案件的打击力度不断加大，各种“策划药”不断涌现。策划药（designer drugs）是为了模拟受法规管制药物的精神活性作用，而人工合成的一些化学制品。策划药的合成和交易往往可以逃避法律的制裁。一旦某种策划药被列入管制范围，新的替代品又会出现。因此，策划药往往也是毒物学工作者跟踪研究和分析的对象。
 
 ---
+<!-- PDF p229/365 -->
 
 本章将按照国际公约及我国药品管理规定的分类，对部分有代表性的麻醉药品和精神药品的特性及分析方法分别进行介绍。同时，对相关策划药也一并简要介绍。
 
@@ -6863,6 +7092,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 可待因是吗啡结构中一个酚羟基被甲氧基取代的生物碱，pKa值(20℃)8.2，纯品为无色结晶，微溶于水，溶于沸水、乙醇、乙醚、氯仿，遇酸成盐而溶于水。医用可待因多为磷酸盐，微溶于乙醇，难
 
 ---
+<!-- PDF p230/365 -->
 
 溶于乙醚、氯仿。可待因在乙醇和酸性水溶液中的紫外吸收特征与吗啡的相似。
 
@@ -6889,6 +7119,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 尿样是进行海洛因、吗啡、可待因定性分析的常用检材。海洛因滥用者尿中一般无原体存在，仅含有高浓度的吗啡和少量的单乙酰吗啡。尿样可用10%氢氧化钠溶液调pH至9.0～9.2，加入硼酸缓冲液后，用氯仿-异丙醇混合溶剂（9:1）提取。由于尿中排出的吗啡和可待因大多以葡萄糖醛酸苷和少量硫酸苷的形式存在，当含量较低直接提取不能满足检测需求时则应在提取前先行水解，一般有酸水解和酶水解两种方法。完全酶水解需同时使用葡萄糖醛酸酶和硫酸酶，成本昂贵；酸水解可破坏所有的结合物，但要注意的是尿样中的单乙酰吗啡也将转化为吗啡。
 
 ---
+<!-- PDF p231/365 -->
 
 肝、肾是体内阿片生物碱定量分析常用的检材。服用海洛因较长时间以后，血中很难再检出吗啡，而组织（如肝脏）中吗啡的含量显著大于血液。药物在肝脏内主要以吗啡葡萄糖醛酸结合物的形式存在，吗啡葡萄糖醛酸结合物的水溶性较好，很难直接用一般的有机溶剂从肝脏提取，故常用水把葡萄糖醛酸结合物从肝脏中浸提出来，浸提液中含有较多的内源性杂质和吗啡葡萄糖醛酸结合物。浸提液经酸水解游离出吗啡后用有机溶剂提取从而和体内杂质分离。
 
@@ -6911,6 +7142,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 3．免疫法 免疫法具有灵敏度高、方便快速等优点，适合于尿样中阿片生物碱筛选分析的要求。免疫法操作非常简便，将3滴尿样滴于免疫检测试剂板的反应孔中，静置3～5分钟后观察结果。若仅控制区呈现一条紫红条带，而测试区无紫红条带出现时为阳性反应；若控制区和测试区均呈现紫红条带时为阴性反应。免疫检测试剂板的吗啡、可待因和葡萄糖醛酸吗啡苷的检出阈值分别为300ng/ml，300ng/ml和500ng/ml，一般可在滥用海洛因后3天内检出，故阴性结果可信。然而需注意的是，免疫
 
 ---
+<!-- PDF p232/365 -->
 
 法不能分辨结构相似的同类药物，例如商品化的吗啡免疫板在哌替啶浓度为500ng/ml可呈阳性反应，纳络芬、纳曲酮、雷尼替丁、奥复星及抢救药利多卡因也均可呈阳性反应。因此，免疫反应阳性结果需用气相色谱-质谱联用法确证。
 
@@ -6937,6 +7169,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>化合物</td><td style='text-align: center; word-wrap: break-word;'>母离子(m/z)</td><td style='text-align: center; word-wrap: break-word;'>子离子(m/z)</td><td style='text-align: center; word-wrap: break-word;'>去簇电压(V)</td><td style='text-align: center; word-wrap: break-word;'>碰撞能量(eV)</td><td style='text-align: center; word-wrap: break-word;'>保留时间(min)</td></tr><tr><td rowspan="2">吗啡</td><td rowspan="2">286.1</td><td style='text-align: center; word-wrap: break-word;'>201.2</td><td rowspan="2">80</td><td style='text-align: center; word-wrap: break-word;'>36</td><td rowspan="2">2.76</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>165.3</td><td style='text-align: center; word-wrap: break-word;'>56</td></tr><tr><td rowspan="2">单乙酰吗啡</td><td rowspan="2">328.1</td><td style='text-align: center; word-wrap: break-word;'>211.3</td><td rowspan="2">80</td><td style='text-align: center; word-wrap: break-word;'>36</td><td rowspan="2">4.16</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>165.3</td><td style='text-align: center; word-wrap: break-word;'>54</td></tr><tr><td rowspan="2">可待因</td><td rowspan="2">300.2</td><td style='text-align: center; word-wrap: break-word;'>199.2</td><td rowspan="2">80</td><td style='text-align: center; word-wrap: break-word;'>40</td><td rowspan="2">3.65</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>165.3</td><td style='text-align: center; word-wrap: break-word;'>60</td></tr></table>
 
 ---
+<!-- PDF p233/365 -->
 
 ## 二、 哌替啶
 
@@ -6975,6 +7208,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>化合物</td><td style='text-align: center; word-wrap: break-word;'>衍生化</td><td style='text-align: center; word-wrap: break-word;'>碎片离子(m/z)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>哌替啶</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>247,172,71</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>去甲哌替啶</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>233,158</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>去甲哌替啶</td><td style='text-align: center; word-wrap: break-word;'>乙酰化</td><td style='text-align: center; word-wrap: break-word;'>187,275</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>去甲哌替啶</td><td style='text-align: center; word-wrap: break-word;'>三氟乙酰化</td><td style='text-align: center; word-wrap: break-word;'>143,241,329</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>去甲哌替啶</td><td style='text-align: center; word-wrap: break-word;'>五氟丙酰化</td><td style='text-align: center; word-wrap: break-word;'>143,291,379</td></tr></table>
 
 ---
+<!-- PDF p234/365 -->
 
 ## 三、 美沙酮
 
@@ -7015,6 +7249,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 3. 气相色谱-质谱联用法 美沙酮的 EI（电子轰击源）质谱基峰离子 m/z 为 72，特征性较差，分析干扰较大，采用 CI（化学电离源）质谱可获得高质量碎片离子，选择性好，干扰少。参考色谱与质谱分
 
 ---
+<!-- PDF p235/365 -->
 
 析条件：（5%-苯基）-甲基聚硅氧烷毛细管柱（30m×0.25mm，0.25μm），柱温初温100℃，以15℃/min程序升温至310℃，保持5min；质谱PCI源240eV，源温200℃，反应气甲烷-氨（4:1）。美沙酮、EDDP和EMDP的MH特征离子m/z分别为310,278,264。GC-MS法检测限为血、尿5ng/ml，毛发0.5ng/mg。
 
@@ -7045,6 +7280,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 对于成分简单的体外检材，如可卡因盐、游离可卡因碱、药物制剂等，可直接用有机溶剂溶解后供试。古柯叶、古柯茶或古柯膏等成分较复杂的检材，一般需经提取净化后方可检测。检材可先用
 
 ---
+<!-- PDF p236/365 -->
 
 稀盐酸或稀硫酸浸泡或振荡，使可卡因与酸成盐而溶解；分离出酸水溶液，调至碱性后，再用氯仿等有机溶剂萃取，挥干，残渣溶解后供检。
 
@@ -7071,6 +7307,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 （3）液相色谱－串联质谱法：LC-MS/MS 适用于不同生物检材中的可卡因及其代谢物的检测。参考色谱及质谱分析条件：①色谱参数： $ C_{18} $ 反相色谱柱（150mm×2.1mm，3μm）；流速：0.2ml/min，流动相 A 液为 2mM 的甲酸铵水溶液，B 液为乙腈，梯度洗脱方式，A 液 0～3 分钟保持 95%，3～4 分钟
 
 ---
+<!-- PDF p237/365 -->
 
 从 95% 递减至 80%，4～14 分钟从 80% 递减至 60%，14～16 分钟从 60% 递减至 10%，保持 4 分钟，然后 1 分钟内递增至初始 95%，保持 3 分钟，色谱方法运行时间共 24 分钟。②质谱参数：涡流离子喷雾源，多反应监测模式检测；离子源电压 5500V；气帘气 50psi，辅助气 1 为 50psi，辅助气 2 为 50psi。该方法结合固相微萃取样品前处理法，用于同时检测毛发中的可卡因及其 5 种代谢产物 BZE、EME、AME、可卡乙碱、去甲可卡因，检测限为 0.005～0.030ng/mg，LC-MS/MS 条件见表 11-4。
 
@@ -7089,6 +7326,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 大麻所含成分多且复杂，其主要活性成分为四氢大麻酚（tetrahydrocannabinol，THC）、大麻二酚（cannabidiol，CBD）和大麻酚（cannabinol，CBN）等，其中又以 THC 的精神活性最强。根据大麻中 THC、CBN 和 CBD 的含量，可将大麻植物划分为药用大麻和纤维大麻。国际上将大麻制成的毒品分为三类：大麻草、大麻酯和大麻油，其 THC 的含量分别为 0.25%～8%、4%～12% 和 20%～60%。大麻草由大麻的部分茎、花、叶和种子干燥压制而成；大麻酯是从大麻植物雌株花的顶端、叶、种子及茎中提取的树脂，其颜色因产地不同而异，有黑色、黄绿色、土褐色等；大麻油是大麻草或大麻酯的有机
 
 ---
+<!-- PDF p238/365 -->
 
 溶剂提取浓缩物，呈深绿色。由于产地的气候、土壤、品种、种植方法和生态环境的不同，大麻有效成分的含量相差很大。
 
@@ -7118,6 +7356,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 生物检材可先用碱或酶进行水解，水解液酸化后，再用己烷－醋酸乙酯的混合溶剂或正己烷、二氯甲烷、氯仿、醋酸乙酯等有机溶剂萃取；也可将血、尿或水解液调至适当pH后，用固相萃取法分离提取。为了避免酚羟基和双键氧化，水解和浓缩时加热的温度不宜过高，时间也不宜过长。大麻酚
 
 ---
+<!-- PDF p239/365 -->
 
 类化合物及其代谢物均为脂溶性化合物，在水溶液中较易吸附在玻璃表面。因此，在存放和提取过程中，所用器皿最好事先经过硅烷化处理。
 
@@ -7146,6 +7385,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 （4）液相色谱－串联质谱法：LC-MS/MS 力法相对于具他力法具有符开性强、灵敏度高且杆的削处理无需衍生化的优点。该方法近年来多用于检测生物检中 THC 及其代谢物 11-OH-THC、THC-COOH 等的分析。参考色谱及质谱分析条件：①色谱参数：交叉丁基  $ C_{18} $ 键相色谱柱（50mm × 2.1mm，2.6μm）；流速：0.75ml/min，分流比 1:4；流动相 A 液为甲醇，B 液为 1.25mM 乙酸铵水溶液，梯度洗脱，A 液 0～1 分钟从 65% 递增至 80%，1～2.5 分钟从 80% 递增至 85%，2.5～2.8 分钟从 85% 递增至 100%，保持 1 分钟，然后 2 分钟内递减至初始 65%，色谱方法运行时间共 5.8 分钟。②质谱参数：电
 
 ---
+<!-- PDF p240/365 -->
 
 喷雾离子源，其中 CBD、CBN、THC 以正离子模式扫描，THC-COOH 以负离子模式扫描，多反应监测模式检测；离子源电压 5500V（THC-COOH 为 -4500V）；气帘气 30psi；离子源温度 425℃。大麻酚类以及 THC 主要代谢物的 LC-MS/MS 条件见表 11-5。该法结合固相微萃取样品前处理法，用于检测尿液中的 CBD、CBN、THC、11-OH-THC、THC-COOH，检测限为 2～4ng/ml。
 
@@ -7164,6 +7404,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 尸检发现死者口唇黏膜发绀，指（趾）甲床发绀，心外膜下出血点等窒息征象，未检见其他致死性损伤。组织病理学检验见急性肺水肿、肺淤血、多器官淤血等改变，未检见致死性原发疾病的病理学改变。经毒物分析检测，死者心血、胃内容物及尿液中检出美沙酮成分，心血中美沙酮浓度为  $ 1.02 \, \mu g/ml $；未检出其他常见毒（药）物成分。
 
 ---
+<!-- PDF p241/365 -->
 
 比照“卫疾控发[2006]256号关于印发《滥用阿片类物质成瘾者社区药物维持治疗工作方案》的通知附录7”中规定，美沙酮维持治疗首次剂量为15～30mg，原则上不超过40mg，在无法忍受戒断症状的情况下，可在3小时之后、24小时之内再用药1次，第一天总量原则上不超过50mg。院方治疗方案符合该规定。结合尸体检验及毒物检验结果分析，本案例死者系美沙酮替代治疗后，对美沙酮过于敏感、耐受性差，继发急性肺水肿且未得到及时救治，致急性呼吸功能障碍死亡，属药物不良反应范畴。
 
@@ -7188,6 +7429,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 
 
 ---
+<!-- PDF p242/365 -->
 
 ## （二） 中毒症状和体内过程
 
@@ -7218,6 +7460,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 （3）鉴别亚甲基二氧基的试验：亚甲基二氧基苯结构的亚甲基二氧键可被氢碘酸分解，生成甲醛和高分子缩合物，反应产物的浓硫酸溶液加5%没食子酸的乙醇溶液后显深翠绿色，MDA和MDMA等毒品显色，而甲基苯丙胺等无此反应。
 
 ---
+<!-- PDF p243/365 -->
 
 2. 薄层色谱法 以硅胶G为吸附剂，用碱性展开剂，如甲醇-浓氨水（100:1.5）或环己烷-甲苯-二乙胺（75:15:10）等展开；显色剂可用甲醛-硫酸或碘化铋钾、碘铂酸钾等生物碱沉淀剂。
 
@@ -7265,6 +7508,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 
 
 ---
+<!-- PDF p244/365 -->
 
 ## （二） 中毒症状和体内过程
 
@@ -7295,6 +7539,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 随着曲马多在全世界临床应用迅速增加，不良反应报告率上升，曲马多的滥用及依赖问题逐渐引起关注，但一直存在争议。1992年至2006年间，世界卫生组织药物依赖性专家委员会（ECDD）先后四次召集专家委员会对曲马多进行了三次预审评（pre-review）及一次重点审评（critical-review），但目前仍未将其列入国际管制。我国2007年版《麻醉药品和精神药品品种目录》将曲马多（包括其盐和单方制剂）列为第二类精神药品进行管理，从2008年1月1日起执行。
 
 ---
+<!-- PDF p245/365 -->
 
 2. 分子结构及理化性质 曲马多的化学名为 2-[(二甲氨基)甲基]-1-(3-甲氧基苯基)环己醇，分子式  $ C_{16}H_{25}NO_{2} $，分子量 263.4，分子结构见图 11-8。曲马多盐酸盐（tramadol hydrochloride）为白色至类白色结晶粉末，在水中易溶，熔点为 178～181℃，pKa 值为 8.3。临床用制剂为曲马多盐酸盐，常见规格为胶囊剂 50mg/粒、针剂 50mg(1ml)/支或 100mg(2ml)/支、栓剂 100mg/粒、缓释剂 100mg/片。
 
@@ -7327,6 +7572,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 生物检材中曲马多及其代谢产物可采用高效液相色谱法、气相色谱-质谱联用法、液相色谱-串联质谱法进行定性定量分析。
 
 ---
+<!-- PDF p246/365 -->
 
 （1）高效液相色谱法：高效液相色谱法常用于临床上曲马多血药浓度监测。参考分析条件： $ C_{18} $ 反相色谱柱（150mm×4.6mm，5μm），前接保护柱  $ C_{18} $（30mm×2mm，4μm）；流动相乙腈：缓冲液（17:83），缓冲液为 0.02mol/L 磷酸二氢钾 - 磷酸缓冲液（pH 3.7）；流速 1.0ml/min；进样量 10μl；紫外检测器检测波长 216nm；或荧光检测器，荧光激发波长 216nm，发射波长 308nm。
 
@@ -7341,6 +7587,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>化合物</td><td style='text-align: center; word-wrap: break-word;'>结构</td><td style='text-align: center; word-wrap: break-word;'>母离子 (m/z)</td><td style='text-align: center; word-wrap: break-word;'>子离子 (m/z)</td><td style='text-align: center; word-wrap: break-word;'>去簇电压 (V)</td><td style='text-align: center; word-wrap: break-word;'>碰撞能量 (eV)</td><td style='text-align: center; word-wrap: break-word;'>保留时间 (min)</td></tr><tr><td rowspan="2">曲马多 (tramadol)</td><td rowspan="2"><img src="imgs/part_002/page_000097/img_in_image_box_388_882_546_1024.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>264.2</td><td style='text-align: center; word-wrap: break-word;'>58.1</td><td style='text-align: center; word-wrap: break-word;'>40</td><td style='text-align: center; word-wrap: break-word;'>43</td><td style='text-align: center; word-wrap: break-word;'>11.55</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>246.0</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>16</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td rowspan="2">N- 去甲基曲马多 (NDMT)</td><td rowspan="2"><img src="imgs/part_002/page_000097/img_in_image_box_386_1053_545_1195.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>250.2</td><td style='text-align: center; word-wrap: break-word;'>44.0</td><td style='text-align: center; word-wrap: break-word;'>70</td><td style='text-align: center; word-wrap: break-word;'>37</td><td style='text-align: center; word-wrap: break-word;'>12.09</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>233.2</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>12</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td rowspan="2">O- 去甲基曲马多 (ODMT)</td><td rowspan="2"><img src="imgs/part_002/page_000097/img_in_image_box_385_1223_546_1365.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>250.2</td><td style='text-align: center; word-wrap: break-word;'>58.1</td><td style='text-align: center; word-wrap: break-word;'>70</td><td style='text-align: center; word-wrap: break-word;'>40</td><td style='text-align: center; word-wrap: break-word;'>5.51</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>233.2</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>17</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td rowspan="2">N,O- 去二甲基曲马多 (NOT)</td><td rowspan="2"><img src="imgs/part_002/page_000097/img_in_image_box_385_1395_543_1532.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>236.2</td><td style='text-align: center; word-wrap: break-word;'>44.0</td><td style='text-align: center; word-wrap: break-word;'>70</td><td style='text-align: center; word-wrap: break-word;'>37</td><td style='text-align: center; word-wrap: break-word;'>6.05</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>219.2</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>12</td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>
 
 ---
+<!-- PDF p247/365 -->
 
 ## 四、 卡西酮类
 
@@ -7367,6 +7614,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 卡西酮类策划药为β-酮基苯丙胺类似物，其药理性质与苯丙胺类相似，可促进单胺类神经递质
 
 ---
+<!-- PDF p248/365 -->
 
 的释放并抑制其再摄取。由于卡西酮类策划药分子结构中氨基碳链 $ \beta $位连有酮基，导致极性增大，因而甲卡西酮分子比甲基苯丙胺分子亲水性强，更难通过血脑屏障，故要达到同等效应需要更高的剂量；但是吡咯烷衍生物类卡西酮策划药则由于吡咯烷环导致分子极性变小，通过血脑屏障的能力较强。
 
@@ -7389,6 +7637,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 3. 液相色谱 - 串联质谱法 用液相色谱 - 串联质谱法检测卡西酮类策划药及其代谢物时无需衍生化。参考色谱及质谱分析条件：①色谱参数：苯基色谱柱（150mm × 2.0mm，5μm），前接苯基保护柱；流速 0.2ml/min；流动相 A 液为 0.1% 甲酸水溶液，B 液为 0.1% 甲酸甲醇溶液，梯度洗脱，A 液 95% 和 B 液 5% 保持 1 分钟，然后 19 分钟内 A 液递减至 30%，同时 B 液递增至 70%，然后 0.5 分钟内 B 液
 
 ---
+<!-- PDF p249/365 -->
 
 递增至90%，完成22分钟运行后B液递减至初始5%；柱温：30±1℃。②质谱参数：电喷雾离子源，正离子模式扫描；离子源电压4000V；离子源温度和去溶剂化温度分别为：140℃和350℃；选择反应监测模式（SRM）检测。该法使用甲醇沉淀蛋白法进行样品前处理，用于检测血液中的卡西酮、MC、4-MMC等卡西酮类化合物，检测条件及离子对见表11-8，检测限为0.5～3ng/ml。
 
@@ -7419,6 +7668,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 过去多数化学药品是由等量的左旋和右旋两种对映体组成的外消旋体。近年来研究发现，很多手性药毒物对映体的毒理（药理）作用相差很大，因此手性药毒物的拆分检测方法及毒理（药理）研究已成为广泛关注的研究热点。
 
 ---
+<!-- PDF p250/365 -->
 
 ## 知识链接
 
@@ -7459,6 +7709,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 （姜宴）
 
 ---
+<!-- PDF p251/365 -->
 
 ## 第十二章 杀虫剂
 
@@ -7481,6 +7732,7 @@ LC-MS/MS 条件：SB-C$_{18}$ 色谱柱（100mm×2.1mm，1.8μm），流动相�
 由于化学杀虫剂本身所固有的缺点和人们对其不合理的使用，使化学防治产生了“3R”问题（即残留 Remain、抗性 Resistance 和再猖獗 Rampancy），其毒性不仅给人类和牲畜带来了一定危害，而且还造成了严重的环境污染。近几年一些绿色杀虫剂应运而生，如用于防治害虫的植物体、植物提取物及其改性物质的植物杀虫剂：雷公藤素、苦皮藤素、万寿藤素等；利用光和氧的作用提高杀虫效果的光活化杀虫剂：呋喃香豆素、呋喃喹啉碱等。本章主要讨论常用的或在法医毒物分析工作中常见的几类人工合成有机杀虫剂，包括有机磷类杀虫剂、氨基甲酸酯类杀虫剂、拟除虫菊酯类杀虫剂以及杀虫脒、杀虫双、阿维菌素等。
 
 ---
+<!-- PDF p252/365 -->
 
 ## 知识链接
 
@@ -7513,11 +7765,13 @@ R 一般为烷烃或烃基，X 中含有烷氧基、芳氧基、烃基、卤素�
 2. 沸点 本类杀虫剂的沸点一般较高。常温下，有机磷杀虫剂的蒸气压较低（常见有机磷杀虫剂的蒸汽压见表12-1），但无论液体或固体，在任何温度下都有蒸气逸出，造成中毒。
 
 ---
+<!-- PDF p253/365 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>名称与分子量</td><td style='text-align: center; word-wrap: break-word;'>别名</td><td style='text-align: center; word-wrap: break-word;'>化学结构式</td><td style='text-align: center; word-wrap: break-word;'>蒸气压/Pa (°C)</td><td style='text-align: center; word-wrap: break-word;'>大鼠经口  $ LD_{50} $ mg/kg</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>敌敌畏\n(dichlorovos)</td><td style='text-align: center; word-wrap: break-word;'>DDVP</td><td style='text-align: center; word-wrap: break-word;'>$ \ce{H3CO} $ $ \ce{O} $\n $ \ce{H3CO} $—P—O— $ \ce{CH=CCl2} $</td><td style='text-align: center; word-wrap: break-word;'>1.6 (20)\n9.9 (40)</td><td style='text-align: center; word-wrap: break-word;'>80 (雄)\n56 (雌)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>220.98</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>敌百虫\n(trichlorfon)</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_481_410_651_493.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>0.01 (20)\n13 (100)</td><td style='text-align: center; word-wrap: break-word;'>560～630</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>257.44</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>久效磷\n(monocrotophos)</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_420_501_711_583.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>0.0093 (20)\n0.0665 (125)</td><td style='text-align: center; word-wrap: break-word;'>8～23</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>223.16</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>磷胺\n(phosphamidon)</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_422_591_709_675.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>0.0033 (20)</td><td style='text-align: center; word-wrap: break-word;'>28.3</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>299.54</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>甲胺磷\n(methamidophos)</td><td style='text-align: center; word-wrap: break-word;'>多灭磷</td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_503_690_628_756.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>40 (20)</td><td style='text-align: center; word-wrap: break-word;'>20～30</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>141.13</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>八甲磷\n(schradan)</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_455_775_679_843.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>0.133 (20)</td><td style='text-align: center; word-wrap: break-word;'>9.1～4.2</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>286.25</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>乐果\n(rogor)</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_431_862_701_927.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>0.001 (20)\n13 (117)</td><td style='text-align: center; word-wrap: break-word;'>320～380</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>229.26</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>氧乐果\n(omethoate)</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_435_948_697_1015.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>0.0033 (20)</td><td style='text-align: center; word-wrap: break-word;'>30～60</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>213.19</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>内吸磷\n(demeton)</td><td style='text-align: center; word-wrap: break-word;'>一〇五九</td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_427_1036_705_1100.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>0.034 (20)</td><td style='text-align: center; word-wrap: break-word;'>6～12</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>258.34</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>甲基内吸磷\n(methyldemeton)</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_431_1122_701_1184.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>0.048 (20)\n20 (89)</td><td style='text-align: center; word-wrap: break-word;'>57～106</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>230.29</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>甲拌磷\n(phorate)</td><td style='text-align: center; word-wrap: break-word;'>三九一一</td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_449_1208_684_1272.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>0.11 (20)</td><td style='text-align: center; word-wrap: break-word;'>1.6～3.7</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>260.38</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>马拉硫磷\n(malathion)</td><td style='text-align: center; word-wrap: break-word;'>四〇四九</td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_451_1287_682_1400.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>0.016 (20)</td><td style='text-align: center; word-wrap: break-word;'>1375～2800</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>330.36</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>对硫磷\n(parathion)</td><td style='text-align: center; word-wrap: break-word;'>一六〇五</td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_457_1413_676_1479.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>0.005 (20)\n80 (160)</td><td style='text-align: center; word-wrap: break-word;'>6～15</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>291.26</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>甲基对硫磷\n(methyl parathion)</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000104/img_in_image_box_460_1499_674_1565.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>0.001 29 (20)</td><td style='text-align: center; word-wrap: break-word;'>14～24</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>263.21</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>
 
 ---
+<!-- PDF p254/365 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>名称与分子量</td><td style='text-align: center; word-wrap: break-word;'>别名</td><td style='text-align: center; word-wrap: break-word;'>化学结构式</td><td style='text-align: center; word-wrap: break-word;'>蒸气压/Pa (°C)</td><td style='text-align: center; word-wrap: break-word;'>大鼠经口  $ LD_{50} $ mg/kg</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>倍硫磷\n(fenthion)</td><td rowspan="2">百治屠</td><td rowspan="2"><img src="imgs/part_002/page_000105/img_in_image_box_521_303_744_380.jpg" alt="Image"" /></td><td rowspan="2">0.004 (20)\n0.01 (30)</td><td rowspan="2">190 (雄)\n310 (雌)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>278.33</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>杀螟硫磷\n(fenitrothion)</td><td rowspan="2">杀螟松</td><td rowspan="2"><img src="imgs/part_002/page_000105/img_in_image_box_526_389_739_465.jpg" alt="Image"" /></td><td rowspan="2">0.0008 (20)</td><td rowspan="2">250~500</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>277.24</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>三硫磷\n(trithion)</td><td rowspan="2"></td><td rowspan="2"><img src="imgs/part_002/page_000105/img_in_image_box_493_482_770_544.jpg" alt="Image"" /></td><td rowspan="2">$ 4 \times 10^{-5} $ (20)</td><td rowspan="2">30~90</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>342.76</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>辛硫磷\n(phoxim)</td><td rowspan="2"></td><td rowspan="2"><img src="imgs/part_002/page_000105/img_in_image_box_517_562_743_630.jpg" alt="Image"" /></td><td rowspan="2">1.33 (120)</td><td rowspan="2">2170 (雄)\n1976 (雌)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>298.30</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>毒鼠磷\n(phosazetim)</td><td rowspan="2"></td><td rowspan="2"><img src="imgs/part_002/page_000105/img_in_image_box_505_642_755_747.jpg" alt="Image"" /></td><td rowspan="2"></td><td rowspan="2">3.5~7.5</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>375.21</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>亚胺硫磷\n(phosmet)</td><td rowspan="2"></td><td rowspan="2"><img src="imgs/part_002/page_000105/img_in_image_box_502_755_758_857.jpg" alt="Image"" /></td><td rowspan="2">0.13 (50)</td><td rowspan="2">230 (雄)\n299 (雌)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>317.32</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>双硫磷\n(temephos)</td><td rowspan="2"></td><td rowspan="2"><img src="imgs/part_002/page_000105/img_in_image_box_443_870_815_938.jpg" alt="Image"" /></td><td rowspan="2"></td><td rowspan="2">2030~2330</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>466.47</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>治螟磷\n(sulfotep)</td><td rowspan="2">苏化二〇三</td><td rowspan="2"><img src="imgs/part_002/page_000105/img_in_image_box_531_955_728_1023.jpg" alt="Image"" /></td><td rowspan="2">0.0227 (20)</td><td rowspan="2">5~10</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>322.32</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>乙硫磷\n(ethion)</td><td rowspan="2">一二四〇</td><td rowspan="2"><img src="imgs/part_002/page_000105/img_in_image_box_494_1042_762_1109.jpg" alt="Image"" /></td><td rowspan="2">$ 2 \times 10^{-4} $ (20)</td><td rowspan="2">47~208</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>384.48</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>水胺硫磷\n(isocarbophos)</td><td rowspan="2"></td><td rowspan="2"><img src="imgs/part_002/page_000105/img_in_image_box_512_1122_743_1219.jpg" alt="Image"" /></td><td rowspan="2"></td><td rowspan="2">28.5</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>289.29</td></tr></table>
@@ -7527,6 +7781,7 @@ R 一般为烷烃或烃基，X 中含有烷氧基、芳氧基、烃基、卤素�
 有机磷杀虫剂大多不耐热，随着温度升高分解加速。如敌敌畏在 $ 20^{\circ} $C时半衰期为61.5天，当温度增至 $ 70^{\circ} $C时，则缩短到4小时左右。绝大多数有机磷类杀虫剂都不宜用改良的Stas-Otto法进行分离。有机磷杀虫剂多具有一定的挥发性。在水溶液中分解很快，不能久贮，也不宜用水蒸气蒸馏法进行分离。
 
 ---
+<!-- PDF p255/365 -->
 
 4. 极性与溶解性 有机磷杀虫剂具有一定极性，部分有机磷杀虫剂的极性由弱至强的顺序大致为：辛硫磷、甲拌磷、乙拌磷、对硫磷、甲基对硫磷、倍硫磷、杀螟松、马拉硫磷、亚胺硫磷、对氧磷、敌敌畏、内吸磷、乐果、敌百虫、氧乐果、磷胺、甲胺磷。有机磷杀虫剂都能溶于乙醇、丙酮、乙腈、乙酸乙酯、二氯甲烷、氯仿、苯等有机溶剂；少数极性小的杀虫剂易溶于己烷、石油醚等；磷胺、甲胺磷、八甲磷可与水混溶；久效磷、敌百虫、乙酰甲胺磷在水中有较大溶解度，但不易溶于烷烃类非极性溶剂；乐果、敌敌畏、甲基内吸磷等可略溶或微溶于水；其他绝大多数有机磷杀虫剂都难溶或不溶于水。
 
@@ -7547,6 +7802,7 @@ R 一般为烷烃或烃基，X 中含有烷氧基、芳氧基、烃基、卤素�
 体内各器官存在的胆碱酯酶迅速水解有机磷杀虫剂，在长时间死亡的尸体内脏中含量急剧降低，特别是在碱性介质中分解更快。在中毒死后，血液、脏器的存放过程中，有些有机磷杀虫剂降解速度也较快。例如，久效磷中毒死亡者的胃和肝，死后检验时为阳性，检材存放冰箱中三个月后肝中检不出，而十个月后胃组织中也检不出。因此，对怀疑杀虫剂中毒的检验，应及时送检，需保存时，应低温冷冻保存，并避免与碱性物质接触。口服杀虫剂中毒急救时，往往用高锰酸钾溶液、碳酸氢钠溶液或
 
 ---
+<!-- PDF p256/365 -->
 
 肥皂水等洗胃，导致胃内容物失去检验意义。杀虫剂品种多，特别是混配杀虫剂的出现，使杀虫剂中毒已不限于单一品种。有些市售商品的同一杀虫剂名称杂乱，为消除地区和产地差异，在接受检验委托时，应要求同时取送与案情相关联的当地杀虫剂作为对照样品。
 
@@ -7575,6 +7831,7 @@ R 一般为烷烃或烃基，X 中含有烷氧基、芳氧基、烃基、卤素�
 （2）液-液萃取法：对于水分多而含有固状物的稀薄检材，可加入能与水混溶的有机溶剂如丙酮
 
 ---
+<!-- PDF p257/365 -->
 
 或乙腈，加入量一般为检材体积的2倍。混匀后置高速旋转捣碎器中捣碎，而后过滤、离心或压榨，取其溶液部分。滤渣可再重复处理一次，使杀虫剂尽量转移入溶液中。检材中含脂肪多时，溶剂宜选用乙腈。以上处理所得溶液，可利用盐析法，用约5倍量的2%硫酸钠溶液稀释，以降低杀虫剂在丙酮或乙腈提取液中的溶解度，然后选用不相混溶的有机溶剂如石油醚和正己烷进行萃取，萃取液经无水硫酸钠脱水后浓缩。
 
@@ -7611,6 +7868,7 @@ R 一般为烷烃或烃基，X 中含有烷氧基、芳氧基、烃基、卤素�
 2. K-D 浓缩 绝大多数杀虫剂都有一定的挥发性而且对热不稳定，若在蒸发皿中蒸发，可使欲检测的杀虫剂遭受一定损失，尤其是当溶液体积大、受热时间长、加热温度较高等情况下，可使蒸
 
 ---
+<!-- PDF p258/365 -->
 
 气压较高或不耐热的杀虫剂大部分甚至全部损失。因此，常须在 K-D（Kuderna-Danish）蒸发浓缩器（图 12-2）中进行浓缩。
 
@@ -7645,6 +7903,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 2. 间苯二酚 - 氢氧化钠反应 敌敌畏、敌百虫、久效磷和二溴磷水解后生成二氯乙醛，在碱性条件下，与间苯二酚缩合，可生成红色化合物。灵敏度  $ 1 \sim 5\mu g $。此反应对水合氯醛也显红色。
 
 ---
+<!-- PDF p259/365 -->
 
 3. 氢氧化钠 - 亚硝酸铁氰化钠反应 有机磷杀虫剂中凡含有  $ \mathrm{RO} \sim \mathrm{P}-\mathrm{S} $ — 结构的，在碱性水溶液中易分解生成硫化物，与亚硝酸铁氰化钠作用，生成紫红色络合物。
 
@@ -7674,6 +7933,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 2. 气相色谱法 用气相色谱法分析有机磷杀虫剂的色谱柱一般以弱极性或中等极性的固定相
 
 ---
+<!-- PDF p260/365 -->
 
 为宜，如 OV-101、OV-17、QF-1、DC-200 等固定液的填充柱或混合填充柱。由于金属离子催化可加速有机磷分解，不宜用金属管装柱。毛细管柱一般可用 OV-101、SE-30 或 SE-54 等交联柱。有机磷高温易分解，选用适中柱温 170～230℃。各种有机磷杀虫剂的保留时间差别较大，在分析混配杀虫剂或检索性筛选时宜用程序升温。检测器可用对硫、磷具有高灵敏度的火焰光度检测器（FPD）或氮磷检测器（NPD），也可选用有机物的通用检测器氢火焰离子化检测器（FID）。
 
@@ -7702,6 +7962,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 1. 气相色谱-质谱联用法 鉴于杀虫剂气相色谱分析中杂质干扰大，定性较困难，用灵敏度高、选择性好的 GC-MS 联用分析法可为定性提供可靠依据。GC-MS 检测的分析条件须视杀虫剂种类和设备情况考虑。一般都可配置无流失毛细管柱，如 SE-32MS、SE-54MS、HP-1701MS、DB-5MS 等键合熔融石英弹性毛细管柱。质谱条件：EI 源，电离电压 70eV，质量数范围 50～500amu，载气为氦气，接口温度 250～280℃，柱流量 1.0ml/min，用恒压、脉冲不分流或分流进样；CI 电离源可用负离子质谱，用甲烷作反应气。通常体外检材或含量较高的体内检材，用全谱扫描（full scan）方式检测，但有时体内检材杀虫剂含量低，杂质干扰严重，则需采用选择离子监测（SIM）方式进行或离子阱质谱（MS/MS）分析。二十三种有机磷杀虫剂的主要碎片离子见表 12-3。
 
 ---
+<!-- PDF p261/365 -->
 
 <div style="text-align: center;">表 12-3 二十三种有机磷杀虫剂的主要碎片离子</div>
 
@@ -7720,6 +7981,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td rowspan="2">有机磷</td><td colspan="2">监测离子</td><td rowspan="2">碎裂电压 /V</td><td rowspan="2">碰撞能 /V</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>离子对 (1)</td><td style='text-align: center; word-wrap: break-word;'>离子对 (2)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>甲胺磷</td><td style='text-align: center; word-wrap: break-word;'>142.1 &gt; 94</td><td style='text-align: center; word-wrap: break-word;'>142.1 &gt; 112.1</td><td style='text-align: center; word-wrap: break-word;'>135</td><td style='text-align: center; word-wrap: break-word;'>10</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>敌敌畏</td><td style='text-align: center; word-wrap: break-word;'>223 &gt; 109</td><td style='text-align: center; word-wrap: break-word;'>223 &gt; 127.1</td><td style='text-align: center; word-wrap: break-word;'>100</td><td style='text-align: center; word-wrap: break-word;'>10</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>敌百虫</td><td style='text-align: center; word-wrap: break-word;'>259 &gt; 223.1</td><td style='text-align: center; word-wrap: break-word;'>259 &gt; 127.1</td><td style='text-align: center; word-wrap: break-word;'>100</td><td style='text-align: center; word-wrap: break-word;'>5</td></tr></table>
 
 ---
+<!-- PDF p262/365 -->
 
 
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td rowspan="2">有机磷</td><td colspan="2">监测离子</td><td rowspan="2">碎裂电压/V</td><td rowspan="2">碰撞能/V</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>离子对(1)</td><td style='text-align: center; word-wrap: break-word;'>离子对(2)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>甲拌磷</td><td style='text-align: center; word-wrap: break-word;'>261&gt;75.1</td><td style='text-align: center; word-wrap: break-word;'>261&gt;244.3</td><td style='text-align: center; word-wrap: break-word;'>100</td><td style='text-align: center; word-wrap: break-word;'>15</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>甲基对硫磷</td><td style='text-align: center; word-wrap: break-word;'>264.1&gt;231.9</td><td style='text-align: center; word-wrap: break-word;'>264.1&gt;125</td><td style='text-align: center; word-wrap: break-word;'>100</td><td style='text-align: center; word-wrap: break-word;'>10</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>对硫磷</td><td style='text-align: center; word-wrap: break-word;'>292.1&gt;236</td><td style='text-align: center; word-wrap: break-word;'>292.1&gt;264</td><td style='text-align: center; word-wrap: break-word;'>100</td><td style='text-align: center; word-wrap: break-word;'>10</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>乐果</td><td style='text-align: center; word-wrap: break-word;'>230&gt;199</td><td style='text-align: center; word-wrap: break-word;'>230&gt;171.1</td><td style='text-align: center; word-wrap: break-word;'>135</td><td style='text-align: center; word-wrap: break-word;'>10</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>马拉硫磷</td><td style='text-align: center; word-wrap: break-word;'>331.1&gt;127.1</td><td style='text-align: center; word-wrap: break-word;'>331.1&gt;99.1</td><td style='text-align: center; word-wrap: break-word;'>135</td><td style='text-align: center; word-wrap: break-word;'>10</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>杀螟松</td><td style='text-align: center; word-wrap: break-word;'>278&gt;124.9</td><td style='text-align: center; word-wrap: break-word;'>278&gt;246.2</td><td style='text-align: center; word-wrap: break-word;'>100</td><td style='text-align: center; word-wrap: break-word;'>10</td></tr></table>
@@ -7745,6 +8007,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 （4）气相色谱和气相色谱－质谱分析：气相色谱分析可用氮磷检测器，在弱极性或中等极性的固定相上，氮气流速25ml/min，进样口和检测器温度220℃，柱温190℃下测定保留时间，对硫磷、氨基对硫磷、对氧磷可得到分离。
 
 ---
+<!-- PDF p263/365 -->
 
 气相色谱-质谱分析，可用 OV-1701 为固定相的填充柱或毛细管柱，用甲烷作反应气，以 CI 源方式作质谱检测。对硫磷、氨基对硫磷及对氧磷的 M+1 峰质荷比（m/z）分别为 292、262、290。也可用 EI 源，用选择离子检测或与图谱库中的标准物质的谱图核对鉴定，氨基对硫磷的特征离子（m/z）为 261、233、205、125、109、97、80。
 
@@ -7769,6 +8032,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 尿中有机磷二烷基磷酸酯类代谢物经提取衍生后可用气相色谱法分离并测定，最低检出限为2～5μg/L；也可采用液相色谱-质谱联用法分析。
 
 ---
+<!-- PDF p264/365 -->
 
 <div style="text-align: center;">表 12-5 有机磷杀虫剂的二烷基磷酸酯类代谢产物</div>
 
@@ -7804,6 +8068,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>名称与分子量</td><td style='text-align: center; word-wrap: break-word;'>别名</td><td style='text-align: center; word-wrap: break-word;'>$ R_{{1}} $取代基</td><td style='text-align: center; word-wrap: break-word;'>熔点/ (°C)</td><td style='text-align: center; word-wrap: break-word;'>蒸气压/Pa(°C)</td><td style='text-align: center; word-wrap: break-word;'>大鼠经口  $ LD_{{50}} $ (mg/kg)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>速灭威(tsumacide)\n165.19</td><td style='text-align: center; word-wrap: break-word;'>MTMC</td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000115/img_in_image_box_516_1236_600_1317.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>76~77</td><td style='text-align: center; word-wrap: break-word;'>36.8 (95)</td><td style='text-align: center; word-wrap: break-word;'>498~585</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>甲萘威(carbaryl)\n201.08</td><td style='text-align: center; word-wrap: break-word;'>西维因</td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000115/img_in_image_box_520_1329_593_1425.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>142</td><td style='text-align: center; word-wrap: break-word;'>0.676 (25)</td><td style='text-align: center; word-wrap: break-word;'>850 (雄)\n500 (雌)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>克百威(carbofuran)\n221.11</td><td style='text-align: center; word-wrap: break-word;'>呋喃丹</td><td style='text-align: center; word-wrap: break-word;'><img src="imgs/part_002/page_000115/img_in_image_box_509_1438_604_1554.jpg" alt="Image"" /></td><td style='text-align: center; word-wrap: break-word;'>153~154</td><td style='text-align: center; word-wrap: break-word;'>0.0029 (33)</td><td style='text-align: center; word-wrap: break-word;'>8~14</td></tr></table>
 
 ---
+<!-- PDF p265/365 -->
 
 续表
 
@@ -7825,6 +8090,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 氨基甲酸酯类杀虫剂在动物体内吸收快，易分解，排泄也较快。一部分经水解、氧化或与葡萄糖醛酸结合而解毒，一部分以原型或代谢物形式迅速经肾排出。动物经口给药后，脏器内含量在15分钟左右达高峰，4小时后几乎不再能检出，一般在24小时内有80%～90%经代谢转化后以结合物形式经尿排出。涕灭威在体内氧化代谢生成毒性更大的亚砜类和砜类化合物；西维因则代谢为4-羟基西维因；残杀威入体后1小时即有代谢产物邻异丙氧基苯酚排出。呋喃丹在体内主要代谢产物是呋
 
 ---
+<!-- PDF p266/365 -->
 
 喃酚，在动植物体内的代谢产物如图12-7所示。其中酚类化合物在体内形成结合物或缀合物。呋喃酚较稳定，在死亡时间较久的情况下，往往只能检出呋喃酚而不能检出呋喃丹。
 
@@ -7855,6 +8121,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 食物、胃内容物、呕吐物、脏器等固体或半固体检材，用无水硫酸钠研磨至干沙状后，用乙酸乙
 
 ---
+<!-- PDF p267/365 -->
 
 酯、二氯甲烷或二氯甲烷与乙酸乙酯的混合溶剂提取，低温浓缩，再经中性氧化铝柱或硅镁型吸附柱净化，水饱和二氯甲烷淋洗，淋洗液用无水硫酸钠脱水后，用K-D蒸发浓缩器浓缩至一定体积，待检。
 
@@ -7889,6 +8156,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 氨基甲酸酯显色反应原理：芳基-N-氨基甲酸酯碱性水解后生成的酚类化合物可与重氮盐作用生成偶氮化合物，或与二氯醌氯亚胺作用生成靛酚而显色。五氯酚和其他一些含有酚类结构的农药
 
 ---
+<!-- PDF p268/365 -->
 
 也能显色。碱水解后生成  $ \alpha $-萘酚的化合物与硝酸铈铵反应生成紫色化合物。沸灭威、灭多威的  $ R_{1} $ 为含硫基团，可用检测含硫有机磷杀虫剂的显色剂显色。
 
@@ -7919,6 +8187,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>杀虫剂名称</td><td style='text-align: center; word-wrap: break-word;'>分子离子峰</td><td style='text-align: center; word-wrap: break-word;'>基峰</td><td style='text-align: center; word-wrap: break-word;'>主要碎片离子</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>速灭威</td><td style='text-align: center; word-wrap: break-word;'>165(小)</td><td style='text-align: center; word-wrap: break-word;'>108</td><td style='text-align: center; word-wrap: break-word;'>77,99,58,51</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>甲萘威</td><td style='text-align: center; word-wrap: break-word;'>201</td><td style='text-align: center; word-wrap: break-word;'>144</td><td style='text-align: center; word-wrap: break-word;'>115,58,89,127</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>克百威</td><td style='text-align: center; word-wrap: break-word;'>221</td><td style='text-align: center; word-wrap: break-word;'>164</td><td style='text-align: center; word-wrap: break-word;'>149,122,131,91</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>异丙威</td><td style='text-align: center; word-wrap: break-word;'>—</td><td style='text-align: center; word-wrap: break-word;'>121</td><td style='text-align: center; word-wrap: break-word;'>136,91,77,103</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>仲丁威</td><td style='text-align: center; word-wrap: break-word;'>—</td><td style='text-align: center; word-wrap: break-word;'>121</td><td style='text-align: center; word-wrap: break-word;'>150,107,91,77</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>混灭威</td><td style='text-align: center; word-wrap: break-word;'>270</td><td style='text-align: center; word-wrap: break-word;'>229</td><td style='text-align: center; word-wrap: break-word;'>189,255,202,226</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>灭多威</td><td style='text-align: center; word-wrap: break-word;'>162(小)</td><td style='text-align: center; word-wrap: break-word;'>105</td><td style='text-align: center; word-wrap: break-word;'>58,88,59</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>涕灭威</td><td style='text-align: center; word-wrap: break-word;'>—</td><td style='text-align: center; word-wrap: break-word;'>41</td><td style='text-align: center; word-wrap: break-word;'>58,86,76,55</td></tr></table>
 
 ---
+<!-- PDF p269/365 -->
 
 2. 高效液相色谱 - 质谱联用分析 可选用 C₁₈ 柱 (100mm × 2.1mm, 1.7μm); 柱温: 40℃; 甲醇 (A) 和 0.1% 甲酸水溶液 (B), 梯度洗脱。氨基甲酸酯杀虫剂可得到较好分离, 见图 12-9。
 
@@ -7941,6 +8210,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 呋喃丹在动植物体内的代谢产物有呋喃酚、3-羟基呋喃丹、3-酮基呋喃丹、3-羟基呋喃酚及3-酮基呋喃酚，其中酚类化合物在体内形成结合物或缀合物。呋喃酚较稳定，在死亡时间较久的情况下，往往只能检出呋喃酚而不能检出呋喃丹。
 
 ---
+<!-- PDF p270/365 -->
 
 生物检材中呋喃丹的提取，可用直接提取法。提取溶剂选用乙酸乙酯－二氯甲烷（1:1）或苯，呋喃丹回收率较高，也能提取出少量呋喃酚。呋喃酚极性较大，在体内形成的结合物须经酸水解后，用二氯甲烷等极性溶剂提取。
 
@@ -7973,6 +8243,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 拟除虫菊酯类杀虫剂按其化学结构可分为两类：一类不含 $ \alpha $-氰基，如二氯苯醚菊酯、甲醚菊酯等；一类含 $ \alpha $-氰基，如氯氰菊酯、溴氰菊酯、氰戊菊酯、氟氰戊菊酯等，这类杀虫剂活性极高，但毒性
 
 ---
+<!-- PDF p271/365 -->
 
 也较大。拟除虫菊酯类杀虫剂大多含有苯醚和环丙烷结构及卤素。分子中含有不对称碳原子，故具有各种光学异构体，如氰戊菊酯和顺式氰戊菊酯、氯氰菊酯和顺式氯氰菊酯等。常见的七种拟除虫菊酯杀虫剂见表12-10。
 
@@ -7989,6 +8260,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 拟除虫菊酯与有机磷和氨基甲酸酯杀虫剂不同，对全血胆碱酯酶活性无明显影响，血常规、肝功能、肾功能、电解质可在正常范围。中毒者以神经系统症状为主。口服中毒者消化道症状较明显，以恶心、呕吐、腹泻、腹痛等多见，并伴有流涎、口唇和四肢麻木、肌肉震颤，重者出现四肢痉挛、惊厥性扭曲、舞蹈样动作、意识不清、昏迷。经呼吸道吸入中毒者，有流泪、结膜充血、流涕、鼻喉部充血、咳嗽等刺激症状。经皮肤中毒者除有全身症状外，可出现皮肤瘙痒、刺痛、烧灼感，重者出现过敏性皮炎。
 
 ---
+<!-- PDF p272/365 -->
 
 拟除虫菊酯类杀虫剂可经胃肠道、呼吸道吸收，也可由皮肤吸收，但渗透性较小。吸收后分布于全身各脏器组织中，在体内含量分布，以脑和肝中为最高。含 $ \alpha $-氰基的杀虫剂中的氰基在胃中形成硫氰酸盐，在胃内停留较久，大多拟除虫菊酯类原药和代谢产物在体内代谢、排泄甚快，少量杀虫剂以原型从粪便中排出。溴氰菊酯由于代谢快，不易从脏器内检出原药。其他拟除虫菊酯杀虫剂中毒死亡者的脏器中，杀虫剂原型的含量也常甚微。
 
@@ -8025,6 +8297,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 拟除虫菊酯类杀虫剂的分子多相似，进行气相色谱分离时，固定相的极性影响较大。图12-11是四种拟除虫菊酯用两种固定相分离的气相色谱图。从图中可以见到，纯甲基硅氧烷固定液SE-30（ $ \Delta I $为217）和掺入QF-1（ $ \Delta I $为1500）的固定液可使四种拟除虫菊酯的出峰时间倒置。此类杀虫剂分子结
 
 ---
+<!-- PDF p273/365 -->
 
 构中大多含有卤素、氰基等电负性强的原子或基团，用63Ni-ECD检测器的检测灵敏度高，最小检出量可达 $ 1\times10^{-11} $g。八种拟除虫菊酯杀虫剂的主要离子碎片见表12-12。
 
@@ -8052,6 +8325,7 @@ K-D 蒸发浓缩器是专为浓缩溶质具有一定挥发性的有机溶液设�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>杀虫剂名称</td><td style='text-align: center; word-wrap: break-word;'>分子离子峰</td><td style='text-align: center; word-wrap: break-word;'>基峰</td><td style='text-align: center; word-wrap: break-word;'>主要碎片离子</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>二氯苯醚菊酯</td><td style='text-align: center; word-wrap: break-word;'>390</td><td style='text-align: center; word-wrap: break-word;'>185</td><td style='text-align: center; word-wrap: break-word;'>165,77,91,127</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>氯氰菊酯</td><td style='text-align: center; word-wrap: break-word;'>415</td><td style='text-align: center; word-wrap: break-word;'>165</td><td style='text-align: center; word-wrap: break-word;'>181,91,77,61,127</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>氟氯氰菊酯</td><td style='text-align: center; word-wrap: break-word;'>—</td><td style='text-align: center; word-wrap: break-word;'>165</td><td style='text-align: center; word-wrap: break-word;'>206,91,77,199,127,226</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>三氟氯氰菊酯</td><td style='text-align: center; word-wrap: break-word;'>449(小)</td><td style='text-align: center; word-wrap: break-word;'>181</td><td style='text-align: center; word-wrap: break-word;'>197,208,141,77</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>溴氰菊酯</td><td style='text-align: center; word-wrap: break-word;'>505</td><td style='text-align: center; word-wrap: break-word;'>253</td><td style='text-align: center; word-wrap: break-word;'>181,93,172,77,208</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>氰戊菊酯</td><td style='text-align: center; word-wrap: break-word;'>419</td><td style='text-align: center; word-wrap: break-word;'>125</td><td style='text-align: center; word-wrap: break-word;'>167,225,181,152</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>氟氰戊菊酯</td><td style='text-align: center; word-wrap: break-word;'>451</td><td style='text-align: center; word-wrap: break-word;'>199</td><td style='text-align: center; word-wrap: break-word;'>157,181,107,77,55</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>甲氰菊酯</td><td style='text-align: center; word-wrap: break-word;'>349</td><td style='text-align: center; word-wrap: break-word;'>97</td><td style='text-align: center; word-wrap: break-word;'>55,101,43,125,83</td></tr></table>
 
 ---
+<!-- PDF p274/365 -->
 
 ## （三） 高效液相色谱法
 
@@ -8090,6 +8364,7 @@ LC-MS 和 LC-MS/MS 可用于拟除虫菊酯类杀虫剂及其代谢物的定性�
 杀虫双纯品为白色结晶，极易溶于水，易吸潮。熔点169～171℃（分解），1%的水溶液pH约8.5。杀虫单纯品为白色结晶，不易吸潮，熔点142～143℃（分解），易溶于水。杀虫双和杀虫单均可溶于乙醇、甲醇、二氯甲烷，二甲基甲酰胺、二甲基亚砜等有机溶剂。微溶于丙酮，难溶于乙酸乙酯及乙醚。市售商品大多为颗粒剂或是pH 6～8的水剂，pH7左右的水剂中是以杀虫单为主，习惯上统称为杀虫双。杀虫双中主要杂质是它的同分异构体，毒性小，其结构式为（图12-13）：
 
 ---
+<!-- PDF p275/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000126/img_in_image_box_464_213_677_265.jpg" alt="Image" width="17%" /></div>
 
@@ -8130,6 +8405,7 @@ LC-MS 和 LC-MS/MS 可用于拟除虫菊酯类杀虫剂及其代谢物的定性�
 （2）间苯三酚－硫酸显色法：取检液数滴放入小试管中，加2～3滴浓硫酸，强热约0.5分钟。冷却后，加5滴1%间苯三酚乙醇溶液，在酒精灯上再加热约0.5分钟，若有杀虫双，溶液由无色透明转
 
 ---
+<!-- PDF p276/365 -->
 
 为橘红色。灵敏度 15～20μg。
 
@@ -8168,6 +8444,7 @@ GC-MS 可鉴定出六个组分，其中两对为杀虫双的同分异构体，�
 杀虫胀入体后，在体内的含量分布依次为：肝、肾、肺、脾、脑、心、胰、脂肪。主要代谢产物为对氯邻甲苯胺。对中毒者可收集呕吐物、中毒者剩余的食物等。中毒死亡者应收集呕吐物、胃内容物及血液，尿液、肝、肾及其他脏器等亦可作为检材。
 
 ---
+<!-- PDF p277/365 -->
 
 生物检材、胃内容物及含水较多的检材中杀虫脉的提取方法：将杀虫脉碱化后析出的氯苯脒用适当的有机溶剂（如氯仿、石油醚）提取3次，提取液经中性氧化铝或硅镁吸附剂及活性炭柱净化、脱色；也可用稀酸液反提有机溶剂中杀虫脒而杂质留在溶剂中，酸液再碱化，用有机溶剂提取氯苯脒。提取液经浓缩、定容后备检。
 
@@ -8206,6 +8483,7 @@ GC-MS 可鉴定出六个组分，其中两对为杀虫双的同分异构体，�
 5. 道拉菌素 分子式为  $ C_{50}H_{74}O_{14} $，分子质量为 899.11，熔点 116～119℃。
 
 ---
+<!-- PDF p278/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_002/page_000129/img_in_image_box_402_209_872_513.jpg" alt="Image" width="39%" /></div>
 
@@ -8242,6 +8520,7 @@ GC-MS 可鉴定出六个组分，其中两对为杀虫双的同分异构体，�
 为了兼治不同虫害或利用药物相互间的增效作用，本类杀虫剂大多可与其他类农药混用（除碱性农药外），常用两种或两种以上的杀虫剂混合配制成混配剂型。不同组合混配杀虫剂的品种较多，列举一些于表12-14。
 
 ---
+<!-- PDF p279/365 -->
 
 <div style="text-align: center;">表 12-14 常见混配杀虫剂</div>
 
@@ -8274,6 +8553,7 @@ GC-MS 可鉴定出六个组分，其中两对为杀虫双的同分异构体，�
 HPLC 法和 LC-MS/MS 法主要用于多种杀虫剂及其代谢产物的定性定量分析。例如选用 SB-C $ _{18} $（100mm×2.1mm，1.8μm）色谱柱及 DB-C $ _{18} $（30mm×2.1mm，3.5μm）优化柱进行分离；流动相选用含 0.1% 甲酸的 5mmol/L 乙酸铵水溶液与乙腈梯度洗脱；质谱可选用三重四极杆质谱，电喷雾正离子
 
 ---
+<!-- PDF p280/365 -->
 
 (ESI+)模式电离，多反应监测(MRM)模式检测。此条件可用于多种有机磷杀虫剂和氨基甲酸酯类杀虫剂的分离检测。
 
@@ -8310,6 +8590,7 @@ GC 和 GC-MS 分析、LC 和 LC-MS 分析是杀虫剂及其代谢产物分析的
 （贾娟）
 
 ---
+<!-- PDF p281/365 -->
 
 ## 第十三章 除草剂
 
@@ -8332,6 +8613,7 @@ GC 和 GC-MS 分析、LC 和 LC-MS 分析是杀虫剂及其代谢产物分析的
 百草枯（paraquat），又名对草快、克芜踪等，具有非选择性和触杀特性。合成于19世纪，1962年开始作为速效灭生性触杀型除草剂广泛使用。通过触杀和一定的传导性破坏绿色植物组织导致其死亡，是目前在世界范围内应用仅次于草甘膦的第二大除草剂。我国是该除草剂的最大生产和使用国。1964年爱尔兰发生了第1例百草枯引起的中毒，随后世界各地相继报道百草枯中毒事件，百草枯中毒的病死率高达25%～76%。由于百草枯广泛用于橡胶、甘蔗、果园、茶园、林业、农田除草，且原药易得，国外早有百草枯他杀投毒致死的案例报道，近年来用百草枯投毒致经济型农作物大片枯死及人、畜中毒的案例呈上升趋势。
 
 ---
+<!-- PDF p282/365 -->
 
 ## 一、 一般介绍
 
@@ -8362,6 +8644,7 @@ GC 和 GC-MS 分析、LC 和 LC-MS 分析是杀虫剂及其代谢产物分析的
 血样 5ml 于 50ml 具塞试管中，加入乙腈 10ml，涡旋振摇 1 分钟，加入 4g 无水硫酸镁和 1g NaCl，再强力振摇 1 分钟，离心，将上清液移入另一试管中，加 PSA、石墨化碳和 C₁₈ 各 0.1g，振荡 30 秒后离心，取上清液置氮吹仪中浓缩至 100μL，气相色谱或气质联用分析。除一般试剂外，也可选用离子对试剂，如十二烷基硫酸钠（SDS）、辛烷磺酸钠（SOS）进行萃取。
 
 ---
+<!-- PDF p283/365 -->
 
 ## （二） 固相萃取法
 
@@ -8398,6 +8681,7 @@ GC 和 GC-MS 分析、LC 和 LC-MS 分析是杀虫剂及其代谢产物分析的
 此方法灵敏度高，检出限为 10ng/ml。色谱条件：色谱柱：以亲水基或硅胶为填料的亲水作用色
 
 ---
+<!-- PDF p284/365 -->
 
 谱柱(2.1mm×150mm, 5μm)；流动相：乙腈-20mmol/L 甲酸铵(甲酸调 pH 3.3)=40:60(v/v)；流速：0.2ml/min；柱温30℃。质谱条件：离子源：电喷雾离子化源(ESI)，正离子检测；毛细管温度：281℃；毛细管电压：4.32V；源电压：4.58kV；管透镜补偿电压：8V；鞘气(N₂):41.75；相对碰撞能33%。采用全扫描MS/MS模式检测。离子对为186.17>171.27、186.17>168.79(图13-3)。
 
@@ -8422,6 +8706,7 @@ GC 和 GC-MS 分析、LC 和 LC-MS 分析是杀虫剂及其代谢产物分析的
 
 
 ---
+<!-- PDF p285/365 -->
 
 ## 二、 毒性与体内过程
 
@@ -8460,6 +8745,7 @@ GC 和 GC-MS 分析、LC 和 LC-MS 分析是杀虫剂及其代谢产物分析的
 可用毛细管气相色谱与质谱联用技术分析，灵敏度可达 ng 级以下。气相色谱条件：OV-101 弹性石英毛细管柱，初始柱温  $ 100^{\circ}\mathrm{C} $（2 分钟） $ \rightarrow $  $ 20^{\circ}\mathrm{C}/\mathrm{min}\rightarrow $  $ 260^{\circ}\mathrm{C} $（5 分钟）；进样口温度  $ 260^{\circ}\mathrm{C} $；检测器
 
 ---
+<!-- PDF p286/365 -->
 
 ECD，温度 $ 300^{\circ}C $。五氯酚的保留时间为7.2分钟。
 
@@ -8494,6 +8780,7 @@ ECD，温度 $ 300^{\circ}C $。五氯酚的保留时间为7.2分钟。
 该药不易被动物的胃肠道吸收，不经代谢便很快经肾、胃、肠道排出，在体内不蓄积，因此对人体的蓄毒性较低。动物实验表明草甘膦含有致突变作用和潜在的遗传毒性，对胚胎发育，细胞生长都有一定的毒性，对成人的生殖系统也有影响。
 
 ---
+<!-- PDF p287/365 -->
 
 ## 三、 检材处理
 
@@ -8530,6 +8817,7 @@ ECD，温度 $ 300^{\circ}C $。五氯酚的保留时间为7.2分钟。
 由于早日膦及具代谢物都具有较大的极性，且沸点较高，不能满足气相色谱分析的要求，故需要对其进行衍生化，衍生化的温度应高于 $ 80^{\circ}C $，时间应长于30分钟，反应结束后需要用氮气吹干除去多余的衍生化试剂，之后用乙酸乙酯等不含活泼氢的有机溶剂定容后进行GC分析。从而避免溶剂与衍生化产物反应。一般用三氟醋酸酐和有机醇将其所有的磷酸基和羧酸基进行酯化，将氨基基团酰化，使之转化为极性较低的物质。也可用烷基化试剂N-甲基-N-(特丁基二甲基硅烷)三氟乙酸铵。
 
 ---
+<!-- PDF p288/365 -->
 
 气相色谱柱一般选择中等极性到非极性色谱柱，有DB-17、OV-1、DB-1、HP-5及DB-5MS毛细管色谱柱，20S-E玻璃柱和PEG-2M填充柱。由于草甘膦分子中既含有氮原子又含有磷原子，因此氮磷检测器（NPD）、火焰光度检测器（FPD）、氢火焰离子化检测器（FID）均可以利用。
 
@@ -8556,6 +8844,7 @@ HPLC 通常使用紫外检测器或荧光检测器，而草甘膦及其代谢产
 草甘膦分子结构中的仲胺基在 pH 为 3 的环境下，经过紫外线照射，能被亚硝酸钠氧化，生成 N-亚硝基草甘膦。在紫外线照射下，N-亚硝基草甘膦还能继续分解为甘氨酸、氨基磷酸、甲醛和其他有机磷衍生物。其中 N-亚硝基草甘膦在 243nm 波长下有特征吸收，氨基磷酸（AMPA）的化学性
 
 ---
+<!-- PDF p289/365 -->
 
 质类似于其母体，其极性与水溶性不利于对其进行提取，并且限制了很多常规气相色谱法标准衍生方法的采用。
 
@@ -8588,6 +8877,7 @@ HPLC 通常使用紫外检测器或荧光检测器，而草甘膦及其代谢产
 对于尿中 2,4-D 除草剂，可用液-液提取分离，乙醚为提取液。GC-MS 方法中，尿样可用酸化的二氯甲烷提取，重氮甲烷甲基化，用 Florisil 固相提取小柱提纯后进样。采用液-液提取法提取血液中 2,4-D 时，为防止血液中蛋白质变性凝固包裹效应，提高血液中 2,4-D 提取效率，将血液用 0.05～0.1mol/L 盐酸进行 5 倍以上稀释，然后加入乙醚涡旋，乳化发生较迟，即使发生乳化也仍可继续涡旋提取，使提取比较充分，提取率较高，2,4-D 及内标物的提取率可达到 70% 以上。但是，乳化的破除仍需要置冰箱中冰冻过夜后再离心，因此，该方法虽然可行，但操作费时，使用不方便。
 
 ---
+<!-- PDF p290/365 -->
 
 ## （二） 固相萃取法
 
@@ -8624,6 +8914,7 @@ HPLC 通常使用紫外检测器或荧光检测器，而草甘膦及其代谢产
 2,4-D 降解的主要路线是微生物降解，其次是光降解。微生物降解机制包括脱去乙酸侧链产生
 
 ---
+<!-- PDF p291/365 -->
 
 2,4-二氯苯酚（2,4-Dichlorophenol，2,4-DCP），接着是环的清除和降解生成脂肪酸。2-氯对苯二酚是其主要降解产物2,4-DCP和二氧化碳是次要代谢产物。光降解的主要产物是1,2,4-苯三醇，光降解在其降解中只起到很少作用。2,4-D性质较稳定，当其初始浓度超过1.1%时，也没有发现降解产物，表明其非常耐受土壤光降解。
 
@@ -8660,6 +8951,7 @@ HPLC 通常使用紫外检测器或荧光检测器，而草甘膦及其代谢产
 （董玫）
 
 ---
+<!-- PDF p292/365 -->
 
 ## 第十四章 杀鼠剂
 
@@ -8686,6 +8978,7 @@ HPLC 通常使用紫外检测器或荧光检测器，而草甘膦及其代谢产
 （3）有机合成杀鼠剂：①香豆素类，如华法林、溴敌隆、大隆等；②茚满二酮类，如敌鼠、鼠完、氯鼠酮等；③有机氟类，如氟乙酰胺、氟乙酸钠、甘氟等；④有机氮化合物，如毒鼠强、毒鼠硅等；⑤有机磷类，如毒鼠磷、溴代毒鼠磷等；⑥氨基甲酸酯类，如灭鼠安、灭鼠腈、鼠特灵等；⑦硫脲类，如安妥、抗鼠灵等；⑧其他，如烟酰胺代谢药灭鼠优，维生素 $ B_{6} $拮抗剂鼠立死，降体温药 $ \alpha $-氯醛糖等。
 
 ---
+<!-- PDF p293/365 -->
 
 （4）天然植物性杀鼠剂：如红海葱、马钱子、曼陀罗、乌头等。
 
@@ -8720,6 +9013,7 @@ HPLC 通常使用紫外检测器或荧光检测器，而草甘膦及其代谢产
 熏蒸剂（fumigant）是指在常温常压下易气化或通过化学反应产生的有毒气体，用以毒杀害虫或抑杀微生物的化学药剂。有些药剂在常温常压下为液态，如有机氯化合物，有些为气体形式，如溴甲烷、硫酰氟等，磷化氢则是由固体磷化铝等吸收空气中的水分潮解放出。这些药剂熏蒸后残留毒性对人类健康仍有危害。因此各国对那些毒性大或有争议的熏蒸剂（如氯化苦、二溴乙烷等）逐步淘汰或减少用量。目前应用最为普遍的有磷化氢和溴甲烷。联合国环境规划署（the United Nations Environment Programme，UNEP）1992年的《蒙特利尔议定书》将溴甲烷列为破坏大气臭
 
 ---
+<!-- PDF p294/365 -->
 
 氧层物质的受控名单。1997年该议定书的第九次缔约国大会决定到2015年发展中国家应完全停止使用溴甲烷。这样磷化氢就成为目前对人类最为安全的熏蒸剂，也是绝大多数国家唯一使用的熏蒸剂。
 
@@ -8752,6 +9046,7 @@ HPLC 通常使用紫外检测器或荧光检测器，而草甘膦及其代谢产
 如检测锌离子，检材需进行有机质破坏，可采用灰化法。方法为称取血液 5ml、胃组织 5～10g 剪碎，置坩埚中小心烘干，然后转入高温炉中加热至 600℃ 灰化 4 小时，冷却后加稀盐酸溶解，转移至 25ml 容量瓶中定容供进一步检测。也可采用微波消解法进行有机质破坏。方法为吸取血液 1ml 加入消化罐中，再加入 5ml HNO₃ 混匀，先放入电热预消解器上进行预消解，再加 2ml 的 H₂O₂，轻微振荡混匀，拧紧消化罐的盖子，放于微波样品制备系统内消解。消解完毕后，冷却至室温，用去离子水
 
 ---
+<!-- PDF p295/365 -->
 
 将消解液定容至25ml容量瓶中待测。
 
@@ -8786,6 +9081,7 @@ HPLC 通常使用紫外检测器或荧光检测器，而草甘膦及其代谢产
 上述检测加锌粉所产生的磷化氢包括体内磷化氢代谢产物亚磷酸和次磷酸转化成的磷化氢及检材中原有的磷化氢的综合。若在上述检材样品制备过程中不加锌粉，则所得结果为检材中未代谢的磷化氢原体的含量。用加锌检材测得的磷化氢的总量，减去未加锌检材测得的磷化氢的量，即为代
 
 ---
+<!-- PDF p296/365 -->
 
 谢产物还原为磷化氢的量。
 
@@ -8821,6 +9117,7 @@ HPLC 通常使用紫外检测器或荧光检测器，而草甘膦及其代谢产
 
 
 ---
+<!-- PDF p297/365 -->
 
 ## 一、 一般介绍
 
@@ -8843,6 +9140,7 @@ HPLC 通常使用紫外检测器或荧光检测器，而草甘膦及其代谢产
 毒鼠强的毒理作用主要为兴奋中枢神经系统，可能与拮抗中枢抑制性神经递质 $ \gamma $-氨基丁酸（GABA）有关。口服毒鼠强中毒者，中毒症状一般出现在进食后数分钟至30分钟，也有长达13小时者。症状出现的快慢及严重程度与胃的充盈状况和毒鼠强的服入量密切相关，死亡多发生在服药后0.5～3小时。轻度中毒者有头痛、头晕、腹痛、乏力、恶心、呕吐、口唇麻木、虚汗、四肢麻木等症状；重度中毒者可突然晕倒、面色青紫、四肢阵发性、强直抽搐、口吐白沫、深度昏迷，类似癫痫大发作，可持续数分钟至数十分钟，一日发作数次至数十次，严重者因呼吸衰竭而死亡。阵发性、强直抽搐为毒鼠强中
 
 ---
+<!-- PDF p298/365 -->
 
 毒的典型症状。有半数中毒者在抽搐控制后出现精神症状。由于毒鼠强在机体内难以代谢和排泄，经治疗病情缓解者，相隔一段时间后会因组织中的毒鼠强重新分布释放入血，从而引起病情反复，再次发生抽搐症状。
 
@@ -8873,6 +9171,7 @@ HPLC 通常使用紫外检测器或荧光检测器，而草甘膦及其代谢产
 毒鼠强毒性剧烈，中毒发作快，鼠类对其反应敏感，接触少量毒鼠强就可表现出典型的抽搐症状，易于观察。动物一般选用大鼠或小鼠。方法是取中毒者的呕吐物、洗胃液、剩余食物（约5ml）、可疑鼠药或毒饵的蒸馏水浸泡液（1～2ml），给空腹大鼠或小鼠灌胃，观察反应。根据检材中毒鼠强含量的多少不同，动物可在灌胃后数十秒至1分钟内出现抽搐，也可在10～30分钟才出现抽搐。一开始表现为一过性抖动，而后全身强直性抽搐，呈阵发性发作。每次抽搐持续时间从2分钟到十几
 
 ---
+<!-- PDF p299/365 -->
 
 分钟不等，间歇期可缓解。毒鼠强量大者抽搐间隔时间较短，发作越来越频繁，2～3次抽搐后就可死亡，量小者可在2～3小时内死亡。此方法简便直观，可作为毒鼠强中毒的初步筛选试验。
 
@@ -8903,6 +9202,7 @@ GC-MS 联用法分析是毒鼠强定性定量检测的有效手段。可用以�
 通常体外检材或含量较高的体内检材，用全谱扫描方式（full scan）即可检出毒鼠强；若胃内容物、血、尿和内脏组织检测毒鼠强含量很低，杂质干扰严重，则需采用灵敏度较高的选择离子检测（SIM）方式进行检测或采用GC-MS/MS检测。通过比较检材提取物与对照品的保留时间及其特征碎片离子m/z240/212的丰度比可进行毒鼠强的确认（图14-2）。
 
 ---
+<!-- PDF p300/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_003/page_000002/img_in_chart_box_366_205_908_490.jpg" alt="Image" width="45%" /></div>
 
@@ -8941,6 +9241,7 @@ GC-MS 联用法分析是毒鼠强定性定量检测的有效手段。可用以�
 
 
 ---
+<!-- PDF p301/365 -->
 
 ## 一、 一般介绍
 
@@ -8979,6 +9280,7 @@ GC-MS 联用法分析是毒鼠强定性定量检测的有效手段。可用以�
 氟乙酰胺或氟乙酸钠均为强极性、水溶性物质，检材只能用水、亲水性的极性有机溶剂或两者的
 
 ---
+<!-- PDF p302/365 -->
 
 混合物浸出。体外检材可直接用甲醇、丙酮、乙腈、乙酸乙酯等极性有机溶剂浸泡提取。血、内脏组织等体内检材一般采用不同比例的水与极性有机溶剂配成混合溶剂进行提取、净化。检材用量视具体案情及采用的检测方法而定。提取手段可采用大量溶剂浸泡过夜的方法，也可采用少量溶剂经混旋或超声多次提取。
 
@@ -9007,6 +9309,7 @@ GC-MS 联用法分析是毒鼠强定性定量检测的有效手段。可用以�
 硫靛反应产物的薄层色谱分析法：将硫靛反应所得的氯仿溶液浓缩后点于硅胶G板上，以正己烷-丙酮（8:3）、乙酸乙酯-丙酮（4:1）或氯仿-乙醇（5:1）等为展开剂进行层析，检出限为1～2μg。
 
 ---
+<!-- PDF p303/365 -->
 
 因硫靛反应产物本身为洋红色，不需显色剂，所以操作比较方便。如果采用高效薄层板进行 HPTLC 分析，则能得到更好的分离分析效果。
 
@@ -9037,6 +9340,7 @@ GC-MS 联用法分析是毒鼠强定性定量检测的有效手段。可用以�
 检材提取液于试管中挥干后，加入 0.5g 无水硫酸钠和 0.1g 无水碳酸钾，再加 100μl 10% 五氟苄基溴丙酮液和 2ml 丙酮，密封混匀，60℃下加热 30 分钟，冷却振荡混匀并离心后，吸取上清液进样气相色谱分析。色谱条件可选用极性色谱柱 SE-30 或 OV-17 弹性石英毛细管柱，30m × 0.32mm，柱温 90℃(2 分钟) → 5℃/min → 140℃(1 分钟) → 40℃/min → 280℃，进样口温度 280℃，检测器温度 300℃，N₂ 15psi。由于衍生化过程中向氟乙酰化合物中引入了电负性基团，大大提高了方法的灵敏度，适用于体液、组织等体内检材的检测。
 
 ---
+<!-- PDF p304/365 -->
 
 2. GC/NPD 法 氟乙酸可与芳香胺反应，生成的衍生物可用 GC/NPD 进行检测。较多被采用的衍生化试剂为 N,N-二乙基对苯二胺硫酸盐 (DEPA)，同时需用 N,N-二环己烷碳酰亚胺 (DDC) 作催化剂。方法为将检材提取液加热浓缩至 1ml 的水液，加 2ml 丙酮，混匀离心，吸出上层清液再加热吹去丙酮，水液用 2ml 苯洗涤 1 次，弃去苯液，将水液调为近中性，加入 100μl 的 DEPA 及 DDC 试剂，再加入 2ml 乙酸乙酯，振摇 5 分钟，离心，分出乙酸乙酯在 60～70℃下空气吹干，加 200μl 乙醇溶解提取物，取 1μl 进行 GC/NPD 分析。若检材杂质太多，此衍生物可用硅胶或硅镁吸附剂小柱净化。色谱条件可选用 HP-1 弹性石英毛细管柱，30m × 0.32mm，柱温 200℃ (1 分钟) → 15℃/min → 280℃ (6 分钟)，进样口及检测器温度 280℃，N₂ 20psi。此方法可用于体内检材的检测。
 
@@ -9059,6 +9363,7 @@ GC-MS 联用法分析是毒鼠强定性定量检测的有效手段。可用以�
 离子色谱对有机阴离子能很好地检测。抑制型离子交换色谱可对氟乙酸根离子和氟离子直接进行检测，对氟乙酰胺这种非离子性的化合物，可以先用氢氧化钠将其转化成氟乙酸根离子再进行检测。色谱条件可选用 Alltech Allsep 7μm 阴离子柱 150mm×4.6mm，柱温 35℃；流动相为 0.17mmol/L 碳酸氢钠 /0.18mmol/L 碳酸钠去离子水溶液，流速 1ml/min，电导检测器，温度 35℃。方法为对液体检材，直接加入 0.1mol/L 氢氧化钠溶液调至 pH=10，超声震荡 5 分钟，离心，取上清液过 0.45μm 的水系滤膜，滤液进行离子色谱分析；对内脏组织等固体检材，先剪碎研磨，用去离子水浸泡，离心，分
 
 ---
+<!-- PDF p305/365 -->
 
 出浸泡液，加入 0.1mol/L 氢氧化钠溶液调至 pH 10，后续操作同液体检材。用离子交换色谱检测氟乙酰胺和氟乙酸钠，提取净化过程简单，干扰少，灵敏度高，对检材条件要求不高。
 
@@ -9091,6 +9396,7 @@ GC-MS 联用法分析是毒鼠强定性定量检测的有效手段。可用以�
 1. 理化性质 香豆素类杀鼠剂纯品为白色或带黄色的粉末，难溶或不溶于水，溶于甲醇、乙醇、氯仿、二氯甲烷、丙酮和乙酸乙酯等有机溶剂。室温下放置比较稳定。上述五种香豆素类杀鼠剂的理化性质见表14-1。
 
 ---
+<!-- PDF p306/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_003/page_000008/img_in_image_box_248_214_1014_745.jpg" alt="Image" width="64%" /></div>
 
@@ -9107,6 +9413,7 @@ GC-MS 联用法分析是毒鼠强定性定量检测的有效手段。可用以�
 2. 毒性 第一代香豆素类杀鼠剂急性毒力小，使用时需多次投药发挥其慢性毒力，因此其灭鼠有效剂量与摄食方式密切相关，连续摄食具有累积效应。例如，杀鼠迷大鼠单次口服  $ LD_{50} $ 为 16.5mg/kg，若摄食方式改为连续五天每日等量口服，则  $ LD_{50} $ 为 0.3mg/(kg·d)，后一种摄食方式的毒性比前者约大 10 倍。其他香豆素类杀鼠药大鼠单次口服  $ LD_{50} $ 分别为杀鼠灵 3mg/kg、溴敌隆 1.125～1.75mg/kg、大隆 0.26mg/kg。使用这类杀鼠剂耗时费力，费用高，易形成抗药性及交互抗性，使其应用效果受到严重影响。第二代香豆素类杀鼠剂的毒性远比第一代强，并兼有缓效杀鼠剂的高效和速效杀鼠剂节
 
 ---
+<!-- PDF p307/365 -->
 
 省毒饵和人力的优点，灭鼠效果好，尤其是大面积应用效果十分显著，而且对人、畜相对比较安全，已广泛应用于野外及室内灭鼠。
 
@@ -9137,6 +9444,7 @@ GC-MS 联用法分析是毒鼠强定性定量检测的有效手段。可用以�
 1. 薄层色谱法 薄层色谱法分析香豆素类杀鼠剂灵敏度低，可用于鼠药含量较大的体外检材如各种鼠药制剂、毒饵及一次口服大剂量鼠药急性中毒者的胃内容物、呕吐物等的分析鉴定。方法检出限为2～5μg。常用的色谱条件如下：吸附剂：硅胶GF $ _{254} $或反相高效薄层板。展开剂可选
 
 ---
+<!-- PDF p308/365 -->
 
 用：①苯 - 丙酮（9:1）；②二氧六环 - 氯仿（2:3）；③甲醇 - 乙酸 - 二氯乙烷（8:2:98）；④氯仿 - 甲醇（97:3）；⑤环己烷 - 丙酮 - 醋酸（7:2.5:0.5）；⑥甲醇 - 乙酸乙酯 - 石油醚（5:10:4）。
 
@@ -9157,6 +9465,7 @@ GC-MS 联用法分析是毒鼠强定性定量检测的有效手段。可用以�
 香豆素类杀鼠剂中毒潜伏期长，中毒者体内药物含量往往不高，用高效液相色谱-质谱联用分析可提高定性定量检测的准确度和灵敏度。液/质联用分析时可选用电喷雾电离-负离子模式（ESI-），对多种香豆素类杀鼠剂可进行定性和定量分析（图14-8）。
 
 ---
+<!-- PDF p309/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_003/page_000011/img_in_chart_box_162_225_990_373.jpg" alt="Image" width="69%" /></div>
 
@@ -9191,6 +9500,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 
 
 ---
+<!-- PDF p310/365 -->
 
 常见的茚二酮类杀鼠剂主要包括敌鼠（diphacinone）、氯鼠酮（chlorophacinone）、杀鼠酮（pindone）和异杀鼠酮（valone），它们的化学结构式见图14-10。其中敌鼠最具代表性，常使用其钠盐，称为敌鼠钠盐。
 
@@ -9215,6 +9525,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 茚二酮类杀鼠剂的毒理作用与香豆素类杀鼠剂基本相同，也是维生素 $ K_{1} $的拮抗剂，主要干扰肝中凝血酶原的合成，使凝血酶失去活性而产生抗凝血作用。同时使毛细血管脆性增加，血液渗出，造成内脏及皮下出血。这类药物以1/万的含量配成毒饵，用于卫生灭鼠工作。中毒潜伏期长，发病缓慢，中毒症状出现较晚。一般口服后3～4天，长者19天，平均10天才出现中毒症状，死亡高峰为
 
 ---
+<!-- PDF p311/365 -->
 
 4～6天。在体内代谢慢且积蓄时间较长。中毒症状表现为阵发性或持续性腹痛、头痛、头晕、咳嗽、痰中带血，呕血、便血、牙龈出血、鼻出血、全身皮肤及黏膜出现紫癜、面色苍白、昏迷，甚至死亡等。
 
@@ -9247,6 +9558,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 3. 薄层色谱法 用薄层色谱法进行茚二酮类杀鼠剂的分析时，吸附剂可用硅胶  $ GF_{254} $ 或硅胶 G 板，展开剂宜选用带有弱酸性或弱碱性的混合溶剂，如甲醇 - 苯 - 甲酸（89:10:1）、二氯乙烷 - 甲醇 - 氨水（79:20:1）、氯仿 - 乙酸乙酯 - 乙酸（4:2:1）、四氯化碳 - 甲醇（2:1）等。展开后薄层板可直接在  $ UV_{254} $ 紫外线灯下观察定位，茚二酮类杀鼠剂显黄色斑点；或者喷洒 20% 三氯化铁乙醇溶液或 22%
 
 ---
+<!-- PDF p312/365 -->
 
 三氯化硒氯仿溶液进行显色，前者阳性斑点呈暗红色，后者阳性斑点呈粉红色。甲酸能使此类杀鼠剂显红色，故用含甲酸的展开剂展开时，可见红色斑点随展开剂上升，故不必再用其他方法显色。
 
@@ -9289,6 +9601,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 4. 怀疑一溴敌隆中毒者，应如何取材？选择哪些方法进行分析，为什么？
 
 ---
+<!-- PDF p313/365 -->
 
 ## 第十五章 金属毒物
 
@@ -9315,6 +9628,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 1. 检材一般需要进行有机质破坏 金属元素一般都能与蛋白质形成牢固的结合物，因此生物检材中的金属毒物难以直接检测，通常需采取氧化、分解等方法将有机质彻底破坏并去除，才可进行检
 
 ---
+<!-- PDF p314/365 -->
 
 <div style="text-align: center;">表 15-1 常见金属毒物的毒性参数</div>
 
@@ -9339,6 +9653,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 分解法分为全部分解法和部分分解法。全部分解法是将样品中的所有有机物分解破坏成无机成
 
 ---
+<!-- PDF p315/365 -->
 
 分，所以又称为无机化处理，适用于测定样品中的无机成分，如金属元素总量。全部分解法主要有干灰化法和湿消化法。
 
@@ -9373,6 +9688,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 雷因许（Reinsch）试验是检测金属毒物最常用的预试验方法，对于未经机体吸收、代谢的体外检
 
 ---
+<!-- PDF p316/365 -->
 
 材，如现场可疑粉末、剩余的饮食物、胃内容物和呕吐物等，可用 Reinsch 试验直接快速检测其中的金属毒物。体内检材经有机质破坏后，也可用 Reinsch 试验进行检测。Reinsch 试验所用试剂设备简单，检验快速，适合基层的快速预判。
 
@@ -9413,6 +9729,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 1. 砷与锑的鉴别 吸取 10% 盐酸于毛细管中溶解升华物，将所得溶液移到载玻片上，加一小滴安替比林－碘化钾试剂（由 1g 安替比林，2g 无游离碘的碘化钾共溶于 30ml 水中配成），并使两液接触，若出现金黄色沉淀浮于液面则表明可能有锑。砷不生成沉淀，有时只有些微浑浊。
 
 ---
+<!-- PDF p317/365 -->
 
 2. 汞的确认 在毛细管中近升华物处放置一小粒碘，放置1小时以后，在低倍显微镜下观察。若有汞，则可见红色碘化汞晶体，加热至 $ 127^{\circ}C $以上则转变为黄色碘化汞晶体，晶型转变见图15-1。
 
@@ -9439,6 +9756,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 原子吸收光谱仪的光源能发射被测金属元素基态原子所吸收的特征谱线，目前常用的光源主要有空心阴极灯和无极放电灯。经消化处理的检材，由原子化器将检材中的待测金属元素转化为自由基态原子蒸气。目前常用的原子化器主要有火焰原子化器、无焰原子化器和氢化物发生器等。火焰原子化器利用火焰的热能使试样原子化，对于易形成难解离氧化物的钡、铬等元素，一般采用富燃火焰进行原子化。其他几种有毒金属元素可采用化学计量火焰进行原子化；无焰原子化器以石墨炉原子化器最具有代表性，其原子化效率高，试样用量少，操作几乎在封闭系统中进行，便于对有毒和放射性物质进行分析，可用于所有金属毒物的检测；氢化物发生器是基于某些元素在酸性介质中可被还原生成该元素的氢化物，并从溶液中分离出来，经火焰或电加热，极易产生该元素的基态原子进行原子吸收测定。金属毒物中的砷化物、铅化物能在酸性溶液中，经硼氢化钾或硼氢化钠还原，生成易挥发的砷化氢（AsH₃）或铅化氢（PbH₄），汞化合物则被还原成汞蒸气。该方法灵敏度高，化学干扰和基体效应小。氢化物发生-原子吸收光谱法测定砷、汞的参考实验条件见表15-3。
 
 ---
+<!-- PDF p318/365 -->
 
 <div style="text-align: center;">表 15-3 氢化物发生 - 原子吸收光谱法测定砷、汞的参考实验条件</div>
 
@@ -9471,6 +9789,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 原子荧光光谱法（atomic fluorescence spectrometry，AFS）是基于气态和基态原子核外层电子吸收了共振发射线后被激发至第一激发态，在瞬间又跃迁回基态，在跃迁过程中发射出较激发光波长稍长的光，而当激发光源停止照射后，这种光线也随之很快地消失，这种光线称为原子荧光。由于物质结构不同，所吸收光的波长和发射的荧光波长也不相同，利用这一特征，可以进行定性鉴别。对于同种物质，用同一波长的激发光源照射，可发射相同波长的荧光，但荧光强度与该物质的浓度呈线性关系，利用这一特征，可进行定量分析。常用仪器为原子荧光分光光度计，可对易形成冷原子蒸气的汞（Hg）、易形成气态氢化物的砷（As）、锑（Sb）、铋（Bi）、硒（Se）、碲（Te）、锗（Ge）、铅（Pb）、锡（Sn）和易形成气态组分的镉（Cd）、锌（Zn）等元素进行分析。原子荧光光谱法测定金属毒物参考实验条件见表15-5。
 
 ---
+<!-- PDF p319/365 -->
 
 <div style="text-align: center;">表15-5 原子荧光光谱法测定金属毒物参考实验条件</div>
 
@@ -9497,6 +9816,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 在自然界中，砷元素以许多不同形态的化合物存在，包括无机砷和有机砷，合称为总砷。大量的砷化合物以不同形态存在于空气、土壤、沉积物、水、植物、海洋生物和人体中，无机砷类，主要有砒霜，雄黄，雌黄，砷铁矿，亚砷酸盐（三价As）、砷酸盐（五价As）等，有机砷主要有甲基砷（MMA）和二
 
 ---
+<!-- PDF p320/365 -->
 
 甲基砷（DMA），在海产品中主要以砷甜菜碱（AsB）和砷胆碱（AsC）形式存在，还有砷糖（arsenosugars）、砷脂类化合物。
 
@@ -9517,6 +9837,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 关于砷的体内代谢机制，近几年世界各国的研究人员普遍认为，无机砷化合物三氧化二砷（砒霜）或亚砷酸盐（arsenite）在体内主要是通过氧化甲基化反应（图 15-2a）而代谢。在此代谢过程中，无机砷在甲基转移酶的催化下，利用 S-腺苷甲硫氨酸作为甲基供体进行甲基化，转换为单甲基化砷酸化合物（monomethylated arsenical, MMA）、二甲基化砷酸化合物（dimethylated arsenical, DMA），最终以五价的二甲基砷酸（dimethylarsenic acid, DMA）的形式排出体外。但是，最近也有学者提出新的砷甲基化反应。他们认为砷是以三价的形态和蛋白质或还原型谷胱甘肽（GSH）结合，在甲基转移酶和SAM（S-adenosyl-L-methionine）的存在下（图 15-2b），以还原甲基化反应模式（reductive methylation）反应而代谢。这些砷-还原型谷胱甘肽的结合体 arsenotriglutathione [iAs $ ^{III} $（GS） $ _{3} $] 和 monomethylarsenodiglutathione [MMA $ ^{III} $（GS） $ _{2} $] 还可以被细胞膜转运蛋白-多药耐药蛋白/有机阴离子转运蛋白（MRP2/cMOAT）排泄到胆汁来降低肝脏或器官中的砷浓度。人体排泄砷有以下几种途径：粪便排泄、尿液排泄、皮肤排泄（主要以汗、毛发、指甲、污垢、乳汁的形式排出）、呼吸道排泄（主要以挥发性三甲醇的形态）。
 
 ---
+<!-- PDF p321/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_003/page_000023/img_in_image_box_342_249_800_774.jpg" alt="Image" width="38%" /></div>
 
@@ -9541,6 +9862,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 2. 湿法消解 生物检材、组成复杂，外观不能辨认的可疑物等一般采用湿法消解或微波消解进行样品处理。具体做法为取适量血样于高脚烧杯，用少许5%硝酸冲洗移液管内壁，冲洗液一并移入
 
 ---
+<!-- PDF p322/365 -->
 
 烧杯中。加入浓硝酸和30%过氧化氢，盖上表面皿，放置于控温电热板上，逐渐升温至120℃。消解至消解液澄清、透明且无悬浮物，剩余溶液体积≤0.5ml，取下冷却至室温，用5%硝酸定容至15ml的比色管中，待测。同时，同样方法处理空白样品。
 
@@ -9569,6 +9891,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 2. Gutzeit 法 砷化氢能与溴化汞试纸生成黄色至橙色的色斑，与标准砷斑进行比较定量。其装置见图 15-4。
 
 ---
+<!-- PDF p323/365 -->
 
 <div style="text-align: center;"><img src="imgs/part_003/page_000025/img_in_image_box_369_230_760_526.jpg" alt="Image" width="32%" /></div>
 
@@ -9601,6 +9924,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 评析：由于法医解剖学证据不支持砷中毒致死，而血砷含量未达致死量，因此，应慎重考虑砷中毒致死的结论。
 
 ---
+<!-- PDF p324/365 -->
 
 ## 第五节 汞及其化合物
 
@@ -9621,6 +9945,7 @@ GC-MS 参考条件：DB-5 毛细管柱  $ 30\mathrm{~m} \times 0.25\mathrm{~mm} 
 汞的吸收因汞的形态、接触途径以及哺乳动物，包括人的年龄的不同而不同，可通过消化道、呼吸道以及皮肤进入人体。急性中毒者可出现发热、咳嗽、呼吸困难、恶心、呕吐、胸闷、流涎或流泪等，进一步可出现腹泻及精神神经症状，精神障碍、语无伦次、清醒和昏迷交替等，另可见牙龈肿胀、
 
 ---
+<!-- PDF p325/365 -->
 
 溃疡，尿蛋白阳性。轻症者大部分症状可逐渐消失，但胸闷、呼吸困难可持续一周或更久，重症者可发生休克、晕厥、抽搐，以致昏迷死亡。
 
@@ -9651,6 +9976,7 @@ WHO 1990 年出版的《环境卫生标准 101：甲基汞》一书介绍了有�
 1. 直接处理 由于单质汞具有低熔沸点的性质，汞的检测常常采用冷原子吸收法，即使用还原剂
 
 ---
+<!-- PDF p326/365 -->
 
 （通常为氯化亚锡）将样品中的汞还原为单质汞（单质汞即为原子汞，这样已实现了汞的原子化），并用载气将单质汞带入测汞仪。因此，对于基体比较简单的检材（如尿液），可以直接加入还原剂进行处理。
 
@@ -9689,6 +10015,7 @@ WHO 1990 年出版的《环境卫生标准 101：甲基汞》一书介绍了有�
 双硫腙（dithizone）汞分光光度法：汞离子与双硫腙反应生成橙黄色双硫腙汞螯合物，在 pH 10～13 范围内溶解于氯仿，于 490nm 处测定。测定时，检液在 pH 1～2 的条件下用双硫腙的氯仿溶液萃取多次，合并氯仿液，用氨水振摇除去剩余的双硫腙后，脱水，定容，测定吸收度。用标准系列溶液制作标准曲线进行定量。
 
 ---
+<!-- PDF p327/365 -->
 
 ## 第六节 铅化合物
 
@@ -9715,6 +10042,7 @@ WHO 1990 年出版的《环境卫生标准 101：甲基汞》一书介绍了有�
 铅及其无机化合物一般通过呼吸道与胃肠道吸收，有机铅如醋酸铅可有少量经皮肤吸收，四乙
 
 ---
+<!-- PDF p328/365 -->
 
 基铅易经皮肤吸收，经肺吸收也很快。急性铅中毒的临床表现为恶心、呕吐、口中金属味、腹绞痛、大便带血、剧烈头痛、极度疲乏、失眠、周围神经麻痹，严重者脑水肿而出现惊厥、昏迷、肝大、黄疸指数及转氨酶明显升高；慢性铅中毒的主要特征是神经肌肉综合征。
 
@@ -9751,6 +10079,7 @@ WHO 1990 年出版的《环境卫生标准 101：甲基汞》一书介绍了有�
 3. 其他组织中的铅少量分布在肝、肾、脾、脑、肌肉等器官中。脑组织是铅的重要靶器官。软
 
 ---
+<!-- PDF p329/365 -->
 
 组织中相对含有较多高活性的可移动铅。这是儿童铅中毒时机体反应强烈的一个原因。
 
@@ -9791,6 +10120,7 @@ WHO 1990 年出版的《环境卫生标准 101：甲基汞》一书介绍了有�
 铊是一种稍带蓝色的银白色稀有金四角形结晶。铊的相对原子质量为204.4，熔点 $ 303.5^{\circ} $C，沸点 $ 1457^{\circ} $C。质重而软，室温下易氧化，易溶于水、硝酸和硫酸。水溶液无色、无味、无臭。化合价有一价和三价，以一价居多。金属铊单体基本无毒，但铊盐有剧毒，且大多研究认为一价铊盐的毒性大于
 
 ---
+<!-- PDF p330/365 -->
 
 三价铊盐。常见的铊化合物有醋酸铊、硫酸亚铊、硝酸亚铊、氧化铊、碳酸亚铊、溴化亚铊和碘化亚铊等。
 
@@ -9815,6 +10145,7 @@ WHO 1990 年出版的《环境卫生标准 101：甲基汞》一书介绍了有�
 吸收入血的铊离子可快速扩散到全身各器官，并迅速通过胎盘和脑屏障。但不同组织器官对铊的亲和力不同，因此，摄入铊后各组织器官中的铊浓度具有明显差异，见表15-14。研究已证实，铊主要蓄积部位有肾脏、肝脏和骨骼，肠及肌肉组织也有一定量的蓄积。
 
 ---
+<!-- PDF p331/365 -->
 
 ## 知识链接
 
@@ -9853,6 +10184,7 @@ WHO 1990 年出版的《环境卫生标准 101：甲基汞》一书介绍了有�
 铬是银白色金属，相对原子质量为 52。有 +2、+3、+6 三种化合价。铬化合物都有颜色。二价铬的化合物不稳定。三价铬的氧化物具有酸碱两性，绿色的  $ Cr_{2}O_{3} $ 溶于强碱生成深绿色的亚铬酸盐  $ (\mathrm{CrO}_{2}^{2-}) $，溶于硫酸生成硫酸铬  $ [Cr_{2}(SO_{4})_{3}] $；含结晶水不同的硫酸铬有不同颜色， $ Cr_{2}(SO_{4})_{3} $ 桃红色，
 
 ---
+<!-- PDF p332/365 -->
 
 Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的化合物中，氧化铬(CrO₃)为红色，铬酸盐(CrO₄²⁻)多呈黄色，重铬酸盐(Cr₂O₇²⁻)多为橙红色。六价铬化合物具有强氧化性。
 
@@ -9885,6 +10217,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 （2）氧化成铬酸盐的反应：检液中加入氢氧化钠使呈碱性，再加入过氧化氢或过氧化钠，可将三价铬氧化成为铬酸钠，溶液呈黄色。
 
 ---
+<!-- PDF p333/365 -->
 
 ### 2. 铬酸盐的化学反应法
 
@@ -9931,6 +10264,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 1. 金属毒物的毒性有哪些特点？
 
 ---
+<!-- PDF p334/365 -->
 
 2. 进行金属毒物检测时，生物样本前处理方法主要有哪些？其主要原则是什么？
 
@@ -9939,6 +10273,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 （马安德）
 
 ---
+<!-- PDF p335/365 -->
 
 ## 第十六章 水溶性无机毒物
 
@@ -9973,6 +10308,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 体内检材水浸取后所得浸提液中会含有蛋白质类大分子物质，对检验结果产生干扰，此时采用透析分离法处理检材，即可有效去除此类干扰。
 
 ---
+<!-- PDF p336/365 -->
 
 ## 二、 透析法
 
@@ -10005,6 +10341,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 绿色蔬菜如菠菜、韭菜、油白菜等营养丰富，但也是吸收化肥和农药能力最强的植物，若土壤施用的是硝态氮肥，蔬菜的叶子中就会含有大量的硝酸盐。蔬菜本身都含有硝酸还原酶，硝酸盐
 
 ---
+<!-- PDF p337/365 -->
 
 在还原酶的作用下，会转化为亚硝酸盐。新鲜蔬菜放置几天后叶子会逐渐发黄，在此过程中，亚硝酸盐含量迅速增加。因此，蔬菜应趁新鲜食用，变黄、腐烂的蔬菜一定要扔掉。
 
@@ -10045,6 +10382,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 在弱酸性条件下，亚硝酸盐与对-氨基苯磺酸生成重氮化合物，再与盐酸萘乙二胺或 $ \alpha $-萘胺起耦合反应，产生紫红色偶氮染料，在一定浓度范围内颜色深浅与亚硝酸盐的含量成正比。
 
 ---
+<!-- PDF p338/365 -->
 
 ### 1. 盐酸萘乙二胺法
 
@@ -10085,6 +10423,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 
 
 ---
+<!-- PDF p339/365 -->
 
 ## （三） 丙咪嗪-盐酸反应
 
@@ -10117,6 +10456,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 分别取剩余调料、剩余菜品、餐后潲水，经盐酸萘乙二胺重氮耦合反应和1,8-萘二胺反应定性，剩余菜品、餐后潲水和一种调料中检出亚硝酸盐。结合餐后发作时间，中毒症状判断，为亚硝酸盐中毒。
 
 ---
+<!-- PDF p340/365 -->
 
 ## 第三节 强酸
 
@@ -10143,6 +10483,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 口服强酸后，咽喉、胃立即有强烈的烧灼感，并发生强烈呕吐，呕吐物为褐色（硝酸中毒为黄色），有酸味，含有血液和黏膜碎片；口渴，失音，吞咽困难，大量强酸吸收后常发生重度酸中毒，出现呼吸困难，惊厥，昏迷等，部分病人有肝、肾损害，甚至发生肝坏死、尿毒症。硝酸中毒除上述症状外，还可导致高铁血红蛋白血症，并出现血压下降和心肌损害等，因能与蛋白质产生硝化反应，可使唇、口腔腐蚀变黄。强酸中毒死亡多发生在24小时之内。
 
 ---
+<!-- PDF p341/365 -->
 
 ## 知识拓展
 
@@ -10187,6 +10528,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 2. 硝酸能将二苯胺氧化成醌式化合物而呈现蓝色。检液少量加入硫酸二苯胺溶解，沿管壁小心加入浓硫酸使之沉积于底部，两液交界处出现蓝色环。
 
 ---
+<!-- PDF p342/365 -->
 
 3. 硝酸能与马钱子碱反应生成红色产物。取检液2滴于瓷反应板上，加5%马钱子碱乙醇液1滴，出现红色，渐变为橙红色。
 
@@ -10217,6 +10559,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 <table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>名称</td><td style='text-align: center; word-wrap: break-word;'>性状</td><td style='text-align: center; word-wrap: break-word;'>对人体危害</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>氢氧化钠 NaOH</td><td style='text-align: center; word-wrap: break-word;'>白色固体或粉末，极易吸收空气中的水分和二氧化碳形成碳酸盐</td><td style='text-align: center; word-wrap: break-word;'>强腐蚀性。皮肤刺激性属剧毒，口服属高毒。成人口服15%水液10～15ml可致死</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>氢氧化钾 KOH</td><td style='text-align: center; word-wrap: break-word;'>白色固体或粉末，极易吸收空气中的水分和二氧化碳形成碳酸盐</td><td style='text-align: center; word-wrap: break-word;'>强腐蚀性。皮肤刺激性属剧毒，口服属高毒。成人口服15%水液10～15ml可致死</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>碳酸钠  $ Na_{2}CO_{3} $</td><td style='text-align: center; word-wrap: break-word;'>白色粉末或颗粒，有吸水性。水溶液呈强碱性</td><td style='text-align: center; word-wrap: break-word;'>皮肤刺激性，口服属低毒。成人口服致死量约30g</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>碳酸钾  $ K_{2}CO_{3} $</td><td style='text-align: center; word-wrap: break-word;'>白色粉末或颗粒，有吸水性。水溶液呈强碱性</td><td style='text-align: center; word-wrap: break-word;'>皮肤刺激性，口服属低毒。大鼠口服半数致死量1.87g/kg</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>氨水  $ NH_{3} \cdot H_{2}O $</td><td style='text-align: center; word-wrap: break-word;'>无色、有强刺激性气味的液体</td><td style='text-align: center; word-wrap: break-word;'>35%氨水属强腐蚀性液体。皮肤刺激性属中等毒性；吸入属剧毒。成人口服25%氨水20～30ml可致死</td></tr></table>
 
 ---
+<!-- PDF p343/365 -->
 
 ## 二、 毒性特点
 
@@ -10259,6 +10602,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 ## （四） 铵离子检验
 
 ---
+<!-- PDF p344/365 -->
 
 钾、钠、铵等离子化合物都属于正常成分之列，检验时必须有未受侵害部位的组织作对照。
 
@@ -10313,6 +10657,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 2. 一家六口到某饮食店用餐，进餐约20分钟后，6人相继出现头晕、眼花，继而恶心、呕吐，并表
 
 ---
+<!-- PDF p345/365 -->
 
 现为口唇、指甲发绀，被店主急送医院抢救。医生怀疑食物中毒，取患者呕吐物和血液送检。请设计实验方案，并对血液检材中的毒物进行定性定量分析。
 
@@ -10323,6 +10668,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 （周海梅）
 
 ---
+<!-- PDF p346/365 -->
 
 # 附录一 麻醉药品品种目录（2013年版）
 
@@ -10393,6 +10739,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 33. 二氢埃托啡 $ ^{*} $ Dihydroerophine
 
 ---
+<!-- PDF p347/365 -->
 
 34. 双氢吗啡 Dihydromorphine
 
@@ -10442,6 +10789,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 76. 诺美沙多 Noracymethadol
 
 ---
+<!-- PDF p348/365 -->
 
 77. 去甲左啡诺 Norlevorphanol
 
@@ -10530,6 +10878,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 119. 丙吡兰 Propiram
 
 ---
+<!-- PDF p349/365 -->
 
 120. 布桂嗪 $ ^{*} $ Bucinnazine
 
@@ -10542,6 +10891,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 3. 品种目录有 $ ^{*} $的麻醉药品为我国生产及使用的品种
 
 ---
+<!-- PDF p350/365 -->
 
 # 附录二 精神药品品种目录（2013年版）
 
@@ -10612,6 +10962,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 32. 右苯丙胺 Dexamfetamine
 
 ---
+<!-- PDF p351/365 -->
 
 33. 屈大麻酚 Dronabinol
 
@@ -10700,6 +11051,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 74. 格鲁米特 $ ^{*} $ Glutethimide
 
 ---
+<!-- PDF p352/365 -->
 
 76. 戊巴比妥 * Pentobarbital    
 77. 阿普唑仑 * Alprazolam    
@@ -10751,6 +11103,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 117. 硝西泮 * Nitrazepam
 
 ---
+<!-- PDF p353/365 -->
 
 118. 去甲西泮 Nordazepam
 
@@ -10823,6 +11176,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 3. 品种目录有 $ ^{*} $的精神药品为我国生产及使用的品种
 
 ---
+<!-- PDF p354/365 -->
 
 # 附录三 毒性中药品种和西药毒药品种
 
@@ -10843,6 +11197,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 亚砷酸注射液
 
 ---
+<!-- PDF p355/365 -->
 
 ## 参考文献
 
@@ -10913,6 +11268,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 33. 于世林. 高效液相色谱方法及其应用. 北京：化学工业出版社，2000.
 
 ---
+<!-- PDF p356/365 -->
 
 34. 李浩春．气相色谱分析（分析化学手册．第2版．第五分册）．北京：化学工业出版社，1999.
 
@@ -10951,6 +11307,7 @@ Cr₂(SO₄)₃·6H₂O 绿色，Cr₂(SO₄)₃·18H₂O 紫色。六价铬的�
 51. Irving Sunshine. Methodology for Analytical Toxicology. Cleveland: CRC Press, 1992.
 
 ---
+<!-- PDF p357/365 -->
 
 ## 中英文名对照索引
 
@@ -10994,6 +11351,7 @@ B
 波粒二象性 wave and corpuscle duality 59
 
 ---
+<!-- PDF p358/365 -->
 
 薄层色谱法
 
@@ -11122,6 +11480,7 @@ multiple reaction monitoring, MRM 92
 二维气相色谱 GC×GC 23
 
 ---
+<!-- PDF p359/365 -->
 
 发射光谱  
   
@@ -11253,6 +11612,7 @@ synthetic cannabinoids 219
 synthetic medicine and poison 142
 
 ---
+<!-- PDF p360/365 -->
 
 河豚毒素  
 红外光谱  
@@ -11345,6 +11705,7 @@ yoscyamine 177
 ropane alkaloids 177
 
 ---
+<!-- PDF p361/365 -->
 
 雷因许 Reinsch 296  
 离子源 ion source 84  
@@ -11391,6 +11752,7 @@ P
 普鲁卡因 procaine blue method 120
 
 ---
+<!-- PDF p362/365 -->
 
 ## Q
 
@@ -11438,6 +11800,7 @@ P
 速率理论 rate theory 71
 
 ---
+<!-- PDF p363/365 -->
 
 碎片离子峰 fragment ions peak 88  
 T  
@@ -11470,6 +11833,7 @@ X
 烯丙异丙巴比妥 aprobabil
 
 ---
+<!-- PDF p364/365 -->
 
 亚甲基二氧苯丙胺  
 亚甲基二氧甲基苯丙胺  
@@ -11563,6 +11927,7 @@ normal phase chromatography, NPC 80
 plant poison 169
 
 ---
+<!-- PDF p365/365 -->
 
 <div style="text-align: center;">中英文名词对照索引</div>
 
